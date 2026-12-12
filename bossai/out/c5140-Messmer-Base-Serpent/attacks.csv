@@ -1,0 +1,16 @@
+judge,behavior,kind,name,damage,type,stamina,poise,stagger,blockable,grab,hits,speffects,note
+100,251400100,attack,Attack,200 physical,Standard,30,20,2,yes,,player,,
+101,251400101,attack,Attack,250 physical,Standard,60,20,3,yes,,player,,
+102,251400102,attack,Attack,350 physical,Standard,90,20,9,yes,,player,,
+103,251400103,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+110,251400110,attack,Attack,200 physical,Standard,30,20,3,yes,,player,,
+120,251400120,attack,Attack,300 physical,Standard,120,20,4,no,,player,,
+121,251400121,attack,Attack,300 physical,Standard,120,20,10,yes,,player,,
+122,251400122,bullet,Bullet,100 physical,Standard,85,10,0,yes,,player,,
+130,251400130,attack,Attack,100 physical + 100 fire,Standard,120,20,3,yes,,player,,
+131,251400131,attack,Attack,200 physical + 300 fire,Standard,120,30,10,yes,,player,,
+140,251400140,attack,Attack,200 physical,Standard,30,20,3,yes,,player,,
+141,251400141,attack,Attack,200 physical,Standard,60,20,3,yes,,player,,
+142,251400142,attack,Attack,350 physical,Standard,90,20,10,yes,,player,,
+143,251400143,attack,Attack,250 physical,Standard,30,20,3,yes,,player,,
+200,251400200,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier

@@ -1,0 +1,217 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~2.07s
+      0.73- 0.90 HIT j100 Attack: 160 physical
+      1.00- 1.13 SPFX 20010200
+      1.03- 2.07 CANCEL
+* a3001  ~3.90s
+      0.53- 0.67 HIT j110 Attack: 120 physical
+      1.13- 1.27 HIT j111 Attack: 120 physical
+      1.33- 1.47 HIT j110 Attack: 120 physical
+      2.20- 2.33 HIT j111 Attack: 120 physical
+      3.17-99.00 CANCEL
+* a3002  ~2.57s
+      0.53- 0.67 HIT j120 Attack: 180 physical
+      1.27- 1.43 HIT j121 Attack: 180 physical
+      1.53- 1.70 SPFX 20010201
+      1.57- 2.57 CANCEL
+* a3003  ~3.13s
+      1.30- 1.40 HIT j110 Attack: 120 physical
+      1.53- 1.70 HIT j111 Attack: 120 physical
+      2.70- 3.13 CANCEL
+* a3004  ~3.40s
+      0.60- 0.73 HIT j130 Attack: 120 physical
+      0.93- 1.03 HIT j131 Attack: 120 physical
+      1.83- 1.97 HIT j130 Attack: 120 physical
+      2.17- 2.27 SPFX 20010202
+      2.20- 3.40 CANCEL
+* a3005  ~3.03s
+      0.77- 0.83 HIT j140 Attack: 120 physical
+      1.53- 1.70 HIT j141 Attack: 120 physical
+      2.67- 3.03 CANCEL
+  a3006  ~2.37s
+      0.60- 0.77 HIT j160 Attack: 180 physical
+      1.77- 2.37 CANCEL
+* a3007  ~2.37s
+      0.50- 0.67 HIT j160 Attack: 180 physical
+      1.77- 2.37 CANCEL
+* a3008  ~5.23s
+      0.00- 2.40 SPFX 20010248
+      2.20- 3.67 BULLET j170 Bullet: 80 magic
+      4.43- 5.23 CANCEL
+* a3009  ~3.83s
+      0.00- 0.17 SPFX 20010260
+      0.93- 1.47 HIT j180 Attack: 10 physical
+      3.27- 3.83 CANCEL
+* a3010  ~2.77s
+      0.70- 0.87 HIT j190 Attack: 180 physical
+      2.33- 2.77 CANCEL
+* a3011  ~2.37s
+      0.57- 0.73 HIT j200 Attack: 100 physical
+      1.07- 2.37 CANCEL
+  a4100  ~5.53s
+      4.43- 5.53 CANCEL
+  a4101  ~3.17s
+      2.67-99.00 CANCEL
+  a5000  ~1.23s
+      0.47-99.00 CANCEL
+  a5001  ~1.23s
+      0.47-99.00 CANCEL
+  a5002  ~1.50s
+      0.63-99.00 CANCEL
+  a5003  ~1.50s
+      0.63-99.00 CANCEL
+  a7000  ~2.50s
+  a7400  ~1.50s
+      0.67- 1.50 CANCEL
+  a7401  ~2.13s
+      1.30- 2.13 CANCEL
+  a7600  ~3.27s
+  a8030  ~1.00s
+      0.40-99.00 CANCEL
+  a8031  ~1.00s
+      0.40-99.00 CANCEL
+  a8032  ~1.00s
+      0.40-99.00 CANCEL
+  a8033  ~1.00s
+      0.40-99.00 CANCEL
+  a8034  ~1.00s
+      0.40-99.00 CANCEL
+  a8035  ~1.00s
+      0.40-99.00 CANCEL
+  a8036  ~1.00s
+      0.40-99.00 CANCEL
+  a8037  ~1.00s
+      0.40-99.00 CANCEL
+  a8040  ~1.63s
+      0.80-99.00 CANCEL
+  a8041  ~1.63s
+      0.80-99.00 CANCEL
+  a8042  ~1.63s
+      0.80-99.00 CANCEL
+  a8043  ~1.63s
+      0.80-99.00 CANCEL
+  a8044  ~1.63s
+      0.80-99.00 CANCEL
+  a8045  ~1.63s
+      0.80-99.00 CANCEL
+  a8046  ~1.63s
+      0.80-99.00 CANCEL
+  a8047  ~1.63s
+      0.80-99.00 CANCEL
+  a8050  ~2.07s
+      1.17-99.00 CANCEL
+  a8051  ~2.07s
+      1.17-99.00 CANCEL
+  a8052  ~2.07s
+      1.17-99.00 CANCEL
+  a8053  ~2.07s
+      1.17-99.00 CANCEL
+  a8054  ~2.07s
+      1.17-99.00 CANCEL
+  a8055  ~2.07s
+      1.17-99.00 CANCEL
+  a8056  ~2.07s
+      1.17-99.00 CANCEL
+  a8057  ~2.07s
+      1.17-99.00 CANCEL
+  a8100  ~3.67s
+      3.00- 3.67 CANCEL
+  a8101  ~4.17s
+      3.33- 4.17 CANCEL
+  a8110  ~2.83s
+      0.00- 2.00 SPFX 35
+      2.00- 2.83 CANCEL
+  a8120  ~1.67s
+      1.17- 1.67 CANCEL
+  a8121  ~1.67s
+      1.17- 1.67 CANCEL
+  a8130  ~3.83s
+      0.00- 2.33 SPFX 35
+      3.00- 3.83 CANCEL
+  a8140  ~1.67s
+      1.17- 1.67 CANCEL
+  a8141  ~1.67s
+      1.17- 1.67 CANCEL
+  a8142  ~1.67s
+      1.17- 1.67 CANCEL
+  a8143  ~1.67s
+      1.17- 1.67 CANCEL
+  a8300  ~1.90s
+      0.00-99.00 SPFX 55
+      1.43-99.00 CANCEL
+  a8500  ~3.17s
+      0.00- 1.00 SPFX 41
+      0.00- 2.23 SPFX 30 HKS - Unk Throw Def Invalid
+      0.00-99.00 SPFX 52
+      0.00-99.00 SPFX 40
+      2.50-99.00 CANCEL
+  a8700  ~4.17s
+      0.00- 1.00 SPFX 41
+      0.00-99.00 SPFX 40
+      0.00-99.00 SPFX 50
+      0.60- 2.57 SPFX 36
+      3.27- 4.17 CANCEL
+  a9000  ~0.10s
+  a9200  ~0.00s
+      0.40-99.00 CANCEL
+  a9210  ~2.23s
+      0.83- 2.00 CANCEL
+  a9400  ~0.00s  (events imported from a9500)
+  a9401  ~0.00s  (events imported from a9500)
+  a9402  ~0.00s  (events imported from a9500)
+  a9410  ~0.00s  (events imported from a9500)
+  a9411  ~0.00s  (events imported from a9500)
+  a9412  ~0.00s  (events imported from a9500)
+  a9420  ~0.00s  (events imported from a9500)
+  a9421  ~0.00s  (events imported from a9500)
+  a9422  ~0.00s  (events imported from a9500)
+  a9430  ~0.00s  (events imported from a9500)
+  a9431  ~0.00s  (events imported from a9500)
+  a9432  ~0.00s  (events imported from a9500)
+  a9440  ~0.00s  (events imported from a9500)
+  a9441  ~0.00s  (events imported from a9500)
+  a9442  ~0.00s  (events imported from a9500)
+  a9450  ~0.00s  (events imported from a9500)
+  a9451  ~0.00s  (events imported from a9500)
+  a9452  ~0.00s  (events imported from a9500)
+  a9460  ~0.00s  (events imported from a9500)
+  a9461  ~0.00s  (events imported from a9500)
+  a9462  ~0.00s  (events imported from a9500)
+  a9470  ~0.00s  (events imported from a9500)
+  a9471  ~0.00s  (events imported from a9500)
+  a9472  ~0.00s  (events imported from a9500)
+  a9480  ~0.00s  (events imported from a9500)
+  a9481  ~0.00s  (events imported from a9500)
+  a9482  ~0.00s  (events imported from a9500)
+  a9500  ~0.00s
+  a10000  ~2.50s
+  a10001  ~2.13s
+  a10010  ~2.73s
+  a10030  ~2.67s
+  a10040  ~1.37s  (events imported from a10000)
+  a10050  ~0.97s
+  a10060  ~2.23s
+  a11010  ~6.67s
+      5.77- 6.63 CANCEL
+  a11011  ~2.07s
+  a11060  ~6.67s
+      5.77- 6.63 CANCEL
+  a11061  ~2.07s
+  a11070  ~6.67s
+      5.77- 6.63 CANCEL
+  a11071  ~2.07s
+  a20000  ~4.07s
+      0.00- 1.93 SPFX 20010248
+      2.57- 4.07 CANCEL
+  a30000  ~0.00s
+      0.00-99.00 SPFX 5080
+  a30001  ~0.30s
+  a41000  ~0.27s
+  a41001  ~0.27s
+  a41002  ~0.27s
+
+Animation ids in the AI scripts that this character does not have: 3012

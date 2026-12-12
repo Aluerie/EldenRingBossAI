@@ -1,0 +1,99 @@
+judge,behavior,kind,name,damage,type,stamina,poise,stagger,blockable,grab,hits,speffects,note
+100,251300100,attack,Attack,150 physical,Pierce,30,10,1,yes,,player,,
+101,251300101,attack,Attack,150 physical + 50 fire,Pierce,30,10,1,yes,,player,,
+110,251300110,attack,Attack,300 physical,Pierce,120,20,7,yes,,player,,
+111,251300111,attack,Attack,250 physical + 100 fire,Pierce,120,20,7,yes,,player,,
+120,251300120,attack,Attack,300 physical,Slash,120,20,4,yes,,player,,
+121,251300121,attack,Attack,200 physical + 100 fire,Slash,120,20,4,yes,,player,,
+122,251300122,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+150,251300150,attack,Attack,150 physical,Slash,30,10,1,yes,,player,,
+151,251300151,attack,Attack,150 physical,Slash,30,10,1,yes,,player,,
+160,251300160,attack,Attack,100 physical + 50 fire,Slash,30,10,1,yes,,player,,
+161,251300161,attack,Attack,150 physical + 200 fire,Pierce,120,20,10,yes,,player,,
+162,251300162,attack,Attack,300 fire,Standard,120,20,10,yes,,player,,
+170,251300170,attack,Attack,200 physical + 100 fire,Slash,90,10,5,yes,,player,,
+171,251300171,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+180,251300180,attack,Attack,200 physical + 100 fire,Slash,90,10,2,yes,,player,,
+181,251300181,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+200,251300200,attack,Attack,200 physical + 100 fire,Slash,120,10,2,yes,,player,,
+210,251300210,attack,Attack,200 physical + 100 fire,Slash,120,10,2,yes,,player,,
+211,251300211,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+212,251300212,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+213,251300213,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+214,251300214,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+215,251300215,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+216,251300216,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+217,251300217,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+218,251300218,attack,Attack,50 physical + 150 fire,Strike,60,20,2,yes,,player,,
+230,251300230,attack,Attack,200 physical,Pierce,60,10,1,yes,,player,,
+240,251300240,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+245,251300245,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+250,251300250,attack,Attack,200 physical,Pierce,30,10,3,yes,,player,,
+270,251300270,attack,Attack,200 physical + 100 fire,Pierce,120,20,7,yes,,player,,
+271,251300271,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+272,251300272,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+273,251300273,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+274,251300274,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+275,251300275,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+276,251300276,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+278,251300278,attack,Attack,50 physical + 150 fire,Strike,60,20,2,yes,,player,,
+280,251300280,attack,Attack,200 physical + 100 fire,Pierce,120,20,7,yes,,player,,
+281,251300281,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+282,251300282,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+283,251300283,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+284,251300284,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+285,251300285,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+286,251300286,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+287,251300287,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+288,251300288,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+289,251300289,attack,Attack,50 physical + 150 fire,Strike,60,20,2,yes,,player,,
+300,251300300,bullet,Bullet,200 fire,Standard,30,10,1,yes,,player,,
+301,251300301,attack,Attack,70 physical + 60 fire,Pierce,40,10,2,yes,,player,,
+302,251300302,attack,Attack,100 physical + 100 fire,Pierce,60,20,1,yes,,player,,
+303,251300303,attack,Attack,150 physical + 150 fire,Pierce,120,30,9,no,,player,,
+304,251300304,attack,Attack,200 physical + 100 fire,Slash,120,10,2,yes,,player,,
+305,251300305,attack,Attack,100 physical + 100 fire,Pierce,90,10,1,yes,,player,,
+350,251300350,bullet,Bullet,200 physical + 100 fire,Pierce / Standard,120,20,10,yes,,player,,
+355,251300355,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+360,251300360,attack,Attack,0,Strike,0,10,0,yes,grab start,player,,
+361,251300361,attack,Attack,80 physical + 100 fire,Strike,0,10,0,yes,grab hit,player,,
+362,251300362,attack,Attack,350 physical,Pierce,0,10,0,yes,grab hit,player,,
+363,251300363,attack,Attack,60 fire,Standard,0,10,0,yes,grab hit,player,,
+364,251300364,attack,Attack,40 fire,Standard,0,10,0,yes,grab hit,player,,
+500,251300500,attack,Attack,100 physical + 100 fire,Strike,120,20,2,yes,,player,,
+501,251300501,attack,Attack,300 fire,Standard,220,30,10,yes,,player,,
+510,251300510,attack,Attack,300 physical,Slash,120,20,4,yes,,player,,
+511,251300511,attack,Attack,300 physical,Pierce,120,20,7,yes,,player,,
+520,251300520,attack,Attack,100 physical,Slash,30,10,1,yes,,player,,
+521,251300521,attack,Attack,250 physical,Slash,60,10,1,yes,,player,,
+530,251300530,attack,Attack,150 physical + 100 fire,Slash,90,10,1,yes,,player,,
+531,251300531,attack,Attack,200 physical + 100 fire,Slash,90,10,2,yes,,player,,
+600,251300600,bullet,Bullet,400 physical,Standard,90,10,10,yes,,player,,
+601,251300601,bullet,Bullet,60 physical,Standard,0,10,0,no,,player,,
+602,251300602,bullet,Bullet,60 physical,Standard,0,10,0,no,,player,,
+610,251300610,attack,Attack,300 physical,Slash,120,20,4,yes,,player,,
+620,251300620,attack,Attack,300 physical,Slash,120,20,4,yes,,player,,
+700,251300700,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+701,251300701,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+702,251300702,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+703,251300703,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+704,251300704,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+705,251300705,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+720,251300720,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+721,251300721,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+722,251300722,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+723,251300723,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+724,251300724,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+725,251300725,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+726,251300726,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+727,251300727,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+728,251300728,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+729,251300729,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+740,251300740,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+750,251300750,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+780,251300780,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+781,251300781,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+782,251300782,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+783,251300783,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+784,251300784,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+785,251300785,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier

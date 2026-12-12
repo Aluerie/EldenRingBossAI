@@ -1,0 +1,1005 @@
+{
+ "boss": "Midra, Lord of Frenzied Flame",
+ "chr": "c5051",
+ "scripts": {
+  "": "c5051/505100"
+ },
+ "tags": {
+  "p1": "Phase 1",
+  "hp": "HP ≤ 70%",
+  "low": "HP < 60%"
+ },
+ "acts": {
+  "A1": {
+   "n": "Slash",
+   "m": "a3000 → follow-up",
+   "cd": "8 s",
+   "d": "Walks to 5.5 m. 1745 damage."
+  },
+  "A2": {
+   "n": "Late slash",
+   "m": "a3002 → follow-up",
+   "cd": "8 s",
+   "d": "Walks to 5.6 m. He holds the blade back: the hit comes 1.9 s in. 2253 damage."
+  },
+  "A3": {
+   "n": "Two advancing slashes",
+   "m": "a3005 → a3006",
+   "cd": "8 s",
+   "d": "Walks to 7.6 m, then covers 12 m. 1745 and 2181 damage."
+  },
+  "A4": {
+   "n": "Two quick slashes",
+   "m": "a3007 → follow-up",
+   "cd": "8 s",
+   "d": "Walks to 4.7 m. 1526 damage each."
+  },
+  "A6": {
+   "n": "Fire dance",
+   "m": "a3010",
+   "cd": "70 s",
+   "t": [
+    "p2",
+    "low"
+   ],
+   "d": "Five slashes over 7 s, 1963 damage each, and each leaves a trail of fire (1236)."
+  },
+  "A7": {
+   "n": "Burning slash",
+   "m": "a3011 → a3008",
+   "cd": "8 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 8.5 m. 2835 damage, and a wave of fire along the ground (1454)."
+  },
+  "A8": {
+   "n": "Grab",
+   "m": "a3012 → a3013",
+   "cd": "20 s",
+   "t": [
+    "p2",
+    "grab"
+   ],
+   "d": "Walks to 8 m, then lunges 15 m. 800 damage and, if it catches you, 3271."
+  },
+  "A9": {
+   "n": "Burst of fire",
+   "m": "a3014",
+   "cd": "15 s",
+   "d": "Three short streams of fire at once, 1236 each."
+  },
+  "A10": {
+   "n": "Great flame",
+   "m": "a3018",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "One flame that swells and bursts 1.8 s later, 6.5 m wide: 2181 fire damage."
+  },
+  "A11": {
+   "n": "Two sweeps of fire",
+   "m": "a3016 → follow-up",
+   "cd": "15 s",
+   "d": "Seven streams from side to side, then seven back, 1236 each."
+  },
+  "A13": {
+   "n": "Beam",
+   "m": "a3019",
+   "cd": "15 s",
+   "t": [
+    "p2"
+   ],
+   "d": "A beam 20 m long for 1.8 s: 2181 fire damage, again and again while it touches you."
+  },
+  "A14": {
+   "n": "Frenzied explosion",
+   "m": "a3020",
+   "cd": "110 s",
+   "t": [
+    "hp"
+   ],
+   "d": "He crosses 20 m, and 5 s in sets off an explosion that reaches 11.5 m: 2908 fire damage, and a guard doesn't stop it."
+  },
+  "A15": {
+   "n": "Short slash",
+   "m": "a3003 → a3004",
+   "cd": "15 s",
+   "d": "Walks to 8 m. 1526 damage. The burst of light (a3004) follows 60% of the time, if you are within 5 m and in front of him."
+  },
+  "A16": {
+   "n": "Flying slash",
+   "m": "a3024 → follow-up",
+   "cd": "10 s",
+   "d": "Leaps 12 m. 2035 damage. Right after a burning or a fiery slash the blade trails fire too (1745)."
+  },
+  "A17": {
+   "n": "Fiery slash",
+   "m": "a3025 → a3024",
+   "cd": "15 s",
+   "t": [
+    "p2"
+   ],
+   "d": "1745 damage, and a wave of fire (1745)."
+  },
+  "A18": {
+   "n": "Rushing slashes",
+   "m": "a3021 / a3022 → a3023",
+   "cd": "15 s",
+   "d": "Two slashes (1599 damage each), over 7 m, or 17 m when you are 7.5 m or farther. If you are then within 10 m, three more over 9 m (1599, 1599, 1745)."
+  },
+  "A20": {
+   "n": "Jab",
+   "m": "a3026",
+   "cd": "20 s",
+   "d": "1236 damage. Half of the time a second one follows, if you are within 2.5 m."
+  },
+  "A21": {
+   "n": "Jab and back off",
+   "m": "a3027",
+   "cd": "15 s",
+   "d": "1236 damage, and he slides 2.5 m back."
+  },
+  "A22": {
+   "n": "Six streams of fire",
+   "m": "a3028",
+   "cd": "15 s",
+   "d": "One after another within half a second, 1236 each."
+  },
+  "A40": {
+   "n": "Walk up",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks toward you for 1–2 s."
+  },
+  "A43": {
+   "n": "Turn around",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you, for up to 2 s."
+  },
+  "a3000": {
+   "n": "Slash",
+   "m": "a3000 → follow-up",
+   "d": "1745 damage."
+  },
+  "a3001": {
+   "n": "Two more slashes",
+   "m": "a3001",
+   "d": "1745 and 2326 damage."
+  },
+  "a3002": {
+   "n": "Late slash",
+   "m": "a3002",
+   "d": "2253 damage."
+  },
+  "a3003": {
+   "n": "Short slash",
+   "m": "a3003 → a3004",
+   "d": "1526 damage."
+  },
+  "a3004": {
+   "n": "Burst of light",
+   "m": "a3004",
+   "d": "1454 holy damage, in a burst of 2 m."
+  },
+  "a3006": {
+   "n": "Lunging slash",
+   "m": "a3006",
+   "d": "Covers 7 m. 2035 damage."
+  },
+  "a3007": {
+   "n": "Two quick slashes",
+   "m": "a3007 → follow-up",
+   "d": "1526 damage each."
+  },
+  "a3008": {
+   "n": "Dash through fire",
+   "m": "a3008",
+   "d": "Dashes 8 m and leaves five patches of fire (1236 each). The slash: 2035 damage. Right after a burning slash there are two more patches and a wave of fire (1745)."
+  },
+  "a3012": {
+   "n": "Grab",
+   "m": "a3012 → a3013",
+   "t": [
+    "grab"
+   ],
+   "d": "Lunges 15 m. 800 damage and, if it catches you, 3271."
+  },
+  "a3013": {
+   "n": "Burst after a missed grab",
+   "m": "a3013",
+   "d": "1454 holy damage, in a burst of 4.5 m."
+  },
+  "a3014": {
+   "n": "Burst of fire",
+   "m": "a3014",
+   "d": "Three streams of fire, 1236 each."
+  },
+  "a3015": {
+   "n": "Stop short",
+   "m": "a3015",
+   "t": [
+    "p1"
+   ],
+   "mv": 1,
+   "d": "Ends the sweep with a step. No attack."
+  },
+  "a3016": {
+   "n": "Two sweeps of fire",
+   "m": "a3016 → follow-up",
+   "d": "Fourteen streams, 1236 each."
+  },
+  "a3017": {
+   "n": "Slash out of the fire",
+   "m": "a3017",
+   "d": "Covers 4 m. 1745 damage."
+  },
+  "a3019": {
+   "n": "Beam",
+   "m": "a3019",
+   "t": [
+    "p2"
+   ],
+   "d": "2181 fire damage, again and again."
+  },
+  "a3024": {
+   "n": "Flying slash",
+   "m": "a3024",
+   "d": "Leaps 12 m. 2035 damage, and after a fiery slash a trail of fire (1745)."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "Midra, Lord of Frenzied Flame, picks a new action",
+   "ladder": [
+    {
+     "if": "HP 70% or less, a3020 not used in the last 110 s?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A14",
+          "also": "the first one starts phase 2; nearly always*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You are in the quarter behind him?",
+     "kids": [
+      [
+       "within 4 m",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 40,
+          "only": "you closer than 1.5 m"
+         },
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A16",
+          "w": 30
+         },
+         {
+          "a": "A2",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "farther",
+       {
+        "pick": [
+         {
+          "a": "A43"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 1, distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "w": 40
+         },
+         {
+          "a": "A11",
+          "w": 30
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "4.5–10 m",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 30
+         },
+         {
+          "a": "A22",
+          "w": 30
+         },
+         {
+          "a": "A11",
+          "w": 20
+         },
+         {
+          "a": "A15",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A18",
+          "w": 20
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "2.5–4.5 m",
+       {
+        "pick": [
+         {
+          "a": "A9",
+          "w": 30
+         },
+         {
+          "a": "A18",
+          "w": 30
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "under 2.5 m",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 30,
+          "only": "you closer than 1.5 m"
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A9",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "w": 40
+         },
+         {
+          "a": "A11",
+          "w": 30
+         },
+         {
+          "a": "A13",
+          "w": 30
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "4.5–10 m",
+       {
+        "pick": [
+         {
+          "a": "A17",
+          "w": 40
+         },
+         {
+          "a": "A3",
+          "w": 30
+         },
+         {
+          "a": "A7",
+          "w": 30
+         },
+         {
+          "a": "A8",
+          "w": 30
+         },
+         {
+          "a": "A13",
+          "w": 30
+         },
+         {
+          "a": "A22",
+          "w": 30
+         },
+         {
+          "a": "A11",
+          "w": 20
+         },
+         {
+          "a": "A15",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A18",
+          "w": 20
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "2.5–4.5 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 80,
+          "only": "HP below 60%, not used in the last 70 s"
+         },
+         {
+          "a": "A10",
+          "w": 40
+         },
+         {
+          "a": "A17",
+          "w": 40
+         },
+         {
+          "a": "A7",
+          "w": 30
+         },
+         {
+          "a": "A9",
+          "w": 30
+         },
+         {
+          "a": "A18",
+          "w": 30
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "under 2.5 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 80,
+          "only": "HP below 60%, not used in the last 70 s"
+         },
+         {
+          "a": "A20",
+          "w": 30,
+          "only": "you closer than 1.5 m"
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 20
+         },
+         {
+          "a": "A9",
+          "w": 20
+         },
+         {
+          "a": "A17",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A10",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "slash": {
+   "start": "A slash reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the slash (a3000)",
+      "kids": [
+       [
+        "under 3.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3001"
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–9 m",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "also": "then a3003 and a3004 too, while you stay within 10 m"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the late slash (A2)",
+      "kids": [
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 70
+          },
+          {
+           "a": "a3014",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "under 2.7 m, within 70 s of a fire dance",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 60
+          },
+          {
+           "a": "a3014",
+           "p": 40,
+           "also": "then a3006, within 7 m"
+          }
+         ]
+        }
+       ],
+       [
+        "2.7–5 m, within 70 s of a fire dance",
+        {
+         "pick": [
+          {
+           "a": "a3016"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the short slash (a3003)",
+      "kids": [
+       [
+        "under 5 m, in front (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After two advancing slashes (A3)",
+      "kids": [
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After two quick slashes (a3007)",
+      "kids": [
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 70
+          },
+          {
+           "a": "a3001",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the flying slash (A16), phase 2",
+      "kids": [
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "flame": {
+   "start": "A fire move or the grab reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the burning slash (A7)",
+      "kids": [
+       [
+        "any distance",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 70,
+           "also": "otherwise he picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the fiery slash (A17)",
+      "kids": [
+       [
+        "any distance",
+        {
+         "pick": [
+          {
+           "a": "a3024",
+           "p": 71,
+           "also": "otherwise he picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the sweeps of fire (a3016), from the end of the first sweep on",
+      "kids": [
+       [
+        "under 7 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3017"
+          }
+         ]
+        }
+       ],
+       [
+        "under 7 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "also": "then the late slash (a3002) too"
+          }
+         ]
+        }
+       ],
+       [
+        "7 m+, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3015"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "The second half of a pair",
+      "kids": [
+       [
+        "a3017 in phase 2, under 10 m",
+        {
+         "pick": [
+          {
+           "a": "a3002"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "The grab (a3012) missed",
+      "kids": [
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3013"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react": {
+   "start": "Something happens",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You parry him",
+      "kids": [
+       [
+        "under 4 m",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 40
+          },
+          {
+           "a": "a3003",
+           "p": 30,
+           "also": "then a3004, as usual"
+          },
+          {
+           "a": "a3012",
+           "p": 30,
+           "also": "the grab, in phase 1 too"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You start an attack while he walks forward",
+      "kids": [
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3000",
+           "p": 50
+          },
+          {
+           "a": "a3007",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You shoot or cast",
+      "kids": [
+       [
+        "under 5 m, while he walks forward",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "also": "then a3006, within 7 m"
+          }
+         ]
+        }
+       ],
+       [
+        "12 m+, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3024",
+           "p": 19.5
+          },
+          {
+           "a": "a3016",
+           "p": 10.5,
+           "also": "70%: no reaction"
+          }
+         ]
+        }
+       ],
+       [
+        "12 m+, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3024",
+           "p": 12
+          },
+          {
+           "a": "a3016",
+           "p": 10.5
+          },
+          {
+           "a": "a3019",
+           "p": 7.5,
+           "also": "70%: no reaction"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

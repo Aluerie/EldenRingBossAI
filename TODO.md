@@ -28,6 +28,20 @@
 
 - [ ] Check in game that she doesn't start phase 2 while you stay 11–20 m away.
 
+## ☄️ Radahn
+
+- [ ] Check in game whether a3002 can cut into two heavy cuts (a3005) after a leaping cut (A2). A leftover signal of an earlier A1 should allow it.
+- [ ] Check in game that the mark of the embrace outlives a death.
+
+## 🔥 Midra
+
+- [ ] Check in game whether one parry is enough for a riposte on the first health bar.
+
+## 🐍 Messmer
+
+- [ ] Find where the marked part of the arena is, the one that keeps the serpent away.
+- [ ] Check in game that he never reacts to projectiles.
+
 ## 📊 Stats
 
 - [ ] A stats box like Sekiro's, with NG+ scaling, instead of the hand-written table.

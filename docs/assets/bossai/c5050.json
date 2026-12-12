@@ -1,0 +1,315 @@
+{
+ "boss": "Midra",
+ "chr": "c5050",
+ "scripts": {
+  "": "c5050/505000",
+  "S": "c5050/505000"
+ },
+ "acts": {
+  "SA1": {
+   "n": "First swing",
+   "m": "a3000 → follow-up",
+   "cd": "8 s",
+   "d": "Runs to 2.7 m. 1163 damage."
+  },
+  "SA2": {
+   "n": "Two swings",
+   "m": "a3002 → follow-up",
+   "cd": "8 s",
+   "d": "Runs to 2.5 m. 1308 damage each."
+  },
+  "SA3": {
+   "n": "Three swings",
+   "m": "a3004 → follow-up",
+   "cd": "8 s",
+   "d": "Runs to 5 m. 872 damage each."
+  },
+  "SA4": {
+   "n": "Swing around",
+   "m": "a3007",
+   "cd": "8 s",
+   "d": "1308 damage."
+  },
+  "SA5": {
+   "n": "Scream",
+   "m": "a3008",
+   "cd": "15 s",
+   "d": "Runs to 5 m. 2.2 s in, a burst around him for 1.5 s: 582 magic damage. Builds up 40 madness."
+  },
+  "SA6": {
+   "n": "Grab",
+   "m": "a3009",
+   "cd": "25 s",
+   "t": [
+    "grab"
+   ],
+   "d": "Runs to 5 m and lunges. 73 damage and, if it catches you, 1018 twice. Builds up 70 madness."
+  },
+  "SA7": {
+   "n": "Shove",
+   "m": "a3011",
+   "cd": "15 s",
+   "d": "727 damage."
+  },
+  "SA8": {
+   "n": "Grab first",
+   "m": "a3009",
+   "t": [
+    "grab"
+   ],
+   "d": "Runs to 7 m and lunges. 73 damage and, if it catches you, 1018 twice. Builds up 70 madness."
+  },
+  "SA43": {
+   "n": "Turn around",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you, for up to 2 s."
+  },
+  "a000_3001": {
+   "n": "Frenzied swings",
+   "m": "a3001",
+   "d": "Four swings, 872 damage each."
+  },
+  "a000_3003": {
+   "n": "Two more swings",
+   "m": "a3003",
+   "d": "872 damage each."
+  },
+  "a000_3005": {
+   "n": "Two more swings",
+   "m": "a3005",
+   "d": "872 damage each."
+  },
+  "a000_3007": {
+   "n": "Swing around",
+   "m": "a3007",
+   "d": "1308 damage."
+  },
+  "a000_3010": {
+   "n": "Second swing",
+   "m": "a3010",
+   "d": "1308 damage."
+  }
+ },
+ "charts": {
+  "human": {
+   "start": "Midra picks a new action",
+   "ladder": [
+    {
+     "if": "No grab (a3009) in the last 70 s, or none yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "SA8"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You are in the quarter behind him?",
+     "kids": [
+      [
+       "within 4 m",
+       {
+        "pick": [
+         {
+          "a": "SA4",
+          "w": 70
+         },
+         {
+          "a": "SA1",
+          "w": 20
+         },
+         {
+          "a": "SA5",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "farther",
+       {
+        "pick": [
+         {
+          "a": "SA43"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "15 m+",
+       {
+        "pick": [
+         {
+          "a": "SA3",
+          "w": 50
+         },
+         {
+          "a": "SA6",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "7–15 m",
+       {
+        "pick": [
+         {
+          "a": "SA3",
+          "w": 60
+         },
+         {
+          "a": "SA1",
+          "w": 20
+         },
+         {
+          "a": "SA2",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "2–7 m",
+       {
+        "pick": [
+         {
+          "a": "SA3",
+          "w": 30
+         },
+         {
+          "a": "SA1",
+          "w": 20
+         },
+         {
+          "a": "SA2",
+          "w": 20
+         },
+         {
+          "a": "SA6",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "under 2 m",
+       {
+        "pick": [
+         {
+          "a": "SA7",
+          "w": 40
+         },
+         {
+          "a": "SA1",
+          "w": 20
+         },
+         {
+          "a": "SA2",
+          "w": 20
+         },
+         {
+          "a": "SA5",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "hfollow": {
+   "start": "A swing reaches its follow-up point, with you within 5 m",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the swing (SA1)",
+      "kids": [
+       [
+        "",
+        {
+         "pick": [
+          {
+           "a": "a000_3001",
+           "p": 50
+          },
+          {
+           "a": "a000_3010",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two swings (SA2)",
+      "kids": [
+       [
+        "",
+        {
+         "pick": [
+          {
+           "a": "a000_3003",
+           "p": 50,
+           "also": "otherwise he picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the three swings (SA3)",
+      "kids": [
+       [
+        "you in his front half",
+        {
+         "pick": [
+          {
+           "a": "a000_3005",
+           "p": 50,
+           "also": "otherwise he picks a new action"
+          }
+         ]
+        }
+       ],
+       [
+        "behind that",
+        {
+         "pick": [
+          {
+           "a": "a000_3007",
+           "p": 50,
+           "also": "otherwise he picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

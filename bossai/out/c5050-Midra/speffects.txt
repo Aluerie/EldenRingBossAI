@@ -1,0 +1,30 @@
+id	name
+30	HKS - Unk Throw Def Invalid
+31	Behavior - Counter Frames
+35
+36
+40
+41
+50
+52
+55
+1000
+3000	[Item] Full Heal
+5080
+5400
+5980
+7200	Area Scaling - Tier 21 (Malenia)
+9910
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95001
+95011
+20007110	SOTE - Area Scaling: Finger Birthing Grounds / Jagged Peak / Enir-Ilim
+20010200
+20010201
+20010202
+20010248
+20010260

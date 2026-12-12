@@ -1,0 +1,1715 @@
+{
+ "boss": "Messmer the Impaler",
+ "chr": "c5130",
+ "scripts": {
+  "": "c5130/513000"
+ },
+ "tags": {
+  "p1": "Phase 1",
+  "hp": "HP ≤ 90%",
+  "low": "HP ≤ 40%"
+ },
+ "acts": {
+  "A1": {
+   "n": "Two thrusts",
+   "m": "a3000 → follow-up",
+   "cd": "8 s, hard",
+   "d": "1030 damage each, over 5 m."
+  },
+  "A2": {
+   "n": "Two fast strikes",
+   "m": "a3005 → follow-up",
+   "cd": "8 s, hard",
+   "d": "1030 damage each."
+  },
+  "A3": {
+   "n": "Two burning strikes",
+   "m": "a3009 → a3007 → follow-up",
+   "cd": "8 s, hard",
+   "d": "2059 damage each, and each throws a fireball (1373). The second comes if you are within 15 m."
+  },
+  "A4": {
+   "n": "Fan of fire and leap back",
+   "m": "a3010 → follow-up",
+   "cd": "8 s, hard",
+   "d": "A fan of six fireballs (1373 each) with a sweep of the blade, then a strike (2059), with a fireball (1373), while he backs off 6 m."
+  },
+  "A5": {
+   "n": "Burning charge",
+   "m": "a3011 → a3006 / a3020",
+   "cd": "10 s, hard",
+   "t": [
+    "hp"
+   ],
+   "d": "Crosses 14 m. 1716 and 2059 damage."
+  },
+  "A6": {
+   "n": "Side step and strike",
+   "m": "a3012 → a3004 → follow-up",
+   "cd": "8 s, hard",
+   "d": "Steps 8 m to his left and strikes (1373). Then, within 10 m: a fan of fire and a strike (a3004)."
+  },
+  "A7": {
+   "n": "Fireball",
+   "m": "a3013",
+   "cd": "8 s, hard",
+   "d": "1373 fire damage."
+  },
+  "A8": {
+   "n": "Dash strike",
+   "m": "a3014 → a3004 → follow-up",
+   "cd": "8 s, hard",
+   "d": "Dashes 13 m. 1373 damage. Then, within 10 m: a fan of fire and a strike (a3004)."
+  },
+  "A9": {
+   "n": "Fan of fire and strike",
+   "m": "a3016 → follow-up",
+   "cd": "8 s, hard",
+   "d": "A fan of six fireballs (1373 each) with a sweep of the blade, then a strike (2059)."
+  },
+  "A10": {
+   "n": "Fan of fire behind him",
+   "m": "a3017 → follow-up",
+   "cd": "8 s, hard",
+   "d": "Eight fireballs (1373 each) with a sweep of the blade, then a strike (2059), while he backs off 6 m."
+  },
+  "A11": {
+   "n": "Long burning combo",
+   "m": "a3018",
+   "cd": "45 s, hard",
+   "t": [
+    "hp"
+   ],
+   "d": "Nine hits over 43 m in 6.6 s: 2059 with a fireball (1373), five fast ones (892 each), two of 1373, and a last one of 2059 that a guard doesn't stop."
+  },
+  "A12": {
+   "n": "Leap and fire blast",
+   "m": "a3021",
+   "cd": "30 s, hard",
+   "d": "Leaps 15 m. 2059 damage, a third of it fire."
+  },
+  "A13": {
+   "n": "Grab",
+   "m": "a3022",
+   "cd": "45 s, hard",
+   "t": [
+    "grab"
+   ],
+   "d": "Lunges 12 m. If it catches you: 7071 damage in all, over 14 hits."
+  },
+  "A14": {
+   "n": "Meteor",
+   "m": "a3036",
+   "cd": "60 s, hard",
+   "d": "He rises and comes down 30 m away: 1373 damage, and 0.9 s later a blast of 2059 fire."
+  },
+  "A16": {
+   "n": "Jab and leap",
+   "m": "a3032 → a3033",
+   "cd": "8 s",
+   "d": "686, then 1716 damage as he leaps 11 m."
+  },
+  "A17": {
+   "n": "Two lunges",
+   "m": "a3030 → a3031",
+   "cd": "8 s, hard",
+   "d": "2059 damage each, over 14 m."
+  },
+  "A18": {
+   "n": "Lunging strike",
+   "m": "a3025",
+   "d": "2059 damage, over 7 m."
+  },
+  "A19": {
+   "n": "Quick strike",
+   "m": "a3026",
+   "t": [
+    "p2"
+   ],
+   "d": "2059 damage."
+  },
+  "A20": {
+   "n": "Serpent: three bites",
+   "m": "a20000",
+   "cd": "30 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "He turns into the Base Serpent: 1373, 1716 and 2403 damage, the last one 26 m on. He comes back 6.5 s later."
+  },
+  "A21": {
+   "n": "Serpent: one sweep",
+   "m": "a20001 → follow-up",
+   "cd": "10 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "He turns into the Base Serpent for one hit (1373), and attacks as he comes back."
+  },
+  "A22": {
+   "n": "Serpent: up from below you",
+   "m": "a20002",
+   "cd": "30 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "He turns into the Base Serpent, who comes up where you stand: three hits of 2059. A guard doesn't stop the first."
+  },
+  "A23": {
+   "n": "Serpent: burning dive",
+   "m": "a20003",
+   "cd": "30 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "He turns into the Base Serpent: after 3 s he dives 19 m (1373) and bursts (3432, more than half of it fire)."
+  },
+  "A24": {
+   "n": "Serpent: four hits",
+   "m": "a20004",
+   "cd": "30 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "He turns into the Base Serpent: 1373 twice, then 2403 and 1716 almost at once."
+  },
+  "A32": {
+   "n": "One snake",
+   "m": "a20022",
+   "cd": "10 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "Sends out a snake: 1373 damage."
+  },
+  "A33": {
+   "n": "Five snakes",
+   "m": "a20023 → a20033 → follow-up",
+   "cd": "50 s, hard",
+   "t": [
+    "p2",
+    "low"
+   ],
+   "d": "Slams the ground (2746), and five snakes strike from around him, 1373 a bite."
+  },
+  "A34": {
+   "n": "Backing strike and lunge",
+   "m": "a3034 → follow-up",
+   "cd": "10 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "Draws back for 1.8 s, then 2059 damage over 15 m."
+  },
+  "A35": {
+   "n": "Strike and retreat, then the serpent",
+   "m": "a3035 → a3038",
+   "cd": "10 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "Lunges 5 m (2059), slides 15 m back, and follows with the serpent's burning dive."
+  },
+  "A36": {
+   "n": "Strike and retreat",
+   "m": "a3035 → a3039",
+   "t": [
+    "p2"
+   ],
+   "d": "Lunges 5 m (2059), then slides back."
+  },
+  "A37": {
+   "n": "Five snakes, on the spot",
+   "m": "a20024 → a20034 → follow-up",
+   "cd": "15 s, hard",
+   "t": [
+    "p2",
+    "low"
+   ],
+   "d": "Walks to 10 m. The same as A33."
+  },
+  "A40": {
+   "n": "Turn around",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you, for up to 2 s."
+  },
+  "A41": {
+   "n": "Side step",
+   "m": "a6002 / a6003",
+   "mv": 1,
+   "d": "9 m: to his left when you are on his right, and the other way around."
+  },
+  "A42": {
+   "n": "Walk up",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks toward you for 1.8 s."
+  },
+  "A44": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 2–3 s. Ends early if you come within 4 m; 8 m when he started farther away than 8.5 m."
+  },
+  "A45": {
+   "n": "Run up",
+   "m": "run",
+   "mv": 1,
+   "d": "Runs toward you for up to 1.8 s, until 6 m."
+  },
+  "a3001": {
+   "n": "Two burning thrusts",
+   "m": "a3001 → a3023",
+   "d": "1373 damage each. Within 10 m a3023 follows."
+  },
+  "a3002": {
+   "n": "Lunging strike",
+   "m": "a3002",
+   "d": "2059 damage, over 7 m."
+  },
+  "a3003": {
+   "n": "Quick strike",
+   "m": "a3003",
+   "d": "2059 damage."
+  },
+  "a3004": {
+   "n": "Fan of fire and strike",
+   "m": "a3004 → follow-up",
+   "d": "A fan of six fireballs (1373 each) with a sweep of the blade, then a strike (2059)."
+  },
+  "a3006": {
+   "n": "Burning lunge and blast",
+   "m": "a3006",
+   "d": "1030, then he crosses 16 m: 2403 and a blast of 2059 fire."
+  },
+  "a3007": {
+   "n": "Burning strike",
+   "m": "a3007 → follow-up",
+   "d": "2059 damage, and a fireball (1373)."
+  },
+  "a3008": {
+   "n": "Burning strike",
+   "m": "a3008 → a3007",
+   "d": "2059 damage, and a fireball (1373)."
+  },
+  "a3011": {
+   "n": "Burning charge",
+   "m": "a3011 → a3006 / a3020",
+   "d": "Crosses 14 m. 1716 and 2059 damage."
+  },
+  "a3013": {
+   "n": "Fireball",
+   "m": "a3013",
+   "t": [
+    "p1"
+   ],
+   "d": "1373 fire damage."
+  },
+  "a3014": {
+   "n": "Dash strike",
+   "m": "a3014 → a3004 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "Dashes 13 m. 1373 damage, then a3004 within 10 m."
+  },
+  "a3015": {
+   "n": "Side step and strike",
+   "m": "a3015 → follow-up",
+   "t": [
+    "p1"
+   ],
+   "d": "Steps 8 m to his left and strikes (1373)."
+  },
+  "a3019": {
+   "n": "Burning strike, backing off",
+   "m": "a3019 → a3006 / a3020",
+   "d": "2059 damage and a fireball (1373), while he slides 5 m back."
+  },
+  "a3020": {
+   "n": "Burning strike and blast",
+   "m": "a3020",
+   "d": "1030, then on the spot 2403 and a blast of 2059 fire."
+  },
+  "a3021": {
+   "n": "Leap and fire blast",
+   "m": "a3021",
+   "t": [
+    "p1"
+   ],
+   "d": "Leaps 15 m. 2059 damage."
+  },
+  "a3023": {
+   "n": "Burning lunge",
+   "m": "a3023 → follow-up in phase 2",
+   "d": "2403 damage, over 7 m."
+  },
+  "a3024": {
+   "n": "Quick burning strike",
+   "m": "a3024 → follow-up in phase 2",
+   "d": "2059 damage, and a fireball (1373)."
+  },
+  "a3029": {
+   "n": "Two fast strikes",
+   "m": "a3029 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "1030 damage each."
+  },
+  "a3036": {
+   "n": "Meteor",
+   "m": "a3036",
+   "t": [
+    "p1"
+   ],
+   "d": "Comes down 30 m away: 1373 damage, and a blast of 2059 fire."
+  },
+  "a3037": {
+   "n": "Two thrusts and a finisher",
+   "m": "a3037",
+   "t": [
+    "p2"
+   ],
+   "d": "Crosses 15 m. 1373 twice, then 2059 that a guard doesn't stop."
+  },
+  "a3038": {
+   "n": "Into the burning dive",
+   "m": "a3038",
+   "t": [
+    "p2"
+   ],
+   "d": "He turns into the Base Serpent for the burning dive: 1373 and 3432 damage."
+  },
+  "a3039": {
+   "n": "Slide back",
+   "m": "a3039",
+   "t": [
+    "p2"
+   ],
+   "mv": 1,
+   "d": "Slides 2.4 m back. No attack."
+  },
+  "a20003": {
+   "n": "Serpent: burning dive",
+   "m": "a20003",
+   "t": [
+    "p2"
+   ],
+   "d": "He turns into the Base Serpent for the burning dive: 1373 and 3432 damage."
+  },
+  "a20022": {
+   "n": "One snake",
+   "m": "a20022",
+   "t": [
+    "p2"
+   ],
+   "d": "1373 damage."
+  },
+  "a20036": {
+   "n": "Backing strike and lunge",
+   "m": "a20036 / a20038",
+   "t": [
+    "p2"
+   ],
+   "d": "Draws back for 1.8 s, then 2059 damage over 15 m."
+  },
+  "a20037": {
+   "n": "Strike and retreat",
+   "m": "a20037 / a20039 → a3039",
+   "t": [
+    "p2"
+   ],
+   "d": "Lunges 5 m (2059), then slides back."
+  },
+  "a20040": {
+   "n": "Two sweeping strikes",
+   "m": "a20040 → a20041",
+   "t": [
+    "p1"
+   ],
+   "d": "2059 with a fireball (1373), then 2403."
+  },
+  "a20042": {
+   "n": "Serpent: one sweep",
+   "m": "a20042 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "He turns into the Base Serpent for one hit (1373), and attacks as he comes back."
+  },
+  "a20043": {
+   "n": "Two burning thrusts",
+   "m": "a20043 → a3006 / a3020",
+   "d": "1373 damage each, over 15 m."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Phase 1, you are getting up, knocked down or in a throw?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A44",
+          "only": "you are within 60° in front of him",
+          "also": "otherwise he has nothing to pick"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "His first pick of the phase?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A42"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You are behind him (the back 120°)?",
+     "kids": [
+      [
+       "6 m+, phase 1",
+       {
+        "pick": [
+         {
+          "a": "A41",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 10,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A40",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "6 m+, phase 2",
+       {
+        "pick": [
+         {
+          "a": "A34",
+          "w": 10
+         },
+         {
+          "a": "A41",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 10,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A40",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "4–6 m, phase 1",
+       {
+        "pick": [
+         {
+          "a": "A17",
+          "w": 20
+         },
+         {
+          "a": "A10",
+          "w": 10
+         },
+         {
+          "a": "A41",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "under 4 m, phase 1",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 20
+         },
+         {
+          "a": "A17",
+          "w": 10
+         },
+         {
+          "a": "A41",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "under 6 m, phase 2",
+       {
+        "pick": [
+         {
+          "a": "A34",
+          "w": 20
+         },
+         {
+          "a": "A41",
+          "w": 10
+         },
+         {
+          "a": "A10",
+          "w": 5
+         },
+         {
+          "a": "A17",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP 90% or less, A11 not used in this phase yet, you 2–8 m away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "also": "nearly always*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP 40% or less, you both stand in the marked area, you closer than 6 m, no A37 in the last 15 s?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A37",
+          "also": "weight 200 or 300, next to 1–20 for the rest of the roll"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP 40% or less, A33 not used yet, you closer than 6 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "also": "nearly always*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 1, distance?",
+     "kids": [
+      [
+       "25 m+",
+       {
+        "pick": [
+         {
+          "a": "A14",
+          "w": 50
+         },
+         {
+          "a": "A45",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "15–25 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 20,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A12",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 10
+         },
+         {
+          "a": "A45",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "10–15 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 20,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A7",
+          "w": 10
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A12",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         },
+         {
+          "a": "A42",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "8–10 m",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 20
+         },
+         {
+          "a": "A12",
+          "w": 20
+         },
+         {
+          "a": "A5",
+          "w": 20,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A3",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         },
+         {
+          "a": "A42",
+          "w": 10
+         },
+         {
+          "a": "A44",
+          "w": 10,
+          "only": "you are within 60° in front of him"
+         }
+        ]
+       }
+      ],
+      [
+       "6–8 m",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 30,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A7",
+          "w": 20
+         },
+         {
+          "a": "A17",
+          "w": 20
+         },
+         {
+          "a": "A44",
+          "w": 20,
+          "only": "you are within 60° in front of him"
+         },
+         {
+          "a": "A5",
+          "w": 20,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A13",
+          "w": 10
+         },
+         {
+          "a": "A18",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "4–6 m",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 30,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A17",
+          "w": 20
+         },
+         {
+          "a": "A44",
+          "w": 20,
+          "only": "you are within 60° in front of him"
+         },
+         {
+          "a": "A5",
+          "w": 20,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A3",
+          "w": 10
+         },
+         {
+          "a": "A7",
+          "w": 10
+         },
+         {
+          "a": "A9",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "2–4 m",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 30,
+          "only": "HP 90% or less"
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A41",
+          "w": 20
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A6",
+          "w": 10
+         },
+         {
+          "a": "A9",
+          "w": 10
+         },
+         {
+          "a": "A17",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 5,
+          "only": "HP 90% or less"
+         }
+        ]
+       }
+      ],
+      [
+       "under 2 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A41",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A9",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, distance?",
+     "kids": [
+      [
+       "25 m+",
+       {
+        "pick": [
+         {
+          "a": "A14",
+          "w": 50
+         },
+         {
+          "a": "A22",
+          "w": 50
+         },
+         {
+          "a": "A45",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "15–25 m",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 50
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A32",
+          "w": 20
+         },
+         {
+          "a": "A12",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 5
+         },
+         {
+          "a": "A45",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "10–15 m",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 50
+         },
+         {
+          "a": "A32",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         },
+         {
+          "a": "A23",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         },
+         {
+          "a": "A45",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "8–10 m",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 50
+         },
+         {
+          "a": "A32",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         },
+         {
+          "a": "A3",
+          "w": 5
+         },
+         {
+          "a": "A5",
+          "w": 5
+         },
+         {
+          "a": "A45",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "6–8 m",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 50
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A32",
+          "w": 20
+         },
+         {
+          "a": "A34",
+          "w": 20
+         },
+         {
+          "a": "A11",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         },
+         {
+          "a": "A36",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 5
+         },
+         {
+          "a": "A3",
+          "w": 1
+         },
+         {
+          "a": "A17",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "4–6 m",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 50
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A34",
+          "w": 20
+         },
+         {
+          "a": "A35",
+          "w": 20
+         },
+         {
+          "a": "A36",
+          "w": 20
+         },
+         {
+          "a": "A33",
+          "w": 20,
+          "only": "HP 40% or less"
+         },
+         {
+          "a": "A11",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         },
+         {
+          "a": "A9",
+          "w": 5
+         },
+         {
+          "a": "A3",
+          "w": 1
+         },
+         {
+          "a": "A17",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "2–4 m",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 40
+         },
+         {
+          "a": "A24",
+          "w": 40
+         },
+         {
+          "a": "A33",
+          "w": 30,
+          "only": "HP 40% or less"
+         },
+         {
+          "a": "A34",
+          "w": 20
+         },
+         {
+          "a": "A11",
+          "w": 10
+         },
+         {
+          "a": "A21",
+          "w": 10
+         },
+         {
+          "a": "A6",
+          "w": 5
+         },
+         {
+          "a": "A9",
+          "w": 5
+         },
+         {
+          "a": "A2",
+          "w": 1
+         },
+         {
+          "a": "A4",
+          "w": 1
+         },
+         {
+          "a": "A16",
+          "w": 1
+         },
+         {
+          "a": "A41",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "under 2 m",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 30,
+          "only": "HP 40% or less"
+         },
+         {
+          "a": "A20",
+          "w": 20
+         },
+         {
+          "a": "A34",
+          "w": 20
+         },
+         {
+          "a": "A6",
+          "w": 10
+         },
+         {
+          "a": "A21",
+          "w": 10
+         },
+         {
+          "a": "A9",
+          "w": 5
+         },
+         {
+          "a": "A4",
+          "w": 1
+         },
+         {
+          "a": "A16",
+          "w": 1
+         },
+         {
+          "a": "A19",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "strike": {
+   "start": "A strike or a fire attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After two thrusts (A1)",
+      "kids": [
+       [
+        "3–5 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3002"
+          }
+         ]
+        }
+       ],
+       [
+        "under 3 m, or at his side or back within 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a fan of fire (a3004, A9, A10), phase 1",
+      "kids": [
+       [
+        "3 m+, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 60
+          },
+          {
+           "a": "a20040",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "closer, or at his side or back",
+        {
+         "pick": [
+          {
+           "a": "a3015",
+           "p": 60,
+           "also": "a3024 instead within 10 s of A6"
+          },
+          {
+           "a": "a20040",
+           "p": 40
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a fan of fire (a3004, A9, A10), phase 2",
+      "kids": [
+       [
+        "3 m+, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3023"
+          }
+         ]
+        }
+       ],
+       [
+        "closer, or at his side or back",
+        {
+         "pick": [
+          {
+           "a": "a3024"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the side step and strike (a3015), phase 1",
+      "kids": [
+       [
+        "3 m+, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3023"
+          }
+         ]
+        }
+       ],
+       [
+        "closer, or at his side or back",
+        {
+         "pick": [
+          {
+           "a": "a3024"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "The second half of a pair",
+      "kids": [
+       [
+        "a3001 with a3023, under 10 m",
+        {
+         "pick": [
+          {
+           "a": "a3023"
+          }
+         ]
+        }
+       ],
+       [
+        "a3008 with a3007, under 10 m",
+        {
+         "pick": [
+          {
+           "a": "a3007"
+          }
+         ]
+        }
+       ],
+       [
+        "A6 or a dash strike with a3004, under 10 m",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a3023 or a3024 out of a fan of fire, phase 2",
+      "kids": [
+       [
+        "under 4 m",
+        {
+         "pick": [
+          {
+           "a": "a20036"
+          }
+         ]
+        }
+       ],
+       [
+        "4 m+",
+        {
+         "pick": [
+          {
+           "a": "a20037"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After two fast strikes (A2, a3029)",
+      "kids": [
+       [
+        "under 1.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3019",
+           "p": 60
+          },
+          {
+           "a": "a20043",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "1.5 m+",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 60,
+           "also": "then a3007, within 10 m"
+          },
+          {
+           "a": "a20043",
+           "p": 40
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a burning strike (a3007)",
+      "kids": [
+       [
+        "under 2 m",
+        {
+         "pick": [
+          {
+           "a": "a3019"
+          }
+         ]
+        }
+       ],
+       [
+        "2 m+",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a burning charge (a3011), a3019 or a20043",
+      "kids": [
+       [
+        "under 1 m",
+        {
+         "pick": [
+          {
+           "a": "a3020"
+          }
+         ]
+        }
+       ],
+       [
+        "1 m+",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the leap back (A4)",
+      "kids": [
+       [
+        "under 6.5 m",
+        {
+         "note": "He picks a new action"
+        }
+       ],
+       [
+        "6.5 m+, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "also": "if there was no meteor in the last 45 s"
+          }
+         ]
+        }
+       ],
+       [
+        "6.5 m+, phase 1, after a meteor",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 40
+          },
+          {
+           "a": "a3013",
+           "p": 30
+          },
+          {
+           "a": "a3021",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "6.5 m+, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a20022"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "serpent": {
+   "start": "Phase 2: a move that leads into the serpent or comes out of it",
+   "kids": [
+    [
+     "",
+     {
+      "if": "The serpent's one sweep (a20001, a20042) ends and he comes back",
+      "kids": [
+       [
+        "under 4 m",
+        {
+         "pick": [
+          {
+           "a": "a3029"
+          }
+         ]
+        }
+       ],
+       [
+        "4 m+",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 60
+          },
+          {
+           "a": "a3014",
+           "p": 40
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a jab and leap (A16) or a backing strike and lunge (A34), and no sweep in the last 20 s",
+      "kids": [
+       [
+        "he is outside the marked area",
+        {
+         "pick": [
+          {
+           "a": "a20042"
+          }
+         ]
+        }
+       ],
+       [
+        "inside it",
+        {
+         "note": "He picks a new action"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a strike and retreat (a3035)",
+      "kids": [
+       [
+        "from A36",
+        {
+         "pick": [
+          {
+           "a": "a3039"
+          }
+         ]
+        }
+       ],
+       [
+        "from A35, outside the marked area, no burning dive in the last 60 s",
+        {
+         "pick": [
+          {
+           "a": "a3038"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After five snakes (A33, A37)",
+      "kids": [
+       [
+        "outside the marked area, no burning dive in the last 60 s",
+        {
+         "pick": [
+          {
+           "a": "a20003"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "a3037"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

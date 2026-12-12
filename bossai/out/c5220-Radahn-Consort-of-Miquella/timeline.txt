@@ -1,0 +1,469 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~3.03s
+      0.57- 0.60 PARRY
+      0.60- 0.77 HIT j100 Attack: 280 physical
+      0.67- 0.90 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.73- 0.97 BULLET j941 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.80- 1.03 BULLET j942 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.87- 1.10 BULLET j943 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.90- 3.03 CANCEL
+* a3001  ~2.87s
+      0.63- 0.67 PARRY
+      0.67- 0.83 HIT j110 Attack: 280 physical
+      0.73- 0.97 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.80- 1.03 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.83- 0.93 SPFX 20011550
+      0.87- 1.10 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.93- 1.17 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.97- 2.87 CANCEL
+* a3002  ~4.50s
+      0.73- 0.77 PARRY
+      0.77- 0.90 HIT j120 Attack: 180 physical
+      1.00- 1.13 HIT j121 Attack: 180 physical
+      1.03- 1.27 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.10- 1.33 BULLET j941 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.17- 1.40 BULLET j942 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.23- 1.47 BULLET j943 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.07- 2.10 PARRY
+      2.10- 2.23 HIT j122 Attack: 180 physical
+      2.20- 2.33 HIT j123 Attack: 180 physical
+      2.27- 2.50 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.33- 2.57 BULLET j941 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.40- 2.63 BULLET j942 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.47- 2.70 BULLET j943 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.53- 4.50 CANCEL
+* a3003  ~3.77s
+      1.03- 1.07 PARRY
+      1.07- 1.17 HIT j130 Attack: 180 physical
+      1.13- 1.23 HIT j131 Attack: 230 physical
+      1.23- 1.47 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.30- 1.53 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.37- 1.60 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.43- 1.67 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+      3.27- 3.77 CANCEL
+* a3004  ~2.80s
+      0.97- 1.00 PARRY
+      1.00- 1.10 HIT j140 Attack: 260 physical
+      1.07- 1.30 BULLET j930 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.37- 1.47 SPFX 20011551
+      1.40- 2.80 CANCEL
+* a3005  ~4.20s
+      0.87- 0.90 PARRY
+      0.90- 1.10 HIT j150 Attack: 210 physical
+      1.50- 1.53 PARRY
+      1.53- 1.77 HIT j151 Attack: 210 physical
+      1.57- 1.80 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.63- 1.87 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.70- 1.93 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.77- 2.00 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.87- 1.97 SPFX 20011550
+      1.90- 4.20 CANCEL
+* a3006  ~6.27s
+      1.17- 1.30 HIT j160 Attack: 340 physical
+      1.23- 1.47 BULLET j930 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.30- 1.37 BULLET j162 Bullet: 170 physical
+      1.30- 1.40 BULLET j163 Bullet: no damage  (only with SpEffect 20011596)
+      2.27- 2.37 BULLET j164 Bullet: 170 physical  (only with SpEffect 20011596)
+      2.27- 2.40 HIT j161 Attack: 340 physical
+      2.27- 2.50 BULLET j900 Bullet: 250 holy  (only with SpEffect 20011599)
+      5.07- 6.27 CANCEL
+* a3007  ~4.40s
+      0.57- 0.60 PARRY
+      0.60- 0.73 HIT j170 Attack: 250 physical
+      0.63- 0.87 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.70- 0.93 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.77- 1.00 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.87- 1.07 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.23- 1.27 PARRY
+      1.27- 1.40 HIT j171 Attack: 250 physical
+      1.27- 1.50 BULLET j941 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.33- 1.57 BULLET j942 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.37- 1.60 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.40- 1.63 BULLET j943 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.60- 1.70 SPFX 20011552
+      1.60- 4.40 CANCEL
+* a3008  ~3.97s
+      0.83- 0.93 HIT j180 Attack: 340 physical
+      0.83- 0.93 BULLET j181 Bullet: 220 physical
+      0.83- 1.07 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.83- 1.07 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.90- 1.13 BULLET j941 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.90- 1.13 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.97- 1.20 BULLET j942 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.97- 1.20 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.03- 1.27 BULLET j943 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.03- 1.27 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.17- 3.97 CANCEL
+* a3009  ~3.57s
+      0.87- 0.97 BULLET j190 Bullet: 180 physical  (only with SpEffect 20011596)
+      0.87- 0.97 BULLET j191 Bullet: 180 physical + 80 holy  (only with SpEffect 20011599)
+      1.07- 1.17 SPFX 20011553
+      1.10- 3.57 CANCEL
+* a3010  ~4.40s
+      0.77- 0.87 HIT j200 Attack: 320 physical
+      1.73- 1.80 HIT j201 Attack: 320 physical
+      1.80- 1.90 BULLET j211 Bullet: 180 physical
+      1.87- 2.10 BULLET j930 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.93- 2.03 SPFX 20011554
+      2.17- 4.40 CANCEL
+* a3011  ~4.37s
+      1.27- 1.37 HIT j210 Attack: 320 physical
+      1.33- 1.43 BULLET j211 Bullet: 180 physical
+      1.40- 1.63 BULLET j930 Bullet: 100 holy  (only with SpEffect 20011599)
+      3.33- 4.37 CANCEL
+* a3012  ~3.80s
+      0.97- 1.07 BULLET j220 Bullet: 170 magic
+      0.97- 1.07 BULLET j221 Bullet: 30 magic
+      0.97- 1.07 BULLET j222 Bullet: 30 magic
+      0.97- 1.07 BULLET j223 Bullet: 30 magic
+      0.97- 1.07 BULLET j224 Bullet: 30 magic
+      0.97- 1.07 BULLET j225 Bullet: 30 magic
+      1.70- 1.80 SPFX 20011559
+      1.73- 3.47 CANCEL
+* a3013  ~5.27s
+      1.77- 1.93 HIT j230 Attack: 200 physical
+      1.80- 2.03 BULLET j930 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.97- 3.00 HIT j231 Attack: 300 physical
+      3.00- 3.07 HIT j232 Attack: 350 physical
+      3.03- 3.27 BULLET j930 Bullet: 100 holy  (only with SpEffect 20011599)
+      4.73- 5.27 CANCEL
+* a3014  ~4.27s
+     -0.03- 0.00 PARRY
+      0.77- 0.80 PARRY
+      0.80- 0.90 HIT j241 Attack: 200 physical
+      0.80- 0.90 HIT j242 Attack: 200 physical
+      1.80- 1.83 PARRY
+      1.83- 1.93 BULLET j240 Bullet: 220 fire
+      1.83- 1.97 HIT j241 Attack: 200 physical
+      3.87- 4.27 CANCEL
+* a3015  ~4.80s
+      1.87- 2.23 HIT j252 Attack: 220 physical + 220 magic
+      2.23- 2.33 HIT j250 Attack: 220 physical + 220 magic
+      2.27- 2.37 BULLET j251 Bullet: 220 magic
+      4.40- 4.80 CANCEL
+* a3016  ~4.30s
+      1.20- 1.37 HIT j260 Attack: 310 physical + 100 magic
+      1.27- 1.37 BULLET j261 Bullet: 80 magic
+      1.47- 1.77 SPFX 20011561
+      1.53- 4.30 CANCEL
+      2.13- 2.23 BULLET j262 Bullet: 80 magic
+      2.73- 2.83 BULLET j262 Bullet: 80 magic
+* a3017  ~8.30s
+      1.40- 1.50 HIT j270 Attack: 100 physical + 20 magic
+      2.13- 2.23 BULLET j271 Bullet: 260 physical
+      2.13- 5.17 SPFX 20011595
+      5.10- 5.37 BULLET j265 Bullet: 140 physical + 140 magic
+      5.10- 5.37 BULLET j265 Bullet: 140 physical + 140 magic
+      5.10- 5.37 BULLET j265 Bullet: 140 physical + 140 magic
+      5.13- 5.40 BULLET j265 Bullet: 140 physical + 140 magic
+      5.13- 5.40 BULLET j265 Bullet: 140 physical + 140 magic
+      5.13- 5.40 BULLET j265 Bullet: 140 physical + 140 magic
+      5.17- 5.43 BULLET j265 Bullet: 140 physical + 140 magic
+      5.17- 5.43 BULLET j265 Bullet: 140 physical + 140 magic
+      5.43- 8.30 CANCEL
+      5.93- 6.23 SPFX 20011563
+* a3018  ~2.87s
+      0.67- 0.70 PARRY
+      0.70- 0.80 HIT j380 Attack: 170 physical
+      0.80- 1.03 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.80- 1.03 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.87- 1.10 BULLET j941 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.87- 1.10 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.93- 1.17 BULLET j942 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.93- 1.17 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.00- 1.23 BULLET j943 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.00- 1.23 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.43- 2.87 CANCEL
+* a3019  ~3.00s
+      0.73- 0.77 PARRY
+      0.77- 0.93 HIT j390 Attack: 180 physical
+      0.87- 1.10 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.93- 1.17 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.00- 1.23 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.07- 1.30 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.40- 1.43 PARRY
+      1.43- 1.60 HIT j391 Attack: 180 physical
+      1.63- 1.87 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.70- 1.93 BULLET j941 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.77- 2.00 BULLET j942 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.83- 2.07 BULLET j943 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.43- 3.00 CANCEL
+      2.60- 2.70 SPFX 20011554
+* a3020  ~3.83s
+      0.00- 0.20 SPFX 20011594
+      0.00- 0.20 SPFX 20011597
+      1.73- 1.83 HIT j280 Attack: 1 holy
+      3.23- 3.83 CANCEL
+* a3021  ~6.03s
+      0.00- 0.20 SPFX 20011573
+      2.30- 6.03 SPFX 13945
+      5.70- 5.90 SPFX 20011572
+      5.77- 6.00 CANCEL
+* a3022  ~4.33s
+      1.00- 1.10 BULLET j400 Bullet: 200 holy
+      1.47- 1.77 SPFX 20011564
+      1.50- 4.33 CANCEL
+* a3023  ~4.37s
+      1.23- 1.33 BULLET j410 Bullet: 200 holy
+      1.60- 1.70 SPFX 20011565
+      1.67- 4.37 CANCEL
+* a3024  ~8.93s
+      0.00- 4.97 SPFX 13945
+      0.00-99.00 SPFX 20011593
+      2.37- 2.47 SPFX 20011580
+      2.47- 2.57 SPFX 20011582
+      2.57- 2.67 SPFX 20011584
+      2.67- 2.77 SPFX 20011586
+      4.27- 4.37 HIT j440 Attack: 800 physical
+      4.27- 4.37 BULLET j441 Bullet: 500 holy
+      4.27- 4.37 BULLET j442 Bullet: 360 holy
+      8.23- 8.93 CANCEL
+* a3025  ~5.83s
+      0.00-99.00 SPFX 20011592
+      1.47- 1.57 SPFX 20011580
+      1.63- 1.73 SPFX 20011582
+      1.80- 1.90 SPFX 20011584
+      1.97- 2.07 SPFX 20011586
+      2.47- 2.70 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.47- 3.00 HIT j420 Attack: 200 physical
+      2.53- 2.77 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.60- 2.83 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.63- 2.87 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.70- 2.93 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.77- 3.00 BULLET j940 Bullet: 100 holy  (only with SpEffect 20011599)
+      4.73- 5.83 CANCEL
+      4.80- 4.90 SPFX 20011554
+* a3026  ~8.97s
+      0.00- 0.20 SPFX 20011598
+      0.00- 0.20 SPFX 20011599
+      0.30- 0.40 BULLET j310 Bullet: 350 holy / 100 holy
+      8.33- 8.97 CANCEL
+* a3028  ~8.30s
+      0.00-99.00 SPFX 20011590
+      1.33- 1.43 SPFX 20011580
+      1.70- 1.80 SPFX 20011582
+      2.07- 2.17 SPFX 20011584
+      2.43- 2.53 SPFX 20011586
+      3.33- 3.47 HIT j160 Attack: 340 physical
+      3.47- 3.53 BULLET j162 Bullet: 170 physical
+      3.47- 3.57 BULLET j163 Bullet: no damage
+      3.47- 3.57 BULLET j164 Bullet: 170 physical
+      3.47- 3.70 BULLET j930 Bullet: 100 holy  (only with SpEffect 20011599)
+      4.43- 4.57 HIT j161 Attack: 340 physical
+      4.43- 4.60 BULLET j900 Bullet: 250 holy  (only with SpEffect 20011599)
+      7.50- 8.30 CANCEL
+* a3030  ~7.23s
+      0.00-99.00 SPFX 20011591
+      1.43- 1.53 SPFX 20011580
+      1.70- 1.80 SPFX 20011582
+      2.00- 2.10 SPFX 20011584
+      2.33- 2.43 SPFX 20011586
+      4.20- 4.37 HIT j260 Attack: 310 physical + 100 magic
+      4.27- 4.37 BULLET j261 Bullet: 80 magic
+      5.27- 5.37 BULLET j262 Bullet: 80 magic
+      5.87- 5.97 BULLET j262 Bullet: 80 magic
+      6.67- 7.23 CANCEL
+* a3031  ~4.87s
+      0.00-99.00 SPFX 20011588
+      0.53- 0.63 SPFX 20011566
+      0.53- 0.63 SPFX 20011567
+      0.57- 4.87 CANCEL
+      0.70- 0.80 SPFX 20011580
+      1.17- 1.27 SPFX 20011582
+      1.63- 1.73 SPFX 20011584
+      2.10- 2.20 SPFX 20011586
+      2.53- 2.57 PARRY
+      2.57- 2.63 HIT j360 Attack: 220 physical
+      2.57- 2.80 BULLET j930 Bullet: 100 holy  (only with SpEffect 20011599)
+      3.40- 3.50 SPFX 20011551
+* a3032  ~5.40s
+      0.00-99.00 SPFX 20011589
+      0.37- 0.47 SPFX 20011580
+      0.43- 0.53 SPFX 20011582
+      0.50- 0.60 SPFX 20011584
+      1.87- 1.90 PARRY
+      1.90- 2.07 HIT j370 Attack: 200 physical
+      1.97- 2.20 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.03- 2.27 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.10- 2.33 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      2.17- 2.40 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+      3.23- 4.00 CANCEL
+* a3033  ~5.33s
+      0.00- 0.10 SPFX 20011575
+      0.00-99.00 SPFX 20011593
+      1.47- 1.60 HIT j430 Attack: 170 physical
+      1.47- 1.70 BULLET j940 Bullet: 100 holy
+      1.53- 1.77 BULLET j941 Bullet: 100 holy
+      1.60- 1.83 BULLET j942 Bullet: 100 holy
+      1.67- 1.90 BULLET j943 Bullet: 100 holy
+      1.77- 2.13 CANCEL
+* a3034  ~3.83s
+      0.00- 0.10 SPFX 20011575
+      1.47- 1.60 HIT j430 Attack: 170 physical
+      1.47- 1.70 BULLET j940 Bullet: 100 holy
+      1.53- 1.77 BULLET j941 Bullet: 100 holy
+      1.60- 1.83 BULLET j942 Bullet: 100 holy
+      1.67- 1.90 BULLET j943 Bullet: 100 holy
+      1.77- 2.03 CANCEL
+* a3035  ~3.50s
+      0.23- 0.43 HIT j431 Attack: 170 physical
+      0.40- 0.63 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.47- 0.70 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.53- 0.77 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      0.60- 0.83 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.40- 1.57 HIT j432 Attack: 170 physical
+      1.77- 1.93 HIT j433 Attack: 170 physical
+      1.87- 2.10 BULLET j950 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.90- 2.13 BULLET j951 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.93- 2.10 CANCEL
+      1.93- 2.17 BULLET j952 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.97- 2.20 BULLET j953 Bullet: 100 holy  (only with SpEffect 20011599)
+* a3036  ~4.83s
+      0.53- 0.67 HIT j434 Attack: 170 physical
+      0.60- 0.73 BULLET j930 Bullet: 100 holy  (only with SpEffect 20011599)
+      1.73- 1.93 HIT j435 Attack: 350 physical + 200 holy
+      1.80- 2.03 BULLET j900 Bullet: 250 holy
+      1.90- 2.00 BULLET j436 Bullet: 300 holy
+      4.00- 4.83 CANCEL
+  a4100  ~12.80s
+      0.00- 8.03 SPFX 20010442
+      9.30- 9.73 SPFX 20011568
+      9.33-12.60 CANCEL
+  a4101  ~4.17s
+  a5000  ~0.90s
+      0.33- 0.90 CANCEL
+  a5001  ~0.90s
+      0.33- 0.90 CANCEL
+  a5002  ~1.20s
+      0.63- 1.20 CANCEL
+  a5003  ~1.20s
+      0.63- 1.20 CANCEL
+* a6000  ~1.63s
+      0.63- 0.90 SPFX 20011557
+      0.67- 1.63 CANCEL
+* a6002  ~2.23s
+      0.97- 1.23 SPFX 20011557
+      1.03- 2.23 CANCEL
+* a6003  ~2.23s
+      0.93- 1.20 SPFX 20011558
+      1.03- 2.23 CANCEL
+  a7000  ~2.50s
+  a7400  ~3.27s
+      2.43- 3.27 CANCEL
+  a7600  ~6.77s
+  a8500  ~3.17s
+      0.00- 1.00 SPFX 41
+      0.00- 2.37 SPFX 30 HKS - Unk Throw Def Invalid
+      0.00-99.00 SPFX 52
+      0.00-99.00 SPFX 40
+      2.83-99.00 CANCEL
+  a8501  ~3.17s
+      0.00- 1.00 SPFX 41
+      0.00- 2.37 SPFX 30 HKS - Unk Throw Def Invalid
+      0.00-99.00 SPFX 52
+      0.00-99.00 SPFX 40
+      2.87-99.00 CANCEL
+  a8700  ~5.23s
+      0.00- 1.00 SPFX 41
+      0.00- 3.30 SPFX 36
+      0.00-99.00 SPFX 40
+      0.00-99.00 SPFX 50
+      4.20- 5.23 CANCEL
+  a9000  ~0.10s
+  a9500  ~0.00s
+  a10000  ~6.03s
+  a10001  ~0.03s
+  a11060  ~7.20s
+  a11061  ~6.77s
+  a20000  ~2.60s
+      0.00- 1.00 SPFX 41
+      0.00-99.00 SPFX 52
+      0.00-99.00 SPFX 40
+      1.27- 1.37 SPFX 20010274
+      1.30- 2.60 CANCEL
+  a20001  ~2.60s
+      0.00- 1.00 SPFX 41
+      0.00-99.00 SPFX 52
+      0.00-99.00 SPFX 40
+      1.27- 1.37 SPFX 20010275
+      1.30- 2.60 CANCEL
+  a20002  ~1.90s
+      0.43- 0.53 HIT j800 Attack: 50 holy
+      1.03- 1.13 SPFX 20011581
+      1.03- 1.13 SPFX 20011583
+      1.03- 1.13 SPFX 20011585
+      1.03- 1.13 SPFX 20011587
+  a20003  ~3.00s
+      0.80- 0.90 HIT j810 Attack: 50 holy
+      1.43- 1.53 SPFX 20011581
+      1.43- 1.53 SPFX 20011583
+      1.43- 1.53 SPFX 20011585
+      1.43- 1.53 SPFX 20011587
+  a20004  ~1.70s
+      0.43- 0.53 HIT j820 Attack: 50 holy
+      1.03- 1.13 SPFX 20011581
+      1.03- 1.13 SPFX 20011583
+      1.03- 1.13 SPFX 20011585
+      1.03- 1.13 SPFX 20011587
+  a20005  ~2.67s
+      0.77- 0.87 HIT j830 Attack: 50 holy
+      1.77- 1.87 SPFX 20011581
+      1.77- 1.87 SPFX 20011583
+      1.77- 1.87 SPFX 20011585
+      1.77- 1.87 SPFX 20011587
+  a20006  ~3.33s
+      0.23- 0.77 HIT j420 Attack: 200 physical
+      2.73- 2.83 SPFX 20011581
+      2.73- 2.83 SPFX 20011583
+      2.73- 2.83 SPFX 20011585
+      2.73- 2.83 SPFX 20011587
+      3.10- 3.33 CANCEL
+  a20007  ~3.10s
+      1.03- 1.13 HIT j850 Attack: 600 physical
+      1.03- 1.13 BULLET j851 Bullet: 280 holy
+      3.00- 3.10 SPFX 20011581
+      3.00- 3.10 SPFX 20011583
+      3.00- 3.10 SPFX 20011585
+      3.00- 3.10 SPFX 20011587
+  a20008  ~3.10s
+      1.17- 1.27 HIT j850 Attack: 600 physical
+      1.17- 1.27 BULLET j851 Bullet: 280 holy
+      3.00- 3.10 SPFX 20011581
+      3.00- 3.10 SPFX 20011583
+      3.00- 3.10 SPFX 20011585
+      3.00- 3.10 SPFX 20011587
+  a20009  ~3.10s
+      0.47- 0.57 HIT j850 Attack: 600 physical
+      0.47- 0.57 BULLET j851 Bullet: 280 holy
+      3.00- 3.10 SPFX 20011581
+      3.00- 3.10 SPFX 20011583
+      3.00- 3.10 SPFX 20011585
+      3.00- 3.10 SPFX 20011587
+  a20010  ~7.70s
+      0.00- 0.27 SPFX 20011576
+      3.83- 3.93 HIT j250 Attack: 220 physical + 220 magic
+      3.87- 3.97 BULLET j251 Bullet: 220 magic
+      6.37- 7.70 CANCEL
+  a20011  ~8.90s
+      0.00- 0.20 SPFX 20011599
+      2.80- 8.90 CANCEL
+* a20012  ~4.17s
+  a20013  ~3.10s
+      0.47- 0.57 HIT j850 Attack: 600 physical
+      0.47- 0.57 BULLET j851 Bullet: 280 holy
+      3.00- 3.10 SPFX 20011581
+      3.00- 3.10 SPFX 20011583
+      3.00- 3.10 SPFX 20011585
+      3.00- 3.10 SPFX 20011587
+  a30010  ~12.10s
+  a40000  ~0.00s
+  a41000  ~0.00s
+  a41001  ~0.00s
+  a41002  ~0.00s
+  a42000  ~0.00s
+
+Animation ids in the AI scripts that this character does not have: 3027 3029

@@ -1,0 +1,855 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  51410000: HP 2963 (2963 ×1), damage ×1, poise 120, radius 0.5 m
+  51410001: HP 21991 (2963 ×7.422), damage ×3.796, poise 120, radius 0.5 m
+  51410099: HP 38982 (2963 ×13.16), damage ×6.865, poise 120, radius 0.5 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  51410000:
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+  51410001:
+    5360 No Stag
+    7200 Area Scaling - Tier 21 (Malenia)
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+  51410099:
+    5360 No Stag
+    20007090 SOTE - Area Scaling: Scaduview / Ancient Ruins of Rauh
+    90400
+    95002
+    90030 NPC: Disable Death Blight
+    95012
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+
+Map events that name him (entity 21010820, 21010821, 21010822, 21010823, 21010824, 21010825, 21010826, 21010827), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m21_01_00_00 event 21012810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 21010800
+    1  Change Character Enable State  Character Entity ID: 21015800; Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 21015800; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 21015800; Should Receive Runes: 0
+    4  Activate Hit  Hit Entity ID: 21013891; State: 0
+    5  Reproduce Asset Animation  Target Asset Entity ID: 21011810; Animation ID: 0
+    6  Reproduce Asset Animation  Target Asset Entity ID: 21011811; Animation ID: 0
+    7  Reproduce Asset Animation  Target Asset Entity ID: 21011812; Animation ID: 0
+    8  Reproduce Asset Animation  Target Asset Entity ID: 21011813; Animation ID: 0
+    9  Reproduce Asset Animation  Target Asset Entity ID: 21011814; Animation ID: 0
+   10  Reproduce Asset Animation  Target Asset Entity ID: 21011815; Animation ID: 0
+   11  Reproduce Asset Animation  Target Asset Entity ID: 21011816; Animation ID: 0
+   12  Reproduce Asset Animation  Target Asset Entity ID: 21011817; Animation ID: 0
+   13  Reproduce Asset Animation  Target Asset Entity ID: 21011818; Animation ID: 0
+   14  Reproduce Asset Animation  Target Asset Entity ID: 21011819; Animation ID: 0
+   15  Reproduce Asset Animation  Target Asset Entity ID: 21011820; Animation ID: 0
+   16  Reproduce Asset Animation  Target Asset Entity ID: 21011821; Animation ID: 0
+   17  Reproduce Asset Animation  Target Asset Entity ID: 21011822; Animation ID: 0
+   18  Reproduce Asset Animation  Target Asset Entity ID: 21011823; Animation ID: 0
+   19  Reproduce Asset Animation  Target Asset Entity ID: 21011824; Animation ID: 0
+   20  Reproduce Asset Animation  Target Asset Entity ID: 21011825; Animation ID: 0
+   21  Reproduce Asset Animation  Target Asset Entity ID: 21011826; Animation ID: 0
+   22  Reproduce Asset Animation  Target Asset Entity ID: 21011827; Animation ID: 0
+   23  Reproduce Asset Animation  Target Asset Entity ID: 21011828; Animation ID: 0
+   24  Reproduce Asset Animation  Target Asset Entity ID: 21011829; Animation ID: 0
+   25  Reproduce Asset Animation  Target Asset Entity ID: 21011830; Animation ID: 0
+   26  Reproduce Asset Animation  Target Asset Entity ID: 21011831; Animation ID: 0
+   27  Reproduce Asset Animation  Target Asset Entity ID: 21011832; Animation ID: 0
+   28  Reproduce Asset Animation  Target Asset Entity ID: 21011833; Animation ID: 0
+   29  Reproduce Asset Animation  Target Asset Entity ID: 21011834; Animation ID: 0
+   30  Reproduce Asset Animation  Target Asset Entity ID: 21011835; Animation ID: 0
+   31  Reproduce Asset Animation  Target Asset Entity ID: 21011836; Animation ID: 0
+   32  Reproduce Asset Animation  Target Asset Entity ID: 21011837; Animation ID: 0
+   33  Reproduce Asset Animation  Target Asset Entity ID: 21011838; Animation ID: 0
+   34  Reproduce Asset Animation  Target Asset Entity ID: 21011839; Animation ID: 0
+   35  Reproduce Asset Animation  Target Asset Entity ID: 21011840; Animation ID: 0
+   36  Reproduce Asset Animation  Target Asset Entity ID: 21011841; Animation ID: 0
+   37  Reproduce Asset Animation  Target Asset Entity ID: 21011842; Animation ID: 0
+   38  Reproduce Asset Animation  Target Asset Entity ID: 21011843; Animation ID: 0
+   39  Reproduce Asset Animation  Target Asset Entity ID: 21011844; Animation ID: 0
+   40  Reproduce Asset Animation  Target Asset Entity ID: 21011845; Animation ID: 0
+   41  Reproduce Asset Animation  Target Asset Entity ID: 21011846; Animation ID: 0
+   42  Reproduce Asset Animation  Target Asset Entity ID: 21011847; Animation ID: 0
+   43  Reproduce Asset Animation  Target Asset Entity ID: 21011848; Animation ID: 0
+   44  Reproduce Asset Animation  Target Asset Entity ID: 21011849; Animation ID: 0
+   45  Reproduce Asset Animation  Target Asset Entity ID: 21011850; Animation ID: 0
+   46  Reproduce Asset Animation  Target Asset Entity ID: 21011851; Animation ID: 0
+   47  Reproduce Asset Animation  Target Asset Entity ID: 21011852; Animation ID: 0
+   48  Reproduce Asset Animation  Target Asset Entity ID: 21011853; Animation ID: 0
+   49  Reproduce Asset Animation  Target Asset Entity ID: 21011854; Animation ID: 0
+   50  Reproduce Asset Animation  Target Asset Entity ID: 21011855; Animation ID: 0
+   51  Reproduce Asset Animation  Target Asset Entity ID: 21011856; Animation ID: 0
+   52  Reproduce Asset Animation  Target Asset Entity ID: 21011857; Animation ID: 0
+   53  Reproduce Asset Animation  Target Asset Entity ID: 21011858; Animation ID: 0
+   54  Reproduce Asset Animation  Target Asset Entity ID: 21011859; Animation ID: 0
+   55  Reproduce Asset Animation  Target Asset Entity ID: 21011860; Animation ID: 0
+   56  Reproduce Asset Animation  Target Asset Entity ID: 21011861; Animation ID: 0
+   57  Reproduce Asset Animation  Target Asset Entity ID: 21011862; Animation ID: 0
+   58  Reproduce Asset Animation  Target Asset Entity ID: 21011863; Animation ID: 0
+   59  Reproduce Asset Animation  Target Asset Entity ID: 21011864; Animation ID: 0
+   60  Reproduce Asset Animation  Target Asset Entity ID: 21011865; Animation ID: 0
+   61  Reproduce Asset Animation  Target Asset Entity ID: 21011866; Animation ID: 0
+   62  Reproduce Asset Animation  Target Asset Entity ID: 21011867; Animation ID: 0
+   63  Reproduce Asset Animation  Target Asset Entity ID: 21011868; Animation ID: 0
+   64  Reproduce Asset Animation  Target Asset Entity ID: 21011869; Animation ID: 0
+   65  Reproduce Asset Animation  Target Asset Entity ID: 21011870; Animation ID: 0
+   66  Reproduce Asset Animation  Target Asset Entity ID: 21011871; Animation ID: 0
+   67  Reproduce Asset Animation  Target Asset Entity ID: 21011872; Animation ID: 0
+   68  Reproduce Asset Animation  Target Asset Entity ID: 21011873; Animation ID: 0
+   69  Reproduce Asset Animation  Target Asset Entity ID: 21011874; Animation ID: 0
+   70  Reproduce Asset Animation  Target Asset Entity ID: 21011875; Animation ID: 0
+   71  Reproduce Asset Animation  Target Asset Entity ID: 21011876; Animation ID: 0
+   72  Reproduce Asset Animation  Target Asset Entity ID: 21011877; Animation ID: 0
+   73  Reproduce Asset Animation  Target Asset Entity ID: 21011878; Animation ID: 0
+   74  Reproduce Asset Animation  Target Asset Entity ID: 21011879; Animation ID: 0
+   75  Reproduce Asset Animation  Target Asset Entity ID: 21011880; Animation ID: 0
+   76  Reproduce Asset Animation  Target Asset Entity ID: 21011881; Animation ID: 0
+   77  Reproduce Asset Animation  Target Asset Entity ID: 21011882; Animation ID: 0
+   78  Reproduce Asset Animation  Target Asset Entity ID: 21011883; Animation ID: 0
+   79  Reproduce Asset Animation  Target Asset Entity ID: 21011884; Animation ID: 0
+   80  Reproduce Asset Animation  Target Asset Entity ID: 21011885; Animation ID: 0
+   81  Reproduce Asset Animation  Target Asset Entity ID: 21011886; Animation ID: 0
+   82  Reproduce Asset Animation  Target Asset Entity ID: 21011887; Animation ID: 0
+   83  Reproduce Asset Animation  Target Asset Entity ID: 21011888; Animation ID: 0
+   84  Reproduce Asset Animation  Target Asset Entity ID: 21011889; Animation ID: 0
+   85  Reproduce Asset Animation  Target Asset Entity ID: 21011890; Animation ID: 0
+   86  Reproduce Asset Animation  Target Asset Entity ID: 21011891; Animation ID: 0
+   87  Reproduce Asset Animation  Target Asset Entity ID: 21011892; Animation ID: 0
+   88  Reproduce Asset Animation  Target Asset Entity ID: 21011893; Animation ID: 0
+   89  Reproduce Asset Animation  Target Asset Entity ID: 21011894; Animation ID: 0
+   90  Reproduce Asset Animation  Target Asset Entity ID: 21011895; Animation ID: 0
+   91  Reproduce Asset Animation  Target Asset Entity ID: 21011896; Animation ID: 0
+   92  Reproduce Asset Animation  Target Asset Entity ID: 21011897; Animation ID: 0
+   93  Reproduce Asset Animation  Target Asset Entity ID: 21011898; Animation ID: 0
+   94  Reproduce Asset Animation  Target Asset Entity ID: 21011899; Animation ID: 0
+   95  Reproduce Asset Animation  Target Asset Entity ID: 21013810; Animation ID: 0
+   96  Reproduce Asset Animation  Target Asset Entity ID: 21013811; Animation ID: 0
+   97  Reproduce Asset Animation  Target Asset Entity ID: 21013812; Animation ID: 0
+   98  Reproduce Asset Animation  Target Asset Entity ID: 21013813; Animation ID: 0
+   99  Reproduce Asset Animation  Target Asset Entity ID: 21013814; Animation ID: 0
+  100  Reproduce Asset Animation  Target Asset Entity ID: 21013815; Animation ID: 0
+  101  Reproduce Asset Animation  Target Asset Entity ID: 21013816; Animation ID: 0
+  102  Reproduce Asset Animation  Target Asset Entity ID: 21013817; Animation ID: 0
+  103  Reproduce Asset Animation  Target Asset Entity ID: 21013818; Animation ID: 0
+  104  Reproduce Asset Animation  Target Asset Entity ID: 21013819; Animation ID: 0
+  105  Reproduce Asset Animation  Target Asset Entity ID: 21013820; Animation ID: 0
+  106  Reproduce Asset Animation  Target Asset Entity ID: 21013821; Animation ID: 0
+  107  Reproduce Asset Animation  Target Asset Entity ID: 21013822; Animation ID: 0
+  108  Reproduce Asset Animation  Target Asset Entity ID: 21013823; Animation ID: 0
+  109  Reproduce Asset Animation  Target Asset Entity ID: 21013824; Animation ID: 0
+  110  Reproduce Asset Animation  Target Asset Entity ID: 21013825; Animation ID: 0
+  111  Reproduce Asset Animation  Target Asset Entity ID: 21013826; Animation ID: 0
+  112  Reproduce Asset Animation  Target Asset Entity ID: 21013827; Animation ID: 0
+  113  Reproduce Asset Animation  Target Asset Entity ID: 21013828; Animation ID: 0
+  114  Reproduce Asset Animation  Target Asset Entity ID: 21013829; Animation ID: 0
+  115  Reproduce Asset Animation  Target Asset Entity ID: 21013830; Animation ID: 0
+  116  Reproduce Asset Animation  Target Asset Entity ID: 21013831; Animation ID: 0
+  117  Reproduce Asset Animation  Target Asset Entity ID: 21013832; Animation ID: 0
+  118  Reproduce Asset Animation  Target Asset Entity ID: 21013833; Animation ID: 0
+  119  Reproduce Asset Animation  Target Asset Entity ID: 21013834; Animation ID: 0
+  120  Reproduce Asset Animation  Target Asset Entity ID: 21013835; Animation ID: 0
+  121  Reproduce Asset Animation  Target Asset Entity ID: 21013836; Animation ID: 0
+  122  Reproduce Asset Animation  Target Asset Entity ID: 21013837; Animation ID: 0
+  123  Reproduce Asset Animation  Target Asset Entity ID: 21013838; Animation ID: 0
+  124  Reproduce Asset Animation  Target Asset Entity ID: 21013839; Animation ID: 0
+  125  Reproduce Asset Animation  Target Asset Entity ID: 21013840; Animation ID: 0
+  126  Reproduce Asset Animation  Target Asset Entity ID: 21013841; Animation ID: 0
+  127  Reproduce Asset Animation  Target Asset Entity ID: 21013842; Animation ID: 0
+  128  Reproduce Asset Animation  Target Asset Entity ID: 21013843; Animation ID: 0
+  129  Reproduce Asset Animation  Target Asset Entity ID: 21013844; Animation ID: 0
+  130  Reproduce Asset Animation  Target Asset Entity ID: 21013845; Animation ID: 0
+  131  Reproduce Asset Animation  Target Asset Entity ID: 21013846; Animation ID: 0
+  132  Reproduce Asset Animation  Target Asset Entity ID: 21013847; Animation ID: 0
+  133  Reproduce Asset Animation  Target Asset Entity ID: 21013848; Animation ID: 0
+  134  Reproduce Asset Animation  Target Asset Entity ID: 21013849; Animation ID: 0
+  135  Reproduce Asset Animation  Target Asset Entity ID: 21013850; Animation ID: 0
+  136  Reproduce Asset Animation  Target Asset Entity ID: 21013851; Animation ID: 0
+  137  Reproduce Asset Animation  Target Asset Entity ID: 21013852; Animation ID: 0
+  138  Reproduce Asset Animation  Target Asset Entity ID: 21013853; Animation ID: 0
+  139  Reproduce Asset Animation  Target Asset Entity ID: 21013854; Animation ID: 0
+  140  Reproduce Asset Animation  Target Asset Entity ID: 21013855; Animation ID: 0
+  141  Reproduce Asset Animation  Target Asset Entity ID: 21013856; Animation ID: 0
+  142  Reproduce Asset Animation  Target Asset Entity ID: 21013857; Animation ID: 0
+  143  Reproduce Asset Animation  Target Asset Entity ID: 21013858; Animation ID: 0
+  144  Reproduce Asset Animation  Target Asset Entity ID: 21013859; Animation ID: 0
+  145  Reproduce Asset Animation  Target Asset Entity ID: 21013860; Animation ID: 0
+  146  Reproduce Asset Animation  Target Asset Entity ID: 21013861; Animation ID: 0
+  147  Reproduce Asset Animation  Target Asset Entity ID: 21013862; Animation ID: 0
+  148  END Unconditionally  Execution End Type: 0
+  149  Label 0  
+  150  Set Character AI State  Entity ID: 21015800; Disabled/Enabled: 0
+  151  Activate Hit  Hit Entity ID: 21013891; State: 0
+  152  Set Character Gravity  Entity ID: 21010800; Disabled/Enabled: 0
+  153  Change Character Collision State  Entity ID: 21010800; Disabled/Enabled: 0
+  154  Set Character HP Bar Display  Entity ID: 21010800; Disabled/Enabled: 0
+  155  Set Character Immortality  Entity ID: 21010801; Disabled/Enabled: 1
+  156  Change Character Enable State  Character Entity ID: 21010810; Disabled/Enabled: 0
+  157  Change Character Collision State  Entity ID: 21010810; Disabled/Enabled: 0
+  158  Set Character Immortality  Entity ID: 21010810; Disabled/Enabled: 1
+  159  Create Referred Damage Pair  Source Entity ID: 21010810; Target Entity ID: 21010800
+  160  Set Character HP Bar Display  Entity ID: 21010810; Disabled/Enabled: 0
+  161  Change Character Enable State  Character Entity ID: 21010820 (him); Disabled/Enabled: 0
+  162  Change Character Collision State  Entity ID: 21010820 (him); Disabled/Enabled: 0
+  163  Set Character Immortality  Entity ID: 21010820 (him); Disabled/Enabled: 1
+  164  Change Character Enable State  Character Entity ID: 21010821 (him); Disabled/Enabled: 0
+  165  Change Character Collision State  Entity ID: 21010821 (him); Disabled/Enabled: 0
+  166  Set Character Immortality  Entity ID: 21010821 (him); Disabled/Enabled: 1
+  167  Change Character Enable State  Character Entity ID: 21010822 (him); Disabled/Enabled: 0
+  168  Change Character Collision State  Entity ID: 21010822 (him); Disabled/Enabled: 0
+  169  Set Character Immortality  Entity ID: 21010822 (him); Disabled/Enabled: 1
+  170  Change Character Enable State  Character Entity ID: 21010823 (him); Disabled/Enabled: 0
+  171  Change Character Collision State  Entity ID: 21010823 (him); Disabled/Enabled: 0
+  172  Set Character Immortality  Entity ID: 21010823 (him); Disabled/Enabled: 1
+  173  Change Character Enable State  Character Entity ID: 21010824 (him); Disabled/Enabled: 0
+  174  Change Character Collision State  Entity ID: 21010824 (him); Disabled/Enabled: 0
+  175  Set Character Immortality  Entity ID: 21010824 (him); Disabled/Enabled: 1
+  176  Change Character Enable State  Character Entity ID: 21010825 (him); Disabled/Enabled: 0
+  177  Change Character Collision State  Entity ID: 21010825 (him); Disabled/Enabled: 0
+  178  Set Character Immortality  Entity ID: 21010825 (him); Disabled/Enabled: 1
+  179  Change Character Enable State  Character Entity ID: 21010826 (him); Disabled/Enabled: 0
+  180  Change Character Collision State  Entity ID: 21010826 (him); Disabled/Enabled: 0
+  181  Set Character Immortality  Entity ID: 21010826 (him); Disabled/Enabled: 1
+  182  Change Character Enable State  Character Entity ID: 21010827 (him); Disabled/Enabled: 0
+  183  Change Character Collision State  Entity ID: 21010827 (him); Disabled/Enabled: 0
+  184  Set Character Immortality  Entity ID: 21010827 (him); Disabled/Enabled: 1
+  185  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+  186  Set Network Update Authority  Entity ID: 21015800; Authority Level: 8192
+  187  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 21010801
+  188  Issue Short Warp Request  Entity ID: 21010801; Warp Entity Type: 1; Warp Destination Entity ID: 21012810; Dummypoly ID: -1
+  189  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+  190  Set SpEffect  Entity ID: 21010110; SpEffect ID: 9531
+  191  Change Character Collision State  Entity ID: 21010801; Disabled/Enabled: 0
+  192  Set Lock On Point  Entity ID: 21010801; Lock On Dummypoly ID: 220; Desired State: 0
+  193  Force Animation Playback  Entity ID: 21010801; Animation ID: 30025; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+  194  Reproduce Asset Animation  Target Asset Entity ID: 21011810; Animation ID: 10
+  195  Reproduce Asset Animation  Target Asset Entity ID: 21011811; Animation ID: 10
+  196  Reproduce Asset Animation  Target Asset Entity ID: 21011812; Animation ID: 10
+  197  Reproduce Asset Animation  Target Asset Entity ID: 21011813; Animation ID: 10
+  198  Reproduce Asset Animation  Target Asset Entity ID: 21011814; Animation ID: 10
+  199  Reproduce Asset Animation  Target Asset Entity ID: 21011815; Animation ID: 10
+  200  Reproduce Asset Animation  Target Asset Entity ID: 21011816; Animation ID: 10
+  201  Reproduce Asset Animation  Target Asset Entity ID: 21011817; Animation ID: 10
+  202  Reproduce Asset Animation  Target Asset Entity ID: 21011818; Animation ID: 10
+  203  Reproduce Asset Animation  Target Asset Entity ID: 21011819; Animation ID: 10
+  204  Reproduce Asset Animation  Target Asset Entity ID: 21011820; Animation ID: 10
+  205  Reproduce Asset Animation  Target Asset Entity ID: 21011821; Animation ID: 10
+  206  Reproduce Asset Animation  Target Asset Entity ID: 21011822; Animation ID: 10
+  207  Reproduce Asset Animation  Target Asset Entity ID: 21011823; Animation ID: 10
+  208  Reproduce Asset Animation  Target Asset Entity ID: 21011824; Animation ID: 10
+  209  Reproduce Asset Animation  Target Asset Entity ID: 21011825; Animation ID: 10
+  210  Reproduce Asset Animation  Target Asset Entity ID: 21011826; Animation ID: 10
+  211  Reproduce Asset Animation  Target Asset Entity ID: 21011827; Animation ID: 10
+  212  Reproduce Asset Animation  Target Asset Entity ID: 21011828; Animation ID: 10
+  213  Reproduce Asset Animation  Target Asset Entity ID: 21011829; Animation ID: 10
+  214  Reproduce Asset Animation  Target Asset Entity ID: 21011830; Animation ID: 10
+  215  Reproduce Asset Animation  Target Asset Entity ID: 21011831; Animation ID: 10
+  216  Reproduce Asset Animation  Target Asset Entity ID: 21011832; Animation ID: 10
+  217  Reproduce Asset Animation  Target Asset Entity ID: 21011833; Animation ID: 10
+  218  Reproduce Asset Animation  Target Asset Entity ID: 21011834; Animation ID: 10
+  219  Reproduce Asset Animation  Target Asset Entity ID: 21011835; Animation ID: 10
+  220  Reproduce Asset Animation  Target Asset Entity ID: 21011836; Animation ID: 10
+  221  Reproduce Asset Animation  Target Asset Entity ID: 21011837; Animation ID: 10
+  222  Reproduce Asset Animation  Target Asset Entity ID: 21011838; Animation ID: 10
+  223  Reproduce Asset Animation  Target Asset Entity ID: 21011839; Animation ID: 10
+  224  Reproduce Asset Animation  Target Asset Entity ID: 21011840; Animation ID: 10
+  225  Reproduce Asset Animation  Target Asset Entity ID: 21011841; Animation ID: 10
+  226  Reproduce Asset Animation  Target Asset Entity ID: 21011842; Animation ID: 10
+  227  Reproduce Asset Animation  Target Asset Entity ID: 21011843; Animation ID: 10
+  228  Reproduce Asset Animation  Target Asset Entity ID: 21011844; Animation ID: 10
+  229  Reproduce Asset Animation  Target Asset Entity ID: 21011845; Animation ID: 10
+  230  Reproduce Asset Animation  Target Asset Entity ID: 21011846; Animation ID: 10
+  231  Reproduce Asset Animation  Target Asset Entity ID: 21011847; Animation ID: 10
+  232  Reproduce Asset Animation  Target Asset Entity ID: 21011848; Animation ID: 10
+  233  Reproduce Asset Animation  Target Asset Entity ID: 21011849; Animation ID: 10
+  234  Reproduce Asset Animation  Target Asset Entity ID: 21011850; Animation ID: 10
+  235  Reproduce Asset Animation  Target Asset Entity ID: 21011851; Animation ID: 10
+  236  Reproduce Asset Animation  Target Asset Entity ID: 21011852; Animation ID: 10
+  237  Reproduce Asset Animation  Target Asset Entity ID: 21011853; Animation ID: 10
+  238  Reproduce Asset Animation  Target Asset Entity ID: 21011854; Animation ID: 10
+  239  Reproduce Asset Animation  Target Asset Entity ID: 21011855; Animation ID: 10
+  240  Reproduce Asset Animation  Target Asset Entity ID: 21011856; Animation ID: 10
+  241  Reproduce Asset Animation  Target Asset Entity ID: 21011857; Animation ID: 10
+  242  Reproduce Asset Animation  Target Asset Entity ID: 21011858; Animation ID: 10
+  243  Reproduce Asset Animation  Target Asset Entity ID: 21011859; Animation ID: 10
+  244  Reproduce Asset Animation  Target Asset Entity ID: 21011860; Animation ID: 10
+  245  Reproduce Asset Animation  Target Asset Entity ID: 21011861; Animation ID: 10
+  246  Reproduce Asset Animation  Target Asset Entity ID: 21011862; Animation ID: 10
+  247  Reproduce Asset Animation  Target Asset Entity ID: 21011863; Animation ID: 10
+  248  Reproduce Asset Animation  Target Asset Entity ID: 21011864; Animation ID: 10
+  249  Reproduce Asset Animation  Target Asset Entity ID: 21011865; Animation ID: 10
+  250  Reproduce Asset Animation  Target Asset Entity ID: 21011866; Animation ID: 10
+  251  Reproduce Asset Animation  Target Asset Entity ID: 21011867; Animation ID: 10
+  252  Reproduce Asset Animation  Target Asset Entity ID: 21011868; Animation ID: 10
+  253  Reproduce Asset Animation  Target Asset Entity ID: 21011869; Animation ID: 10
+  254  Reproduce Asset Animation  Target Asset Entity ID: 21011870; Animation ID: 10
+  255  Reproduce Asset Animation  Target Asset Entity ID: 21011871; Animation ID: 10
+  256  Reproduce Asset Animation  Target Asset Entity ID: 21011872; Animation ID: 10
+  257  Reproduce Asset Animation  Target Asset Entity ID: 21011873; Animation ID: 10
+  258  Reproduce Asset Animation  Target Asset Entity ID: 21011874; Animation ID: 10
+  259  Reproduce Asset Animation  Target Asset Entity ID: 21011875; Animation ID: 10
+  260  Reproduce Asset Animation  Target Asset Entity ID: 21011876; Animation ID: 10
+  261  Reproduce Asset Animation  Target Asset Entity ID: 21011877; Animation ID: 10
+  262  Reproduce Asset Animation  Target Asset Entity ID: 21011878; Animation ID: 10
+  263  Reproduce Asset Animation  Target Asset Entity ID: 21011879; Animation ID: 10
+  264  Reproduce Asset Animation  Target Asset Entity ID: 21011880; Animation ID: 10
+  265  Reproduce Asset Animation  Target Asset Entity ID: 21011881; Animation ID: 10
+  266  Reproduce Asset Animation  Target Asset Entity ID: 21011882; Animation ID: 10
+  267  Reproduce Asset Animation  Target Asset Entity ID: 21011883; Animation ID: 10
+  268  Reproduce Asset Animation  Target Asset Entity ID: 21011884; Animation ID: 10
+  269  Reproduce Asset Animation  Target Asset Entity ID: 21011885; Animation ID: 10
+  270  Reproduce Asset Animation  Target Asset Entity ID: 21011886; Animation ID: 10
+  271  Reproduce Asset Animation  Target Asset Entity ID: 21011887; Animation ID: 10
+  272  Reproduce Asset Animation  Target Asset Entity ID: 21011888; Animation ID: 10
+  273  Reproduce Asset Animation  Target Asset Entity ID: 21011889; Animation ID: 10
+  274  Reproduce Asset Animation  Target Asset Entity ID: 21011890; Animation ID: 10
+  275  Reproduce Asset Animation  Target Asset Entity ID: 21011891; Animation ID: 10
+  276  Reproduce Asset Animation  Target Asset Entity ID: 21011892; Animation ID: 10
+  277  Reproduce Asset Animation  Target Asset Entity ID: 21011893; Animation ID: 10
+  278  Reproduce Asset Animation  Target Asset Entity ID: 21011894; Animation ID: 10
+  279  Reproduce Asset Animation  Target Asset Entity ID: 21011895; Animation ID: 10
+  280  Reproduce Asset Animation  Target Asset Entity ID: 21011896; Animation ID: 10
+  281  Reproduce Asset Animation  Target Asset Entity ID: 21011897; Animation ID: 10
+  282  Reproduce Asset Animation  Target Asset Entity ID: 21011898; Animation ID: 10
+  283  Reproduce Asset Animation  Target Asset Entity ID: 21011899; Animation ID: 10
+  284  Reproduce Asset Animation  Target Asset Entity ID: 21013810; Animation ID: 10
+  285  Reproduce Asset Animation  Target Asset Entity ID: 21013811; Animation ID: 10
+  286  Reproduce Asset Animation  Target Asset Entity ID: 21013812; Animation ID: 10
+  287  Reproduce Asset Animation  Target Asset Entity ID: 21013813; Animation ID: 10
+  288  Reproduce Asset Animation  Target Asset Entity ID: 21013814; Animation ID: 10
+  289  Reproduce Asset Animation  Target Asset Entity ID: 21013815; Animation ID: 10
+  290  Reproduce Asset Animation  Target Asset Entity ID: 21013816; Animation ID: 10
+  291  Reproduce Asset Animation  Target Asset Entity ID: 21013817; Animation ID: 10
+  292  Reproduce Asset Animation  Target Asset Entity ID: 21013818; Animation ID: 10
+  293  Reproduce Asset Animation  Target Asset Entity ID: 21013819; Animation ID: 10
+  294  Reproduce Asset Animation  Target Asset Entity ID: 21013820; Animation ID: 10
+  295  Reproduce Asset Animation  Target Asset Entity ID: 21013821; Animation ID: 10
+  296  Reproduce Asset Animation  Target Asset Entity ID: 21013822; Animation ID: 10
+  297  Reproduce Asset Animation  Target Asset Entity ID: 21013823; Animation ID: 10
+  298  Reproduce Asset Animation  Target Asset Entity ID: 21013824; Animation ID: 10
+  299  Reproduce Asset Animation  Target Asset Entity ID: 21013825; Animation ID: 10
+  300  Reproduce Asset Animation  Target Asset Entity ID: 21013826; Animation ID: 10
+  301  Reproduce Asset Animation  Target Asset Entity ID: 21013827; Animation ID: 10
+  302  Reproduce Asset Animation  Target Asset Entity ID: 21013828; Animation ID: 10
+  303  Reproduce Asset Animation  Target Asset Entity ID: 21013829; Animation ID: 10
+  304  Reproduce Asset Animation  Target Asset Entity ID: 21013830; Animation ID: 10
+  305  Reproduce Asset Animation  Target Asset Entity ID: 21013831; Animation ID: 10
+  306  Reproduce Asset Animation  Target Asset Entity ID: 21013832; Animation ID: 10
+  307  Reproduce Asset Animation  Target Asset Entity ID: 21013833; Animation ID: 10
+  308  Reproduce Asset Animation  Target Asset Entity ID: 21013834; Animation ID: 10
+  309  Reproduce Asset Animation  Target Asset Entity ID: 21013835; Animation ID: 10
+  310  Reproduce Asset Animation  Target Asset Entity ID: 21013836; Animation ID: 10
+  311  Reproduce Asset Animation  Target Asset Entity ID: 21013837; Animation ID: 10
+  312  Reproduce Asset Animation  Target Asset Entity ID: 21013838; Animation ID: 10
+  313  Reproduce Asset Animation  Target Asset Entity ID: 21013839; Animation ID: 10
+  314  Reproduce Asset Animation  Target Asset Entity ID: 21013840; Animation ID: 10
+  315  Reproduce Asset Animation  Target Asset Entity ID: 21013841; Animation ID: 10
+  316  Reproduce Asset Animation  Target Asset Entity ID: 21013842; Animation ID: 10
+  317  Reproduce Asset Animation  Target Asset Entity ID: 21013843; Animation ID: 10
+  318  Reproduce Asset Animation  Target Asset Entity ID: 21013844; Animation ID: 10
+  319  Reproduce Asset Animation  Target Asset Entity ID: 21013845; Animation ID: 10
+  320  Reproduce Asset Animation  Target Asset Entity ID: 21013846; Animation ID: 10
+  321  Reproduce Asset Animation  Target Asset Entity ID: 21013847; Animation ID: 10
+  322  Reproduce Asset Animation  Target Asset Entity ID: 21013848; Animation ID: 10
+  323  Reproduce Asset Animation  Target Asset Entity ID: 21013849; Animation ID: 10
+  324  Reproduce Asset Animation  Target Asset Entity ID: 21013850; Animation ID: 10
+  325  Reproduce Asset Animation  Target Asset Entity ID: 21013851; Animation ID: 10
+  326  Reproduce Asset Animation  Target Asset Entity ID: 21013852; Animation ID: 10
+  327  Reproduce Asset Animation  Target Asset Entity ID: 21013853; Animation ID: 10
+  328  Reproduce Asset Animation  Target Asset Entity ID: 21013854; Animation ID: 10
+  329  Reproduce Asset Animation  Target Asset Entity ID: 21013855; Animation ID: 10
+  330  Reproduce Asset Animation  Target Asset Entity ID: 21013856; Animation ID: 10
+  331  Reproduce Asset Animation  Target Asset Entity ID: 21013857; Animation ID: 10
+  332  Reproduce Asset Animation  Target Asset Entity ID: 21013858; Animation ID: 10
+  333  Reproduce Asset Animation  Target Asset Entity ID: 21013859; Animation ID: 10
+  334  Reproduce Asset Animation  Target Asset Entity ID: 21013860; Animation ID: 10
+  335  Reproduce Asset Animation  Target Asset Entity ID: 21013861; Animation ID: 10
+  336  Reproduce Asset Animation  Target Asset Entity ID: 21013862; Animation ID: 10
+  337  Delete Map SFX  Entity ID: 21012863; Only Delete Root: 0
+  338  Delete Map SFX  Entity ID: 21012864; Only Delete Root: 0
+  339  Delete Map SFX  Entity ID: 21012865; Only Delete Root: 0
+  340  Delete Map SFX  Entity ID: 21012866; Only Delete Root: 0
+  341  Delete Map SFX  Entity ID: 21012867; Only Delete Root: 0
+  342  Delete Map SFX  Entity ID: 21012868; Only Delete Root: 0
+  343  Delete Map SFX  Entity ID: 21012869; Only Delete Root: 0
+  344  Delete Map SFX  Entity ID: 21012870; Only Delete Root: 0
+  345  Delete Map SFX  Entity ID: 21012871; Only Delete Root: 0
+  346  Delete Map SFX  Entity ID: 21012872; Only Delete Root: 0
+  347  Delete Map SFX  Entity ID: 21012873; Only Delete Root: 0
+  348  Delete Map SFX  Entity ID: 21012874; Only Delete Root: 0
+  349  Delete Map SFX  Entity ID: 21012875; Only Delete Root: 0
+  350  Delete Map SFX  Entity ID: 21012876; Only Delete Root: 0
+  351  Delete Map SFX  Entity ID: 21012877; Only Delete Root: 0
+  352  Delete Map SFX  Entity ID: 21012878; Only Delete Root: 0
+  353  Delete Map SFX  Entity ID: 21012879; Only Delete Root: 0
+  354  Delete Map SFX  Entity ID: 21012880; Only Delete Root: 0
+  355  Delete Map SFX  Entity ID: 21012881; Only Delete Root: 0
+  356  Delete Map SFX  Entity ID: 21012882; Only Delete Root: 0
+  357  Delete Map SFX  Entity ID: 21012883; Only Delete Root: 0
+  358  Delete Map SFX  Entity ID: 21012884; Only Delete Root: 0
+  359  Delete Map SFX  Entity ID: 21012885; Only Delete Root: 0
+  360  Delete Map SFX  Entity ID: 21012886; Only Delete Root: 0
+  361  Delete Map SFX  Entity ID: 21012887; Only Delete Root: 0
+  362  Delete Map SFX  Entity ID: 21012888; Only Delete Root: 0
+  363  Delete Map SFX  Entity ID: 21012889; Only Delete Root: 0
+  364  Delete Map SFX  Entity ID: 21012890; Only Delete Root: 0
+  365  Delete Map SFX  Entity ID: 21012891; Only Delete Root: 0
+  366  Delete Map SFX  Entity ID: 21012892; Only Delete Root: 0
+  367  Delete Map SFX  Entity ID: 21012893; Only Delete Root: 0
+  368  Delete Map SFX  Entity ID: 21012894; Only Delete Root: 0
+  369  Delete Map SFX  Entity ID: 21012895; Only Delete Root: 0
+  370  Delete Map SFX  Entity ID: 21012896; Only Delete Root: 0
+  371  Delete Map SFX  Entity ID: 21012897; Only Delete Root: 0
+  372  Delete Map SFX  Entity ID: 21012898; Only Delete Root: 0
+  373  Delete Map SFX  Entity ID: 21012899; Only Delete Root: 0
+  374  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 21018542
+  375  WAIT Fixed Time (Frames)  Time (Frames): 1
+  376  GOTO Unconditionally  Label: 3
+  377  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+  378  IF ObjAct Event Flag  Result Condition Group: 1; ObjAct Event Flag: 21013542
+  379  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+  380  IF Damage Type  Result Condition Group: -1; Target Entity ID: 21010801; Attacker Entity ID: 10000; Damage Type: 0
+  381  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+  382  Label 3  
+  383  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+  384  Send Invading Phantoms Home  Unknown: 0
+  385  IF Player Has Armor Equipped  Result Condition Group: -10; Armor Type: 1; Armor Item ID: 530100; Unknown: -1
+  386  IF Player Has Armor Equipped  Result Condition Group: -10; Armor Type: 1; Armor Item ID: 640100; Unknown: -1
+  387  IF Player Has Armor Equipped  Result Condition Group: -10; Armor Type: 1; Armor Item ID: 641100; Unknown: -1
+  388  IF Player Has Armor Equipped  Result Condition Group: -10; Armor Type: 1; Armor Item ID: 360100; Unknown: -1
+  389  IF Player Has Armor Equipped  Result Condition Group: -10; Armor Type: 1; Armor Item ID: 361100; Unknown: -1
+  390  SKIP IF Condition Group State (Uncompiled)  Number Of Skipped Lines: 3; Desired Condition Group State: 1; Target Condition Group: -10
+  391  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 780030; Desired Flag State: 1
+  392  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 780031; Desired Flag State: 0
+  393  SKIP Unconditionally  Number Of Skipped Lines: 2
+  394  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 780030; Desired Flag State: 0
+  395  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 780031; Desired Flag State: 1
+  396  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+  397  Play Cutscene to Player and Warp  Cutscene ID: 21010000; Playback Method: 0; Area Entity ID: 21012811; Map ID: 21010000; Player Entity ID: 10000; Unknown14: 0; Unknown18: 0
+  398  SKIP Unconditionally  Number Of Skipped Lines: 1
+  399  Play Cutscene to Player  Cutscene ID: 21010000; Playback Method: 0; Player Entity ID: 10000
+  400  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+  401  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 21010801; Desired Flag State: 1
+  402  Deactivate Gparam Override  Change Time (s): 0
+  403  Reproduce Asset Animation  Target Asset Entity ID: 21011810; Animation ID: 0
+  404  Reproduce Asset Animation  Target Asset Entity ID: 21011811; Animation ID: 0
+  405  Reproduce Asset Animation  Target Asset Entity ID: 21011812; Animation ID: 0
+  406  Reproduce Asset Animation  Target Asset Entity ID: 21011813; Animation ID: 0
+  407  Reproduce Asset Animation  Target Asset Entity ID: 21011814; Animation ID: 0
+  408  Reproduce Asset Animation  Target Asset Entity ID: 21011815; Animation ID: 0
+  409  Reproduce Asset Animation  Target Asset Entity ID: 21011816; Animation ID: 0
+  410  Reproduce Asset Animation  Target Asset Entity ID: 21011817; Animation ID: 0
+  411  Reproduce Asset Animation  Target Asset Entity ID: 21011818; Animation ID: 0
+  412  Reproduce Asset Animation  Target Asset Entity ID: 21011819; Animation ID: 0
+  413  Reproduce Asset Animation  Target Asset Entity ID: 21011820; Animation ID: 0
+  414  Reproduce Asset Animation  Target Asset Entity ID: 21011821; Animation ID: 0
+  415  Reproduce Asset Animation  Target Asset Entity ID: 21011822; Animation ID: 0
+  416  Reproduce Asset Animation  Target Asset Entity ID: 21011823; Animation ID: 0
+  417  Reproduce Asset Animation  Target Asset Entity ID: 21011824; Animation ID: 0
+  418  Reproduce Asset Animation  Target Asset Entity ID: 21011825; Animation ID: 0
+  419  Reproduce Asset Animation  Target Asset Entity ID: 21011826; Animation ID: 0
+  420  Reproduce Asset Animation  Target Asset Entity ID: 21011827; Animation ID: 0
+  421  Reproduce Asset Animation  Target Asset Entity ID: 21011828; Animation ID: 0
+  422  Reproduce Asset Animation  Target Asset Entity ID: 21011829; Animation ID: 0
+  423  Reproduce Asset Animation  Target Asset Entity ID: 21011830; Animation ID: 0
+  424  Reproduce Asset Animation  Target Asset Entity ID: 21011831; Animation ID: 0
+  425  Reproduce Asset Animation  Target Asset Entity ID: 21011832; Animation ID: 0
+  426  Reproduce Asset Animation  Target Asset Entity ID: 21011833; Animation ID: 0
+  427  Reproduce Asset Animation  Target Asset Entity ID: 21011834; Animation ID: 0
+  428  Reproduce Asset Animation  Target Asset Entity ID: 21011835; Animation ID: 0
+  429  Reproduce Asset Animation  Target Asset Entity ID: 21011836; Animation ID: 0
+  430  Reproduce Asset Animation  Target Asset Entity ID: 21011837; Animation ID: 0
+  431  Reproduce Asset Animation  Target Asset Entity ID: 21011838; Animation ID: 0
+  432  Reproduce Asset Animation  Target Asset Entity ID: 21011839; Animation ID: 0
+  433  Reproduce Asset Animation  Target Asset Entity ID: 21011840; Animation ID: 0
+  434  Reproduce Asset Animation  Target Asset Entity ID: 21011841; Animation ID: 0
+  435  Reproduce Asset Animation  Target Asset Entity ID: 21011842; Animation ID: 0
+  436  Reproduce Asset Animation  Target Asset Entity ID: 21011843; Animation ID: 0
+  437  Reproduce Asset Animation  Target Asset Entity ID: 21011844; Animation ID: 0
+  438  Reproduce Asset Animation  Target Asset Entity ID: 21011845; Animation ID: 0
+  439  Reproduce Asset Animation  Target Asset Entity ID: 21011846; Animation ID: 0
+  440  Reproduce Asset Animation  Target Asset Entity ID: 21011847; Animation ID: 0
+  441  Reproduce Asset Animation  Target Asset Entity ID: 21011848; Animation ID: 0
+  442  Reproduce Asset Animation  Target Asset Entity ID: 21011849; Animation ID: 0
+  443  Reproduce Asset Animation  Target Asset Entity ID: 21011850; Animation ID: 0
+  444  Reproduce Asset Animation  Target Asset Entity ID: 21011851; Animation ID: 0
+  445  Reproduce Asset Animation  Target Asset Entity ID: 21011852; Animation ID: 0
+  446  Reproduce Asset Animation  Target Asset Entity ID: 21011853; Animation ID: 0
+  447  Reproduce Asset Animation  Target Asset Entity ID: 21011854; Animation ID: 0
+  448  Reproduce Asset Animation  Target Asset Entity ID: 21011855; Animation ID: 0
+  449  Reproduce Asset Animation  Target Asset Entity ID: 21011856; Animation ID: 0
+  450  Reproduce Asset Animation  Target Asset Entity ID: 21011857; Animation ID: 0
+  451  Reproduce Asset Animation  Target Asset Entity ID: 21011858; Animation ID: 0
+  452  Reproduce Asset Animation  Target Asset Entity ID: 21011859; Animation ID: 0
+  453  Reproduce Asset Animation  Target Asset Entity ID: 21011860; Animation ID: 0
+  454  Reproduce Asset Animation  Target Asset Entity ID: 21011861; Animation ID: 0
+  455  Reproduce Asset Animation  Target Asset Entity ID: 21011862; Animation ID: 0
+  456  Reproduce Asset Animation  Target Asset Entity ID: 21011863; Animation ID: 0
+  457  Reproduce Asset Animation  Target Asset Entity ID: 21011864; Animation ID: 0
+  458  Reproduce Asset Animation  Target Asset Entity ID: 21011865; Animation ID: 0
+  459  Reproduce Asset Animation  Target Asset Entity ID: 21011866; Animation ID: 0
+  460  Reproduce Asset Animation  Target Asset Entity ID: 21011867; Animation ID: 0
+  461  Reproduce Asset Animation  Target Asset Entity ID: 21011868; Animation ID: 0
+  462  Reproduce Asset Animation  Target Asset Entity ID: 21011869; Animation ID: 0
+  463  Reproduce Asset Animation  Target Asset Entity ID: 21011870; Animation ID: 0
+  464  Reproduce Asset Animation  Target Asset Entity ID: 21011871; Animation ID: 0
+  465  Reproduce Asset Animation  Target Asset Entity ID: 21011872; Animation ID: 0
+  466  Reproduce Asset Animation  Target Asset Entity ID: 21011873; Animation ID: 0
+  467  Reproduce Asset Animation  Target Asset Entity ID: 21011874; Animation ID: 0
+  468  Reproduce Asset Animation  Target Asset Entity ID: 21011875; Animation ID: 0
+  469  Reproduce Asset Animation  Target Asset Entity ID: 21011876; Animation ID: 0
+  470  Reproduce Asset Animation  Target Asset Entity ID: 21011877; Animation ID: 0
+  471  Reproduce Asset Animation  Target Asset Entity ID: 21011878; Animation ID: 0
+  472  Reproduce Asset Animation  Target Asset Entity ID: 21011879; Animation ID: 0
+  473  Reproduce Asset Animation  Target Asset Entity ID: 21011880; Animation ID: 0
+  474  Reproduce Asset Animation  Target Asset Entity ID: 21011881; Animation ID: 0
+  475  Reproduce Asset Animation  Target Asset Entity ID: 21011882; Animation ID: 0
+  476  Reproduce Asset Animation  Target Asset Entity ID: 21011883; Animation ID: 0
+  477  Reproduce Asset Animation  Target Asset Entity ID: 21011884; Animation ID: 0
+  478  Reproduce Asset Animation  Target Asset Entity ID: 21011885; Animation ID: 0
+  479  Reproduce Asset Animation  Target Asset Entity ID: 21011886; Animation ID: 0
+  480  Reproduce Asset Animation  Target Asset Entity ID: 21011887; Animation ID: 0
+  481  Reproduce Asset Animation  Target Asset Entity ID: 21011888; Animation ID: 0
+  482  Reproduce Asset Animation  Target Asset Entity ID: 21011889; Animation ID: 0
+  483  Reproduce Asset Animation  Target Asset Entity ID: 21011890; Animation ID: 0
+  484  Reproduce Asset Animation  Target Asset Entity ID: 21011891; Animation ID: 0
+  485  Reproduce Asset Animation  Target Asset Entity ID: 21011892; Animation ID: 0
+  486  Reproduce Asset Animation  Target Asset Entity ID: 21011893; Animation ID: 0
+  487  Reproduce Asset Animation  Target Asset Entity ID: 21011894; Animation ID: 0
+  488  Reproduce Asset Animation  Target Asset Entity ID: 21011895; Animation ID: 0
+  489  Reproduce Asset Animation  Target Asset Entity ID: 21011896; Animation ID: 0
+  490  Reproduce Asset Animation  Target Asset Entity ID: 21011897; Animation ID: 0
+  491  Reproduce Asset Animation  Target Asset Entity ID: 21011898; Animation ID: 0
+  492  Reproduce Asset Animation  Target Asset Entity ID: 21011899; Animation ID: 0
+  493  Reproduce Asset Animation  Target Asset Entity ID: 21013810; Animation ID: 0
+  494  Reproduce Asset Animation  Target Asset Entity ID: 21013811; Animation ID: 0
+  495  Reproduce Asset Animation  Target Asset Entity ID: 21013812; Animation ID: 0
+  496  Reproduce Asset Animation  Target Asset Entity ID: 21013813; Animation ID: 0
+  497  Reproduce Asset Animation  Target Asset Entity ID: 21013814; Animation ID: 0
+  498  Reproduce Asset Animation  Target Asset Entity ID: 21013815; Animation ID: 0
+  499  Reproduce Asset Animation  Target Asset Entity ID: 21013816; Animation ID: 0
+  500  Reproduce Asset Animation  Target Asset Entity ID: 21013817; Animation ID: 0
+  501  Reproduce Asset Animation  Target Asset Entity ID: 21013818; Animation ID: 0
+  502  Reproduce Asset Animation  Target Asset Entity ID: 21013819; Animation ID: 0
+  503  Reproduce Asset Animation  Target Asset Entity ID: 21013820; Animation ID: 0
+  504  Reproduce Asset Animation  Target Asset Entity ID: 21013821; Animation ID: 0
+  505  Reproduce Asset Animation  Target Asset Entity ID: 21013822; Animation ID: 0
+  506  Reproduce Asset Animation  Target Asset Entity ID: 21013823; Animation ID: 0
+  507  Reproduce Asset Animation  Target Asset Entity ID: 21013824; Animation ID: 0
+  508  Reproduce Asset Animation  Target Asset Entity ID: 21013825; Animation ID: 0
+  509  Reproduce Asset Animation  Target Asset Entity ID: 21013826; Animation ID: 0
+  510  Reproduce Asset Animation  Target Asset Entity ID: 21013827; Animation ID: 0
+  511  Reproduce Asset Animation  Target Asset Entity ID: 21013828; Animation ID: 0
+  512  Reproduce Asset Animation  Target Asset Entity ID: 21013829; Animation ID: 0
+  513  Reproduce Asset Animation  Target Asset Entity ID: 21013830; Animation ID: 0
+  514  Reproduce Asset Animation  Target Asset Entity ID: 21013831; Animation ID: 0
+  515  Reproduce Asset Animation  Target Asset Entity ID: 21013832; Animation ID: 0
+  516  Reproduce Asset Animation  Target Asset Entity ID: 21013833; Animation ID: 0
+  517  Reproduce Asset Animation  Target Asset Entity ID: 21013834; Animation ID: 0
+  518  Reproduce Asset Animation  Target Asset Entity ID: 21013835; Animation ID: 0
+  519  Reproduce Asset Animation  Target Asset Entity ID: 21013836; Animation ID: 0
+  520  Reproduce Asset Animation  Target Asset Entity ID: 21013837; Animation ID: 0
+  521  Reproduce Asset Animation  Target Asset Entity ID: 21013838; Animation ID: 0
+  522  Reproduce Asset Animation  Target Asset Entity ID: 21013839; Animation ID: 0
+  523  Reproduce Asset Animation  Target Asset Entity ID: 21013840; Animation ID: 0
+  524  Reproduce Asset Animation  Target Asset Entity ID: 21013841; Animation ID: 0
+  525  Reproduce Asset Animation  Target Asset Entity ID: 21013842; Animation ID: 0
+  526  Reproduce Asset Animation  Target Asset Entity ID: 21013843; Animation ID: 0
+  527  Reproduce Asset Animation  Target Asset Entity ID: 21013844; Animation ID: 0
+  528  Reproduce Asset Animation  Target Asset Entity ID: 21013845; Animation ID: 0
+  529  Reproduce Asset Animation  Target Asset Entity ID: 21013846; Animation ID: 0
+  530  Reproduce Asset Animation  Target Asset Entity ID: 21013847; Animation ID: 0
+  531  Reproduce Asset Animation  Target Asset Entity ID: 21013848; Animation ID: 0
+  532  Reproduce Asset Animation  Target Asset Entity ID: 21013849; Animation ID: 0
+  533  Reproduce Asset Animation  Target Asset Entity ID: 21013850; Animation ID: 0
+  534  Reproduce Asset Animation  Target Asset Entity ID: 21013851; Animation ID: 0
+  535  Reproduce Asset Animation  Target Asset Entity ID: 21013852; Animation ID: 0
+  536  Reproduce Asset Animation  Target Asset Entity ID: 21013853; Animation ID: 0
+  537  Reproduce Asset Animation  Target Asset Entity ID: 21013854; Animation ID: 0
+  538  Reproduce Asset Animation  Target Asset Entity ID: 21013855; Animation ID: 0
+  539  Reproduce Asset Animation  Target Asset Entity ID: 21013856; Animation ID: 0
+  540  Reproduce Asset Animation  Target Asset Entity ID: 21013857; Animation ID: 0
+  541  Reproduce Asset Animation  Target Asset Entity ID: 21013858; Animation ID: 0
+  542  Reproduce Asset Animation  Target Asset Entity ID: 21013859; Animation ID: 0
+  543  Reproduce Asset Animation  Target Asset Entity ID: 21013860; Animation ID: 0
+  544  Reproduce Asset Animation  Target Asset Entity ID: 21013861; Animation ID: 0
+  545  Reproduce Asset Animation  Target Asset Entity ID: 21013862; Animation ID: 0
+  546  Spawn Map SFX  Entity ID: 21012863
+  547  Spawn Map SFX  Entity ID: 21012864
+  548  Spawn Map SFX  Entity ID: 21012865
+  549  Spawn Map SFX  Entity ID: 21012866
+  550  Spawn Map SFX  Entity ID: 21012867
+  551  Spawn Map SFX  Entity ID: 21012868
+  552  Spawn Map SFX  Entity ID: 21012869
+  553  Spawn Map SFX  Entity ID: 21012870
+  554  Spawn Map SFX  Entity ID: 21012871
+  555  Spawn Map SFX  Entity ID: 21012872
+  556  Spawn Map SFX  Entity ID: 21012873
+  557  Spawn Map SFX  Entity ID: 21012874
+  558  Spawn Map SFX  Entity ID: 21012875
+  559  Spawn Map SFX  Entity ID: 21012876
+  560  Spawn Map SFX  Entity ID: 21012877
+  561  Spawn Map SFX  Entity ID: 21012878
+  562  Spawn Map SFX  Entity ID: 21012879
+  563  Spawn Map SFX  Entity ID: 21012880
+  564  Spawn Map SFX  Entity ID: 21012881
+  565  Spawn Map SFX  Entity ID: 21012882
+  566  Spawn Map SFX  Entity ID: 21012883
+  567  Spawn Map SFX  Entity ID: 21012884
+  568  Spawn Map SFX  Entity ID: 21012885
+  569  Spawn Map SFX  Entity ID: 21012886
+  570  Spawn Map SFX  Entity ID: 21012887
+  571  Spawn Map SFX  Entity ID: 21012888
+  572  Spawn Map SFX  Entity ID: 21012889
+  573  Spawn Map SFX  Entity ID: 21012890
+  574  Spawn Map SFX  Entity ID: 21012891
+  575  Spawn Map SFX  Entity ID: 21012892
+  576  Spawn Map SFX  Entity ID: 21012893
+  577  Spawn Map SFX  Entity ID: 21012894
+  578  Spawn Map SFX  Entity ID: 21012895
+  579  Spawn Map SFX  Entity ID: 21012896
+  580  Spawn Map SFX  Entity ID: 21012897
+  581  Spawn Map SFX  Entity ID: 21012898
+  582  Spawn Map SFX  Entity ID: 21012899
+  583  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+  584  Set Camera Angle  X Angle: 4.89; Y Angle: 166
+  585  Change Character Collision State  Entity ID: 21010801; Disabled/Enabled: 1
+  586  Set Lock On Point  Entity ID: 21010801; Lock On Dummypoly ID: 220; Desired State: 1
+  587  Force Animation Playback  Entity ID: 21010801; Animation ID: 20025; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+  588  GOTO Unconditionally  Label: 2
+  589  Label 1  
+  590  Reproduce Asset Animation  Target Asset Entity ID: 21011810; Animation ID: 0
+  591  Reproduce Asset Animation  Target Asset Entity ID: 21011811; Animation ID: 0
+  592  Reproduce Asset Animation  Target Asset Entity ID: 21011812; Animation ID: 0
+  593  Reproduce Asset Animation  Target Asset Entity ID: 21011813; Animation ID: 0
+  594  Reproduce Asset Animation  Target Asset Entity ID: 21011814; Animation ID: 0
+  595  Reproduce Asset Animation  Target Asset Entity ID: 21011815; Animation ID: 0
+  596  Reproduce Asset Animation  Target Asset Entity ID: 21011816; Animation ID: 0
+  597  Reproduce Asset Animation  Target Asset Entity ID: 21011817; Animation ID: 0
+  598  Reproduce Asset Animation  Target Asset Entity ID: 21011818; Animation ID: 0
+  599  Reproduce Asset Animation  Target Asset Entity ID: 21011819; Animation ID: 0
+  600  Reproduce Asset Animation  Target Asset Entity ID: 21011820; Animation ID: 0
+  601  Reproduce Asset Animation  Target Asset Entity ID: 21011821; Animation ID: 0
+  602  Reproduce Asset Animation  Target Asset Entity ID: 21011822; Animation ID: 0
+  603  Reproduce Asset Animation  Target Asset Entity ID: 21011823; Animation ID: 0
+  604  Reproduce Asset Animation  Target Asset Entity ID: 21011824; Animation ID: 0
+  605  Reproduce Asset Animation  Target Asset Entity ID: 21011825; Animation ID: 0
+  606  Reproduce Asset Animation  Target Asset Entity ID: 21011826; Animation ID: 0
+  607  Reproduce Asset Animation  Target Asset Entity ID: 21011827; Animation ID: 0
+  608  Reproduce Asset Animation  Target Asset Entity ID: 21011828; Animation ID: 0
+  609  Reproduce Asset Animation  Target Asset Entity ID: 21011829; Animation ID: 0
+  610  Reproduce Asset Animation  Target Asset Entity ID: 21011830; Animation ID: 0
+  611  Reproduce Asset Animation  Target Asset Entity ID: 21011831; Animation ID: 0
+  612  Reproduce Asset Animation  Target Asset Entity ID: 21011832; Animation ID: 0
+  613  Reproduce Asset Animation  Target Asset Entity ID: 21011833; Animation ID: 0
+  614  Reproduce Asset Animation  Target Asset Entity ID: 21011834; Animation ID: 0
+  615  Reproduce Asset Animation  Target Asset Entity ID: 21011835; Animation ID: 0
+  616  Reproduce Asset Animation  Target Asset Entity ID: 21011836; Animation ID: 0
+  617  Reproduce Asset Animation  Target Asset Entity ID: 21011837; Animation ID: 0
+  618  Reproduce Asset Animation  Target Asset Entity ID: 21011838; Animation ID: 0
+  619  Reproduce Asset Animation  Target Asset Entity ID: 21011839; Animation ID: 0
+  620  Reproduce Asset Animation  Target Asset Entity ID: 21011840; Animation ID: 0
+  621  Reproduce Asset Animation  Target Asset Entity ID: 21011841; Animation ID: 0
+  622  Reproduce Asset Animation  Target Asset Entity ID: 21011842; Animation ID: 0
+  623  Reproduce Asset Animation  Target Asset Entity ID: 21011843; Animation ID: 0
+  624  Reproduce Asset Animation  Target Asset Entity ID: 21011844; Animation ID: 0
+  625  Reproduce Asset Animation  Target Asset Entity ID: 21011845; Animation ID: 0
+  626  Reproduce Asset Animation  Target Asset Entity ID: 21011846; Animation ID: 0
+  627  Reproduce Asset Animation  Target Asset Entity ID: 21011847; Animation ID: 0
+  628  Reproduce Asset Animation  Target Asset Entity ID: 21011848; Animation ID: 0
+  629  Reproduce Asset Animation  Target Asset Entity ID: 21011849; Animation ID: 0
+  630  Reproduce Asset Animation  Target Asset Entity ID: 21011850; Animation ID: 0
+  631  Reproduce Asset Animation  Target Asset Entity ID: 21011851; Animation ID: 0
+  632  Reproduce Asset Animation  Target Asset Entity ID: 21011852; Animation ID: 0
+  633  Reproduce Asset Animation  Target Asset Entity ID: 21011853; Animation ID: 0
+  634  Reproduce Asset Animation  Target Asset Entity ID: 21011854; Animation ID: 0
+  635  Reproduce Asset Animation  Target Asset Entity ID: 21011855; Animation ID: 0
+  636  Reproduce Asset Animation  Target Asset Entity ID: 21011856; Animation ID: 0
+  637  Reproduce Asset Animation  Target Asset Entity ID: 21011857; Animation ID: 0
+  638  Reproduce Asset Animation  Target Asset Entity ID: 21011858; Animation ID: 0
+  639  Reproduce Asset Animation  Target Asset Entity ID: 21011859; Animation ID: 0
+  640  Reproduce Asset Animation  Target Asset Entity ID: 21011860; Animation ID: 0
+  641  Reproduce Asset Animation  Target Asset Entity ID: 21011861; Animation ID: 0
+  642  Reproduce Asset Animation  Target Asset Entity ID: 21011862; Animation ID: 0
+  643  Reproduce Asset Animation  Target Asset Entity ID: 21011863; Animation ID: 0
+  644  Reproduce Asset Animation  Target Asset Entity ID: 21011864; Animation ID: 0
+  645  Reproduce Asset Animation  Target Asset Entity ID: 21011865; Animation ID: 0
+  646  Reproduce Asset Animation  Target Asset Entity ID: 21011866; Animation ID: 0
+  647  Reproduce Asset Animation  Target Asset Entity ID: 21011867; Animation ID: 0
+  648  Reproduce Asset Animation  Target Asset Entity ID: 21011868; Animation ID: 0
+  649  Reproduce Asset Animation  Target Asset Entity ID: 21011869; Animation ID: 0
+  650  Reproduce Asset Animation  Target Asset Entity ID: 21011870; Animation ID: 0
+  651  Reproduce Asset Animation  Target Asset Entity ID: 21011871; Animation ID: 0
+  652  Reproduce Asset Animation  Target Asset Entity ID: 21011872; Animation ID: 0
+  653  Reproduce Asset Animation  Target Asset Entity ID: 21011873; Animation ID: 0
+  654  Reproduce Asset Animation  Target Asset Entity ID: 21011874; Animation ID: 0
+  655  Reproduce Asset Animation  Target Asset Entity ID: 21011875; Animation ID: 0
+  656  Reproduce Asset Animation  Target Asset Entity ID: 21011876; Animation ID: 0
+  657  Reproduce Asset Animation  Target Asset Entity ID: 21011877; Animation ID: 0
+  658  Reproduce Asset Animation  Target Asset Entity ID: 21011878; Animation ID: 0
+  659  Reproduce Asset Animation  Target Asset Entity ID: 21011879; Animation ID: 0
+  660  Reproduce Asset Animation  Target Asset Entity ID: 21011880; Animation ID: 0
+  661  Reproduce Asset Animation  Target Asset Entity ID: 21011881; Animation ID: 0
+  662  Reproduce Asset Animation  Target Asset Entity ID: 21011882; Animation ID: 0
+  663  Reproduce Asset Animation  Target Asset Entity ID: 21011883; Animation ID: 0
+  664  Reproduce Asset Animation  Target Asset Entity ID: 21011884; Animation ID: 0
+  665  Reproduce Asset Animation  Target Asset Entity ID: 21011885; Animation ID: 0
+  666  Reproduce Asset Animation  Target Asset Entity ID: 21011886; Animation ID: 0
+  667  Reproduce Asset Animation  Target Asset Entity ID: 21011887; Animation ID: 0
+  668  Reproduce Asset Animation  Target Asset Entity ID: 21011888; Animation ID: 0
+  669  Reproduce Asset Animation  Target Asset Entity ID: 21011889; Animation ID: 0
+  670  Reproduce Asset Animation  Target Asset Entity ID: 21011890; Animation ID: 0
+  671  Reproduce Asset Animation  Target Asset Entity ID: 21011891; Animation ID: 0
+  672  Reproduce Asset Animation  Target Asset Entity ID: 21011892; Animation ID: 0
+  673  Reproduce Asset Animation  Target Asset Entity ID: 21011893; Animation ID: 0
+  674  Reproduce Asset Animation  Target Asset Entity ID: 21011894; Animation ID: 0
+  675  Reproduce Asset Animation  Target Asset Entity ID: 21011895; Animation ID: 0
+  676  Reproduce Asset Animation  Target Asset Entity ID: 21011896; Animation ID: 0
+  677  Reproduce Asset Animation  Target Asset Entity ID: 21011897; Animation ID: 0
+  678  Reproduce Asset Animation  Target Asset Entity ID: 21011898; Animation ID: 0
+  679  Reproduce Asset Animation  Target Asset Entity ID: 21011899; Animation ID: 0
+  680  Reproduce Asset Animation  Target Asset Entity ID: 21013810; Animation ID: 0
+  681  Reproduce Asset Animation  Target Asset Entity ID: 21013811; Animation ID: 0
+  682  Reproduce Asset Animation  Target Asset Entity ID: 21013812; Animation ID: 0
+  683  Reproduce Asset Animation  Target Asset Entity ID: 21013813; Animation ID: 0
+  684  Reproduce Asset Animation  Target Asset Entity ID: 21013814; Animation ID: 0
+  685  Reproduce Asset Animation  Target Asset Entity ID: 21013815; Animation ID: 0
+  686  Reproduce Asset Animation  Target Asset Entity ID: 21013816; Animation ID: 0
+  687  Reproduce Asset Animation  Target Asset Entity ID: 21013817; Animation ID: 0
+  688  Reproduce Asset Animation  Target Asset Entity ID: 21013818; Animation ID: 0
+  689  Reproduce Asset Animation  Target Asset Entity ID: 21013819; Animation ID: 0
+  690  Reproduce Asset Animation  Target Asset Entity ID: 21013820; Animation ID: 0
+  691  Reproduce Asset Animation  Target Asset Entity ID: 21013821; Animation ID: 0
+  692  Reproduce Asset Animation  Target Asset Entity ID: 21013822; Animation ID: 0
+  693  Reproduce Asset Animation  Target Asset Entity ID: 21013823; Animation ID: 0
+  694  Reproduce Asset Animation  Target Asset Entity ID: 21013824; Animation ID: 0
+  695  Reproduce Asset Animation  Target Asset Entity ID: 21013825; Animation ID: 0
+  696  Reproduce Asset Animation  Target Asset Entity ID: 21013826; Animation ID: 0
+  697  Reproduce Asset Animation  Target Asset Entity ID: 21013827; Animation ID: 0
+  698  Reproduce Asset Animation  Target Asset Entity ID: 21013828; Animation ID: 0
+  699  Reproduce Asset Animation  Target Asset Entity ID: 21013829; Animation ID: 0
+  700  Reproduce Asset Animation  Target Asset Entity ID: 21013830; Animation ID: 0
+  701  Reproduce Asset Animation  Target Asset Entity ID: 21013831; Animation ID: 0
+  702  Reproduce Asset Animation  Target Asset Entity ID: 21013832; Animation ID: 0
+  703  Reproduce Asset Animation  Target Asset Entity ID: 21013833; Animation ID: 0
+  704  Reproduce Asset Animation  Target Asset Entity ID: 21013834; Animation ID: 0
+  705  Reproduce Asset Animation  Target Asset Entity ID: 21013835; Animation ID: 0
+  706  Reproduce Asset Animation  Target Asset Entity ID: 21013836; Animation ID: 0
+  707  Reproduce Asset Animation  Target Asset Entity ID: 21013837; Animation ID: 0
+  708  Reproduce Asset Animation  Target Asset Entity ID: 21013838; Animation ID: 0
+  709  Reproduce Asset Animation  Target Asset Entity ID: 21013839; Animation ID: 0
+  710  Reproduce Asset Animation  Target Asset Entity ID: 21013840; Animation ID: 0
+  711  Reproduce Asset Animation  Target Asset Entity ID: 21013841; Animation ID: 0
+  712  Reproduce Asset Animation  Target Asset Entity ID: 21013842; Animation ID: 0
+  713  Reproduce Asset Animation  Target Asset Entity ID: 21013843; Animation ID: 0
+  714  Reproduce Asset Animation  Target Asset Entity ID: 21013844; Animation ID: 0
+  715  Reproduce Asset Animation  Target Asset Entity ID: 21013845; Animation ID: 0
+  716  Reproduce Asset Animation  Target Asset Entity ID: 21013846; Animation ID: 0
+  717  Reproduce Asset Animation  Target Asset Entity ID: 21013847; Animation ID: 0
+  718  Reproduce Asset Animation  Target Asset Entity ID: 21013848; Animation ID: 0
+  719  Reproduce Asset Animation  Target Asset Entity ID: 21013849; Animation ID: 0
+  720  Reproduce Asset Animation  Target Asset Entity ID: 21013850; Animation ID: 0
+  721  Reproduce Asset Animation  Target Asset Entity ID: 21013851; Animation ID: 0
+  722  Reproduce Asset Animation  Target Asset Entity ID: 21013852; Animation ID: 0
+  723  Reproduce Asset Animation  Target Asset Entity ID: 21013853; Animation ID: 0
+  724  Reproduce Asset Animation  Target Asset Entity ID: 21013854; Animation ID: 0
+  725  Reproduce Asset Animation  Target Asset Entity ID: 21013855; Animation ID: 0
+  726  Reproduce Asset Animation  Target Asset Entity ID: 21013856; Animation ID: 0
+  727  Reproduce Asset Animation  Target Asset Entity ID: 21013857; Animation ID: 0
+  728  Reproduce Asset Animation  Target Asset Entity ID: 21013858; Animation ID: 0
+  729  Reproduce Asset Animation  Target Asset Entity ID: 21013859; Animation ID: 0
+  730  Reproduce Asset Animation  Target Asset Entity ID: 21013860; Animation ID: 0
+  731  Reproduce Asset Animation  Target Asset Entity ID: 21013861; Animation ID: 0
+  732  Reproduce Asset Animation  Target Asset Entity ID: 21013862; Animation ID: 0
+  733  Spawn Map SFX  Entity ID: 21012863
+  734  Spawn Map SFX  Entity ID: 21012864
+  735  Spawn Map SFX  Entity ID: 21012865
+  736  Spawn Map SFX  Entity ID: 21012866
+  737  Spawn Map SFX  Entity ID: 21012867
+  738  Spawn Map SFX  Entity ID: 21012868
+  739  Spawn Map SFX  Entity ID: 21012869
+  740  Spawn Map SFX  Entity ID: 21012870
+  741  Spawn Map SFX  Entity ID: 21012871
+  742  Spawn Map SFX  Entity ID: 21012872
+  743  Spawn Map SFX  Entity ID: 21012873
+  744  Spawn Map SFX  Entity ID: 21012874
+  745  Spawn Map SFX  Entity ID: 21012875
+  746  Spawn Map SFX  Entity ID: 21012876
+  747  Spawn Map SFX  Entity ID: 21012877
+  748  Spawn Map SFX  Entity ID: 21012878
+  749  Spawn Map SFX  Entity ID: 21012879
+  750  Spawn Map SFX  Entity ID: 21012880
+  751  Spawn Map SFX  Entity ID: 21012881
+  752  Spawn Map SFX  Entity ID: 21012882
+  753  Spawn Map SFX  Entity ID: 21012883
+  754  Spawn Map SFX  Entity ID: 21012884
+  755  Spawn Map SFX  Entity ID: 21012885
+  756  Spawn Map SFX  Entity ID: 21012886
+  757  Spawn Map SFX  Entity ID: 21012887
+  758  Spawn Map SFX  Entity ID: 21012888
+  759  Spawn Map SFX  Entity ID: 21012889
+  760  Spawn Map SFX  Entity ID: 21012890
+  761  Spawn Map SFX  Entity ID: 21012891
+  762  Spawn Map SFX  Entity ID: 21012892
+  763  Spawn Map SFX  Entity ID: 21012893
+  764  Spawn Map SFX  Entity ID: 21012894
+  765  Spawn Map SFX  Entity ID: 21012895
+  766  Spawn Map SFX  Entity ID: 21012896
+  767  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 21012805
+  768  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 21012800; Number of Target Characters: 1
+  769  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+  770  Label 2  
+  771  Create Referred Damage Pair  Source Entity ID: 21010801; Target Entity ID: 21010800
+  772  Set Character AI State  Entity ID: 21010801; Disabled/Enabled: 1
+  773  Set Network Update Rate  Entity ID: 21010801; Use Fixed Frequency: 1; Update Frequency: 0
+  774  Set SpEffect  Entity ID: 21010110; SpEffect ID: 9532
+  775  WAIT Fixed Time (Seconds)  Time (Seconds): 0.5
+  776  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 21010801; Slot Number: 0; Name ID: 905130000
+
+== common_func template 21012830, started by:
+     m21_01_00_00 event 0, given 20010642 42 3002 21010822
+     m21_01_00_00 event 0, given 20010643 43 3003 21010823
+     m21_01_00_00 event 0, given 20010644 44 3004 21010824
+     m21_01_00_00 event 0, given 20010645 45 3005 21010825
+     m21_01_00_00 event 0, given 20010646 46 3006 21010826
+     m21_01_00_00 event 0, given 20010647 47 3007 21010827
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 21010800
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 21012802
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 21010800; SpEffect ID: 20010642; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Change Character Enable State  Character Entity ID: 21010822 (him); Disabled/Enabled: 1
+    5  Change Character Collision State  Entity ID: 21010822 (him); Disabled/Enabled: 1
+    6  Set Character AI State  Entity ID: 21010822 (him); Disabled/Enabled: 1
+    7  Set Network Update Rate  Entity ID: 21010822 (him); Use Fixed Frequency: 1; Update Frequency: 102
+    8  Set Network Update Rate  Entity ID: 21010823 (him); Use Fixed Frequency: 1; Update Frequency: 105
+    9  Set Network Update Rate  Entity ID: 21010824 (him); Use Fixed Frequency: 1; Update Frequency: 105
+   10  Set Network Update Rate  Entity ID: 21010825 (him); Use Fixed Frequency: 1; Update Frequency: 105
+   11  Set Network Update Rate  Entity ID: 21010826 (him); Use Fixed Frequency: 1; Update Frequency: 105
+   12  Set Network Update Rate  Entity ID: 21010827 (him); Use Fixed Frequency: 1; Update Frequency: 105
+   13  Warp Character and Copy Floor  Entity ID: 21010822 (him); Warp Entity Type: 2; Warp Destination Entity ID: 21010800; Dummypoly ID: 42; Entity ID to Copy Floor From: 21010800
+   14  Force Animation Playback  Entity ID: 21010822 (him); Animation ID: 3002; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   15  END Unconditionally  Execution End Type: 1
+
+== common_func template 21012836, started by:
+     m21_01_00_00 event 0, given 21010822
+     m21_01_00_00 event 0, given 21010823
+     m21_01_00_00 event 0, given 21010824
+     m21_01_00_00 event 0, given 21010825
+     m21_01_00_00 event 0, given 21010826
+     m21_01_00_00 event 0, given 21010827
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 21010800
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 21010822 (him); SpEffect ID: 20010649; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Change Character Enable State  Character Entity ID: 21010822 (him); Disabled/Enabled: 0
+    4  Change Character Collision State  Entity ID: 21010822 (him); Disabled/Enabled: 0
+    5  END Unconditionally  Execution End Type: 1

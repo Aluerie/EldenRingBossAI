@@ -1,0 +1,348 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~3.43s
+      1.07- 1.10 PARRY
+      1.10- 1.20 HIT j100 Attack: 190 physical + 50 holy
+      1.30- 1.43 SPFX 20010250
+      1.33- 3.43 CANCEL
+* a3001  ~4.63s
+      0.97- 1.00 PARRY
+      1.00- 1.17 HIT j110 Attack: 190 physical + 50 holy
+      1.67- 1.70 PARRY
+      1.70- 1.83 HIT j111 Attack: 270 physical + 50 holy
+      2.43- 4.63 CANCEL
+* a3002  ~4.57s
+      1.90- 1.93 PARRY
+      1.93- 2.07 HIT j120 Attack: 260 physical + 50 holy
+      2.13- 2.27 SPFX 20010251
+      2.17- 2.50 CANCEL
+      2.47- 2.60 SPFX 20010251
+      2.50- 4.57 CANCEL
+* a3003  ~3.27s
+      0.90- 0.93 PARRY
+      0.93- 1.03 HIT j130 Attack: 160 physical + 50 holy
+      1.17- 1.30 SPFX 20010252
+      1.20- 3.27 CANCEL
+* a3004  ~3.43s
+      0.63- 0.87 BULLET j140 Bullet: 200 holy
+      2.83- 3.43 CANCEL
+* a3005  ~4.47s
+      1.13- 1.17 PARRY
+      1.17- 1.27 HIT j150 Attack: 190 physical + 50 holy
+      1.83- 1.87 PARRY
+      1.87- 2.00 HIT j151 Attack: 250 physical + 50 holy
+      2.23- 2.37 SPFX 20010253
+      2.27- 4.47 CANCEL
+* a3006  ~3.53s
+      0.97- 1.00 PARRY
+      1.00- 1.10 HIT j160 Attack: 230 physical + 50 holy
+      1.20- 1.37 SPFX 20010258
+      1.27- 3.53 CANCEL
+* a3007  ~3.67s
+      0.93- 0.97 PARRY
+      0.97- 1.07 HIT j170 Attack: 160 physical + 50 holy
+      1.43- 1.47 PARRY
+      1.47- 1.63 HIT j171 Attack: 160 physical + 50 holy
+      1.83- 3.67 CANCEL
+      1.90- 2.03 SPFX 20010254
+* a3008  ~3.47s
+      0.37- 0.43 BULLET j181 Bullet: 170 fire  (only with SpEffect 20010263)
+      0.47- 0.53 BULLET j181 Bullet: 170 fire  (only with SpEffect 20010263)
+      0.53- 0.60 BULLET j181 Bullet: 170 fire
+      0.70- 0.77 BULLET j181 Bullet: 170 fire
+      0.77- 0.80 PARRY
+      0.80- 0.97 HIT j180 Attack: 230 physical + 50 holy
+      0.83- 0.90 BULLET j181 Bullet: 170 fire
+      0.90- 1.20 BULLET j311 Bullet: 240 fire  (only with SpEffect 20010263)
+      0.93- 1.00 BULLET j181 Bullet: 170 fire
+      1.03- 1.10 BULLET j181 Bullet: 170 fire
+      1.70- 3.47 CANCEL
+* a3010  ~10.47s
+      0.00- 0.20 SPFX 20010260
+      1.93- 1.97 PARRY
+      1.97- 2.07 HIT j200 Attack: 170 physical + 50 fire + 50 holy
+      1.97- 2.27 BULLET j206 Bullet: 170 fire
+      3.00- 3.03 PARRY
+      3.03- 3.17 HIT j201 Attack: 170 physical + 50 fire + 50 holy
+      3.07- 3.37 BULLET j206 Bullet: 170 fire
+      4.37- 4.40 PARRY
+      4.40- 4.50 HIT j202 Attack: 170 physical + 50 fire + 50 holy
+      4.43- 4.73 BULLET j206 Bullet: 170 fire
+      5.10- 5.13 PARRY
+      5.13- 5.23 HIT j203 Attack: 170 physical + 50 fire + 50 holy
+      5.13- 5.43 BULLET j206 Bullet: 170 fire
+      6.87- 6.90 PARRY
+      6.90- 7.00 HIT j204 Attack: 170 physical + 50 fire + 50 holy
+      6.90- 7.20 BULLET j207 Bullet: 170 fire
+      9.73-10.47 CANCEL
+* a3011  ~4.53s
+      1.30- 1.33 PARRY
+      1.33- 1.43 HIT j210 Attack: 190 physical + 150 fire + 50 holy
+      1.33- 1.43 BULLET j211 Bullet: 200 fire
+      1.53- 1.63 SPFX 20010263
+      1.60- 1.80 SPFX 20010270
+      1.60- 4.53 CANCEL
+* a3012  ~4.60s
+      1.50- 1.57 HIT j220 Attack: 60 physical + 50 holy
+      1.87- 2.00 SPFX 20010255
+      1.90- 4.60 CANCEL
+* a3013  ~3.60s
+      0.83- 0.97 BULLET j221 Bullet: 200 holy
+      2.63- 3.60 CANCEL
+* a3014  ~3.00s
+      0.57- 0.70 BULLET j230 Bullet: 170 fire
+      0.60- 0.73 BULLET j231 Bullet: 170 fire
+      0.63- 0.77 BULLET j232 Bullet: 170 fire
+      1.20- 1.37 SPFX 20010257
+      1.20- 1.37 SPFX 20010271
+      1.23- 3.00 CANCEL
+* a3015  ~2.77s
+      1.57- 2.77 CANCEL
+* a3016  ~5.50s
+      1.13- 1.20 BULLET j250 Bullet: 170 fire
+      1.27- 1.33 BULLET j251 Bullet: 170 fire
+      1.40- 1.47 BULLET j252 Bullet: 170 fire
+      1.57- 1.63 BULLET j253 Bullet: 170 fire
+      1.73- 1.80 BULLET j254 Bullet: 170 fire
+      1.87- 2.00 SPFX 20010256
+      1.90- 1.97 BULLET j255 Bullet: 170 fire
+      1.90- 5.50 CANCEL
+      2.07- 2.13 BULLET j256 Bullet: 170 fire
+      2.57- 2.70 SPFX 20010256
+      2.60- 2.67 BULLET j250 Bullet: 170 fire
+      2.73- 2.80 BULLET j251 Bullet: 170 fire
+      2.87- 2.93 BULLET j252 Bullet: 170 fire
+      3.00- 3.07 BULLET j253 Bullet: 170 fire
+      3.13- 3.20 BULLET j254 Bullet: 170 fire
+      3.27- 3.33 BULLET j255 Bullet: 170 fire
+      3.47- 3.53 BULLET j256 Bullet: 170 fire
+      3.67- 3.80 SPFX 20010256
+* a3017  ~2.87s
+      0.00- 0.17 SPFX 20010248
+      0.77- 0.80 PARRY
+      0.80- 0.90 HIT j260 Attack: 190 physical + 50 holy
+      1.07- 2.87 CANCEL
+* a3018  ~5.90s
+      0.97- 1.10 BULLET j270 Bullet: 300 fire
+      4.97- 5.90 CANCEL
+* a3019  ~5.10s
+      1.10- 1.17 BULLET j282 Bullet: 300 fire
+      1.13- 1.23 BULLET j281 Bullet: 300 fire
+      1.13- 1.97 BULLET j280 Bullet: 3 fire
+      1.30- 1.40 BULLET j281 Bullet: 300 fire
+      1.47- 1.57 BULLET j281 Bullet: 300 fire
+      1.63- 1.73 BULLET j281 Bullet: 300 fire
+      1.80- 1.90 BULLET j281 Bullet: 300 fire
+      1.93- 2.00 BULLET j283 Bullet: 3 fire
+      1.97- 2.07 BULLET j281 Bullet: 300 fire
+      1.97- 2.80 BULLET j280 Bullet: 3 fire
+      2.13- 2.23 BULLET j281 Bullet: 300 fire
+      2.30- 2.40 BULLET j281 Bullet: 300 fire
+      2.47- 2.57 BULLET j281 Bullet: 300 fire
+      2.63- 2.73 BULLET j281 Bullet: 300 fire
+      2.77- 2.87 BULLET j281 Bullet: 300 fire
+      4.17- 5.10 CANCEL
+* a3020  ~9.73s
+      0.00- 0.23 SPFX 20010262
+      0.83- 0.93 SPFX 20010298
+      1.13- 1.23 SPFX 20010267
+      1.13- 1.23 SPFX 20010261
+      5.07- 5.30 SPFX 20010269
+      5.07- 5.50 BULLET j290 Bullet: 400 fire
+      5.07- 5.50 BULLET j291 Bullet: no damage
+      5.13- 5.57 BULLET j291 Bullet: no damage
+      5.20- 5.63 BULLET j291 Bullet: no damage
+      8.60- 9.73 CANCEL
+* a3021  ~4.77s
+      1.47- 1.63 HIT j320 Attack: 170 physical + 50 holy
+      1.97- 2.07 HIT j321 Attack: 170 physical + 50 holy
+      2.17- 4.77 CANCEL
+* a3022  ~5.47s
+      2.10- 2.30 HIT j330 Attack: 170 physical + 50 holy
+      2.63- 2.77 HIT j331 Attack: 170 physical + 50 holy
+      2.87- 5.47 CANCEL
+* a3023  ~5.93s
+      1.73- 1.90 HIT j340 Attack: 170 physical + 50 holy
+      2.20- 2.30 HIT j340 Attack: 170 physical + 50 holy
+      2.53- 2.67 HIT j341 Attack: 190 physical + 50 holy
+      4.50- 5.93 CANCEL
+* a3024  ~3.70s
+      1.33- 1.63 BULLET j311 Bullet: 240 fire  (only with SpEffect 20010263)
+      1.43- 1.53 HIT j300 Attack: 230 physical + 50 holy
+      1.83- 2.00 SPFX 20010275
+      1.90- 3.70 CANCEL
+* a3025  ~3.93s
+      0.00- 0.17 SPFX 20010267
+      1.63- 1.67 PARRY
+      1.67- 1.77 HIT j310 Attack: 190 physical + 50 holy
+      1.67- 1.77 BULLET j311 Bullet: 240 fire
+      2.07- 2.17 SPFX 20010263
+      2.13- 2.30 SPFX 20010273
+      2.17- 3.93 CANCEL
+* a3026  ~2.30s
+      0.73- 0.80 HIT j350 Attack: 120 physical + 50 holy
+      1.17- 2.30 CANCEL
+* a3027  ~2.33s
+      0.83- 0.93 HIT j360 Attack: 120 physical + 50 holy
+      1.13- 2.33 CANCEL
+* a3028  ~3.70s
+      1.07- 1.17 BULLET j370 Bullet: 170 fire
+      1.17- 1.27 BULLET j371 Bullet: 170 fire
+      1.27- 1.37 BULLET j372 Bullet: 170 fire
+      1.37- 1.47 BULLET j373 Bullet: 170 fire
+      1.47- 1.57 BULLET j374 Bullet: 170 fire
+      1.57- 1.67 BULLET j375 Bullet: 170 fire
+      2.50- 3.70 CANCEL
+  a4100  ~7.80s
+      7.00- 7.80 CANCEL
+  a4101  ~1.80s
+  a5000  ~1.20s
+      0.40- 1.20 CANCEL
+  a5001  ~1.20s
+      0.40- 1.20 CANCEL
+  a5002  ~1.80s
+      0.80- 1.80 CANCEL
+  a5003  ~1.93s
+      0.80- 1.93 CANCEL
+  a6001  ~1.93s
+      0.80- 1.93 CANCEL
+  a6002  ~1.97s
+      1.30- 1.87 CANCEL
+  a6003  ~1.97s
+      1.30- 1.70 CANCEL
+  a7000  ~2.50s
+  a7400  ~1.67s
+      0.67- 1.50 CANCEL
+  a7401  ~2.33s
+      1.50- 2.33 CANCEL
+  a7430  ~2.63s
+      0.00- 0.63 SPFX 35
+      1.27- 2.63 CANCEL
+  a7600  ~3.40s
+  a8030  ~1.13s
+      0.40-99.00 CANCEL
+  a8031  ~1.17s
+      0.40-99.00 CANCEL
+  a8032  ~1.17s
+      0.40-99.00 CANCEL
+  a8033  ~1.17s
+      0.40-99.00 CANCEL
+  a8034  ~1.17s
+      0.40-99.00 CANCEL
+  a8035  ~1.17s
+      0.40-99.00 CANCEL
+  a8036  ~1.20s
+      0.40-99.00 CANCEL
+  a8037  ~1.13s
+      0.40-99.00 CANCEL
+  a8040  ~1.80s
+      0.80-99.00 CANCEL
+  a8041  ~1.60s
+      0.80-99.00 CANCEL
+  a8042  ~1.63s
+      0.80-99.00 CANCEL
+  a8043  ~1.83s
+      0.80-99.00 CANCEL
+  a8044  ~1.83s
+      0.80-99.00 CANCEL
+  a8045  ~1.90s
+      0.80-99.00 CANCEL
+  a8046  ~1.90s
+      0.80-99.00 CANCEL
+  a8047  ~1.47s
+      0.80-99.00 CANCEL
+  a8050  ~1.70s
+      1.17-99.00 CANCEL
+  a8051  ~2.27s
+      1.17-99.00 CANCEL
+  a8052  ~2.17s
+      1.17-99.00 CANCEL
+  a8053  ~1.70s
+      1.17-99.00 CANCEL
+  a8054  ~1.63s
+      1.17-99.00 CANCEL
+  a8055  ~2.37s
+      1.17-99.00 CANCEL
+  a8056  ~2.10s
+      1.17-99.00 CANCEL
+  a8057  ~1.80s
+      1.17-99.00 CANCEL
+  a8500  ~3.17s
+      0.00- 1.00 SPFX 41
+      0.00- 2.23 SPFX 30 HKS - Unk Throw Def Invalid
+      0.00-99.00 SPFX 52
+      0.00-99.00 SPFX 40
+      2.50-99.00 CANCEL
+  a8700  ~9.73s
+      0.00- 1.00 SPFX 41
+      0.00-99.00 SPFX 40
+      0.00-99.00 SPFX 50
+      0.60- 2.90 SPFX 36
+      3.47- 4.37 CANCEL
+  a9000  ~0.10s
+  a9400  ~0.00s
+  a9401  ~0.00s
+  a9402  ~0.00s
+  a9410  ~0.00s
+  a9411  ~0.00s
+  a9412  ~0.00s
+  a9420  ~0.00s
+  a9421  ~0.00s
+  a9422  ~0.00s
+  a9430  ~0.00s
+  a9431  ~0.00s
+  a9432  ~0.00s
+  a9440  ~0.00s
+  a9441  ~0.00s
+  a9442  ~0.00s
+  a9450  ~0.00s
+  a9451  ~0.00s
+  a9452  ~0.00s
+  a9460  ~0.00s
+  a9461  ~0.00s
+  a9462  ~0.00s
+  a9470  ~0.00s
+  a9471  ~0.00s
+  a9472  ~0.00s
+  a9480  ~0.00s
+  a9481  ~0.00s
+  a9482  ~0.00s
+  a9500  ~0.00s
+  a10000  ~4.27s
+  a10001  ~2.13s
+  a11010  ~7.40s
+      6.57- 7.17 CANCEL
+  a11011  ~6.73s
+  a11060  ~7.40s
+  a11061  ~7.17s
+  a11070  ~7.57s
+  a11071  ~7.17s
+  a20000  ~7.50s
+      0.00- 4.93 SPFX 20010297
+      2.40- 2.47 BULLET j250 Bullet: 170 fire
+      2.53- 2.60 BULLET j251 Bullet: 170 fire
+      2.67- 2.73 BULLET j252 Bullet: 170 fire
+      2.83- 2.90 BULLET j253 Bullet: 170 fire
+      3.00- 3.07 BULLET j254 Bullet: 170 fire
+      3.17- 3.23 BULLET j255 Bullet: 170 fire
+      3.33- 3.40 BULLET j256 Bullet: 170 fire
+      3.87- 3.93 BULLET j250 Bullet: 170 fire
+      4.00- 4.07 BULLET j251 Bullet: 170 fire
+      4.13- 4.20 BULLET j252 Bullet: 170 fire
+      4.27- 4.33 BULLET j253 Bullet: 170 fire
+      4.40- 4.47 BULLET j254 Bullet: 170 fire
+      4.53- 4.60 BULLET j255 Bullet: 170 fire
+      4.73- 4.80 BULLET j256 Bullet: 170 fire
+      4.93- 5.30 SPFX 20010268
+      6.57- 7.50 CANCEL
+  a20001  ~2.60s
+      0.00- 1.00 SPFX 41
+      0.00-99.00 SPFX 52
+      0.00-99.00 SPFX 40
+      1.20- 1.30 SPFX 20010274
+      1.23- 2.60 CANCEL
+
+Animation ids in the AI scripts that this character does not have: 3009

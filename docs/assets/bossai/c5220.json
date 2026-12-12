@@ -1,0 +1,1484 @@
+{
+ "boss": "Promised Consort Radahn",
+ "chr": "c5220",
+ "scripts": {
+  "": "c5220/522000"
+ },
+ "tags": {
+  "hp": "HP < 50%",
+  "low": "HP ≤ 25%"
+ },
+ "acts": {
+  "A1": {
+   "n": "Opening cuts",
+   "m": "a3000 → a3001 / a3003",
+   "cd": "12 s",
+   "d": "Comes to 4 m. 2092 damage, then within 6 m the second cut (a3001, 60%) or the double cut (a3003, 40%). In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "A2": {
+   "n": "Leaping cut",
+   "m": "a3004 → follow-up",
+   "cd": "12 s",
+   "d": "Comes to 4.5 m. 1943 damage. In phase 2 a burst of light follows (747 holy)."
+  },
+  "A3": {
+   "n": "Two wide cuts",
+   "m": "a3007 → a3008",
+   "cd": "8 s",
+   "d": "Comes to 5 m. 1868 damage each. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "A4": {
+   "n": "Ground slam",
+   "m": "a3009 → a3004 → a3005 → a3006",
+   "cd": "15 s",
+   "d": "Comes to 5 m. The slam only hits with its shockwave: 1345 damage, 1943 in phase 2."
+  },
+  "A5": {
+   "n": "Charging strikes",
+   "m": "a3010 → a3011",
+   "cd": "15 s",
+   "d": "Comes to 20 m, then covers 20 m. 2391 damage twice, and a shockwave (1345). In phase 2 a burst of light follows (747 holy)."
+  },
+  "A6": {
+   "n": "Gravity shot",
+   "m": "a3012 → follow-up",
+   "cd": "15 s",
+   "d": "Comes to 30 m. One big projectile (1270 magic) and five small ones (224 each)."
+  },
+  "A7": {
+   "n": "Lift and slam",
+   "m": "a3013",
+   "cd": "20 s",
+   "d": "Comes to 3 m. 1494, then a second later 2242 and 2615 at almost the same moment. In phase 2 a burst of light follows (747 holy)."
+  },
+  "A8": {
+   "n": "Two heavy cuts",
+   "m": "a3005 → follow-up",
+   "cd": "10 s",
+   "d": "1569 damage each. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "A9": {
+   "n": "Ignite the ground",
+   "m": "a3014",
+   "cd": "12 s",
+   "d": "Both blades at once (1494 each), and 1 s later both again with a burst of fire (1644 fire)."
+  },
+  "A10": {
+   "n": "Long dive",
+   "m": "a3015",
+   "cd": "30 s",
+   "d": "He leaps 1 s in and crosses 25 m. 3288 damage, half of it magic, and a shockwave (1644 magic)."
+  },
+  "A11": {
+   "n": "Backing cut",
+   "m": "a3018",
+   "cd": "20 s",
+   "d": "1270 damage, then he slides 3 m back. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "A12": {
+   "n": "Light rush",
+   "m": "a3025",
+   "cd": "30 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Clones of light rush past first, 1494 damage each, then he crosses 20 m himself (1494) and leaves six pillars of light (747 holy each)."
+  },
+  "A13": {
+   "n": "Gravity pull and boulders",
+   "m": "a3017 → a3028",
+   "cd": "50 s, hard",
+   "d": "A stab (897), a blast around him (1943), and 3 s later eight boulders (2092 each, half of it magic). In phase 2 a3028 always follows."
+  },
+  "A14": {
+   "n": "Light explosion",
+   "m": "a3026",
+   "cd": "70 s",
+   "t": [
+    "p2"
+   ],
+   "d": "2615 holy damage close to him, 747 farther out."
+  },
+  "A15": {
+   "n": "Light blade, first hand",
+   "m": "a3022 → follow-up",
+   "cd": "12 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Throws a blade of light. 1494 holy damage."
+  },
+  "A16": {
+   "n": "Light blade, second hand",
+   "m": "a3023 → follow-up",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Throws a blade of light. 1494 holy damage."
+  },
+  "A17": {
+   "n": "Miquella's embrace",
+   "m": "a3020",
+   "cd": "20 s; not within 40 s of the last one",
+   "t": [
+    "p2",
+    "grab"
+   ],
+   "d": "He flies 12 m and grabs. The grab itself does 7 damage, but it leaves a mark on you. Grabbed again with the mark on, you are charmed and die."
+  },
+  "A18": {
+   "n": "Clones, then him, 2.5 s",
+   "m": "a3031 → follow-up",
+   "cd": "12 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Four clones rush through one after another (374 holy each), then he crosses 50 m (1644). In phase 2 a burst of light follows (747 holy)."
+  },
+  "A19": {
+   "n": "Clones, then him, 1.9 s",
+   "m": "a3032",
+   "cd": "12 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Three clones at almost the same moment (374 holy each), then he crosses 48 m (1494). In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "A20": {
+   "n": "Flying combo",
+   "m": "a3033 / a3034 → a3035 → a3036",
+   "cd": "120 s",
+   "t": [
+    "p2",
+    "hp"
+   ],
+   "d": "Dives in (a3034, 25 m, when you are 7 m or farther; a3033, 7 m, when closer), then five more hits (1270 each), and lands with 4110 and bursts of light (1868 and 2242 holy)."
+  },
+  "A21": {
+   "n": "Meteor",
+   "m": "a3021 → a3024",
+   "cd": "150 s",
+   "t": [
+    "p2",
+    "low"
+   ],
+   "d": "He flies off for 6 s, then falls where you stand: 5978 damage, with explosions of 3736 and 2690 holy. Four clones fall around him (4483 and 2092 holy each)."
+  },
+  "A30": {
+   "n": "Charmed",
+   "m": "a20012",
+   "mv": 1,
+   "d": "The end of the fight: no attack."
+  },
+  "A40": {
+   "n": "Walk up",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks toward you for 1–2 s."
+  },
+  "A43": {
+   "n": "Turn around",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you, for up to 2 s."
+  },
+  "A44": {
+   "n": "Side step",
+   "m": "a6002 / a6003 → follow-up",
+   "cd": "10 s",
+   "mv": 1,
+   "d": "11 m forward and to the side, past you: to his left when you are on his right, and the other way around."
+  },
+  "a3000": {
+   "n": "Opening cut",
+   "m": "a3000",
+   "d": "2092 damage. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "a3001": {
+   "n": "Second cut",
+   "m": "a3001",
+   "d": "2092 damage. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "a3002": {
+   "n": "Four-hit spin",
+   "m": "a3002",
+   "d": "Both blades twice: four hits, 1345 each, over 9 m. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "a3003": {
+   "n": "Double cut",
+   "m": "a3003",
+   "d": "1345 and 1719 damage. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "a3004": {
+   "n": "Leaping cut",
+   "m": "a3004",
+   "d": "1943 damage. In phase 2 a burst of light follows (747 holy)."
+  },
+  "a3005": {
+   "n": "Two heavy cuts",
+   "m": "a3005",
+   "d": "1569 damage each. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "a3006": {
+   "n": "Slam and earthquake",
+   "m": "a3006",
+   "d": "Two slams, 2540 each, with a shockwave of 1270 each. In phase 2 the second sets off 1868 holy damage instead."
+  },
+  "a3007": {
+   "n": "Two wide cuts",
+   "m": "a3007",
+   "d": "1868 damage each. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "a3008": {
+   "n": "Crossing slam",
+   "m": "a3008",
+   "d": "2540 damage, and a shockwave (1644). In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "a3009": {
+   "n": "Ground slam",
+   "m": "a3009",
+   "d": "Shockwave: 1345 damage, 1943 in phase 2."
+  },
+  "a3010": {
+   "n": "Charging strikes",
+   "m": "a3010",
+   "d": "2391 damage twice, and a shockwave (1345)."
+  },
+  "a3011": {
+   "n": "Leap and slam",
+   "m": "a3011",
+   "d": "Leaps 10 m. 2391 damage, and a shockwave (1345). In phase 2 a burst of light follows (747 holy)."
+  },
+  "a3012": {
+   "n": "Gravity shot",
+   "m": "a3012",
+   "d": "1270 magic damage, and five small ones (224 each)."
+  },
+  "a3013": {
+   "n": "Lift and slam",
+   "m": "a3013",
+   "d": "1494, then 2242 and 2615 damage."
+  },
+  "a3014": {
+   "n": "Ignite the ground",
+   "m": "a3014",
+   "d": "Both blades twice, 1494 a hit, the second time with fire (1644)."
+  },
+  "a3015": {
+   "n": "Long dive",
+   "m": "a3015",
+   "d": "3288 damage, half of it magic, and a shockwave (1644 magic)."
+  },
+  "a3016": {
+   "n": "Gravity stab",
+   "m": "a3016",
+   "d": "3064 damage, a quarter of it magic, then three bursts from the ground (598 magic each). In phase 2 a3030 follows if you are within 10 m."
+  },
+  "a3019": {
+   "n": "Two crossing cuts",
+   "m": "a3019",
+   "d": "1345 damage each, over 8 m. In phase 2 pillars of light follow the blade (747 holy each)."
+  },
+  "a3020": {
+   "n": "Miquella's embrace",
+   "m": "a3020",
+   "t": [
+    "p2",
+    "grab"
+   ],
+   "d": "A grab. The second one that catches you kills."
+  },
+  "a3022": {
+   "n": "Light blade, first hand",
+   "m": "a3022",
+   "t": [
+    "p2"
+   ],
+   "d": "1494 holy damage."
+  },
+  "a3023": {
+   "n": "Light blade, second hand",
+   "m": "a3023",
+   "t": [
+    "p2"
+   ],
+   "d": "1494 holy damage."
+  },
+  "a3028": {
+   "n": "Clones, then an earthquake",
+   "m": "a3028",
+   "t": [
+    "p2"
+   ],
+   "d": "Four clones (374 holy each), then he crosses 47 m into two slams (2540 each) with shockwaves (1270 each) and bursts of light."
+  },
+  "a3030": {
+   "n": "Clones, then a gravity stab",
+   "m": "a3030",
+   "t": [
+    "p2"
+   ],
+   "d": "Four clones (374 holy each), then he crosses 49 m into a stab (3064) with three bursts (598 magic each)."
+  },
+  "a3031": {
+   "n": "Clones, then him, 2.5 s",
+   "m": "a3031 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "Four clones (374 holy each), then he crosses 50 m (1644)."
+  },
+  "a3032": {
+   "n": "Clones, then him, 1.9 s",
+   "m": "a3032",
+   "t": [
+    "p2"
+   ],
+   "d": "Three clones (374 holy each), then he crosses 48 m (1494)."
+  },
+  "walk": {
+   "n": "Walk up",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks toward you for 0.8–2 s, until you are within 10 m."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "You are charmed (grabbed twice by A17)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, HP 25% or less, a3021 not used in the last 150 s?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "also": "nearly always*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You are in the quarter behind him?",
+     "kids": [
+      [
+       "within 4 m",
+       {
+        "pick": [
+         {
+          "a": "A44",
+          "w": 20
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A11",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "farther",
+       {
+        "pick": [
+         {
+          "a": "A43"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, you 4.5 m or farther, a3026 not used in the last 70 s?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A14",
+          "also": "nearly always*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP below 50%, you 12 m or farther, no flying combo in the last 120 s?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "also": "nearly always*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 1, distance?",
+     "kids": [
+      [
+       "18 m+",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 60
+         },
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "12–18 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 40
+         },
+         {
+          "a": "A5",
+          "w": 30
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "8.5–12 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 40
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "4.5–8.5 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 40
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "under 4.5 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A11",
+          "w": 30
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A9",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A7",
+          "w": 10
+         },
+         {
+          "a": "A44",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, distance?",
+     "kids": [
+      [
+       "18 m+",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 60
+         },
+         {
+          "a": "A15",
+          "w": 50
+         },
+         {
+          "a": "A16",
+          "w": 50
+         },
+         {
+          "a": "A17",
+          "w": 50,
+          "only": "he has used it before, 40 s ago or more"
+         },
+         {
+          "a": "A18",
+          "w": 30
+         },
+         {
+          "a": "A19",
+          "w": 30
+         },
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "12–18 m",
+       {
+        "pick": [
+         {
+          "a": "A15",
+          "w": 50
+         },
+         {
+          "a": "A16",
+          "w": 50
+         },
+         {
+          "a": "A17",
+          "w": 50,
+          "only": "he has used it before, 40 s ago or more"
+         },
+         {
+          "a": "A10",
+          "w": 40
+         },
+         {
+          "a": "A18",
+          "w": 40
+         },
+         {
+          "a": "A19",
+          "w": 40
+         },
+         {
+          "a": "A5",
+          "w": 30
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "8.5–12 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 40
+         },
+         {
+          "a": "A15",
+          "w": 40
+         },
+         {
+          "a": "A16",
+          "w": 40
+         },
+         {
+          "a": "A18",
+          "w": 40
+         },
+         {
+          "a": "A19",
+          "w": 40
+         },
+         {
+          "a": "A17",
+          "w": 30,
+          "only": "he has used it before, 40 s ago or more"
+         },
+         {
+          "a": "A20",
+          "w": 30,
+          "only": "HP below 50%, not used in the last 120 s"
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "4.5–8.5 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 40
+         },
+         {
+          "a": "A12",
+          "w": 30
+         },
+         {
+          "a": "A17",
+          "w": 30,
+          "only": "he has used it before, 40 s ago or more"
+         },
+         {
+          "a": "A20",
+          "w": 30,
+          "only": "HP below 50%, not used in the last 120 s"
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "under 4.5 m",
+       {
+        "pick": [
+         {
+          "a": "A17",
+          "w": 70,
+          "only": "not in the last 40 s"
+         },
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A11",
+          "w": 30
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A9",
+          "w": 20
+         },
+         {
+          "a": "A12",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A20",
+          "w": 20,
+          "only": "HP below 50%, not used in the last 120 s"
+         },
+         {
+          "a": "A7",
+          "w": 10
+         },
+         {
+          "a": "A44",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "slash": {
+   "start": "A cut or a slam reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the second cut (a3001) or two heavy cuts (A8)",
+      "kids": [
+       [
+        "under 8 m",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 60
+          },
+          {
+           "a": "a3002",
+           "p": 40,
+           "also": "then the double cut (a3003) too"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the leaping cut (A2)",
+      "kids": [
+       [
+        "under 8 m",
+        {
+         "pick": [
+          {
+           "a": "a3019",
+           "p": 60
+          },
+          {
+           "a": "a3005",
+           "p": 40,
+           "also": "then slam and earthquake (a3006) too"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After two wide cuts (A3)",
+      "kids": [
+       [
+        "under 12 m",
+        {
+         "pick": [
+          {
+           "a": "a3008"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the ground slam (A4)",
+      "kids": [
+       [
+        "under 10 m",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "also": "then a3005 and a3006 too, while you stay within 10 m"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the charging strikes (A5)",
+      "kids": [
+       [
+        "under 12 m",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 40,
+           "also": "otherwise he picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "The second half of a pair",
+      "kids": [
+       [
+        "a3002 with a3003, under 6 m",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ],
+       [
+        "a3005 with a3006, under 10 m",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "other": {
+   "start": "Another move reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After a side step to his left (a6002)",
+      "kids": [
+       [
+        "under 6 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3007",
+           "p": 60
+          },
+          {
+           "a": "a3009",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "6 m+, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 70
+          },
+          {
+           "a": "a3012",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "under 4 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3007",
+           "p": 60
+          },
+          {
+           "a": "a3009",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "4–8 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3011"
+          }
+         ]
+        }
+       ],
+       [
+        "8 m+, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3022",
+           "p": 70
+          },
+          {
+           "a": "a3032",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a side step to his right (a6003)",
+      "kids": [
+       [
+        "under 6 m",
+        {
+         "pick": [
+          {
+           "a": "a3000",
+           "also": "then the second cut (a3001) and its follow-up"
+          }
+         ]
+        }
+       ],
+       [
+        "6 m+, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 70
+          },
+          {
+           "a": "a3012",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "6 m+, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3031"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the gravity shot (a3012)",
+      "kids": [
+       [
+        "under 6 m",
+        {
+         "pick": [
+          {
+           "a": "a3016",
+           "p": 80,
+           "also": "then a3030 in phase 2, within 10 m"
+          },
+          {
+           "a": "a3013",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After gravity pull and boulders (A13)",
+      "kids": [
+       [
+        "phase 2, any distance",
+        {
+         "pick": [
+          {
+           "a": "a3028"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a light blade with the first hand (a3022)",
+      "kids": [
+       [
+        "under 8 m",
+        {
+         "pick": [
+          {
+           "a": "a3000",
+           "also": "then the double cut (a3003) too"
+          }
+         ]
+        }
+       ],
+       [
+        "8 m+",
+        {
+         "pick": [
+          {
+           "a": "a3032",
+           "p": 70
+          },
+          {
+           "a": "a3031",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a light blade with the second hand (a3023)",
+      "kids": [
+       [
+        "under 13 m",
+        {
+         "pick": [
+          {
+           "a": "a3020",
+           "p": 70
+          },
+          {
+           "a": "a3004",
+           "p": 15,
+           "also": "then a3019"
+          },
+          {
+           "a": "a3007",
+           "p": 15,
+           "also": "then a3008"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "The second half of a pair, under 10 m",
+      "kids": [
+       [
+        "a3016 in phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3030"
+          }
+         ]
+        }
+       ],
+       [
+        "a3000 after a side step",
+        {
+         "pick": [
+          {
+           "a": "a3001"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After clones, then him (a3031)",
+      "kids": [
+       [
+        "under 8 m",
+        {
+         "pick": [
+          {
+           "a": "a3019",
+           "p": 60
+          },
+          {
+           "a": "a3005",
+           "p": 40,
+           "also": "then slam and earthquake (a3006) too"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react": {
+   "start": "Something happens",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You parry him",
+      "kids": [
+       [
+        "his first-parry stagger (a20000), phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3000",
+           "p": 60,
+           "also": "then the double cut (a3003) too"
+          },
+          {
+           "a": "a3009",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "a20000, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 40
+          },
+          {
+           "a": "a3000",
+           "p": 30,
+           "also": "then the double cut (a3003) too"
+          },
+          {
+           "a": "a3020",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "the second stagger (a20001), phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 60
+          },
+          {
+           "a": "a3013",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "a20001, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3013",
+           "p": 40
+          },
+          {
+           "a": "a3014",
+           "p": 30
+          },
+          {
+           "a": "a3020",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You shoot or cast",
+      "kids": [
+       [
+        "under 8 m",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 30,
+           "also": "70%: no reaction"
+          }
+         ]
+        }
+       ],
+       [
+        "8–15 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "walk",
+           "p": 70
+          },
+          {
+           "a": "a3010",
+           "p": 18
+          },
+          {
+           "a": "a3012",
+           "p": 12
+          }
+         ]
+        }
+       ],
+       [
+        "8–15 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "walk",
+           "p": 70
+          },
+          {
+           "a": "a3022",
+           "p": 7.5
+          },
+          {
+           "a": "a3023",
+           "p": 7.5
+          },
+          {
+           "a": "a3031",
+           "p": 7.5
+          },
+          {
+           "a": "a3032",
+           "p": 7.5
+          }
+         ]
+        }
+       ],
+       [
+        "15 m+, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 42
+          },
+          {
+           "a": "walk",
+           "p": 30
+          },
+          {
+           "a": "a3015",
+           "p": 28
+          }
+         ]
+        }
+       ],
+       [
+        "15 m+, phase 2",
+        {
+         "pick": [
+          {
+           "a": "walk",
+           "p": 30
+          },
+          {
+           "a": "a3022",
+           "p": 17.5
+          },
+          {
+           "a": "a3023",
+           "p": 17.5
+          },
+          {
+           "a": "a3031",
+           "p": 17.5
+          },
+          {
+           "a": "a3032",
+           "p": 17.5
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+id	name
+1000
+3000	[Item] Full Heal
+3039
+5360	No Stag
+5800
+7200	Area Scaling - Tier 21 (Malenia)
+9910
+20000	NPC: Poison
+20001	NPC: Poison
+20002	NPC: Poison
+20003	NPC: Poison
+20004	NPC: Poison
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95002
+95012
+20007090	SOTE - Area Scaling: Scaduview / Ancient Ruins of Rauh
+20010649

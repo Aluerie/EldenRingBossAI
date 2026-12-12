@@ -1,0 +1,53 @@
+id	name
+30	HKS - Unk Throw Def Invalid
+31	Behavior - Counter Frames
+35
+36
+40
+41
+50
+52
+1000
+3000	[Item] Full Heal
+4301	Enemy: Fade After Death (Boss)
+5360	No Stag
+5400
+5980
+6031	Enemy - Parry Resistance +2 (3 parries before riposte)
+7200	Area Scaling - Tier 21 (Malenia)
+9910
+19630
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95002
+95012
+20007110	SOTE - Area Scaling: Finger Birthing Grounds / Jagged Peak / Enir-Ilim
+20010248
+20010250
+20010251
+20010252
+20010253
+20010254
+20010255
+20010256
+20010257
+20010258
+20010260
+20010261
+20010262
+20010263
+20010266
+20010267
+20010268
+20010269
+20010270
+20010271
+20010272
+20010273
+20010274
+20010275
+20010297
+20010298

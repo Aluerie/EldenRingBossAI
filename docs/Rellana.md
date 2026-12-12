@@ -48,8 +48,6 @@ On a first playthrough (NG), from the game's params, with the area's multipliers
 | Resistance to blood loss, frostbite | 408 (a proc deals 65% of its usual damage) |
 | Immune to | Madness, death blight |
 
-**Why the multiplier is so high.** The Shadow of the Erdtree scales its enemies twice: the attack power like a late base-game area (×3.777), then the damage itself once more (×1.5 here).
-
 ## 🩸 HP thresholds and phase 2
 
 | Her HP | What changes |

@@ -1,0 +1,7 @@
+judge,behavior,kind,name,damage,type,stamina,poise,stagger,blockable,grab,hits,speffects,note
+100,251410100,attack,Attack,200 physical,Standard,60,20,2,yes,,player,,
+110,251410110,attack,Attack,200 physical,Standard,60,20,1,yes,,player,,
+111,251410111,attack,Attack,200 physical,Standard,60,20,1,yes,,player,,
+112,251410112,attack,Attack,200 physical,Standard,60,20,1,yes,,player,,
+113,251410113,attack,Attack,200 physical,Standard,60,20,1,yes,,player,,
+120,251410120,attack,Attack,200 physical,Standard,60,20,2,yes,,player,,

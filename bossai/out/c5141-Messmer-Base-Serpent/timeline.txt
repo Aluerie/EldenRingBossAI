@@ -1,0 +1,27 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3002  ~4.87s
+      1.33- 1.47 HIT j100 Attack: 200 physical
+      4.17- 4.27 SPFX 20010649
+* a3003  ~5.17s
+      1.40- 1.63 HIT j112 Attack: 200 physical
+      5.07- 5.17 SPFX 20010649
+* a3004  ~5.33s
+      1.57- 1.77 HIT j111 Attack: 200 physical
+      5.23- 5.33 SPFX 20010649
+* a3005  ~7.03s
+      3.57- 3.67 HIT j120 Attack: 200 physical
+      6.93- 7.03 SPFX 20010649
+* a3006  ~6.70s
+      3.37- 3.50 HIT j110 Attack: 200 physical
+      6.60- 6.70 SPFX 20010649
+* a3007  ~7.87s
+      3.57- 3.77 HIT j110 Attack: 200 physical
+      4.27- 4.47 HIT j110 Attack: 200 physical
+      7.77- 7.87 SPFX 20010649
+  a40000  ~0.00s
+
+Animation ids in the AI scripts that this character does not have: 3000 3001 3008 3009 3010 3011 3012 3013 3014 3015 3016 3017 3018 3019 3020 3021 3022 3023 3024 3025 3026 3029 3030 3031 3032 3033 3034 3035 3036 3037 3038 3039

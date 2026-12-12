@@ -25,6 +25,12 @@ Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how 
 
 **Angles** are the full width of a cone: "in front (120°)" means up to 60° to either side of where he faces, and "front half" is 180°.
 
+## 📊 The stats
+
+- **Damage multiplier.** The game scales every enemy by its area. For the bosses of Shadow of the Erdtree it does so twice: the attack power like in a late base-game area (about ×3.8), then the damage itself once more (×1.5 to ×1.95). That is why their multipliers are so high.
+- **Parries before a riposte** counts your parries: the last one opens the boss, the ones before only stagger.
+- **Resistances** are how much has to build up for the first proc.
+
 ## 🃏 The cards
 
 - **The id** in the corner is the script's own name for the move: `A14` is its `Act14`. Follow-ups are named by their animation, `a3012`.
