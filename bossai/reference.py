@@ -20,10 +20,11 @@ FUNC = re.compile(r"^(?:Goal|Logic)\.(\w+) = function|^function (?:self\.)?(\w+)
 # Scripts name their acts and helpers as globals with the script's id in front, Morgott213005_Act01: read as
 # self.Act01, so that a call looks the same in every script.
 PREFIX = re.compile(r"\b[A-Za-z]\w*?\d{6}_([A-Za-z]\w*)\b(?=\(|\))")
+TABLE_GOAL = re.compile(r"RegisterTableGoal\(\w+, \"(\w+)\"\)")
 REGIST = re.compile(r"acts\[(\d+)\] = REGIST_FUNC\(\w+, \w+, self\.(\w+)\)")
 # SetCoolTime's last argument is the weight while the animation is on cooldown: 1 keeps the act in the roll at
 # weight 1 (soft), 0 takes it out (hard).
-COOL = re.compile(r"probabilities\[(\d+)\] = SetCoolTime\(ai, goal, (\w+), ([^,]+), probabilities\[(\d+)\], ([^,)]+)\)")
+COOL = re.compile(r"probabilities\[(\d+)\] = SetCoolTime\(ai, goal, (\w+), (.+?), probabilities\[(\d+)\], ([^,)]+)\)")
 WEIGHT = re.compile(r"probabilities\[(\d+)\] = (?!SetCoolTime)(.+?)\s*$")
 SUBGOAL = re.compile(r"AddSubGoal\((\w+), [^,]+, (\w+)")
 CALL = re.compile(r"self\.(\w+)\(")
@@ -194,10 +195,18 @@ class Script:
             if m:
                 if self.funcs:
                     self.funcs[-1] = (*self.funcs[-1][:2], i - 1)
-                self.funcs.append((m[1] or m[2] or m[3], i, len(self.lines)))
+                self.funcs.append((self.unique(m[1] or m[2] or m[3], i), i, len(self.lines)))
         self.span = {name: (a, b) for name, a, b in self.funcs}
         # Constants the script defines at its top level, outside any function.
         self.consts = {m[1]: int(m[2]) for line in self.lines if (m := CONST.match(line))}
+
+    def unique(self, name, n):
+        """The function's name, or "Activate (AfterAttackAct)" for one the script already has: a second goal in the
+        same file defines its own Activate and Update."""
+        if not any(name == other for other, _, _ in self.funcs):
+            return name
+        goal = next((m[1] for line in reversed(self.lines[: n - 1]) if (m := TABLE_GOAL.match(line))), f"L{n}")
+        return f"{name} ({goal.rsplit('_', 1)[-1]})"
 
     def owner(self, n):
         """Name of the function holding line n."""
@@ -230,15 +239,33 @@ class Reference:
     # Animations ---------------------------------------------------------------------------------------------
 
     def resolve(self, name, token, n):
-        """An animation argument is a number or a local set to one earlier in the function."""
+        """The animations an argument can stand for: a number, or every number a local may hold on line n, as an
+        if above it can set a different one in each branch."""
         if token.isdigit():
-            return int(token)
+            return [int(token)]
+        out = []
+        level = indent(self.s.lines[n - 1])
+        skip = None  # indent of an if whose other branches, above the one holding line n, are being skipped
         for i, line in reversed(self.s.body(name)):
-            if i < n:
-                m = re.match(rf"\s*(?:local )?{re.escape(token)} = (\d+)\s*$", line)
-                if m:
-                    return int(m[1])
-        return None
+            if i >= n or not line.strip():
+                continue
+            ind, text = indent(line), line.strip()
+            if skip is not None:
+                if ind == skip and re.match(r"if\b", text):
+                    skip = None
+                continue
+            if ind < level:
+                level = ind
+                if re.match(r"(else|elseif)\b", text):
+                    skip = ind
+                continue
+            m = re.match(rf"(?:local )?{re.escape(token)} = (.+)$", text)
+            if m:
+                if m[1].isdigit():
+                    out.append(int(m[1]))
+                if ind == level:  # always runs, so nothing set before it counts
+                    break
+        return out[::-1]
 
     def expr(self, name, token, n):
         """A local's value as written where it was set, for a cell (a random cooldown, say)."""
@@ -256,9 +283,10 @@ class Reference:
         the attack or it has no checks."""
         out = []
         for n, m in self.s.find(SUBGOAL, name):
-            aid = self.resolve(name, m[2], n)
-            if aid is not None and aid >= 3000:
-                out.append((aid, self.condition(name, n, m)))
+            aids = [aid for aid in self.resolve(name, m[2], n) if aid >= 3000]
+            if aids:
+                cond = self.condition(name, n, m)
+                out += [(aid, cond) for aid in aids]
         return out
 
     def own_anims(self, name):
@@ -475,7 +503,7 @@ class Reference:
                 notes.append(f"never weighted; called from {cell(by)}" if by else "never weighted, never called")
             cds = []
             for n, m in cool[i]:
-                aid = self.resolve(reg, m[2], n)
+                aid = next(iter(self.resolve(reg, m[2], n)), None)
                 to = m[5].strip()
                 # A last argument above 1 raises the weight instead: a boost after that animation, not a cooldown.
                 boost = to.isdigit() and int(to) > 1
