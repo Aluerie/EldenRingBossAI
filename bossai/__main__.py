@@ -481,7 +481,8 @@ def stats(npcs):
             # A conditional SpEffect (below some HP share) isn't on from the start.
             if i in effects and effects[i]["conditionHp"] <= 0:
                 hp *= effects[i]["maxHpRate"]
-                power *= effects[i]["physicsAttackPowerRate"]
+                # Attack power, then damage: the DLC's scaling has both, the base game's only the first.
+                power *= effects[i]["physicsAttackPowerRate"] * effects[i]["physicsAttackRate"]
         lines.append(
             f"  {npc}: HP {row['hp'] * hp:.0f} ({row['hp']} ×{hp:.4g}), damage ×{power:.4g}, "
             f"poise {row['superArmorDurability']:g}, radius {row['hitRadius']:g} m"
