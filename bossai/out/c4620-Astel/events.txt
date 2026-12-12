@@ -1,0 +1,390 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  46200000: HP 2708 (2708 ×1), damage ×1, poise 120, radius 8 m
+  46200062: HP 11170 (2708 ×4.125), damage ×2.673, poise 120, radius 8 m
+  46200952: HP 18618 (2708 ×6.875), damage ×3.64, poise 120, radius 8 m
+  46201000: HP 611 (611 ×1), damage ×1, poise 20, radius 8 m
+  46202000: HP 611 (611 ×1), damage ×1, poise 20, radius 8 m
+  46202030: HP 1642 (611 ×2.688), damage ×2, poise 20, radius 8 m
+  46202060: HP 1193 (611 ×1.953), damage ×1.69, poise 20, radius 8 m
+  46202062: HP 2520 (611 ×4.125), damage ×2.673, poise 20, radius 8 m
+  46209000: HP 2708 (2708 ×1), damage ×1, poise 120, radius 8 m
+  46209100: HP 611 (611 ×1), damage ×1, poise -1, radius 8 m
+  46209152: HP 4201 (611 ×6.875), damage ×3.64, poise -1, radius 8 m
+  46209200: HP 611 (611 ×1), damage ×1, poise -1, radius 8 m
+  46209300: HP 611 (611 ×1), damage ×1, poise -1, radius 8 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  46200000:
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+  46200062:
+    5300 No Stag
+    5360 No Stag
+    7110 Area Scaling - Tier 12 (Volcano Manor / Deeproot Depths / Nokstella)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    4301 Enemy: Fade After Death (Boss)
+  46200952:
+    5300 No Stag
+    5360 No Stag
+    7160 Area Scaling - Tier 17 (Consecrated Snowfield)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16720
+    4301 Enemy: Fade After Death (Boss)
+  46201000:
+    5402 Animation Offset +2m - Generic
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5841
+    16740
+  46202000:
+    5402 Animation Offset +2m - Generic
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5841
+    16741
+  46202030:
+    5402 Animation Offset +2m - Generic
+    5300 No Stag
+    5360 No Stag
+    7080 Area Scaling - Tier 09 (Altus Plateau)
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5841
+    16741
+  46202060:
+    5402 Animation Offset +2m - Generic
+    5300 No Stag
+    5360 No Stag
+    7050 Area Scaling - Tier 06 (Ainsel River)
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5841
+    16741
+  46202062:
+    5402 Animation Offset +2m - Generic
+    5300 No Stag
+    5360 No Stag
+    7110 Area Scaling - Tier 12 (Volcano Manor / Deeproot Depths / Nokstella)
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5841
+    16741
+  46209000:
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16720
+  46209100:
+    5403 Animation Offset +3m - Generic
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16721
+    5841
+    297810 [Spirit Summon]
+  46209152:
+    5403 Animation Offset +3m - Generic
+    5300 No Stag
+    5360 No Stag
+    7160 Area Scaling - Tier 17 (Consecrated Snowfield)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16721
+    5841
+    297810 [Spirit Summon]
+    4301 Enemy: Fade After Death (Boss)
+  46209200:
+    5403 Animation Offset +3m - Generic
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16722
+    5841
+    297810 [Spirit Summon]
+  46209300:
+    5403 Animation Offset +3m - Generic
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16723
+    5841
+    297810 [Spirit Summon]
+
+Map events that name him (entity 12010400, 12010401, 12040800, 31180400, 32050400, 32110800, 32110801, 32110802, 32110803, 32110804, 32110805, 32110806, 32110807, 32110808), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m12_04_00_00 event 12042800
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12040800
+    1  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 12040800 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 5
+    3  Play SE  Entity ID: 12040800 (him); Sound Type: 5; Sound ID: 77777777
+    4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 12040800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  Handle Boss Defeat and Display Banner  Entity ID: 12040800 (him); Banner Type: 15
+    6  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 12040800; Desired Flag State: 1
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9108; Desired Flag State: 1
+    8  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+    9  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61108; Desired Flag State: 1
+
+== m12_04_00_00 event 12042810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 12040800
+    1  Change Character Enable State  Character Entity ID: 12040800 (him); Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 12040800 (him); Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 12040800 (him); Should Receive Runes: 0
+    4  END Unconditionally  Execution End Type: 0
+    5  Label 0  
+    6  Set Character AI State  Entity ID: 12040800 (him); Disabled/Enabled: 0
+    7  Modify Navimesh Connection Bitflag  Navimesh Entity ID: 12044300; Navimesh Type: 1; Type Bit Operation: 0
+    8  Modify Navimesh Connection Bitflag  Navimesh Entity ID: 12044301; Navimesh Type: 1; Type Bit Operation: 0
+    9  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12042805
+   10  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 12042800; Number of Target Characters: 1
+   11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   12  Label 2  
+   13  Set Character AI State  Entity ID: 12040800 (him); Disabled/Enabled: 1
+   14  Set Network Update Rate  Entity ID: 12040800 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   15  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 12040800 (him); Slot Number: 0; Name ID: 904620001
+   16  Set Character Event Target  Entity ID: 12040800 (him); Entity ID 2: 12040810
+
+== m31_18_00_00 event 31182400
+    0  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 31180400 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  END IF Condition Group State (Uncompiled)  Execution End Type: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    2  Force Animation Playback  Entity ID: 31180400 (him); Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+
+== m31_18_00_00 event 31182401
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 31180400
+    1  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 31180400 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 31180400; Desired Flag State: 1
+
+== m32_05_00_00 event 32052400
+    0  GOTO IF Character Has SpEffect  Label: 0; Target Entity ID: 31180400 (him); SpEffect ID: 16747; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  IF Character Type  Result Condition Group: 9; Target Entity ID: 10000; Target Type: 2; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has SpEffect  Result Condition Group: 9; Target Entity ID: 10000; SpEffect ID: 3710; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 9
+    4  IF Character Type  Result Condition Group: -1; Target Entity ID: 10000; Target Type: 0; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Character Type  Result Condition Group: -1; Target Entity ID: 10000; Target Type: 8; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Type  Result Condition Group: -1; Target Entity ID: 10000; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    8  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 32052401; Number of Target Characters: 1
+    9  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   10  Set SpEffect  Entity ID: 31180400 (him); SpEffect ID: 16747
+   11  Label 0  
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+   13  END Unconditionally  Execution End Type: 1
+
+== m32_11_00_00 event 32112800
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 32110800
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 32110800 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+    3  Play SE  Entity ID: 32048000; Sound Type: 5; Sound ID: 888880000
+    4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 32110800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  Handle Boss Defeat and Display Banner  Entity ID: 32110800 (him); Banner Type: 18
+    6  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 32110800; Desired Flag State: 1
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9268; Desired Flag State: 1
+    8  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+    9  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61268; Desired Flag State: 1
+
+== m32_11_00_00 event 32112810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 32110800
+    1  Change Character Enable State  Character Entity ID: 32110800 (him); Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 32110800 (him); Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 32110800 (him); Should Receive Runes: 0
+    4  END Unconditionally  Execution End Type: 0
+    5  Label 0  
+    6  Set Character AI State  Entity ID: 32110800 (him); Disabled/Enabled: 0
+    7  Set Character Event Target  Entity ID: 32110800 (him); Entity ID 2: 32110810
+    8  Set Character Default Backread State  Entity ID: 32110810; Disabled/Enabled: 1
+    9  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 32110801
+   10  Change Character Enable State  Character Entity ID: 32110800 (him); Disabled/Enabled: 0
+   11  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+   12  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 32112801; Number of Target Characters: 1
+   13  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+   14  IF Damage Type  Result Condition Group: -1; Target Entity ID: 32110800 (him); Attacker Entity ID: 10000; Damage Type: 0
+   15  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   16  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 32110801; Desired Flag State: 1
+   17  Change Character Enable State  Character Entity ID: 32110800 (him); Disabled/Enabled: 1
+   18  Force Animation Playback  Entity ID: 32110800 (him); Animation ID: 20016; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   19  GOTO Unconditionally  Label: 2
+   20  Label 1  
+   21  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 32112805
+   22  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 32112800; Number of Target Characters: 1
+   23  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   24  Label 2  
+   25  Set Character AI State  Entity ID: 32110800 (him); Disabled/Enabled: 1
+   26  Set Network Update Rate  Entity ID: 32110800 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   27  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 32110800 (him); Slot Number: 0; Name ID: 904620320
+
+== m32_11_00_00 event 32112811
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 32110800
+    1  IF Character HP Ratio  Result Condition Group: 1; Target Entity ID: 32110800 (him); Comparison Type: 0; Target HP Ratio: 0.6; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 32112802; Desired Flag State: 1
+
+== common_func template 31182402, started by:
+     m31_18_00_00 event 50, given 31180400 31182400 1077936128 0 3012 32052401
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  Set Character AI State  Entity ID: 31180400 (him); Disabled/Enabled: 0
+    2  IF Character Type  Result Condition Group: 9; Target Entity ID: 10000; Target Type: 2; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: 9; Target Entity ID: 10000; SpEffect ID: 3710; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 9
+    5  IF Character Type  Result Condition Group: -1; Target Entity ID: 10000; Target Type: 0; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Type  Result Condition Group: -1; Target Entity ID: 10000; Target Type: 17; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Character Type  Result Condition Group: -1; Target Entity ID: 10000; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF In/Outside Area  Result Condition Group: -15; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 32052401; Number of Target Characters: 1
+    9  IF In/Outside Area  Result Condition Group: -15; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 31182400; Number of Target Characters: 1
+   10  IF Condition Group  Result Condition Group: -3; Desired Condition Group State: 1; Target Condition Group: -15
+   11  IF Entity In/Outside Radius Of Entity  Result Condition Group: -3; Desired State: 1; Target Entity ID A: 10000; Target Entity ID B: 31180400 (him); Target Distance: 3; Number of Target Characters: 1
+   12  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -3
+   13  IF Character Has SpEffect  Result Condition Group: 4; Target Entity ID: 31180400 (him); SpEffect ID: 481 Shadow Bait; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   14  IF Character Has SpEffect  Result Condition Group: 4; Target Entity ID: 31180400 (him); SpEffect ID: 90100 NPC: Ignore Fake Targets - All; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   15  IF Character Has SpEffect  Result Condition Group: 4; Target Entity ID: 31180400 (him); SpEffect ID: 90110 NPC: Ignore Fake Targets - Normal; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   16  IF Character Has SpEffect  Result Condition Group: 4; Target Entity ID: 31180400 (him); SpEffect ID: 90160 NPC: Ignore Fake Targets - Normal and Undead; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   17  IF Character Has SpEffect  Result Condition Group: 5; Target Entity ID: 31180400 (him); SpEffect ID: 482 Alluring Pot; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   18  IF Character Has SpEffect  Result Condition Group: 5; Target Entity ID: 31180400 (him); SpEffect ID: 90100 NPC: Ignore Fake Targets - All; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   19  IF Character Has SpEffect  Result Condition Group: 5; Target Entity ID: 31180400 (him); SpEffect ID: 90120 NPC: Ignore Fake Targets - Undead; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   20  IF Character Has SpEffect  Result Condition Group: 5; Target Entity ID: 31180400 (him); SpEffect ID: 90160 NPC: Ignore Fake Targets - Normal and Undead; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   21  IF Character Has SpEffect  Result Condition Group: 5; Target Entity ID: 31180400 (him); SpEffect ID: 90162 NPC: Ignore Fake Targets - Undead and Animal; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Character Has SpEffect  Result Condition Group: 6; Target Entity ID: 31180400 (him); SpEffect ID: 483 Alluring Pot; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   23  IF Character Has SpEffect  Result Condition Group: 6; Target Entity ID: 31180400 (him); SpEffect ID: 90100 NPC: Ignore Fake Targets - All; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   24  IF Character Has SpEffect  Result Condition Group: 6; Target Entity ID: 31180400 (him); SpEffect ID: 90140 Unk71 - 2; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   25  IF Character Has SpEffect  Result Condition Group: 6; Target Entity ID: 31180400 (him); SpEffect ID: 90160 NPC: Ignore Fake Targets - Normal and Undead; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   26  IF Character Has SpEffect  Result Condition Group: 6; Target Entity ID: 31180400 (him); SpEffect ID: 90161 NPC: Ignore Fake Targets - Animal; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   27  IF Character Has SpEffect  Result Condition Group: 7; Target Entity ID: 31180400 (him); SpEffect ID: 484 Beastlure Pot Effect; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   28  IF Character Has SpEffect  Result Condition Group: 7; Target Entity ID: 31180400 (him); SpEffect ID: 90100 NPC: Ignore Fake Targets - All; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   29  IF Character Has SpEffect  Result Condition Group: 7; Target Entity ID: 31180400 (him); SpEffect ID: 90130 NPC: Ignore Fake Targets - Animal; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   30  IF Character Has SpEffect  Result Condition Group: 7; Target Entity ID: 31180400 (him); SpEffect ID: 90161 NPC: Ignore Fake Targets - Animal; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   31  IF Character Has SpEffect  Result Condition Group: 7; Target Entity ID: 31180400 (him); SpEffect ID: 90162 NPC: Ignore Fake Targets - Undead and Animal; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   32  IF Character Has SpEffect  Result Condition Group: 8; Target Entity ID: 31180400 (him); SpEffect ID: 487; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   33  IF Character Has SpEffect  Result Condition Group: 8; Target Entity ID: 31180400 (him); SpEffect ID: 90100 NPC: Ignore Fake Targets - All; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   34  IF Character Has SpEffect  Result Condition Group: 8; Target Entity ID: 31180400 (him); SpEffect ID: 90150 Unk71 - 4; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   35  IF Character Has SpEffect  Result Condition Group: 8; Target Entity ID: 31180400 (him); SpEffect ID: 90160 NPC: Ignore Fake Targets - Normal and Undead; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   36  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+   37  IF Damage Type  Result Condition Group: -2; Target Entity ID: 31180400 (him); Attacker Entity ID: 0; Damage Type: 0
+   38  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 31180400 (him); State Info: 436; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   39  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 31180400 (him); State Info: 2; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   40  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 31180400 (him); State Info: 5; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   41  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 31180400 (him); State Info: 6; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   42  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 31180400 (him); State Info: 260; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   43  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 1
+   44  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 4
+   45  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 5
+   46  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 6
+   47  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 7
+   48  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 8
+   49  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   50  Set Network-Connected Event Flag  Target Event Flag Type: 2; Target Event Flag ID: 0; Desired Flag State: 1
+   51  GOTO IF Condition Group State (Compiled)  Label: 1; Desired Condition Group State: 0; Target Condition Group: 1
+   52  WAIT Fixed Time (Seconds)  Time (Seconds): 0
+   53  IF In/Outside Area  Result Condition Group: -14; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 32052401; Number of Target Characters: 1
+   54  GOTO IF Condition Group State (Uncompiled)  Label: 1; Desired Condition Group State: 1; Target Condition Group: -14
+   55  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 3012; Right-hand Side: -1
+   56  Force Animation Playback  Entity ID: 31180400 (him); Animation ID: 3012; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   57  Label 1  
+   58  Set Character AI State  Entity ID: 31180400 (him); Disabled/Enabled: 1
+
+== common_func template 32112820, started by:
+     m32_11_00_00 event 0, given 32110801 32111821
+     m32_11_00_00 event 0, given 32110802 32111822
+     m32_11_00_00 event 0, given 32110803 32111823
+     m32_11_00_00 event 0, given 32110804 32111824
+     m32_11_00_00 event 0, given 32110805 32111825
+     m32_11_00_00 event 0, given 32110806 32111826
+     m32_11_00_00 event 0, given 32110807 32111827
+     m32_11_00_00 event 0, given 32110808 32111828
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 32110801 (him); SpEffect ID: 16714; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  Warp Character and Copy Floor  Entity ID: 32110801 (him); Warp Entity Type: 0; Warp Destination Entity ID: 32111821; Dummypoly ID: 100; Entity ID to Copy Floor From: 32110801 (him)
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    3  Clear SpEffect  Entity ID: 32110801 (him); SpEffect ID: 16714
+    4  END Unconditionally  Execution End Type: 1
+
+== common_func template 32112830, started by:
+     m32_11_00_00 event 0, given 32110801
+     m32_11_00_00 event 0, given 32110802
+     m32_11_00_00 event 0, given 32110803
+     m32_11_00_00 event 0, given 32110804
+     m32_11_00_00 event 0, given 32110805
+     m32_11_00_00 event 0, given 32110806
+     m32_11_00_00 event 0, given 32110807
+     m32_11_00_00 event 0, given 32110808
+   as run by the first of them:
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 32110800
+    1  Change Character Enable State  Character Entity ID: 32110801 (him); Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 32110801 (him); Disabled/Enabled: 0
+    3  END Unconditionally  Execution End Type: 0
+    4  Label 0  
+    5  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 32110801 (him); SpEffect ID: 5038; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 32110800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    8  Change Character Enable State  Character Entity ID: 32110801 (him); Disabled/Enabled: 0
+    9  Change Character Collision State  Entity ID: 32110801 (him); Disabled/Enabled: 0

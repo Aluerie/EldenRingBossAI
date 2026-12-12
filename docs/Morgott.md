@@ -70,7 +70,7 @@ Checked every time his previous action ends, top to bottom. Most actions go on i
 
 <div class="bossai" data-boss="c2130" data-chart="choice"></div>
 
-Distances are between your centre and his, as the script measures them. The act numbers are the script's own function names (A14 is `Act14`), and the a30xx codes are his animation ids.
+The act numbers are the script's own function names (A14 is `Act14`), and the a30xx codes are his animation ids.
 
 ## ⏲️ The tempo counter: why he strafes or jumps away
 

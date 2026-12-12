@@ -42,3 +42,53 @@ named:213005_battle:ShootInerruptFlg,set to 2 when you shoot while he walks: he 
 named:213005_battle:EnemyDown_Flg,1 while you are knocked down
 named:213005_battle:ComboRoopCnt,a3004 follow-up points in this action
 named:213005_battle:Test_Flg,never read
+speffect:90,"you are getting up, or in a knockdown or a throw"
+speffect:219000_battle:18550,follow-up point of a3000 and a3011
+speffect:219000_battle:18551,follow-up point of a3001 and a20003
+speffect:219000_battle:18552,follow-up point of a3002 and a20004
+speffect:219000_battle:18553,follow-up point of a3004
+speffect:219000_battle:18554,follow-up point of a3007 and a3028
+speffect:219000_battle:18555,"follow-up point of a3009, a3021, a3029 and a3032"
+speffect:219000_battle:18556,follow-up point of the spear throw a3015
+speffect:219000_battle:18557,"a3010's hit: if it breaks your guard, a3022 follows"
+speffect:219000_battle:18558,follow-up point of the stomp a3016
+speffect:219000_battle:18559,follow-up point of the small spears a3020 and a3024
+speffect:219000_battle:18561,follow-up point of the small spears a3025
+speffect:219000_battle:18562,follow-up point of a3026
+speffect:219000_battle:18563,he blocked your attack
+speffect:219000_battle:18564,follow-up point of the flying spears a3027
+speffect:219000_battle:18565,follow-up point of the spear throw a3030
+speffect:219000_battle:18567,follow-up point of the planted spears and a3005 (phase 3 only)
+speffect:219000_battle:18568,follow-up point of the warp a20001
+speffect:219000_battle:18569,the end of the grabs a3014 and a3017
+speffect:219000_battle:18580,the fight has not started: before his first step
+speffect:219000_battle:18581,phase 1 is on
+speffect:219000_battle:18582,phase 2 is on
+speffect:219000_battle:18583,phase 3 is on
+speffect:219000_battle:18584,you parried him (first or second time)
+speffect:219000_battle:18585,follow-up point of the second spear throw a3035
+speffect:219000_battle:18588,1 s into the leaping slam a3021: it can turn into a3032
+speffect:219000_battle:18589,follow-up point of the warp a20006
+speffect:219000_battle:5033,"would make him pick again at once, but nothing gives it"
+speffect:219000_battle:1858,doesn't exist
+timer:219000_battle:1,the planted spear after a guard break waits
+timer:219000_battle:4,A19 to A22 wait
+speffect:462000_battle:5025,the end of most attacks
+speffect:462000_battle:5026,follow-up point of a3014
+speffect:462000_battle:5027,the end of the reappearance a20016: he picks his opening
+speffect:462000_battle:5030,follow-up point of the tail slam a3011
+speffect:462000_battle:5033,follow-up point of the pincer bite a3008
+speffect:462000_battle:5035,he has vanished: the script warps him
+speffect:462000_battle:5036,he has vanished: second chance for the warp
+speffect:462000_battle:5039,he is teleporting: no reaction to projectiles
+speffect:462000_battle:16710,"follow-up point of the swipes a3004, a3005 and a3009"
+speffect:462000_battle:16711,follow-up point of the pincer bites a3000
+speffect:462000_battle:16712,the point where the swipe a3004 can turn into a3009
+speffect:462000_battle:16713,the end of the hand grab: he teleports far away
+speffect:462000_battle:16720,Stars of Darkness: he can call copies
+speffect:462000_battle:16721,this is one of the copies
+speffect:462000_battle:16744,phase 2 is on
+number:462000_battle:10,counts teleports without the hand grab; at 0 the grab is guaranteed
+number:462000_battle:13,1 once the warp has worked
+named:462000_battle:Warp_Bagworm,1 when the teleport ends in the hand grab next to you
+named:462000_battle:Warp_HU,1 once he has opened phase 2 with the meteors

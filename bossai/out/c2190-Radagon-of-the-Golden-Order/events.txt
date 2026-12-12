@@ -1,0 +1,152 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  21900000: HP 1893 (1893 ×1), damage ×1, poise 120, radius 0.5 m
+  21900078: HP 13340 (1893 ×7.047), damage ×3.745, poise 120, radius 0.5 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  21900000:
+    5360 No Stag
+    90020 NPC: Disable Blood Loss
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    18580
+    18585
+    18590
+    6031 Enemy - Parry Resistance +2 (3 parries before riposte)
+    18591
+    5890
+  21900078:
+    5360 No Stag
+    7170 Area Scaling - Tier 18 (Mohgwyn Palace)
+    90400
+    90020 NPC: Disable Blood Loss
+    90030 NPC: Disable Death Blight
+    95010
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    18580
+    18585
+    18590
+    6031 Enemy - Parry Resistance +2 (3 parries before riposte)
+    18591
+    5890
+
+Map events that name him (entity 19000810), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m19_00_00_00 event 19000100
+    0  GOTO IF Player Is In World Type  Label: 0; World Type: 0
+    1  Change Asset Enable State  Target Asset Entity ID: 19001100; State: 0
+    2  Change Asset Enable State  Target Asset Entity ID: 19001101; State: 0
+    3  END Unconditionally  Execution End Type: 0
+    4  Label 0  
+    5  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 120
+    6  IF Event Flag  Result Condition Group: -15; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9400
+    7  IF Event Flag  Result Condition Group: -15; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9401
+    8  IF Event Flag  Result Condition Group: -15; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9402
+    9  IF Event Flag  Result Condition Group: -15; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9403
+   10  GOTO IF Condition Group State (Uncompiled)  Label: 15; Desired Condition Group State: 1; Target Condition Group: -15
+   11  Change Asset Enable State  Target Asset Entity ID: 19001100; State: 0
+   12  Change Asset Enable State  Target Asset Entity ID: 19001101; State: 0
+   13  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 19001100
+   14  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   15  Change Asset Enable State  Target Asset Entity ID: 19001100; State: 1
+   16  Change Asset Enable State  Target Asset Entity ID: 19001101; State: 1
+   17  Change Character Enable State  Character Entity ID: 19000810 (him); Disabled/Enabled: 0
+   18  Change Character Collision State  Entity ID: 19000810 (him); Disabled/Enabled: 0
+   19  Change Asset Enable State  Target Asset Entity ID: 19001810; State: 0
+   20  IF Event Flag  Result Condition Group: 2; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 108
+   21  IF Condition Group  Result Condition Group: -4; Desired Condition Group State: 1; Target Condition Group: 2
+   22  IF Event Flag  Result Condition Group: 3; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 108
+   23  IF Event Flag  Result Condition Group: 3; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 116
+   24  IF Condition Group  Result Condition Group: -4; Desired Condition Group State: 1; Target Condition Group: 3
+   25  IF Condition Group  Result Condition Group: 5; Desired Condition Group State: 1; Target Condition Group: -4
+   26  IF Event Flag  Result Condition Group: -5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9400
+   27  IF Event Flag  Result Condition Group: -5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9401
+   28  IF Event Flag  Result Condition Group: -5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9402
+   29  IF Event Flag  Result Condition Group: -5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9403
+   30  IF Condition Group  Result Condition Group: 5; Desired Condition Group State: 1; Target Condition Group: -5
+   31  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 5
+   32  IF Player Gender  Result Condition Group: 10; Gender: 1
+   33  IF Character Has SpEffect  Result Condition Group: 10; Target Entity ID: 10000; SpEffect ID: 361000 [Talisman] Entwining Umbilical Cord; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   34  IF Player Gender  Result Condition Group: 11; Gender: 0
+   35  IF Character Has SpEffect  Result Condition Group: 11; Target Entity ID: 10000; SpEffect ID: 361000 [Talisman] Entwining Umbilical Cord; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   36  IF Condition Group  Result Condition Group: -10; Desired Condition Group State: 1; Target Condition Group: 10
+   37  IF Condition Group  Result Condition Group: -10; Desired Condition Group State: 1; Target Condition Group: 11
+   38  SKIP IF Condition Group State (Uncompiled)  Number Of Skipped Lines: 3; Desired Condition Group State: 1; Target Condition Group: -10
+   39  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 780020; Desired Flag State: 0
+   40  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 780021; Desired Flag State: 1
+   41  SKIP Unconditionally  Number Of Skipped Lines: 2
+   42  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 780020; Desired Flag State: 1
+   43  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 780021; Desired Flag State: 0
+   44  Label 15  
+   45  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 19000100; Desired Flag State: 1
+   46  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 19002100; Desired Flag State: 1
+   47  GOTO IF Event Flag  Label: 13; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9403
+   48  GOTO IF Event Flag  Label: 12; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9402
+   49  GOTO IF Event Flag  Label: 11; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9401
+   50  Play Cutscene to Player and Warp with Stable Position Update  Cutscene ID: 19000010; Playback Method: 64; Area Entity ID: 11712500; Map ID: 11710000; Player Entity ID: 10000; Unknown14: 19000; Unknown18: 0; Should Update Stable Position: 0
+   51  Trigger Multiplayer Event  Multiplayer Event ID: 10
+   52  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   53  GOTO Unconditionally  Label: 15
+   54  Label 11  
+   55  Play Cutscene to Player and Warp with Stable Position Update  Cutscene ID: 19000060; Playback Method: 64; Area Entity ID: 11712500; Map ID: 11710000; Player Entity ID: 10000; Unknown14: 19000; Unknown18: 0; Should Update Stable Position: 0
+   56  Trigger Multiplayer Event  Multiplayer Event ID: 20
+   57  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   58  GOTO Unconditionally  Label: 15
+   59  Label 12  
+   60  Play Cutscene to Player and Warp with Stable Position Update  Cutscene ID: 19000070; Playback Method: 64; Area Entity ID: 11712500; Map ID: 11710000; Player Entity ID: 10000; Unknown14: 19000; Unknown18: 0; Should Update Stable Position: 0
+   61  Trigger Multiplayer Event  Multiplayer Event ID: 30
+   62  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   63  GOTO Unconditionally  Label: 15
+   64  Label 13  
+   65  Play Cutscene to Player and Warp with Stable Position Update  Cutscene ID: 19000080; Playback Method: 64; Area Entity ID: 11712500; Map ID: 11710000; Player Entity ID: 10000; Unknown14: 19000; Unknown18: 0; Should Update Stable Position: 0
+   66  Trigger Multiplayer Event  Multiplayer Event ID: 40
+   67  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   68  GOTO Unconditionally  Label: 15
+   69  Label 15  
+
+== m19_00_00_00 event 19002810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 19000800
+    1  Change Character Enable State  Character Entity ID: 19005800; Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 19005800; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 19005800; Should Receive Runes: 0
+    4  Change Character Enable State  Character Entity ID: 19000811; Disabled/Enabled: 0
+    5  Change Character Collision State  Entity ID: 19000811; Disabled/Enabled: 0
+    6  Change Asset Enable State  Target Asset Entity ID: 19001810; State: 0
+    7  END Unconditionally  Execution End Type: 0
+    8  Label 0  
+    9  Set Character AI State  Entity ID: 19005800; Disabled/Enabled: 0
+   10  Change Character Enable State  Character Entity ID: 19000810 (him); Disabled/Enabled: 0
+   11  Change Character Collision State  Entity ID: 19000810 (him); Disabled/Enabled: 0
+   12  Set Character Fade On Enable  Character Entity ID: 19000810 (him); State: 0
+   13  Change Asset Enable State  Target Asset Entity ID: 19001810; State: 0
+   14  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+   15  IF Entity In/Outside Radius Of Entity  Result Condition Group: 1; Desired State: 1; Target Entity ID A: 10000; Target Entity ID B: 19000810 (him); Target Distance: 20; Number of Target Characters: 1
+   16  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   17  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   18  Set Camera Angle  X Angle: 14.6; Y Angle: -72.33
+   19  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 19000801; Desired Flag State: 1
+   20  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 19002801; Desired Flag State: 1
+   21  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 19002806; Desired Flag State: 1
+   22  Change Asset Enable State  Target Asset Entity ID: 19001810; State: 0
+   23  GOTO Unconditionally  Label: 2
+   24  Label 1  
+   25  Label 2  
+   26  Change Character Enable State  Character Entity ID: 19000810 (him); Disabled/Enabled: 1
+   27  Change Character Collision State  Entity ID: 19000810 (him); Disabled/Enabled: 1
+   28  Force Animation Playback  Entity ID: 19000810 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   29  Set Character AI State  Entity ID: 19000810 (him); Disabled/Enabled: 1
+   30  Set Network Update Rate  Entity ID: 19000810 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   31  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 19000810 (him); Slot Number: 0; Name ID: 902190000
+
+== m19_00_00_00 event 19002811
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 19000800
+    1  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 19000810 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    4  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 19002802; Desired Flag State: 1
+    5  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 19000802; Desired Flag State: 1

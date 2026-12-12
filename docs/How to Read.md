@@ -21,6 +21,8 @@ The page's charts, packed small. Each move is a chip with its share of its roll:
 
 Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how an attack sequence starts. Then, at set points in his animations, the script checks where you are and may cut straight into another attack: those are the **follow-ups**. The answers of a follow-up check are tried top to bottom too, and the first that fits wins. When none does, the animation plays out and he picks a new action.
 
+**Distances** are measured between the edges of your collision circle and the boss's, as the script does it, not between your centres. For most bosses that hardly matters; for a huge one it adds metres, and a distance below 0 means you are under him.
+
 **Angles** are the full width of a cone: "in front (120°)" means up to 60° to either side of where he faces, and "front half" is 180°.
 
 ## 🃏 The cards

@@ -47,7 +47,7 @@ Plays animation group `a002_`.
 | `Update` | 857–860 |
 | `Terminate` | 861–863 |
 | `Interrupt` | 864–1236 |
-| `Update` | 1237–1240 |
+| `Update (AfterAttackAct)` | 1237–1240 |
 | `Activate`: weights start | 88 |
 | `Activate`: cooldowns start | 245 |
 | `Activate`: act table start | 268 |
@@ -126,7 +126,7 @@ Plays animation group `a002_`.
 | SpEffect | On | Name in the game files | Meaning | Checked at |
 |---|---|---|---|---|
 | 30 | you | HKS - Unk Throw Def Invalid | you can't be thrown: you are in a knockdown or a grab | has Interrupt L902 |
-| 90 | you |  |  | has Interrupt L905 |
+| 90 | you |  | you are getting up, or in a knockdown or a throw | has Interrupt L905 |
 | 5025 | him |  |  | has Interrupt L937 |
 | 5026 | him |  |  | has Interrupt L952 |
 | 5027 | him |  |  | has Interrupt L974 |
@@ -172,7 +172,7 @@ Plays animation group `a000_`.
 | `Update` | 1052–1055 |
 | `Terminate` | 1056–1058 |
 | `Interrupt` | 1059–1603 |
-| `Update` | 1604–1607 |
+| `Update (AfterAttackAct)` | 1604–1607 |
 | `Activate`: weights start | 86 |
 | `Activate`: cooldowns start | 255 |
 | `Activate`: act table start | 278 |
@@ -268,7 +268,7 @@ Plays animation group `a000_`.
 | SpEffect | On | Name in the game files | Meaning | Checked at |
 |---|---|---|---|---|
 | 30 | you | HKS - Unk Throw Def Invalid | you can't be thrown: you are in a knockdown or a grab | has Activate L79, has Interrupt L1072 |
-| 90 | you |  |  | has Activate L79 |
+| 90 | you |  | you are getting up, or in a knockdown or a throw | has Activate L79 |
 | 5020 | him | PLAN_SP_EFFECT_PATROL_ANIME | he has done his rain of spears (a3023) | has Activate L87, has Activate L247 |
 | 5025 | him |  | follow-up point of a3000 and a3016 | has Interrupt L1121, has Interrupt L1131 |
 | 5026 | him |  | follow-up point of a3001 | has Interrupt L1146 |

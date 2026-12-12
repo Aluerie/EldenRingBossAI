@@ -1,0 +1,339 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~2.50s
+      0.87- 0.90 PARRY
+      0.90- 0.97 HIT j100 : 200 physical
+      1.07- 1.40 SPFX 18550
+      1.10- 2.50 CANCEL
+* a3001  ~2.50s
+      0.57- 0.60 PARRY
+      0.60- 0.77 HIT j110 : 200 physical
+      0.80- 1.13 SPFX 18551
+      0.83- 2.50 CANCEL
+* a3002  ~3.33s
+      1.27- 1.30 PARRY
+      1.27- 1.33 HIT j120 : 240 physical  (only with SpEffect 18591)
+      1.27- 1.33 HIT j121 : 140 physical + 140 holy  (only with SpEffect 18566)
+      1.33- 1.43 BULLET j510 Shockwave: 150 physical  (only with SpEffect 18591)
+      1.33- 1.43 BULLET j520 Bullet - Hammer Holy Shockwave: 100 physical + 100 holy  (only with SpEffect 18566)
+      1.63- 1.83 SPFX 18552
+      1.67- 3.33 CANCEL
+* a3003  ~4.00s
+      1.53- 1.57 PARRY
+      1.57- 1.67 HIT j130 : 240 physical  (only with SpEffect 18591)
+      1.57- 1.67 HIT j131 : 140 physical + 140 holy  (only with SpEffect 18566)
+      1.67- 1.77 BULLET j510 Shockwave: 150 physical  (only with SpEffect 18591)
+      1.67- 1.77 BULLET j520 Bullet - Hammer Holy Shockwave: 100 physical + 100 holy  (only with SpEffect 18566)
+      1.83- 4.00 CANCEL
+* a3004  ~3.07s
+      1.03- 1.07 PARRY
+      1.07- 1.17 HIT j140 : 170 physical
+      1.17- 1.37 SPFX 18553
+      1.20- 3.07 CANCEL
+* a3005  ~2.60s
+      0.57- 0.60 PARRY
+      0.60- 0.77 HIT j150 : 200 physical
+      0.73- 0.83 SPFX 18567
+      0.77- 2.60 CANCEL
+* a3006  ~5.37s
+      1.53- 1.67 HIT j160 : 150 physical + 150 holy
+      1.57- 1.60 PARRY
+      1.63- 1.70 BULLET j161 Bullet: 100 physical + 100 holy
+      4.30- 5.37 CANCEL
+* a3007  ~3.70s
+      1.27- 1.30 PARRY
+      1.30- 1.47 HIT j170 : 230 physical
+      1.43- 1.63 SPFX 18554
+      1.47- 3.70 CANCEL
+* a3008  ~3.57s
+      0.90- 0.93 PARRY
+      0.93- 1.03 HIT j180 : 200 physical  (only with SpEffect 18591)
+      0.93- 1.03 HIT j181 : 120 physical + 120 holy  (only with SpEffect 18566)
+      1.00- 1.10 BULLET j510 Shockwave: 150 physical  (only with SpEffect 18591)
+      1.00- 1.10 BULLET j520 Bullet - Hammer Holy Shockwave: 100 physical + 100 holy  (only with SpEffect 18566)
+      1.27- 3.57 CANCEL
+* a3009  ~4.33s
+      2.20- 2.23 PARRY
+      2.23- 2.30 HIT j190 : 150 physical + 150 holy
+      2.30- 2.40 BULLET j520 Bullet - Hammer Holy Shockwave: 100 physical + 100 holy
+      2.57- 2.77 SPFX 18555
+      2.60- 4.33 CANCEL
+* a3010  ~3.87s
+      1.07- 1.77 SPFX 18557
+      1.27- 1.30 PARRY
+      1.30- 1.43 HIT j200 : 150 physical + 150 holy
+      1.37- 1.47 BULLET j201 Holy Ground Forward: 100 physical + 100 holy
+      1.63- 3.87 CANCEL
+      1.67- 3.87 CANCEL
+* a3011  ~2.57s
+      0.77- 0.80 PARRY
+      0.80- 0.93 HIT j210 : 200 physical
+      1.30- 1.63 SPFX 18550
+      1.33- 2.57 CANCEL
+* a3012  ~3.93s
+      1.63- 1.70 BULLET j328 ?: no damage  (only with SpEffect 10246/10560/12401/13040)
+      1.63- 1.70 BULLET j328 ?: no damage  (only with SpEffect 10561/12402/13245/13276)
+      1.63- 1.70 BULLET j328 ?: no damage  (only with SpEffect 13280/13922/14429/15355)
+      1.63- 1.70 BULLET j328 ?: no damage  (only with SpEffect 13285/13923/14430/15354)
+      1.63- 1.70 BULLET j328 ?: no damage  (only with SpEffect 13284/14431/18574/20511031)
+      1.63- 1.70 BULLET j328 ?: no damage  (only with SpEffect 3554/3555/3556/3557)
+      1.63- 1.70 BULLET j328 ?: no damage  (only with SpEffect 13931/18576/20501601/20501602)
+      1.73- 1.77 PARRY
+      1.77- 1.87 HIT j220 : 200 physical
+      1.77- 1.87 BULLET j320 ?: no damage  (only with SpEffect 10246/10560/12401/13040)
+      1.77- 1.87 BULLET j321 ?: no damage  (only with SpEffect 10561/12402/13245/13276)
+      1.77- 1.87 BULLET j322 ?: no damage  (only with SpEffect 13280/13922/14429/15355)
+      1.77- 1.87 BULLET j323 ?: no damage  (only with SpEffect 13285/13923/14430/15354)
+      1.77- 1.87 BULLET j324 ?: no damage  (only with SpEffect 13284/14431/18574/20511031)
+      1.77- 1.87 BULLET j325 ?: no damage  (only with SpEffect 3554/3555/3556/3557)
+      1.77- 1.87 BULLET j326 ?: no damage  (only with SpEffect 13931/18576/20501601/20501602)
+      1.77- 1.87 BULLET j327 ?: no damage  (only with SpEffect 13933/18577/20501611/20501612)
+      1.90- 1.97 BULLET j328 ?: no damage  (only with SpEffect 10246/10560/12401/13040)
+      1.90- 1.97 BULLET j328 ?: no damage  (only with SpEffect 10561/12402/13245/13276)
+      1.90- 1.97 BULLET j328 ?: no damage  (only with SpEffect 13280/13922/14429/15355)
+      1.90- 1.97 BULLET j328 ?: no damage  (only with SpEffect 13285/13923/14430/15354)
+      1.90- 1.97 BULLET j328 ?: no damage  (only with SpEffect 13284/14431/18574/20511031)
+      1.90- 1.97 BULLET j328 ?: no damage  (only with SpEffect 3554/3555/3556/3557)
+      1.90- 1.97 BULLET j328 ?: no damage  (only with SpEffect 13931/18576/20501601/20501602)
+      2.10- 3.93 CANCEL
+* a3013  ~3.13s
+      0.97- 1.03 BULLET j328 ?: no damage  (only with SpEffect 10246/10560/12401/13040)
+      0.97- 1.03 BULLET j328 ?: no damage  (only with SpEffect 10561/12402/13245/13276)
+      0.97- 1.03 BULLET j328 ?: no damage  (only with SpEffect 13280/13922/14429/15355)
+      0.97- 1.03 BULLET j328 ?: no damage  (only with SpEffect 13285/13923/14430/15354)
+      0.97- 1.03 BULLET j328 ?: no damage  (only with SpEffect 13284/14431/18574/20511031)
+      0.97- 1.03 BULLET j328 ?: no damage  (only with SpEffect 3554/3555/3556/3557)
+      0.97- 1.03 BULLET j328 ?: no damage  (only with SpEffect 13931/18576/20501601/20501602)
+      1.07- 1.13 BULLET j328 ?: no damage  (only with SpEffect 10246/10560/12401/13040)
+      1.07- 1.13 BULLET j328 ?: no damage  (only with SpEffect 10561/12402/13245/13276)
+      1.07- 1.13 BULLET j328 ?: no damage  (only with SpEffect 13280/13922/14429/15355)
+      1.07- 1.13 BULLET j328 ?: no damage  (only with SpEffect 13285/13923/14430/15354)
+      1.07- 1.13 BULLET j328 ?: no damage  (only with SpEffect 13284/14431/18574/20511031)
+      1.07- 1.13 BULLET j328 ?: no damage  (only with SpEffect 3554/3555/3556/3557)
+      1.07- 1.13 BULLET j328 ?: no damage  (only with SpEffect 13931/18576/20501601/20501602)
+      1.10- 1.13 PARRY
+      1.13- 1.23 BULLET j320 ?: no damage  (only with SpEffect 10246/10560/12401/13040)
+      1.13- 1.23 BULLET j321 ?: no damage  (only with SpEffect 10561/12402/13245/13276)
+      1.13- 1.23 BULLET j322 ?: no damage  (only with SpEffect 13280/13922/14429/15355)
+      1.13- 1.23 BULLET j323 ?: no damage  (only with SpEffect 13285/13923/14430/15354)
+      1.13- 1.23 BULLET j324 ?: no damage  (only with SpEffect 13284/14431/18574/20511031)
+      1.13- 1.23 BULLET j325 ?: no damage  (only with SpEffect 3554/3555/3556/3557)
+      1.13- 1.23 BULLET j326 ?: no damage  (only with SpEffect 13931/18576/20501601/20501602)
+      1.13- 1.23 BULLET j327 ?: no damage  (only with SpEffect 13933/18577/20501611/20501612)
+      1.13- 1.27 HIT j230 : 200 physical
+      1.37- 3.13 CANCEL
+* a3014  ~6.37s
+      3.00- 3.07 HIT j240 Grab: 10 physical
+      3.03- 3.13 BULLET j245 Bullet: 85 physical + 85 holy
+      4.77- 4.93 SPFX 18569
+      4.80- 6.37 CANCEL
+* a3015  ~4.10s
+      1.63- 1.73 BULLET j250 Flying Spear Throw: 270 holy / 240 physical
+      1.83- 1.93 SPFX 18556
+      1.87- 4.10 CANCEL
+      2.23- 2.43 SPFX 18556
+* a3016  ~2.30s
+      0.73- 0.83 BULLET j261 Stomp AoE Large: no damage  (only with SpEffect 18566)
+      0.80- 0.87 HIT j260 Stomp AoE Small: 170 physical  (only with SpEffect 18591)
+      0.80- 0.87 HIT j265 Stomp AoE Large: 130 physical + 100 holy  (only with SpEffect 18566)
+      1.13- 1.47 SPFX 18558
+      1.17- 2.30 CANCEL
+* a3017  ~3.80s
+      1.33- 1.40 HIT j240 Grab: 10 physical
+      1.37- 1.47 BULLET j245 Bullet: 85 physical + 85 holy
+      1.90- 2.07 SPFX 18569
+      1.90- 3.80 CANCEL
+      2.23- 2.40 SPFX 18569
+* a3018  ~7.00s
+      0.00- 0.10 SPFX 18566
+      0.00- 0.17 BULLET j610 : no damage  (only with SpEffect 10136/10241/10424/10435)
+      3.37- 3.50 HIT j280 : 200 physical + 160 holy
+      3.50- 3.63 BULLET j281 Bullet - Flying Holy Slam: 100 physical + 160 holy
+      6.20- 7.00 CANCEL
+* a3019  ~5.60s
+      2.13- 2.17 PARRY
+      2.13- 2.33 HIT j290 : 150 physical + 150 holy
+      2.20- 2.30 BULLET j292 Bullet: 100 physical + 100 holy
+      2.23- 2.33 BULLET j291 Bullet: 100 physical + 100 holy
+      5.03- 5.60 CANCEL
+* a3020  ~2.87s
+      0.80- 0.90 BULLET j330 Small Spear 1: 120 holy
+      0.80- 0.90 BULLET j340 Small Spear 1-4x: 120 holy
+      0.90- 1.10 SPFX 18559
+      0.93- 2.87 CANCEL
+* a3021  ~3.50s
+      1.00- 1.10 SPFX 18588
+      1.03- 1.07 CANCEL
+      1.73- 1.77 PARRY
+      1.77- 1.83 HIT j300 : 340 physical
+      2.03- 2.23 SPFX 18555
+      2.07- 3.50 CANCEL
+* a3022  ~4.70s
+      1.67- 1.77 BULLET j310 Spear Placed: 270 holy / 240 holy / 80 holy
+      2.43- 2.63 SPFX 18567
+      2.47- 4.70 CANCEL
+  a3023  ~4.03s
+* a3024  ~4.13s
+      0.57- 0.67 BULLET j330 Small Spear 1: 120 holy
+      0.57- 0.67 BULLET j340 Small Spear 1-4x: 120 holy
+      0.73- 0.93 SPFX 18559
+      0.77- 4.13 CANCEL
+* a3025  ~2.37s
+      0.63- 0.73 BULLET j330 Small Spear 1: 120 holy
+      0.63- 0.73 BULLET j340 Small Spear 1-4x: 120 holy
+      0.80- 1.00 SPFX 18561
+      0.83- 2.37 CANCEL
+* a3026  ~2.33s
+      0.60- 0.63 PARRY
+      0.63- 0.70 HIT j350 : 200 physical
+      0.87- 1.07 SPFX 18562
+      1.07- 2.33 CANCEL
+* a3027  ~5.27s
+      2.67- 2.77 BULLET j360 Flying Small Spear 1-3x: 120 holy
+      2.70- 2.80 BULLET j365 Flying Small Spear 1-9x: 120 holy
+      2.77- 2.87 BULLET j360 Flying Small Spear 1-3x: 120 holy
+      3.60- 3.83 SPFX 18564
+      3.63- 5.27 CANCEL
+* a3028  ~6.37s
+      3.13- 3.17 PARRY
+      3.17- 3.33 HIT j370 : 150 physical + 150 holy
+      3.27- 3.37 BULLET j371 Bullet - Holy Ground Floor: 100 physical + 100 holy
+      3.27- 3.37 BULLET j372 Bullet - Holy Ground Floor: 100 physical + 100 holy
+      4.37- 6.33 CANCEL
+* a3029  ~6.33s
+      3.20- 3.30 HIT j380 : 150 physical + 150 holy
+      3.27- 3.37 BULLET j382 Bullet - Holy Ground Floor: 100 physical + 100 holy
+      3.30- 3.40 BULLET j381 Bullet - Holy Ground Floor: 100 physical + 100 holy
+      3.77- 3.97 SPFX 18555
+      5.53- 6.33 CANCEL
+* a3030  ~5.37s
+      2.63- 2.73 BULLET j390 Flying Spear Throw: 270 holy / 240 physical
+      3.47- 3.70 SPFX 18565
+      3.50- 5.37 CANCEL
+* a3031  ~3.10s
+      1.53- 1.63 BULLET j420 Holy Stomp: no damage
+      1.60- 1.70 BULLET j425 Holy Stomp Explode: 170 holy
+      1.70- 3.10 CANCEL
+* a3032  ~2.40s
+      0.43- 0.47 PARRY
+      0.47- 0.53 HIT j300 : 340 physical
+      0.77- 0.97 SPFX 18555
+      0.77- 2.40 CANCEL
+* a3033  ~4.63s
+      1.33- 1.40 HIT j240 Grab: 10 physical
+      1.37- 1.47 BULLET j245 Bullet: 85 physical + 85 holy
+      2.83- 4.63 CANCEL
+* a3034  ~4.70s
+      1.67- 1.77 BULLET j310 Spear Placed: 270 holy / 240 holy / 80 holy
+      2.43- 2.63 SPFX 18567
+      2.47- 4.70 CANCEL
+* a3035  ~3.40s
+      0.90- 1.00 BULLET j250 Flying Spear Throw: 270 holy / 240 physical
+      1.37- 1.47 SPFX 18585
+      1.40- 3.40 CANCEL
+* a3036  ~5.17s
+      2.13- 2.23 BULLET j310 Spear Placed: 270 holy / 240 holy / 80 holy
+      2.37- 2.57 SPFX 18567
+      3.33- 5.17 CANCEL
+* a3037  ~13.20s
+      0.00- 0.20 SPFX 18583
+      2.27- 2.37 BULLET j430 Shattering 1: 260 holy
+      2.27- 2.37 BULLET j530 Shattering AoE: 250 physical
+      4.13- 4.23 BULLET j440 Shattering 2: 260 holy
+      4.13- 4.23 BULLET j530 Shattering AoE: 250 physical
+      7.93- 8.03 BULLET j450 Shattering 3: 260 holy
+      7.93- 8.03 BULLET j451 Shattering 3: 260 holy
+      7.93- 8.03 BULLET j530 Shattering AoE: 250 physical
+     12.10-13.20 CANCEL
+  a4100  ~8.47s
+  a4101  ~1.20s
+  a5000  ~1.07s
+      0.63- 1.07 CANCEL
+  a5001  ~1.07s
+      0.63- 1.07 CANCEL
+  a5002  ~1.73s
+      0.83- 1.73 CANCEL
+  a5003  ~1.73s
+      0.83- 1.73 CANCEL
+  a5020  ~0.80s
+  a5021  ~0.80s
+  a5022  ~1.13s
+  a5023  ~1.13s
+  a6001  ~1.83s
+      0.37- 0.57 SPFX 18561
+      0.40- 1.37 CANCEL
+  a6002  ~2.43s
+      1.30- 2.43 CANCEL
+  a6003  ~2.40s
+      1.30- 2.40 CANCEL
+  a7000  ~2.77s
+  a7400  ~2.00s
+      0.67- 1.93 CANCEL
+  a8200  ~3.40s
+      0.20- 0.40 SPFX 18563
+      0.27- 3.37 CANCEL
+  a8220  ~3.40s
+      0.20- 0.40 SPFX 18563
+      0.27- 3.37 CANCEL
+  a8500  ~3.17s
+      0.00- 1.00 SPFX 41
+      0.00- 2.23 SPFX 30 HKS - Unk Throw Def Invalid
+      0.00-99.00 SPFX 52
+      0.00-99.00 SPFX 40
+      2.50-99.00 CANCEL
+  a8700  ~5.17s
+      0.00- 2.67 SPFX 36
+      0.00-99.00 SPFX 50
+      3.40- 5.17 CANCEL
+  a9000  ~0.10s
+  a9500  ~0.00s
+  a10000  ~5.50s
+      0.00- 0.10 BULLET j999 Bullet: no damage
+  a10001  ~0.03s
+  a11010  ~17.93s
+      6.90- 7.60 CANCEL
+  a11011  ~4.20s
+      0.00- 0.10 BULLET j999 Bullet: no damage
+  a11012  ~0.03s
+  a11060  ~7.60s  (events imported from a11010)
+  a11061  ~4.20s  (events imported from a11011)
+      0.00- 0.10 BULLET j999 Bullet: no damage
+  a11062  ~0.00s  (events imported from a11012)
+  a20000  ~2.60s
+      0.00- 1.00 SPFX 41
+      0.00-99.00 SPFX 52
+      0.00-99.00 SPFX 40
+      1.17- 1.27 SPFX 18584
+      1.20- 2.60 CANCEL
+* a20001  ~2.13s
+      1.03- 1.17 BULLET j540 Warp AoE: 130 holy
+      1.10- 1.20 SPFX 18568
+      1.13- 2.13 CANCEL
+* a20002  ~6.43s
+* a20003  ~2.50s
+      0.57- 0.60 PARRY
+      0.60- 0.77 HIT j110 : 200 physical
+      0.80- 1.13 SPFX 18551
+      0.83- 2.50 CANCEL
+* a20004  ~3.47s
+      1.23- 1.27 PARRY
+      1.27- 1.33 HIT j120 : 240 physical  (only with SpEffect 18591)
+      1.27- 1.33 HIT j121 : 140 physical + 140 holy  (only with SpEffect 18566)
+      1.33- 1.43 BULLET j510 Shockwave: 150 physical  (only with SpEffect 18591)
+      1.33- 1.43 BULLET j520 Bullet - Hammer Holy Shockwave: 100 physical + 100 holy  (only with SpEffect 18566)
+      1.63- 1.83 SPFX 18552
+      1.67- 3.47 CANCEL
+* a20005  ~4.80s
+      1.67- 1.77 BULLET j310 Spear Placed: 270 holy / 240 holy / 80 holy
+      1.90- 2.10 SPFX 18567
+      1.93- 4.80 CANCEL
+* a20006  ~2.00s
+      0.63- 0.77 BULLET j540 Warp AoE: 130 holy
+      0.77- 0.87 SPFX 18589
+      0.80- 2.00 CANCEL
+  a20010  ~4.53s
+      3.87- 4.53 CANCEL
+  a30000  ~0.00s

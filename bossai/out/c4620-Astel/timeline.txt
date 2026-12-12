@@ -1,0 +1,364 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~4.40s
+      0.97- 1.03 HIT j100 Pincers: 180 physical
+      1.27- 1.33 HIT j100 Pincers: 180 physical
+      1.80- 1.90 SPFX 16711
+      1.83-99.00 CANCEL
+      3.97- 4.07 SPFX 5025
+* a3001  ~7.57s
+      2.17- 2.23 HIT j110 Hand Slam: 150 physical + 150 magic
+      2.23- 2.33 BULLET j510 Gravity Quad Pulse 1: 260 magic
+      2.23- 2.33 BULLET j520 Gravity Quad Pulse 2: 260 magic
+      2.23- 2.33 BULLET j530 Gravity Quad Pulse 3: 260 magic
+      5.30- 5.40 SPFX 5025
+      5.33- 7.57 CANCEL
+* a3002  ~6.37s
+      2.17- 2.23 HIT j120 Hand Slam: 150 physical + 150 magic
+      2.23- 2.33 BULLET j510 Gravity Quad Pulse 1: 260 magic
+      2.23- 2.33 BULLET j520 Gravity Quad Pulse 2: 260 magic
+      2.23- 2.33 BULLET j530 Gravity Quad Pulse 3: 260 magic
+      5.97- 6.07 SPFX 5025
+      6.00-99.00 CANCEL
+* a3003  ~5.97s
+      0.00-99.00 SPFX 5843
+      0.00-99.00 SPFX 5039
+      2.67- 2.77 BULLET j130 Warp Explode: 300 magic
+      3.10- 3.43 SPFX 5035
+      3.20- 3.53 SPFX 5036
+      3.30-99.00 CANCEL
+      3.37-99.00 SPFX 5916
+* a3004  ~4.70s
+      1.80- 2.13 BULLET j900 Hand Star Linger: 150 magic
+      1.83- 2.17 HIT j140 : 150 physical + 150 magic
+      2.57- 2.67 SPFX 16712
+      2.60-99.00 CANCEL
+      4.30- 4.40 SPFX 16710
+      4.47- 4.57 SPFX 5025
+* a3005  ~5.57s
+      1.13- 1.53 BULLET j910 Hand Star Linger: 150 magic
+      1.20- 1.63 HIT j150 : 150 physical + 150 magic
+      1.27- 2.00 BULLET j910 Hand Star Linger: 150 magic
+      1.50- 1.93 HIT j151 : 150 physical + 150 magic
+      2.33- 2.43 SPFX 16710
+      2.37-99.00 CANCEL
+      4.97- 5.07 SPFX 5025
+* a3006  ~6.23s
+      2.20- 2.63 BULLET j910 Hand Star Linger: 150 magic
+      2.27- 2.90 BULLET j910 Hand Star Linger: 150 magic
+      2.33- 3.00 HIT j160 : 150 physical + 150 magic
+      2.33- 3.00 HIT j161 : 150 physical + 150 magic
+      6.17-99.00 CANCEL
+  a3007  ~3.83s
+* a3008  ~3.87s
+      0.90- 1.00 HIT j180 Pincers: 180 physical
+      1.47- 1.57 SPFX 5033
+      1.50-99.00 CANCEL
+      3.30- 3.40 SPFX 5025
+* a3009  ~5.30s
+      1.00- 1.40 BULLET j910 Hand Star Linger: 150 magic
+      1.00- 1.83 HIT j190 : 150 physical + 150 magic
+      1.13- 1.87 BULLET j910 Hand Star Linger: 150 magic
+      1.17- 1.83 HIT j191 : 150 physical + 150 magic
+      2.30- 2.40 SPFX 16710
+      2.33-99.00 CANCEL
+      4.63- 4.73 SPFX 5025
+* a3010  ~5.73s
+      2.43- 2.57 HIT j200 Stinger: 300 physical
+      2.83- 2.97 HIT j201 Stinger: 300 physical
+      3.17- 3.30 HIT j202 Stinger: 300 physical
+      5.50-99.00 CANCEL
+* a3011  ~7.70s
+      2.67- 2.97 HIT j211 Tail: 300 physical
+      2.83- 2.97 HIT j210 Stinger: 300 physical
+      3.63- 3.73 SPFX 5030
+      3.67-99.00 CANCEL
+* a3012  ~6.03s
+      2.80- 2.90 BULLET j220 Laser: 250 magic
+      5.50-99.00 CANCEL
+* a3013  ~10.07s
+      2.33- 2.83 BULLET j560 Meteors: 100 physical + 200 magic / 100 physical + 150 magic
+      2.33- 4.33 BULLET j580 Meteors: 100 physical + 200 magic / 100 physical + 150 magic
+      2.33- 4.93 BULLET j570 Meteors: 100 physical + 200 magic / 100 physical + 150 magic
+      2.33- 5.33 BULLET j590 Meteors: 100 physical + 200 magic / 100 physical + 150 magic
+      4.43- 4.93 BULLET j560 Meteors: 100 physical + 200 magic / 100 physical + 150 magic
+      9.93-99.00 CANCEL
+* a3014  ~5.03s
+      1.33- 1.87 BULLET j900 Hand Star Linger: 150 magic
+      1.40- 1.67 HIT j240 : 150 physical + 150 magic
+      1.97- 2.07 SPFX 5026
+      2.00-99.00 CANCEL
+      4.30- 4.40 SPFX 5025
+* a3015  ~6.03s
+      0.83- 3.07 SPFX 46
+      3.00- 3.07 HIT j250 Pincers Grab: 150 physical + 150 magic
+      5.47- 5.57 SPFX 5025
+      5.50-99.00 CANCEL
+* a3016  ~9.37s
+      2.90- 2.93 HIT j260 Gravity Grab: 220 magic
+      2.93- 3.03 BULLET j261 Bullet - Gravity Slam: 220 magic
+      6.33- 6.50 BULLET j262 Bullet - Gravity Slam: 200 physical + 160 magic
+      8.97- 9.07 SPFX 5025
+      9.00-99.00 CANCEL
+* a3017  ~5.83s
+      2.73- 2.90 HIT j270 Hand Grab: 150 physical + 150 magic
+      5.60- 5.80 SPFX 16713
+      5.67- 5.83 SPFX 5036
+      5.70-99.00 CANCEL
+      5.73-99.00 SPFX 5916
+  a3018  ~14.47s
+* a3019  ~5.73s
+      2.27- 2.83 BULLET j910 Hand Star Linger: 150 magic
+      2.33- 2.83 HIT j290 : 150 physical + 150 magic
+      5.30- 5.40 SPFX 5025
+      5.63-99.00 CANCEL
+  a3020  ~6.17s
+  a3022  ~5.50s
+* a3023  ~5.10s
+      1.10- 1.50 HIT j110 Hand Slam: 150 physical + 150 magic
+      1.13- 1.83 BULLET j900 Hand Star Linger: 150 magic
+      4.47- 4.57 SPFX 5025
+      5.03-99.00 CANCEL
+* a3024  ~7.73s
+      4.37- 4.43 HIT j340 Hand Slam: 150 physical + 150 magic
+      4.37- 4.43 HIT j341 Hand Slam: 150 physical + 150 magic
+      4.37- 4.43 BULLET j510 Gravity Quad Pulse 1: 260 magic
+      4.37- 4.43 BULLET j520 Gravity Quad Pulse 2: 260 magic
+      4.37- 4.43 BULLET j530 Gravity Quad Pulse 3: 260 magic
+      4.37- 4.43 BULLET j540 Gravity Quad Pulse 4: 260 magic
+      7.30- 7.40 SPFX 5025
+      7.33-99.00 CANCEL
+* a3025  ~3.63s
+      1.30- 1.73 BULLET j900 Hand Star Linger: 150 magic
+      1.40- 1.67 HIT j350 : 150 physical + 150 magic
+      3.50- 3.60 SPFX 5025
+      3.53-99.00 CANCEL
+* a3026  ~5.07s
+      1.77- 2.33 BULLET j900 Hand Star Linger: 150 magic
+      1.83- 2.27 HIT j360 : 150 physical + 150 magic
+      4.63- 4.73 SPFX 5025
+      4.97-99.00 CANCEL
+* a3027  ~7.20s
+      2.20- 2.50 HIT j371 Tail: 300 physical
+      2.37- 2.50 HIT j370 Stinger: 300 physical
+      6.67-99.00 CANCEL
+* a3028  ~6.73s
+      2.20- 2.50 HIT j381 Tail: 300 physical
+      2.37- 2.50 HIT j380 Stinger: 330 physical
+      6.17-99.00 CANCEL
+  a3038  ~5.37s
+      2.33- 2.43 BULLET j700 ?: no damage
+      2.33- 2.43 BULLET j710 ?: no damage
+      2.33- 2.43 BULLET j720 ?: no damage
+      2.67- 2.77 BULLET j720 ?: no damage
+      3.00- 3.10 BULLET j720 ?: no damage
+      3.33- 3.43 BULLET j720 ?: no damage
+      3.67- 3.77 BULLET j720 ?: no damage
+      4.00- 4.10 BULLET j720 ?: no damage
+      4.33- 4.43 BULLET j720 ?: no damage
+      4.43- 4.53 BULLET j700 ?: no damage
+      4.43- 4.53 BULLET j730 ?: no damage
+      4.67-99.00 CANCEL
+      4.67-99.00 SPFX 5950
+  a3039  ~5.37s
+      1.27- 1.37 BULLET j500 Bullet - Hand Star Explode: no damage
+      1.27- 1.37 BULLET j520 Gravity Quad Pulse 2: 260 magic
+      1.37- 1.47 BULLET j500 Bullet - Hand Star Explode: no damage
+      1.37- 1.47 BULLET j520 Gravity Quad Pulse 2: 260 magic
+      1.47- 1.57 BULLET j500 Bullet - Hand Star Explode: no damage
+      1.47- 1.57 BULLET j520 Gravity Quad Pulse 2: 260 magic
+      4.67-99.00 CANCEL
+      4.67-99.00 SPFX 5950
+  a4100  ~5.67s
+      5.33- 5.67 CANCEL
+  a4101  ~2.00s
+      1.67- 2.00 CANCEL
+  a4110  ~8.47s
+      0.00- 0.10 BULLET j261 Bullet - Gravity Slam: 220 magic
+      3.43- 3.60 BULLET j262 Bullet - Gravity Slam: 200 physical + 160 magic
+      5.47- 6.73 CANCEL
+  a4111  ~1.13s
+  a4120  ~10.33s
+      7.70- 7.80 SPFX 16713
+      7.80- 7.97 SPFX 5036
+      7.90-99.00 CANCEL
+      7.97-99.00 SPFX 5916
+  a4121  ~5.20s
+      3.47- 3.57 SPFX 16713
+      3.57- 3.73 SPFX 5036
+      3.67-99.00 CANCEL
+      3.73-99.00 SPFX 5916
+  a5000  ~2.00s
+      1.50- 2.00 CANCEL
+  a5001  ~2.00s
+      1.50- 2.00 CANCEL
+  a5002  ~2.37s
+  a5003  ~2.37s
+  a7000  ~3.50s
+      0.00- 0.50 HIT j995 : 0
+      0.50- 1.00 HIT j995 : 0
+      1.00- 1.50 HIT j995 : 0
+      1.50- 2.00 HIT j995 : 0
+      2.00- 2.50 HIT j995 : 0
+      2.50- 3.00 HIT j995 : 0
+      3.00- 3.50 HIT j995 : 0
+  a7400  ~2.17s
+      1.33- 2.17 CANCEL
+  a7600  ~2.00s
+  a8700  ~7.03s
+      0.00-99.00 SPFX 50
+      2.33- 5.67 SPFX 36
+      6.47-99.00 CANCEL
+  a9100  ~0.10s
+  a9110  ~0.10s
+  a9120  ~0.10s
+  a9130  ~0.10s
+  a9140  ~0.10s
+  a9150  ~0.10s
+  a9160  ~0.10s
+  a9170  ~0.10s
+  a9171  ~0.10s
+  a9172  ~0.10s
+  a9173  ~0.10s
+  a9174  ~0.10s
+  a9175  ~0.10s
+  a9176  ~0.10s
+  a9177  ~0.10s
+  a9178  ~0.10s
+  a9500  ~0.00s
+  a10000  ~6.83s
+      0.00-99.00 SPFX 5038
+  a10001  ~0.00s
+  a11060  ~8.57s
+      0.00- 3.00 SPFX 441
+      7.67- 8.57 CANCEL
+  a11061  ~3.80s
+  a20000  ~1.70s
+  a20001  ~1.70s
+  a20003  ~0.00s
+* a20005  ~5.97s
+      0.00-99.00 SPFX 5843
+      2.67- 2.77 BULLET j130 Warp Explode: 300 magic
+      3.23-99.00 SPFX 5906
+      3.37-99.00 CANCEL
+  a20006  ~9.87s
+      9.60- 9.70 SPFX 5035
+      9.77- 9.87 SPFX 5036
+      9.83-99.00 SPFX 5916
+     10.00-99.00 CANCEL
+  a20007  ~10.00s
+      9.67-99.00 SPFX 5916
+     10.00-99.00 CANCEL
+  a20010  ~14.63s
+  a20011  ~12.07s
+  a20012  ~14.63s
+* a20015  ~5.97s
+      0.00- 0.17 SPFX 16744
+      0.00-99.00 SPFX 5843
+      0.00-99.00 SPFX 5039
+      2.67- 2.77 BULLET j130 Warp Explode: 300 magic
+      3.10- 3.17 SPFX 5035
+      3.20- 3.27 SPFX 5036
+      3.30-99.00 CANCEL
+      3.37-99.00 SPFX 5916
+* a20016  ~5.03s
+      0.00-99.00 SPFX 5037
+      0.00-99.00 SPFX 5039
+      2.17- 2.27 BULLET j840 ?: no damage
+      4.63- 4.73 SPFX 5027
+      4.67-99.00 CANCEL
+  a30000  ~5.37s
+      0.00-99.00 SPFX 5080
+      4.67-99.00 CANCEL
+  a30001  ~0.33s
+      0.00-99.00 SPFX 5080
+  a40000  ~0.00s
+* a002_3000  ~5.57s
+      2.77- 2.90 HIT j270 Hand Grab: 150 physical + 150 magic
+      5.47- 5.57 SPFX 16713
+      5.67-99.00 CANCEL
+* a002_3001  ~16.33s
+      3.00-99.00 CANCEL
+      5.10- 5.17 BULLET j620 ?: no damage
+      5.47- 5.57 SPFX 16713
+      5.60- 5.67 BULLET j620 ?: no damage
+      5.67-99.00 CANCEL
+      6.10- 6.17 BULLET j620 ?: no damage
+      6.60- 6.67 BULLET j620 ?: no damage
+      7.10- 7.17 BULLET j620 ?: no damage
+* a002_3010  ~4.37s
+      1.43- 1.57 HIT j800 Ceiling Pincer: 180 physical
+      4.03-99.00 CANCEL
+* a002_3011  ~3.37s
+      1.50- 1.60 HIT j810 Ceiling Pincer: 180 physical
+      2.93-99.00 CANCEL
+* a002_3012  ~5.40s
+      3.10- 3.23 HIT j820 Ceiling Pincer: 180 physical
+      4.03-99.00 CANCEL
+* a002_3013  ~3.83s
+* a002_3014  ~5.40s
+* a002_3015  ~10.97s
+      4.03- 4.10 BULLET j600 Bullet: 100 physical
+      4.53- 4.60 BULLET j600 Bullet: 100 physical
+      5.03- 5.10 BULLET j600 Bullet: 100 physical
+      5.53- 5.60 BULLET j600 Bullet: 100 physical
+  a002_4120  ~10.33s
+      7.70- 7.80 SPFX 16713
+      7.90-99.00 CANCEL
+  a002_4121  ~5.20s
+      3.47- 3.57 SPFX 16713
+      3.67-99.00 CANCEL
+  a002_5000  ~5.37s
+      0.20-99.00 CANCEL
+  a002_5001  ~5.37s
+      0.20-99.00 CANCEL
+  a002_5002  ~5.37s
+      0.20-99.00 CANCEL
+  a002_5003  ~5.37s
+      0.20-99.00 CANCEL
+  a002_8700  ~4.00s
+      0.00-99.00 SPFX 50
+      3.63-99.00 CANCEL
+  a002_10000  ~5.67s
+  a002_10001  ~0.00s
+  a002_20000  ~1.70s
+  a002_20004  ~7.77s
+      2.77- 2.90 HIT j270 Hand Grab: 150 physical + 150 magic
+      5.50- 5.60 SPFX 16713
+      5.67-99.00 CANCEL
+* a002_20005  ~6.03s
+      4.33-99.00 CANCEL
+  a002_20010  ~1.70s
+  a002_30000  ~0.67s
+      0.00-99.00 SPFX 5080
+  a002_30004  ~5.27s
+      0.00-99.00 SPFX 5080
+  a002_30005  ~5.37s
+      0.00-99.00 SPFX 5080
+* a003_3004  ~4.70s
+* a003_3005  ~5.57s
+* a003_3011  ~7.70s
+* a003_3012  ~6.03s
+      2.80- 2.90 BULLET j220 Laser: 250 magic
+      5.50-99.00 CANCEL
+* a003_3017  ~5.83s
+      1.33-99.00 SPFX 5038
+      2.77- 2.90 HIT j270 Hand Grab: 150 physical + 150 magic
+      5.47- 5.57 SPFX 16714
+      5.67-99.00 CANCEL
+* a003_3026  ~5.07s
+  a003_4120  ~10.33s
+      0.00-99.00 SPFX 5038
+      7.70- 7.80 SPFX 16713
+      7.90-99.00 CANCEL
+  a003_4121  ~5.20s
+      0.00-99.00 SPFX 5038
+      3.47- 3.57 SPFX 16713
+      3.67-99.00 CANCEL
+  a003_5000  ~0.00s
+  a003_5001  ~0.00s
+  a003_5002  ~0.00s
+  a003_5003  ~0.00s

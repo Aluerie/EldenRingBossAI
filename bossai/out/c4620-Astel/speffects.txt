@@ -1,0 +1,64 @@
+id	name
+31	Behavior - Counter Frames
+36
+46
+50
+441
+1000
+3000	[Item] Full Heal
+4301	Enemy: Fade After Death (Boss)
+5025
+5026
+5027
+5030
+5031
+5032
+5033
+5035
+5036
+5037
+5038
+5039
+5080
+5081	PLAN_SP_EFFECT_INITIAL_STANDBY
+5300	No Stag
+5360	No Stag
+5402	Animation Offset +2m - Generic
+5403	Animation Offset +3m - Generic
+5800
+5841
+5843
+5906
+5916
+5950
+5980
+7050	Area Scaling - Tier 06 (Ainsel River)
+7080	Area Scaling - Tier 09 (Altus Plateau)
+7110	Area Scaling - Tier 12 (Volcano Manor / Deeproot Depths / Nokstella)
+7160	Area Scaling - Tier 17 (Consecrated Snowfield)
+16500
+16710
+16711
+16712
+16713
+16714
+16720
+16721
+16722
+16723
+16740
+16741
+16744
+16746
+16747
+20005	NPC: Poison
+20015	NPC: Poison
+20016	NPC: Poison
+90030	NPC: Disable Death Blight
+90040	NPC: Disable Frostbite
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95000
+297810	[Spirit Summon]

@@ -1,0 +1,1869 @@
+{
+ "boss": "Radagon of the Golden Order",
+ "chr": "c2190",
+ "scripts": {
+  "": "c2190/219000"
+ },
+ "tags": {
+  "p2": "Phase 2+"
+ },
+ "acts": {
+  "A1": {
+   "n": "Hammer swing",
+   "m": "a3000 → follow-up",
+   "cd": "10 s",
+   "d": "Walks to 4.5 m. 749 damage. Opens the hammer combo."
+  },
+  "A2": {
+   "n": "Quick swing",
+   "m": "a3004 → follow-up",
+   "cd": "10 s",
+   "d": "Walks to about 2 m. 637 damage."
+  },
+  "A3": {
+   "n": "Heavy swing",
+   "m": "a3007 → follow-up",
+   "cd": "10 s",
+   "d": "Walks to about 4.5 m. 861 damage."
+  },
+  "A4": {
+   "n": "Holy slam",
+   "m": "a3009 → follow-up",
+   "cd": "10 s",
+   "d": "Walks to about 5 m. 1124 damage, half of it holy, and a shockwave of light (749)."
+  },
+  "A5": {
+   "n": "Far swing",
+   "m": "a3011 → follow-up",
+   "cd": "10 s",
+   "d": "Walks to 7.5 m. 749 damage, then the follow-ups of A1."
+  },
+  "A8": {
+   "n": "Leaping grab",
+   "m": "a3014 → stomp",
+   "cd": "10 s",
+   "t": [
+    "grab"
+   ],
+   "d": "Walks to 5 m. The burst of light in his hand deals 637, the throw 1910. 40% of the time a stomp (a3016) follows if you are within 5 m."
+  },
+  "A9": {
+   "n": "Spear throw",
+   "m": "a3015 → follow-up",
+   "cd": "10 s",
+   "d": "A thrown spear of light: 1011 holy, a burst where it lands (899 physical), and the spot bursts again 1.5 s later (1011 holy)."
+  },
+  "A10": {
+   "n": "Stomp",
+   "m": "a3016 → follow-up",
+   "cd": "30 s",
+   "d": "637 damage; from phase 2 on it reaches farther and deals 861."
+  },
+  "A12": {
+   "n": "Flying slam",
+   "m": "a3031 → a3018",
+   "cd": "30 s",
+   "d": "Closer than 4 m he first stamps a blast of light (637 holy), and the slam only follows if you are within 10 m. The slam deals 1348, its blast 974. In phase 1 it starts phase 2."
+  },
+  "A13": {
+   "n": "Slam with waves",
+   "m": "a3019",
+   "cd": "10 s",
+   "d": "1124 damage, half of it holy, and two waves of light (749 each)."
+  },
+  "A14": {
+   "n": "Leaping slam",
+   "m": "a3021",
+   "cd": "10 s",
+   "d": "1273 damage. If you are within 8 m one second in, it turns into the early slam (a3032)."
+  },
+  "A15": {
+   "n": "Planted spear",
+   "m": "a3022",
+   "cd": "10 s",
+   "d": "Walks to 2 m. A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+  },
+  "A16": {
+   "n": "Three shatters",
+   "m": "a20006 → a3037",
+   "cd": "80 s",
+   "d": "Within 5 m he warps away first (487 holy). Then three blasts, 2.3, 4.1 and 7.9 s in: 974 holy and 936 physical each. In phase 2 it starts phase 3."
+  },
+  "A17": {
+   "n": "Fast strike",
+   "m": "a3026 → follow-up",
+   "cd": "10 s",
+   "d": "Walks to 5 m. 749 damage."
+  },
+  "A18": {
+   "n": "Small spears",
+   "m": "a3020 → follow-up",
+   "cd": "10 s, but only after a3024",
+   "d": "Small spears of light, one and then a spread of up to four, 449 holy each."
+  },
+  "A19": {
+   "n": "Flying spears",
+   "m": "a3027 → warp",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "A cloud of small spears that fly at you and burst, 449 holy each. Only plays if you are to his left."
+  },
+  "A20": {
+   "n": "Ground of light, right",
+   "m": "a3028 → follow-up",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "1124 damage, half of it holy, then light spreads over the ground (749). Only plays if you are to his right."
+  },
+  "A21": {
+   "n": "Ground of light, left",
+   "m": "a3029 → follow-up",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "1124 damage, half of it holy, then light spreads over the ground (749). Only plays if you are to his left."
+  },
+  "A22": {
+   "n": "Spear throw, right",
+   "m": "a3030 → leaping slam",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "A thrown spear of light: 1011 holy, a burst where it lands (899 physical), and the spot bursts again 1.5 s later (1011 holy). Only plays if you are to his right."
+  },
+  "A23": {
+   "n": "Warp in",
+   "m": "a20001 → a20003 / a20004 / a20005",
+   "t": [
+    "p2"
+   ],
+   "d": "The warp itself deals 487 holy. He attacks as he appears if you are within 5 m."
+  },
+  "A24": {
+   "n": "Warp away",
+   "m": "a20006 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "The warp deals 487 holy."
+  },
+  "A30": {
+   "n": "Walk up",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks towards you for 1 s; 2.5 s as the first action of the fight."
+  },
+  "A31": {
+   "n": "Guarded walk",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks up to you behind his guard for up to 3 s. The only time he guards."
+  },
+  "A33": {
+   "n": "Strafe, then attack",
+   "m": "walk → A9 / A14 / A18 / A3 / A15",
+   "mv": 1,
+   "d": "Circles you for 0.8–1.5 s. Then by the distance when he started: 10 m+ A9; 5–10 m A14 or A18; closer A3 or A15, 50% each."
+  },
+  "A34": {
+   "n": "Turn around",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "a3001": {
+   "n": "Second swing",
+   "m": "a3001",
+   "d": "749 damage."
+  },
+  "a3002": {
+   "n": "Slam",
+   "m": "a3002",
+   "d": "899 damage and a shockwave (562); from phase 2 on 1049, half of it holy, and 749."
+  },
+  "a3003": {
+   "n": "Delayed slam",
+   "m": "a3003",
+   "d": "899 damage and a shockwave (562); from phase 2 on 1049, half of it holy, and 749."
+  },
+  "a3005": {
+   "n": "Follow-up swing",
+   "m": "a3005",
+   "d": "749 damage. In phase 3 he warps in after it 80% of the time."
+  },
+  "a3006": {
+   "n": "Holy slam finisher",
+   "m": "a3006",
+   "d": "1124 damage, half of it holy, and a blast (749)."
+  },
+  "a3008": {
+   "n": "Slam after the heavy swing",
+   "m": "a3008",
+   "d": "749 damage and a shockwave (562); from phase 2 on 899, half of it holy, and 749."
+  },
+  "a3009": {
+   "n": "Holy slam",
+   "m": "a3009",
+   "d": "1124 damage, half of it holy, and a shockwave of light (749)."
+  },
+  "a3010": {
+   "n": "Slam with a ground wave",
+   "m": "a3010",
+   "d": "1124 damage, half of it holy, then light runs along the ground (749)."
+  },
+  "a3014": {
+   "n": "Leaping grab",
+   "m": "a3014",
+   "t": [
+    "grab"
+   ],
+   "d": "The burst of light in his hand deals 637, the throw 1910."
+  },
+  "a3015": {
+   "n": "Spear throw",
+   "m": "a3015",
+   "d": "A thrown spear of light: 1011 holy, a burst where it lands (899 physical), and the spot bursts again 1.5 s later (1011 holy)."
+  },
+  "a3016": {
+   "n": "Stomp",
+   "m": "a3016",
+   "d": "637 damage; from phase 2 on 861 over a larger area."
+  },
+  "a3017": {
+   "n": "Grab out of his guard",
+   "m": "a3017",
+   "t": [
+    "grab"
+   ],
+   "d": "The burst of light in his hand deals 637, the throw 1910."
+  },
+  "a3018": {
+   "n": "Flying slam",
+   "m": "a3018",
+   "t": [
+    "p2"
+   ],
+   "d": "1348 damage and a blast (974)."
+  },
+  "a3021": {
+   "n": "Leaping slam",
+   "m": "a3021",
+   "d": "1273 damage. If you are within 8 m one second in, it turns into the early slam (a3032)."
+  },
+  "a3022": {
+   "n": "Planted spear",
+   "m": "a3022",
+   "d": "A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+  },
+  "a3024": {
+   "n": "Small spears",
+   "m": "a3024",
+   "d": "Small spears of light, one and then a spread of up to four, 449 holy each."
+  },
+  "a3025": {
+   "n": "More small spears",
+   "m": "a3025",
+   "d": "Small spears of light, one and then a spread of up to four, 449 holy each."
+  },
+  "a3026": {
+   "n": "Fast strike",
+   "m": "a3026",
+   "d": "749 damage."
+  },
+  "a3027": {
+   "n": "Flying spears",
+   "m": "a3027",
+   "t": [
+    "p2"
+   ],
+   "d": "A cloud of small spears, 449 holy each."
+  },
+  "a3028": {
+   "n": "Ground of light, right",
+   "m": "a3028",
+   "t": [
+    "p2"
+   ],
+   "d": "1124 damage, half of it holy, then light spreads over the ground (749)."
+  },
+  "a3029": {
+   "n": "Ground of light, left",
+   "m": "a3029",
+   "t": [
+    "p2"
+   ],
+   "d": "1124 damage, half of it holy, then light spreads over the ground (749)."
+  },
+  "a3030": {
+   "n": "Spear throw, right",
+   "m": "a3030",
+   "t": [
+    "p2"
+   ],
+   "d": "A thrown spear of light: 1011 holy, a burst where it lands (899 physical), and the spot bursts again 1.5 s later (1011 holy)."
+  },
+  "a3032": {
+   "n": "Early slam",
+   "m": "a3032",
+   "d": "1273 damage, half a second after the switch."
+  },
+  "a3033": {
+   "n": "Grab after a parry",
+   "m": "a3033",
+   "t": [
+    "grab"
+   ],
+   "d": "The burst of light in his hand deals 637, the throw 1910."
+  },
+  "a3034": {
+   "n": "Planted spear after a parry",
+   "m": "a3034",
+   "d": "A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+  },
+  "a3035": {
+   "n": "Second spear throw",
+   "m": "a3035",
+   "d": "The same spear as a3015, thrown faster."
+  },
+  "a3036": {
+   "n": "Planted spear",
+   "m": "a3036",
+   "t": [
+    "p3"
+   ],
+   "d": "A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+  },
+  "a20001": {
+   "n": "Warp in",
+   "m": "a20001 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "The warp itself deals 487 holy."
+  },
+  "a20006": {
+   "n": "Warp away",
+   "m": "a20006 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "The warp deals 487 holy."
+  },
+  "a20003": {
+   "n": "Swing out of the warp",
+   "m": "a20003",
+   "t": [
+    "p2"
+   ],
+   "d": "749 damage. Goes on like the second swing (a3001)."
+  },
+  "a20004": {
+   "n": "Slam out of the warp",
+   "m": "a20004",
+   "t": [
+    "p2"
+   ],
+   "d": "1049 damage, half of it holy, and a shockwave (749). Goes on like the slam (a3002)."
+  },
+  "a20005": {
+   "n": "Planted spear out of the warp",
+   "m": "a20005",
+   "t": [
+    "p2"
+   ],
+   "d": "A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "You getting up, or in a knockdown or a throw?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "also": "also cuts off a combo he is in"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "First action of the fight?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 1, his HP at 70% or less?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "also": "starts phase 2"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, his HP at 40% or less?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "also": "starts phase 3"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him (90°)?",
+     "kids": [
+      [
+       "5 m+",
+       {
+        "pick": [
+         {
+          "a": "A34"
+         }
+        ]
+       }
+      ],
+      [
+       "under 5 m",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 40,
+          "also": "30 in phase 3"
+         },
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A23",
+          "w": 30,
+          "only": "phase 2 or 3"
+         },
+         {
+          "a": "A2",
+          "w": 20,
+          "also": "10 in phase 3"
+         },
+         {
+          "a": "A24",
+          "w": 10,
+          "only": "phase 2 or 3"
+         },
+         {
+          "a": "A34",
+          "w": 10,
+          "also": "30 in phase 3"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 1, distance?",
+     "kids": [
+      [
+       "8 m+",
+       {
+        "pick": [
+         {
+          "a": "A9",
+          "w": 30
+         },
+         {
+          "a": "A14",
+          "w": 30
+         },
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A18",
+          "w": 20
+         },
+         {
+          "a": "A33",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "5–8 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 30
+         },
+         {
+          "a": "A17",
+          "w": 30
+         },
+         {
+          "a": "A18",
+          "w": 20
+         },
+         {
+          "a": "A33",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 10
+         },
+         {
+          "a": "A8",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A30",
+          "w": 20
+         },
+         {
+          "a": "A10",
+          "w": 10
+         },
+         {
+          "a": "A17",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "under 3 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A10",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A30",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, distance?",
+     "kids": [
+      [
+       "8 m+",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A9",
+          "w": 20
+         },
+         {
+          "a": "A14",
+          "w": 20
+         },
+         {
+          "a": "A18",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A33",
+          "w": 20
+         },
+         {
+          "a": "A19",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A20",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A21",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         }
+        ]
+       }
+      ],
+      [
+       "5–8 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 30
+         },
+         {
+          "a": "A17",
+          "w": 30
+         },
+         {
+          "a": "A18",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A33",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 10
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A19",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A20",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A21",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A30",
+          "w": 20
+         },
+         {
+          "a": "A10",
+          "w": 10
+         },
+         {
+          "a": "A17",
+          "w": 10
+         },
+         {
+          "a": "A19",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A20",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A21",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         }
+        ]
+       }
+      ],
+      [
+       "under 3 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A10",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A30",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A19",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A20",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A21",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 3, distance?",
+     "kids": [
+      [
+       "8 m+",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A18",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A5",
+          "w": 10
+         },
+         {
+          "a": "A9",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 10
+         },
+         {
+          "a": "A19",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A20",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A21",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         }
+        ]
+       }
+      ],
+      [
+       "3–8 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A12",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A1",
+          "w": 15
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A3",
+          "w": 10
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A15",
+          "w": 10
+         },
+         {
+          "a": "A18",
+          "w": 10
+         },
+         {
+          "a": "A19",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A20",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A21",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         }
+        ]
+       }
+      ],
+      [
+       "under 3 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A10",
+          "w": 10
+         },
+         {
+          "a": "A12",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         },
+         {
+          "a": "A15",
+          "w": 10
+         },
+         {
+          "a": "A19",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A20",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A21",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "only": "20 s after an A12, 15 s after any of A19–A22"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "hammer": {
+   "start": "A hammer attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After a first swing (a3000, a3011)",
+      "kids": [
+       [
+        "3–10 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ],
+       [
+        "3–10 m, phase 2 or 3",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 50
+          },
+          {
+           "a": "a20001",
+           "p": 31
+          },
+          {
+           "a": "a20006",
+           "p": 19
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3 m, phase 1 or 2",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 70
+          },
+          {
+           "a": "a3003",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3 m, phase 3",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 40
+          },
+          {
+           "a": "a20001",
+           "p": 25
+          },
+          {
+           "a": "a20006",
+           "p": 20
+          },
+          {
+           "a": "a3003",
+           "p": 15
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a second swing (a3001, a20003)*",
+      "kids": [
+       [
+        "3–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 70
+          },
+          {
+           "a": "a3026",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3 m",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 70
+          },
+          {
+           "a": "a3016",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a slam (a3002, a20004)*",
+      "kids": [
+       [
+        "≤ 7 m",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 50,
+           "also": "otherwise he picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the quick swing (a3004)",
+      "kids": [
+       [
+        "4–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 60
+          },
+          {
+           "a": "a3005",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 4 m",
+        {
+         "pick": [
+          {
+           "a": "a3005",
+           "p": 70
+          },
+          {
+           "a": "a3006",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the heavy swing (a3007) or the ground of light, right (a3028)",
+      "kids": [
+       [
+        "3–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3021",
+           "p": 60
+          },
+          {
+           "a": "a3024",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3 m",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 70
+          },
+          {
+           "a": "a3024",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a big slam (a3009, a3021, a3029, a3032)*",
+      "kids": [
+       [
+        "≤ 7 m",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 70
+          },
+          {
+           "a": "a3003",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "1 s into a leaping slam (a3021): you within 8 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3032"
+          }
+         ]
+        }
+       ],
+       [
+        "no",
+        {
+         "note": "The leap goes the whole way"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a stomp (a3016)*",
+      "kids": [
+       [
+        "3–10 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3021"
+          }
+         ]
+        }
+       ],
+       [
+        "3–10 m, phase 2 or 3",
+        {
+         "pick": [
+          {
+           "a": "a3021",
+           "p": 74
+          },
+          {
+           "a": "a20001",
+           "p": 26
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 50
+          },
+          {
+           "a": "a3026",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3 m, phase 2 or 3",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 40
+          },
+          {
+           "a": "a3026",
+           "p": 34
+          },
+          {
+           "a": "a20001",
+           "p": 26
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a fast strike (a3026)*",
+      "kids": [
+       [
+        "≤ 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 60
+          },
+          {
+           "a": "a3014",
+           "p": 40
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "holy": {
+   "start": "A spear, warp or grab reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After a spear throw (a3015)*",
+      "kids": [
+       [
+        "15 m+",
+        {
+         "pick": [
+          {
+           "a": "a3035"
+          }
+         ]
+        }
+       ],
+       [
+        "3–15 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3021"
+          }
+         ]
+        }
+       ],
+       [
+        "3–15 m, phase 2 or 3",
+        {
+         "pick": [
+          {
+           "a": "a3035",
+           "p": 40
+          },
+          {
+           "a": "a20001",
+           "p": 31
+          },
+          {
+           "a": "a3021",
+           "p": 29
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the second spear throw (a3035), phase 3",
+      "kids": [
+       [
+        "≤ 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "p": 70
+          },
+          {
+           "a": "a20001",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "farther",
+        {
+         "pick": [
+          {
+           "a": "a20001"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After small spears (a3020, a3024)",
+      "kids": [
+       [
+        "5 m+",
+        {
+         "pick": [
+          {
+           "a": "a3015",
+           "p": 60
+          },
+          {
+           "a": "a3025",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 50
+          },
+          {
+           "a": "a3026",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After more small spears (a3025)",
+      "kids": [
+       [
+        "5 m+, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3021"
+          }
+         ]
+        }
+       ],
+       [
+        "5 m+, phase 2 or 3",
+        {
+         "pick": [
+          {
+           "a": "a20001",
+           "p": 30
+          },
+          {
+           "a": "a3021",
+           "p": 20
+          },
+          {
+           "a": "a3018",
+           "p": 10
+          },
+          {
+           "a": "a3027",
+           "p": 10
+          },
+          {
+           "a": "a3028",
+           "p": 10
+          },
+          {
+           "a": "a3029",
+           "p": 10
+          },
+          {
+           "a": "a3030",
+           "p": 10
+          }
+         ]
+        }
+       ],
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3021",
+           "p": 50
+          },
+          {
+           "a": "a3026",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the flying spears (a3027)",
+      "kids": [
+       [
+        "3 m+",
+        {
+         "pick": [
+          {
+           "a": "a20001"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the spear throw to his right (a3030)",
+      "kids": [
+       [
+        "3 m+",
+        {
+         "pick": [
+          {
+           "a": "a3021"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a planted spear (a3022, a3034, a3036, a20005) or the follow-up swing (a3005), phase 3",
+      "kids": [
+       [
+        "any distance",
+        {
+         "pick": [
+          {
+           "a": "a20001",
+           "p": 80,
+           "also": "otherwise he picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a warp in (a20001)",
+      "kids": [
+       [
+        "≤ 5 m",
+        {
+         "pick": [
+          {
+           "a": "a20003",
+           "p": 40
+          },
+          {
+           "a": "a20004",
+           "p": 30
+          },
+          {
+           "a": "a20005",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "farther",
+        {
+         "note": "He picks a new action"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a warp away (a20006)",
+      "kids": [
+       [
+        "5 m+",
+        {
+         "pick": [
+          {
+           "a": "a3015",
+           "p": 40
+          },
+          {
+           "a": "a3021",
+           "p": 40
+          },
+          {
+           "a": "a3025",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 50
+          },
+          {
+           "a": "a3026",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "As a grab ends (a3014, a3017)",
+      "kids": [
+       [
+        "≤ 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3016",
+           "p": 40,
+           "also": "otherwise he picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react": {
+   "start": "Something happens to him or to you",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You parry him, 1st or 2nd time?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3033",
+           "p": 41
+          },
+          {
+           "a": "a3034",
+           "p": 40,
+           "also": "19%: neither, he picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You shoot or cast from 3.5 m or farther?",
+      "kids": [
+       [
+        "80% of the time",
+        {
+         "pick": [
+          {
+           "a": "A31"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "He blocks your attack (only during A31)",
+      "kids": [
+       [
+        "≤ 8 m",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "p": 70
+          },
+          {
+           "a": "a3025",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "farther",
+        {
+         "pick": [
+          {
+           "a": "a3015",
+           "p": 60
+          },
+          {
+           "a": "a3025",
+           "p": 40
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Your guard breaks during the ground wave slam (a3010), you within 4 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3022",
+           "only": "15 s since the last one"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

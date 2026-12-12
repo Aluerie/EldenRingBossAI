@@ -15,6 +15,10 @@
 
 - [ ] Margit: same model, script `213000_battle.lua` (already extracted), animation group `a002_`. His cards would be `SA…`, or a chart file of his own.
 
+## 🌌 Astel
+
+- [ ] Find what chains `a20005` into `a20006` (Stars of Darkness calling his copies). Neither the AI script nor `c9997.hks` names it.
+
 ## 📊 Stats
 
 - [ ] A stats box like Sekiro's, with NG+ scaling, instead of the hand-written table.

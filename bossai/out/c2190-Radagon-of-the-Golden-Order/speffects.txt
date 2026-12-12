@@ -1,0 +1,59 @@
+id	name
+30	HKS - Unk Throw Def Invalid
+31	Behavior - Counter Frames
+36
+40
+41
+50
+52
+1000
+3000	[Item] Full Heal
+5033
+5360	No Stag
+5890
+5980
+6031	Enemy - Parry Resistance +2 (3 parries before riposte)
+7170	Area Scaling - Tier 18 (Mohgwyn Palace)
+9910
+18550
+18551
+18552
+18553
+18554
+18555
+18556
+18557
+18558
+18559
+18561
+18562
+18563
+18564
+18565
+18566
+18567
+18568
+18569
+18580
+18581
+18582
+18583
+18584
+18585
+18588
+18589
+18590
+18591
+20001	NPC: Poison
+20002	NPC: Poison
+20003	NPC: Poison
+20004	NPC: Poison
+20005	NPC: Poison
+20006	NPC: Poison
+90020	NPC: Disable Blood Loss
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95010
