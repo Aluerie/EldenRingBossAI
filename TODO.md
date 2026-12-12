@@ -2,7 +2,7 @@
 
 ## 🎞️ Clips
 
-- [x] An animation logger for Elden Ring: the **Log** checkbox on the `current-animation` branch of the TarnishedTool fork.
+- [x] An animation logger for Elden Ring: the **Log** checkbox on the `dev` branch of the TarnishedTool fork.
 - [ ] Check the log in game: `npc_id` should be `21300534` for Morgott, and his animations should carry their group (`1003008`, not `3008`).
 - [ ] Create the EldenRingClips repo with GitHub Pages on, before the first `clips push`.
 

@@ -6,7 +6,7 @@ The clips are cut out of screen recordings using an animation log. The log says 
 
 ## 🧰 Setup
 
-- **TarnishedTool with the animation log**: the `current-animation` branch of [the fork](https://github.com/Aluerie/TarnishedTool/tree/current-animation). Its **Log** checkbox is on the Target tab, next to **Current Animation**; target options must be on.
+- **TarnishedTool with the animation log**: [the fork](https://github.com/Aluerie/TarnishedTool)'s `dev` branch. Its **Log** checkbox is on the Target tab, next to **Current Animation**; target options must be on.
 - **OBS** recording to `D:\recordings`, with **Tools → WebSocket Server Settings → Enable WebSocket server** on. Put the server password in `~\.obs-websocket-password` (only the password, one line); it never goes in the repo.
 - **ffmpeg** on the `PATH`. With an NVIDIA GPU it decodes the recordings on the GPU, about 3× faster.
 - `uv sync --group clips`.
