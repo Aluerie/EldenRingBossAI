@@ -98,7 +98,7 @@ The same checks for the rest of his attacks.
 
 <div class="bossai" data-boss="c2190" data-chart="react"></div>
 
-- **Parries.** The first two parries only stagger him, and he answers them with a grab or a planted spear 81% of the time. The third opens him to a riposte.
+- **When you parry him.** Your first two parries of his attacks only stagger him, and he answers them with a grab or a planted spear 81% of the time. The third opens him to a riposte. He never parries you.
 - **Guard.** He guards only while he walks up to you after a projectile, and his guard blocks 90% of the damage. A hit on it triggers the follow-up above.
 
 ## 🚪 Map events: outside the AI script

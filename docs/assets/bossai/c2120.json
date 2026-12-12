@@ -1,0 +1,2441 @@
+{
+ "boss": "Malenia",
+ "chr": "c2120",
+ "scripts": {
+  "": "c2120/212000"
+ },
+ "tags": {
+  "hp": "HP ≤ 72% the first time"
+ },
+ "acts": {
+  "A1": {
+   "n": "Slash",
+   "m": "a3000 → follow-up",
+   "d": "Comes to 4.5 m. 911 damage."
+  },
+  "A2": {
+   "n": "Quick slash",
+   "m": "a3024 → follow-up",
+   "d": "Comes to 3 m. 759 damage."
+  },
+  "A3": {
+   "n": "Heavy double slash",
+   "m": "a3011 → a3012",
+   "cd": "12 s, hard",
+   "d": "Comes to 3 m. She waits 2.4 s, then 1215 and 1366 damage. The second slash comes if you are within 24 m. Heals her 3.2% per hit."
+  },
+  "A4": {
+   "n": "Dashing slash",
+   "m": "a3008 → follow-up",
+   "cd": "8 s, hard",
+   "d": "Goes to 7 m, then dashes 12 m. 759 damage."
+  },
+  "A7": {
+   "n": "Circle step, left",
+   "m": "a3025 → a3028",
+   "cd": "6 s, hard",
+   "d": "Comes to 3 m, then steps 7 m around you to her left, and slashes if you are within 6.3 m. 759 damage."
+  },
+  "A8": {
+   "n": "Circle step, right",
+   "m": "a3026 → a3029",
+   "cd": "6 s, hard",
+   "d": "Comes to 3 m, then steps 9 m around you to her right, and slashes if you are within 6.3 m. 759 damage."
+  },
+  "A9": {
+   "n": "Four-slash dash",
+   "m": "a3030",
+   "cd": "6 s, hard",
+   "d": "Comes to 5.3 m, then four slashes over 13 m, 531 damage each."
+  },
+  "A10": {
+   "n": "Thrust",
+   "m": "a3016",
+   "cd": "6 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "Runs to 2.4 m. 1215 damage. In phase 2 rot butterflies burst with it (683 holy). 49% of the time she breaks off before the hit and dashes in with a3031 instead, if you are 3.4–8.3 m away."
+  },
+  "A11": {
+   "n": "Broken-off thrust",
+   "m": "a3016 → a3031 → follow-up",
+   "cd": "6 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "Comes to 5 m. Starts the thrust, but always cuts it short before it hits and dashes 7 m into a slash. 759 damage."
+  },
+  "A12": {
+   "n": "Flying thrusts",
+   "m": "a3017 → a3032",
+   "cd": "10 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "Runs to 18.5 m. A leap of 16 m (987), then a thrust (1594). 5 m or farther after the first hit, the thrust becomes a 16 m dash."
+  },
+  "A13": {
+   "n": "Clones",
+   "m": "a3037",
+   "cd": "36 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "Four clones attack one after another (987 and 1594 damage each), then she charges herself (1594). The big hits heal her 10.6% each."
+  },
+  "A14": {
+   "n": "Scarlet Aeonia",
+   "m": "a3019",
+   "cd": "36 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "She rises, dives 18 m (1518 damage), and 1.5 s later the flower blooms (1822) and rots the ground. Inside the flower she takes 30% less damage."
+  },
+  "A15": {
+   "n": "Grab",
+   "m": "a3022 → follow-up",
+   "cd": "24 s, hard",
+   "t": [
+    "grab"
+   ],
+   "d": "Comes to 3 m, then lunges 9 m. 190 damage and, if it catches you, 2315 and 10.6% of her HP back."
+  },
+  "A16": {
+   "n": "Flurry of slashes",
+   "m": "a3038",
+   "cd": "28 s, hard",
+   "t": [
+    "hp"
+   ],
+   "d": "Comes to 9.6 m. She hangs in the air for 2 s, then four rushes over about 50 m: ten slashes, 531 each, most with a second hit in a wider area (380 each)."
+  },
+  "A22": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 2–3 s. Ends early if you come within 3 m; 8 m when she started farther away than 8.5 m."
+  },
+  "A23": {
+   "n": "Step in",
+   "m": "a6000 → kick / step",
+   "cd": "5 s, hard",
+   "mv": 1,
+   "d": "One quick step of 7.5 m. With you in front of her within 4.2 m it turns into a kick at once."
+  },
+  "a3001": {
+   "n": "Second slash",
+   "m": "a3001 → follow-up",
+   "d": "873 damage."
+  },
+  "a3002": {
+   "n": "Turning slash",
+   "m": "a3002 → follow-up",
+   "d": "835 damage."
+  },
+  "a3003": {
+   "n": "Third slash",
+   "m": "a3003 → follow-up",
+   "d": "835 damage."
+  },
+  "a3004": {
+   "n": "Slash and thrust",
+   "m": "a3004",
+   "d": "759 and 1215 damage. In phase 2 rot butterflies burst with it (683 holy)."
+  },
+  "a3005": {
+   "n": "Delayed slash",
+   "m": "a3005 → follow-up",
+   "d": "Comes a full second later than a3001. 911 damage."
+  },
+  "a3006": {
+   "n": "Long leap",
+   "m": "a3006",
+   "d": "She crouches for 2 s, then crosses 24 m: 1101 and 1366 damage. In phase 2 rot butterflies burst with it (683 holy)."
+  },
+  "a3008": {
+   "n": "Dashing slash",
+   "m": "a3008 → follow-up",
+   "d": "Dashes 12 m. 759 damage."
+  },
+  "a3009": {
+   "n": "Late slash",
+   "m": "a3009 → follow-up",
+   "d": "911 damage. Goes on like the first slash (a3000)."
+  },
+  "a3013": {
+   "n": "Lunge",
+   "m": "a3013",
+   "d": "A charged thrust, 11 m. 1518 damage, heals her 6.4%."
+  },
+  "a3014": {
+   "n": "Lunge",
+   "m": "a3014 → follow-up",
+   "d": "A charged thrust, 11 m. 1518 damage, heals her 6.4%."
+  },
+  "a3015": {
+   "n": "Leap back",
+   "m": "a3015 → follow-up",
+   "mv": 1,
+   "d": "Jumps 10.5 m back. No attack."
+  },
+  "a3016": {
+   "n": "Thrust",
+   "m": "a3016",
+   "t": [
+    "p2"
+   ],
+   "d": "1215 damage. In phase 2 rot butterflies burst with it (683 holy)."
+  },
+  "a3017": {
+   "n": "Flying thrusts",
+   "m": "a3017 → a3032",
+   "t": [
+    "p2"
+   ],
+   "d": "A leap of 16 m (987), then a thrust (1594)."
+  },
+  "a3019": {
+   "n": "Scarlet Aeonia",
+   "m": "a3019",
+   "t": [
+    "p2"
+   ],
+   "d": "The dive deals 1518, the bloom 1822."
+  },
+  "a3020": {
+   "n": "Kick",
+   "m": "a3020 → follow-up",
+   "d": "531 damage, but more than ten times the stamina damage of a slash to a guard."
+  },
+  "a3021": {
+   "n": "Kick out of a stagger",
+   "m": "a3021",
+   "t": [
+    "p2"
+   ],
+   "d": "531 damage. Covers 7 m."
+  },
+  "a3022": {
+   "n": "Grab",
+   "m": "a3022 → follow-up",
+   "t": [
+    "grab"
+   ],
+   "d": "Lunges 9 m. 190 damage and, if it catches you, 2315."
+  },
+  "a3024": {
+   "n": "Quick slash",
+   "m": "a3024 → follow-up",
+   "d": "759 damage."
+  },
+  "a3025": {
+   "n": "Circle step, left",
+   "m": "a3025 → a3028",
+   "d": "Steps around you, then 759 damage."
+  },
+  "a3026": {
+   "n": "Circle step, right",
+   "m": "a3026 → a3029",
+   "d": "Steps around you, then 759 damage."
+  },
+  "a3027": {
+   "n": "Slash and leap back",
+   "m": "a3027",
+   "d": "759 damage while she jumps 6 m back."
+  },
+  "a3030": {
+   "n": "Four-slash dash",
+   "m": "a3030 → follow-up",
+   "d": "Four slashes over 13 m, 531 damage each."
+  },
+  "a3031": {
+   "n": "Dash out of the thrust",
+   "m": "a3031 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "759 damage."
+  },
+  "a3032": {
+   "n": "Dashing thrust",
+   "m": "a3032",
+   "t": [
+    "p2"
+   ],
+   "d": "16 m in half a second. 1594 damage, heals her 10.6%."
+  },
+  "a3033": {
+   "n": "Delayed four-slash dash",
+   "m": "a3033",
+   "d": "Three slashes like a3030, then a late fourth. 531 each, the last 1063."
+  },
+  "a3034": {
+   "n": "Four slashes",
+   "m": "a3034 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "Over 8 m, 531 damage each."
+  },
+  "a3036": {
+   "n": "Slash and step back",
+   "m": "a3036 → follow-up",
+   "d": "873 damage, and she ends 1.5 m farther back."
+  },
+  "a3037": {
+   "n": "Clones",
+   "m": "a3037",
+   "t": [
+    "p2"
+   ],
+   "d": "Four clones (987 and 1594 damage each), then her own charge (1594)."
+  },
+  "a3038": {
+   "n": "Flurry of slashes",
+   "m": "a3038",
+   "d": "Ten slashes, 531 each, most with a second hit in a wider area (380 each)."
+  },
+  "a3039": {
+   "n": "Short hop back",
+   "m": "a3039 → counter",
+   "mv": 1,
+   "d": "Hops 3.4 m back and can attack again half a second in. Her HP can't end the phase during the hop."
+  },
+  "a6000": {
+   "n": "Step in",
+   "m": "a6000 → kick / step",
+   "mv": 1,
+   "d": "One quick step of 7.5 m."
+  },
+  "a6002": {
+   "n": "Side step, left",
+   "m": "a6002 → follow-up",
+   "mv": 1,
+   "d": "7.7 m to her left."
+  },
+  "a6003": {
+   "n": "Side step, right",
+   "m": "a6003 → follow-up",
+   "mv": 1,
+   "d": "7.7 m to her right."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "You knocked down or held, within 5 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 50
+         },
+         {
+          "a": "A15",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 1, distance?",
+     "kids": [
+      [
+       "20 m+",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 30
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 15
+         }
+        ]
+       }
+      ],
+      [
+       "11–20 m",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 40,
+          "also": "×2 for 20 s after an a3027"
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 15
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A2",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "5.4–11 m",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 50,
+          "also": "×2 for 20 s after an a3027"
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 15
+         },
+         {
+          "a": "A16",
+          "w": 15,
+          "only": "first use: only at 72% HP or less, at ×20 weight"
+         },
+         {
+          "a": "A1",
+          "w": 8
+         },
+         {
+          "a": "A2",
+          "w": 8
+         }
+        ]
+       }
+      ],
+      [
+       "2.6–5.4 m",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 30,
+          "only": "you aren't behind her"
+         },
+         {
+          "a": "A8",
+          "w": 30,
+          "only": "you aren't behind her"
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A22",
+          "w": 20,
+          "also": "×2 for 20 s after an a3027"
+         },
+         {
+          "a": "A16",
+          "w": 15,
+          "only": "first use: only at 72% HP or less, at ×20 weight"
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A9",
+          "w": 10
+         },
+         {
+          "a": "A15",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "under 2.6 m",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 40,
+          "only": "you aren't behind her"
+         },
+         {
+          "a": "A8",
+          "w": 40,
+          "only": "you aren't behind her"
+         },
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A15",
+          "w": 5
+         },
+         {
+          "a": "A16",
+          "w": 5,
+          "only": "first use: only at 72% HP or less, at ×20 weight"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, distance?",
+     "kids": [
+      [
+       "20 m+",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 40
+         },
+         {
+          "a": "A4",
+          "w": 30
+         }
+        ]
+       }
+      ],
+      [
+       "9.5–20 m",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 30
+         },
+         {
+          "a": "A12",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A3",
+          "w": 15
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10,
+          "only": "first use: only at 64% HP or less, at ×20 weight"
+         },
+         {
+          "a": "A14",
+          "w": 5,
+          "only": "first use: only at 42% HP or less, at ×20 weight"
+         },
+         {
+          "a": "A16",
+          "w": 5,
+          "only": "first use: only at 72% HP or less, at ×20 weight"
+         }
+        ]
+       }
+      ],
+      [
+       "5.4–9.5 m",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 30
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A14",
+          "w": 20,
+          "only": "first use: only at 42% HP or less, at ×20 weight"
+         },
+         {
+          "a": "A3",
+          "w": 15
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10,
+          "only": "first use: only at 64% HP or less, at ×20 weight"
+         },
+         {
+          "a": "A16",
+          "w": 10,
+          "only": "first use: only at 72% HP or less, at ×20 weight"
+         }
+        ]
+       }
+      ],
+      [
+       "2.6–5.4 m",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 30,
+          "only": "you aren't behind her"
+         },
+         {
+          "a": "A8",
+          "w": 30,
+          "only": "you aren't behind her"
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A1",
+          "w": 15
+         },
+         {
+          "a": "A2",
+          "w": 15
+         },
+         {
+          "a": "A16",
+          "w": 15,
+          "only": "first use: only at 72% HP or less, at ×20 weight"
+         },
+         {
+          "a": "A9",
+          "w": 10
+         },
+         {
+          "a": "A11",
+          "w": 10
+         },
+         {
+          "a": "A15",
+          "w": 10
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "also": "×2 for 20 s after an a3027"
+         },
+         {
+          "a": "A14",
+          "w": 10,
+          "only": "first use: only at 42% HP or less, at ×20 weight"
+         }
+        ]
+       }
+      ],
+      [
+       "under 2.6 m",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 40,
+          "only": "you aren't behind her"
+         },
+         {
+          "a": "A8",
+          "w": 40,
+          "only": "you aren't behind her"
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A10",
+          "w": 10
+         },
+         {
+          "a": "A15",
+          "w": 10
+         },
+         {
+          "a": "A16",
+          "w": 10,
+          "only": "first use: only at 72% HP or less, at ×20 weight"
+         },
+         {
+          "a": "A14",
+          "w": 5,
+          "only": "first use: only at 42% HP or less, at ×20 weight"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "slash": {
+   "start": "A slash reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After a first slash (a3000, a3009)",
+      "kids": [
+       [
+        "under 2 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 40
+          },
+          {
+           "a": "a3005",
+           "p": 34
+          },
+          {
+           "a": "a3027",
+           "p": 26,
+           "only": "20 s since the last one"
+          }
+         ]
+        }
+       ],
+       [
+        "under 2 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 53
+          },
+          {
+           "a": "a3005",
+           "p": 34
+          },
+          {
+           "a": "a3027",
+           "p": 13,
+           "only": "20 s since the last one"
+          }
+         ]
+        }
+       ],
+       [
+        "2–3 m",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 66
+          },
+          {
+           "a": "a3005",
+           "p": 34
+          }
+         ]
+        }
+       ],
+       [
+        "3–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3001"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the quick slash (a3024) or the delayed slash (a3005)",
+      "kids": [
+       [
+        "under 2 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 61
+          },
+          {
+           "a": "a3027",
+           "p": 39,
+           "only": "20 s since the last one"
+          }
+         ]
+        }
+       ],
+       [
+        "under 2 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 81
+          },
+          {
+           "a": "a3027",
+           "p": 19,
+           "only": "20 s since the last one"
+          }
+         ]
+        }
+       ],
+       [
+        "2–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3001"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the second slash (a3001)",
+      "kids": [
+       [
+        "under 2.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3025",
+           "p": 24,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3026",
+           "p": 24,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3002",
+           "p": 20
+          },
+          {
+           "a": "a3036",
+           "p": 16
+          },
+          {
+           "a": "a3022",
+           "p": 8
+          },
+          {
+           "a": "a3004",
+           "p": 4
+          },
+          {
+           "a": "a3020",
+           "p": 4,
+           "also": "53% if you are guarding"
+          }
+         ]
+        }
+       ],
+       [
+        "2.4–4.8 m",
+        {
+         "pick": [
+          {
+           "a": "a3025",
+           "p": 25,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3026",
+           "p": 25,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3002",
+           "p": 20
+          },
+          {
+           "a": "a3004",
+           "p": 8
+          },
+          {
+           "a": "a3020",
+           "p": 8,
+           "also": "32% if you are guarding"
+          },
+          {
+           "a": "a3030",
+           "p": 5
+          },
+          {
+           "a": "a3036",
+           "p": 4
+          },
+          {
+           "a": "a3033",
+           "p": 3
+          }
+         ]
+        }
+       ],
+       [
+        "4.8–8.6 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3033",
+           "p": 38
+          },
+          {
+           "a": "a6000",
+           "p": 38
+          },
+          {
+           "a": "a3030",
+           "p": 25
+          }
+         ]
+        }
+       ],
+       [
+        "4.8–8.6 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3030",
+           "p": 43
+          },
+          {
+           "a": "a6000",
+           "p": 43
+          },
+          {
+           "a": "a3033",
+           "p": 14
+          }
+         ]
+        }
+       ],
+       [
+        "8.6–12 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a6000",
+           "p": 35
+          },
+          {
+           "a": "a3006",
+           "p": 15,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ],
+       [
+        "8.6–12 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 40,
+           "only": "12 s since a flying or dashing thrust"
+          },
+          {
+           "a": "a6000",
+           "p": 30
+          },
+          {
+           "a": "a3006",
+           "p": 10
+          }
+         ]
+        }
+       ],
+       [
+        "12–17.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 40,
+           "only": "phase 2, 12 s since a flying or dashing thrust"
+          },
+          {
+           "a": "a3006",
+           "p": 20,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the turning slash (a3002)",
+      "kids": [
+       [
+        "under 2.8 m",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 50
+          },
+          {
+           "a": "a3027",
+           "p": 25,
+           "only": "20 s since the last one",
+           "also": "25%: nothing, the script fails*"
+          }
+         ]
+        }
+       ],
+       [
+        "2.8–5.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ],
+       [
+        "5.5–10 m",
+        {
+         "note": "Nothing: the script fails*"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the third slash (a3003) or four slashes (a3030, a3034)",
+      "kids": [
+       [
+        "under 3.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3025",
+           "p": 31,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3026",
+           "p": 25,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3004",
+           "p": 25
+          },
+          {
+           "a": "a3036",
+           "p": 12,
+           "also": "a kick (a3020) joins at 33% if you are guarding"
+          },
+          {
+           "a": "a3022",
+           "p": 6
+          }
+         ]
+        }
+       ],
+       [
+        "3.4–5.2 m",
+        {
+         "pick": [
+          {
+           "a": "a3025",
+           "p": 20,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3026",
+           "p": 20,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3004",
+           "p": 20
+          },
+          {
+           "a": "a3014",
+           "p": 20
+          },
+          {
+           "a": "a3033",
+           "p": 12
+          },
+          {
+           "a": "a3030",
+           "p": 8
+          }
+         ]
+        }
+       ],
+       [
+        "5.2–7 m",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 45
+          },
+          {
+           "a": "a6000",
+           "p": 36
+          },
+          {
+           "a": "a3004",
+           "p": 18
+          }
+         ]
+        }
+       ],
+       [
+        "7–12 m",
+        {
+         "pick": [
+          {
+           "a": "a3030",
+           "p": 33
+          },
+          {
+           "a": "a6000",
+           "p": 33
+          },
+          {
+           "a": "a3006",
+           "p": 17
+          },
+          {
+           "a": "a3033",
+           "p": 17
+          }
+         ]
+        }
+       ],
+       [
+        "12–17.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 40,
+           "only": "phase 2, 12 s since a flying or dashing thrust"
+          },
+          {
+           "a": "a3006",
+           "p": 16,
+           "also": "20% in phase 2; otherwise she picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the dashing slash (a3008)",
+      "kids": [
+       [
+        "under 2 m",
+        {
+         "pick": [
+          {
+           "a": "a3024",
+           "p": 42
+          },
+          {
+           "a": "a3002",
+           "p": 26
+          },
+          {
+           "a": "a3036",
+           "p": 21
+          },
+          {
+           "a": "a3009",
+           "p": 10
+          }
+         ]
+        }
+       ],
+       [
+        "2–5 m",
+        {
+         "pick": [
+          {
+           "a": "a3024",
+           "p": 56
+          },
+          {
+           "a": "a3002",
+           "p": 33
+          },
+          {
+           "a": "a3009",
+           "p": 11
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a slash with a step back (a3036)",
+      "kids": [
+       [
+        "under 2.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3025",
+           "p": 29,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3026",
+           "p": 29,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3002",
+           "p": 24
+          },
+          {
+           "a": "a3022",
+           "p": 10
+          },
+          {
+           "a": "a3004",
+           "p": 5
+          },
+          {
+           "a": "a3020",
+           "p": 5,
+           "also": "53% if you are guarding"
+          }
+         ]
+        }
+       ],
+       [
+        "2.4–4.8 m",
+        {
+         "pick": [
+          {
+           "a": "a3025",
+           "p": 24,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3026",
+           "p": 24,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3002",
+           "p": 19
+          },
+          {
+           "a": "a3004",
+           "p": 8
+          },
+          {
+           "a": "a3014",
+           "p": 8
+          },
+          {
+           "a": "a3020",
+           "p": 8
+          },
+          {
+           "a": "a3030",
+           "p": 5
+          },
+          {
+           "a": "a3033",
+           "p": 3
+          }
+         ]
+        }
+       ],
+       [
+        "4.8–9.6 m",
+        {
+         "pick": [
+          {
+           "a": "a3030",
+           "p": 56
+          },
+          {
+           "a": "a3014",
+           "p": 33
+          },
+          {
+           "a": "a3033",
+           "p": 11
+          }
+         ]
+        }
+       ],
+       [
+        "9.6–12 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a6000",
+           "p": 62
+          },
+          {
+           "a": "a3006",
+           "p": 38
+          }
+         ]
+        }
+       ],
+       [
+        "9.6–12 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 50,
+           "only": "12 s since a flying or dashing thrust"
+          },
+          {
+           "a": "a6000",
+           "p": 38
+          },
+          {
+           "a": "a3006",
+           "p": 12
+          }
+         ]
+        }
+       ],
+       [
+        "12–17.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 40,
+           "only": "phase 2, 12 s since a flying or dashing thrust"
+          },
+          {
+           "a": "a3006",
+           "p": 20,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "other": {
+   "start": "Another move reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After a circle step and slash, left (a3028)",
+      "kids": [
+       [
+        "under 2.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 38
+          },
+          {
+           "a": "a3036",
+           "p": 38
+          },
+          {
+           "a": "a3004",
+           "p": 12
+          },
+          {
+           "a": "a3022",
+           "p": 12
+          }
+         ]
+        }
+       ],
+       [
+        "2.4–4.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 70
+          },
+          {
+           "a": "a3004",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "4.4–8.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 40
+          },
+          {
+           "a": "a3030",
+           "p": 30
+          },
+          {
+           "a": "a6000",
+           "p": 20
+          },
+          {
+           "a": "a3033",
+           "p": 10
+          }
+         ]
+        }
+       ],
+       [
+        "8.4–10.4 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 33
+          },
+          {
+           "a": "a3030",
+           "p": 22
+          },
+          {
+           "a": "a6000",
+           "p": 22
+          },
+          {
+           "a": "a3033",
+           "p": 11,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ],
+       [
+        "8.4–10.4 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 31
+          },
+          {
+           "a": "a3014",
+           "p": 23
+          },
+          {
+           "a": "a3030",
+           "p": 15
+          },
+          {
+           "a": "a6000",
+           "p": 15
+          },
+          {
+           "a": "a3033",
+           "p": 8
+          }
+         ]
+        }
+       ],
+       [
+        "10.4–17.5 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 50,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a circle step and slash, right (a3029)",
+      "kids": [
+       [
+        "under 5.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 40
+          },
+          {
+           "a": "a3003",
+           "p": 40
+          },
+          {
+           "a": "a3027",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a kick (a3020): you knocked down?",
+      "kids": [
+       [
+        "yes, under 2.6 m",
+        {
+         "pick": [
+          {
+           "a": "a3022"
+          }
+         ]
+        }
+       ],
+       [
+        "yes, 2.6–7 m",
+        {
+         "pick": [
+          {
+           "a": "a3022",
+           "p": 67
+          },
+          {
+           "a": "a3014",
+           "p": 33
+          }
+         ]
+        }
+       ],
+       [
+        "no, under 2.6 m",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "p": 40
+          },
+          {
+           "a": "a3002",
+           "p": 30
+          },
+          {
+           "a": "a3004",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "no, 2.6–4.2 m",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 60
+          },
+          {
+           "a": "a3004",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "no, 4.2–7 m",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 50
+          },
+          {
+           "a": "a6000",
+           "p": 30
+          },
+          {
+           "a": "a3030",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "7–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 40
+          },
+          {
+           "a": "a3006",
+           "p": 30
+          },
+          {
+           "a": "a6000",
+           "p": 10,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a grab that misses (a3022), phase 2",
+      "kids": [
+       [
+        "under 2.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3016",
+           "p": 50,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ],
+       [
+        "2.4–4.8 m",
+        {
+         "pick": [
+          {
+           "a": "a3016",
+           "p": 25
+          },
+          {
+           "a": "a3017",
+           "p": 25,
+           "also": "otherwise she picks a new action; low HP changes this**"
+          }
+         ]
+        }
+       ],
+       [
+        "4.8–12.8 m",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "also": "low HP changes this**"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "During the step in (a6000)",
+      "kids": [
+       [
+        "≤ 4.2 m, in front (60°)",
+        {
+         "pick": [
+          {
+           "a": "a3020"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 4.2 m, elsewhere",
+        {
+         "pick": [
+          {
+           "a": "a3020",
+           "also": "83% in phase 1"
+          }
+         ]
+        }
+       ],
+       [
+        "4.2–14 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a6000",
+           "p": 33,
+           "also": "25% within 7.5 m; otherwise she picks a new action"
+          }
+         ]
+        }
+       ],
+       [
+        "4.2–14 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a6000",
+           "p": 50,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a side step (a6002, a6003), above 72% HP",
+      "kids": [
+       [
+        "4.2–7.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 50
+          },
+          {
+           "a": "a6000",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "7.5–14 m",
+        {
+         "pick": [
+          {
+           "a": "a6000",
+           "p": 80,
+           "also": "100% in phase 1"
+          },
+          {
+           "a": "a3037",
+           "p": 20,
+           "only": "phase 2"
+          }
+         ]
+        }
+       ],
+       [
+        "14–20 m",
+        {
+         "pick": [
+          {
+           "a": "a6000",
+           "p": 50,
+           "also": "100% in phase 1"
+          },
+          {
+           "a": "a3037",
+           "p": 50,
+           "only": "phase 2"
+          }
+         ]
+        }
+       ],
+       [
+        "20 m+",
+        {
+         "pick": [
+          {
+           "a": "a6000"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a side step, at 72% HP or less, a3038 not used yet this fight",
+      "kids": [
+       [
+        "4.2–7.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 50
+          },
+          {
+           "a": "a6000",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "7.5–20 m",
+        {
+         "pick": [
+          {
+           "a": "a3038",
+           "p": 80,
+           "also": "up to 93%; shared half and half with a3019 at 42% or less, if that wasn't used either"
+          },
+          {
+           "a": "a6000",
+           "p": 16
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a3004, a3012, a lunge (a3013, a3014), a3017, a3021, a3032 or a3034",
+      "kids": [
+       [
+        "≤ 5.4 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3016",
+           "p": 44,
+           "only": "12 s since the last one"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a lunge (a3014), phase 2, you farther than that",
+      "kids": [
+       [
+        "5.6–8.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 40,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ],
+       [
+        "8.5–17.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 60,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Before the hit of a thrust (a3016), phase 2",
+      "kids": [
+       [
+        "3.4–8.3 m",
+        {
+         "pick": [
+          {
+           "a": "a3031",
+           "p": 49,
+           "also": "otherwise the thrust goes on"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the dash out of the thrust (a3031)",
+      "kids": [
+       [
+        "under 1.8 m",
+        {
+         "pick": [
+          {
+           "a": "a3002"
+          }
+         ]
+        }
+       ],
+       [
+        "1.8–6.8 m",
+        {
+         "pick": [
+          {
+           "a": "a3034"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Between the two flying thrusts (a3017)",
+      "kids": [
+       [
+        "5 m+",
+        {
+         "pick": [
+          {
+           "a": "a3032"
+          }
+         ]
+        }
+       ],
+       [
+        "under 5 m",
+        {
+         "note": "The second thrust of a3017 comes instead"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react": {
+   "start": "Something happens to her or to you",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You stagger her, and it isn't the first time in 10 s?",
+      "kids": [
+       [
+        "phase 1, under 3 m, you face her",
+        {
+         "pick": [
+          {
+           "a": "a3039",
+           "p": 80
+          },
+          {
+           "a": "a3015",
+           "p": 20,
+           "also": "the whole roll: 59%, up to 100% after 4 s***"
+          }
+         ]
+        }
+       ],
+       [
+        "phase 1, up to 5.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3015",
+           "also": "59%, up to 100% after 4 s***"
+          }
+         ]
+        }
+       ],
+       [
+        "phase 1, farther",
+        {
+         "pick": [
+          {
+           "a": "a6002",
+           "p": 50,
+           "also": "otherwise nothing, the script fails*"
+          }
+         ]
+        }
+       ],
+       [
+        "phase 2, ≤ 4.2 m",
+        {
+         "pick": [
+          {
+           "a": "a3021",
+           "p": 39,
+           "also": "up to 100% after 7.5 s***"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You parry her, 1st or 2nd time, or she hops back (a3039)",
+      "kids": [
+       [
+        "under 2 m",
+        {
+         "pick": [
+          {
+           "a": "a3024",
+           "p": 40
+          },
+          {
+           "a": "a3030",
+           "p": 40
+          },
+          {
+           "a": "a3002",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "2–5 m",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 40
+          },
+          {
+           "a": "a3030",
+           "p": 40
+          },
+          {
+           "a": "a3002",
+           "p": 10
+          },
+          {
+           "a": "a3024",
+           "p": 10
+          }
+         ]
+        }
+       ],
+       [
+        "5–12 m",
+        {
+         "pick": [
+          {
+           "a": "a3014",
+           "p": 40
+          },
+          {
+           "a": "a3030",
+           "p": 40
+          },
+          {
+           "a": "a3033",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a leap back (a3015)",
+      "kids": [
+       [
+        "under 2.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3025",
+           "p": 29,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3026",
+           "p": 29,
+           "only": "not in the last 5 s"
+          },
+          {
+           "a": "a3002",
+           "p": 24
+          },
+          {
+           "a": "a3022",
+           "p": 10
+          },
+          {
+           "a": "a3004",
+           "p": 5
+          },
+          {
+           "a": "a3020",
+           "p": 5,
+           "also": "53% if you are guarding"
+          }
+         ]
+        }
+       ],
+       [
+        "9.6–12 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 50
+          },
+          {
+           "a": "a3014",
+           "p": 25,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ],
+       [
+        "9.6–12 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 57,
+           "only": "12 s since a flying or dashing thrust"
+          },
+          {
+           "a": "a3006",
+           "p": 14
+          },
+          {
+           "a": "a3014",
+           "p": 14,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ],
+       [
+        "12–17.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 40,
+           "only": "phase 2, 12 s since a flying or dashing thrust"
+          },
+          {
+           "a": "a3006",
+           "p": 20,
+           "also": "otherwise she picks a new action"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "She gets up from a knockdown, phase 2",
+      "kids": [
+       [
+        "≤ 4.2 m",
+        {
+         "pick": [
+          {
+           "a": "a3021",
+           "p": 59
+          },
+          {
+           "a": "a3038",
+           "p": 38
+          },
+          {
+           "a": "a3019",
+           "p": 4
+          }
+         ]
+        }
+       ],
+       [
+        "4.2–12.8 m",
+        {
+         "pick": [
+          {
+           "a": "a3038",
+           "p": 60
+          },
+          {
+           "a": "a3019",
+           "p": 40
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You shoot or cast while you face her and she walks or ends an attack",
+      "kids": [
+       [
+        "under 4.2 m",
+        {
+         "pick": [
+          {
+           "a": "a3020"
+          }
+         ]
+        }
+       ],
+       [
+        "10–20 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a6002",
+           "p": 36
+          },
+          {
+           "a": "a6003",
+           "p": 35
+          },
+          {
+           "a": "a3017",
+           "p": 29
+          }
+         ]
+        }
+       ],
+       [
+        "farther than 4.2 m otherwise",
+        {
+         "pick": [
+          {
+           "a": "a6002",
+           "p": 50
+          },
+          {
+           "a": "a6003",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You hit her from 10 m or farther while you face her",
+      "kids": [
+       [
+        "10–20 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "p": 59
+          },
+          {
+           "a": "a6002",
+           "p": 20
+          },
+          {
+           "a": "a6003",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "a6002",
+           "p": 50
+          },
+          {
+           "a": "a6003",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item while she walks or runs",
+      "kids": [
+       [
+        "4–6.4 m",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 39,
+           "also": "79% in phase 2"
+          }
+         ]
+        }
+       ],
+       [
+        "6.4–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3013",
+           "p": 39,
+           "also": "79% in phase 2"
+          }
+         ]
+        }
+       ],
+       [
+        "10–20 m, phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "only": "12 s since a flying or dashing thrust"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You attack within 2.4 m as she ends a long leap, lunge or heavy double slash, phase 1",
+      "kids": [
+       [
+        "29% of the time",
+        {
+         "pick": [
+          {
+           "a": "a3039"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

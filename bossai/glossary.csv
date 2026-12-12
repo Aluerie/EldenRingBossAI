@@ -92,3 +92,91 @@ number:462000_battle:10,counts teleports without the hand grab; at 0 the grab is
 number:462000_battle:13,1 once the warp has worked
 named:462000_battle:Warp_Bagworm,1 when the teleport ends in the hand grab next to you
 named:462000_battle:Warp_HU,1 once he has opened phase 2 with the meteors
+speffect:212000_battle:18000,phase 2 is on
+speffect:212000_battle:18041,she has used the flurry a3038
+speffect:212000_battle:18042,she has used the clones a3037
+speffect:212000_battle:18043,she has used Scarlet Aeonia a3019
+speffect:212000_battle:18066,12 s after a thrust a3016
+speffect:212000_battle:18067,12 s after a3017 or a3032
+speffect:212000_battle:18075,5 s after the circle step a3025
+speffect:212000_battle:18076,5 s after the circle step a3026
+speffect:212000_battle:18077,20 s after a3027
+speffect:212000_battle:18097,2.4 s after a side step to her left
+speffect:212000_battle:18098,2.4 s after a side step to her right
+speffect:212000_battle:5025,she walks or an attack of hers is ending: she reacts to projectiles
+speffect:212000_battle:5026,she is walking or running: she reacts to items
+speffect:212000_battle:5030,she flinches
+speffect:212000_battle:5031,"a long leap, lunge or a3012 is ending"
+speffect:212000_battle:18045,she gets up from a knockdown
+speffect:212000_battle:18101,follow-up point of a3001
+speffect:212000_battle:18102,follow-up point of a3002
+speffect:212000_battle:18103,follow-up point of a3003
+speffect:212000_battle:18108,follow-up point of a3008
+speffect:212000_battle:18114,follow-up point of the lunges a3013 and a3014
+speffect:212000_battle:18115,follow-up point of the leap back a3015
+speffect:212000_battle:18117,between the two flying thrusts of a3017
+speffect:212000_battle:18120,follow-up point of the kick a3020
+speffect:212000_battle:18121,follow-up point of the kick a3021 (its table always fails)
+speffect:212000_battle:18122,follow-up point of a missed grab a3022
+speffect:212000_battle:18127,follow-up point of a3027 (its table always fails)
+speffect:212000_battle:18128,follow-up point of a3028
+speffect:212000_battle:18129,follow-up point of a3029
+speffect:212000_battle:18130,follow-up point of a3030 and a3034
+speffect:212000_battle:18131,follow-up point of a3031
+speffect:212000_battle:18136,follow-up point of a3036
+speffect:212000_battle:18139,the point where a parry reaction or a3039 can turn into an attack
+speffect:212000_battle:18145,the end of the step a6000
+speffect:212000_battle:18146,follow-up point of a side step to her left
+speffect:212000_battle:18147,follow-up point of a side step to her right
+speffect:212000_battle:18151,"follow-up point of a3000, a3005, a3009 and a3024"
+speffect:212000_battle:18155,"early follow-up point of a3000, a3009 and a3024: the delayed slash"
+speffect:212000_battle:18166,the point where a phase 2 thrust can follow
+speffect:212000_battle:18170,during the step a6000: the kick
+speffect:212000_battle:18178,the circle step a3025 turns into a3028
+speffect:212000_battle:18179,the circle step a3026 turns into a3029
+speffect:212000_battle:18181,the point where the thrust a3016 can turn into a3031
+timer:212000_battle:0,10 s from her first flinch: the stagger counter
+speffect:530000_battle:5025,"she walks, runs or steps in: she reacts to projectiles and hits"
+speffect:530000_battle:5026,she is walking or running: she reacts to items
+speffect:530000_battle:20012001,phase 2 is on
+speffect:530000_battle:20012080,she has used a3030
+speffect:530000_battle:20012081,she has used a3025
+speffect:530000_battle:20012082,she has used a3036
+speffect:530000_battle:20012200,8 s after a3000
+speffect:530000_battle:20012206,12 s after a3006
+speffect:530000_battle:20012209,10 s after a3009
+speffect:530000_battle:20012213,12 s after a3013
+speffect:530000_battle:20012219,15 s after a3019
+speffect:530000_battle:20012220,15 s after a3020
+speffect:530000_battle:20012225,42 s after a3025
+speffect:530000_battle:20012231,15 s after a3031
+speffect:530000_battle:20012232,15 s after a3032
+speffect:530000_battle:20012233,10 s after a3033
+speffect:530000_battle:20012236,47 s after a3036
+speffect:530000_battle:20012244,15 s after a side step with a wave
+speffect:530000_battle:20012245,3 s after a step in
+speffect:530000_battle:20012246,2.4 s after a step back
+speffect:530000_battle:20012247,2.8 s after a side step to her left
+speffect:530000_battle:20012248,2.8 s after a side step to her right
+speffect:530000_battle:20012270,she stands where she can't use the twin moons
+speffect:530000_battle:20012117,follow-up point of the leap back a3017: magic
+speffect:530000_battle:20012125,follow-up point of a3025
+speffect:530000_battle:20012131,follow-up point of the missiles a3031
+speffect:530000_battle:20012132,follow-up point of the missiles a3032
+speffect:530000_battle:20012139,follow-up point of a side step
+speffect:530000_battle:20012100,follow-up point of a3000
+speffect:530000_battle:20012101,follow-up point of a3001
+speffect:530000_battle:20012102,follow-up point of a3002
+speffect:530000_battle:20012103,follow-up point of a3003
+speffect:530000_battle:20012104,follow-up point of a3004
+speffect:530000_battle:20012105,follow-up point of a3005
+speffect:530000_battle:20012106,follow-up point of a3006
+speffect:530000_battle:20012107,follow-up point of a3007
+speffect:530000_battle:20012109,follow-up point of a3009
+speffect:530000_battle:20012111,follow-up point of a3011
+speffect:530000_battle:20012113,follow-up point of a3013
+speffect:530000_battle:20012115,follow-up point of a3015
+speffect:530000_battle:20012116,follow-up point of a3016
+speffect:530000_battle:20012118,follow-up point of a3018
+speffect:530000_battle:20012119,follow-up point of a3019
+speffect:530000_battle:20012120,follow-up point of a3020

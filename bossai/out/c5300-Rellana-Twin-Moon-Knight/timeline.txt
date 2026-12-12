@@ -1,0 +1,441 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~3.80s
+      0.00- 0.03 SPFX 20012200
+      0.50- 0.53 PARRY
+      0.53- 0.67 HIT j100 Attack: 120 physical  (only with SpEffect 20012000)
+      0.53- 0.67 HIT j101 Attack: 120 physical + 80 fire  (only with SpEffect 20012001)
+      0.80- 0.83 SPFX 20012100
+      0.83- 3.23 CANCEL
+* a3001  ~3.80s
+      0.27- 0.30 PARRY
+      0.30- 0.43 HIT j110 Attack: 160 physical  (only with SpEffect 20012000)
+      0.30- 0.43 HIT j111 Attack: 160 physical + 80 magic  (only with SpEffect 20012001)
+      0.60- 0.63 SPFX 20012101
+      0.63- 3.23 CANCEL
+* a3002  ~4.50s
+      0.47- 0.50 PARRY
+      0.50- 0.63 HIT j120 Attack: 120 physical  (only with SpEffect 20012000)
+      0.50- 0.63 HIT j121 Attack: 120 physical + 80 magic  (only with SpEffect 20012001)
+      0.50- 0.63 HIT j122 Attack: 120 physical  (only with SpEffect 20012000)
+      0.50- 0.63 HIT j123 Attack: 120 physical + 80 fire  (only with SpEffect 20012001)
+      0.90- 0.93 SPFX 20012102
+      0.93- 4.50 CANCEL
+* a3003  ~3.80s
+      0.67- 0.70 PARRY
+      0.70- 0.83 HIT j130 Attack: 140 physical  (only with SpEffect 20012000)
+      0.70- 0.83 HIT j131 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      1.00- 1.03 SPFX 20012103
+      1.03- 3.23 CANCEL
+* a3004  ~3.80s
+      0.33- 0.37 PARRY
+      0.37- 0.53 HIT j140 Attack: 160 physical  (only with SpEffect 20012000)
+      0.37- 0.53 HIT j141 Attack: 160 physical + 80 magic  (only with SpEffect 20012001)
+      0.53- 0.57 SPFX 20012104
+      0.57- 3.23 CANCEL
+* a3005  ~3.80s
+      0.53- 0.57 PARRY
+      0.57- 0.67 BULLET j620 Bullet: no damage  (only with SpEffect 20012001)
+      0.57- 0.67 BULLET j621 Bullet: 250 magic  (only with SpEffect 20012001)
+      0.57- 0.67 BULLET j920 ?: no damage  (only with SpEffect 20012001)
+      0.57- 0.80 HIT j150 Attack: 160 physical  (only with SpEffect 20012000)
+      0.57- 0.80 HIT j151 Attack: 160 physical + 80 magic  (only with SpEffect 20012001)
+      0.57- 0.80 HIT j152 Attack: 160 physical  (only with SpEffect 20012000)
+      0.57- 0.80 HIT j153 Attack: 160 physical + 80 fire  (only with SpEffect 20012001)
+* a3006  ~3.80s
+      0.00- 0.03 SPFX 20012206
+      0.60- 0.63 PARRY
+      0.63- 0.70 HIT j160 Attack: 140 physical  (only with SpEffect 20012000)
+      0.63- 0.70 HIT j161 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      0.93- 0.97 SPFX 20012106
+      0.97- 3.23 CANCEL
+* a3007  ~3.80s
+      0.60- 0.63 PARRY
+      0.63- 0.73 HIT j170 Attack: 180 physical  (only with SpEffect 20012000)
+      0.63- 0.73 HIT j171 Attack: 180 physical + 80 magic  (only with SpEffect 20012001)
+      1.03- 1.07 SPFX 20012107
+      1.07- 3.23 CANCEL
+* a3008  ~3.80s
+      0.63- 0.67 PARRY
+      0.67- 0.83 HIT j180 Attack: 140 physical  (only with SpEffect 20012000)
+      0.67- 0.83 HIT j181 Attack: 140 physical + 80 magic  (only with SpEffect 20012001)
+      0.67- 0.83 HIT j182 Attack: 140 physical  (only with SpEffect 20012000)
+      0.67- 0.83 HIT j183 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      0.93- 1.00 BULLET j858 Bullet: 120 fire  (only with SpEffect 20012001)
+      1.30- 1.33 SPFX 20012108
+* a3009  ~6.47s
+      0.00- 0.03 SPFX 20012209
+      0.87- 0.90 PARRY
+      0.90- 1.03 HIT j190 Attack: 100 physical  (only with SpEffect 20012000)
+      0.90- 1.03 HIT j191 Attack: 100 physical + 80 fire  (only with SpEffect 20012001)
+      0.93- 1.00 BULLET j859 Bullet: 120 fire  (only with SpEffect 20012001)
+      1.13- 1.17 PARRY
+      1.17- 1.30 HIT j192 Attack: 100 physical  (only with SpEffect 20012000)
+      1.17- 1.30 HIT j193 Attack: 100 physical + 80 fire  (only with SpEffect 20012001)
+      1.20- 1.27 BULLET j860 Bullet: 120 fire  (only with SpEffect 20012001)
+      1.63- 1.67 SPFX 20012109
+      1.70- 6.47 CANCEL
+* a3010  ~4.23s
+      0.87- 0.90 PARRY
+      0.90- 1.10 HIT j190 Attack: 100 physical  (only with SpEffect 20012000)
+      0.90- 1.10 HIT j201 Attack: 120 physical + 80 fire  (only with SpEffect 20012001)
+      0.93- 1.00 BULLET j860 Bullet: 120 fire  (only with SpEffect 20012001)
+      1.30- 1.33 SPFX 20012110
+* a3011  ~4.07s
+      0.00- 0.03 SPFX 20012211
+      1.00- 1.03 PARRY
+      1.03- 1.27 HIT j210 Attack: 220 physical  (only with SpEffect 20012000)
+      1.03- 1.27 HIT j211 Attack: 220 physical + 80 magic + 80 fire  (only with SpEffect 20012001)
+      1.07- 1.13 BULLET j861 Bullet: 120 fire  (only with SpEffect 20012001)
+      1.47- 1.50 SPFX 20012111
+      1.50- 4.07 CANCEL
+* a3012  ~4.60s
+      1.07- 1.10 PARRY
+      1.10- 1.27 HIT j220 Attack: 240 physical  (only with SpEffect 20012000)
+      1.10- 1.27 HIT j221 Attack: 240 physical + 80 magic + 80 fire  (only with SpEffect 20012001)
+      1.17- 1.23 BULLET j862 Bullet: 120 fire  (only with SpEffect 20012001)
+      1.30- 1.33 SPFX 20012112
+* a3013  ~4.17s
+      0.00- 0.03 SPFX 20012213
+      0.70- 0.73 PARRY
+      0.73- 0.87 HIT j230 Attack: 160 physical  (only with SpEffect 20012000)
+      0.73- 0.87 HIT j231 Attack: 160 physical + 80 magic  (only with SpEffect 20012001)
+      0.73- 0.87 HIT j232 Attack: 120 physical  (only with SpEffect 20012000)
+      0.73- 0.87 HIT j233 Attack: 120 physical + 80 fire  (only with SpEffect 20012001)
+      0.97- 1.00 SPFX 20012113
+      1.00- 3.23 CANCEL
+* a3014  ~5.50s
+      1.00- 1.03 PARRY
+      1.03- 1.43 HIT j240 Attack: 140 physical  (only with SpEffect 20012000)
+      1.03- 1.43 HIT j241 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      1.07- 1.40 HIT j242 Attack: 100 physical  (only with SpEffect 20012000)
+      1.07- 1.40 HIT j243 Attack: 100 physical + 80 magic  (only with SpEffect 20012001)
+      1.43- 1.50 BULLET j864 Bullet: 120 fire  (only with SpEffect 20012001)
+      2.77- 2.80 SPFX 20012114
+      2.83- 4.73 CANCEL
+* a3015  ~3.80s
+      0.00- 0.03 SPFX 20012215
+      0.43- 0.47 PARRY
+      0.47- 0.63 HIT j250 Attack: 160 physical  (only with SpEffect 20012000)
+      0.47- 0.63 HIT j251 Attack: 160 physical + 80 magic  (only with SpEffect 20012001)
+      0.87- 0.90 PARRY
+      0.90- 1.03 HIT j252 Attack: 120 physical  (only with SpEffect 20012000)
+      0.90- 1.03 HIT j253 Attack: 120 physical + 80 fire  (only with SpEffect 20012001)
+      1.40- 1.43 SPFX 20012115
+      1.43- 3.23 CANCEL
+* a3016  ~4.23s
+      0.00- 0.03 SPFX 20012216
+      0.70- 0.73 PARRY
+      0.73- 0.93 HIT j260 Attack: 160 physical  (only with SpEffect 20012000)
+      0.73- 0.93 HIT j261 Attack: 160 physical + 80 magic  (only with SpEffect 20012001)
+      2.03- 2.07 PARRY
+      2.07- 2.17 HIT j262 Attack: 140 physical  (only with SpEffect 20012000)
+      2.07- 2.17 HIT j263 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      2.47- 2.50 SPFX 20012116
+      2.50- 3.23 CANCEL
+* a3017  ~4.23s
+      0.00- 0.03 SPFX 20012217
+      0.60- 0.63 PARRY
+      0.63- 0.83 HIT j270 Attack: 140 physical  (only with SpEffect 20012000)
+      0.63- 0.83 HIT j271 Attack: 140 physical + 80 magic  (only with SpEffect 20012001)
+      0.73- 0.83 BULLET j817 Bullet: 250 magic  (only with SpEffect 20012001)
+      0.73- 0.83 BULLET j977 ?: no damage  (only with SpEffect 20012001)
+      1.80- 1.83 SPFX 20012117
+      1.83- 3.77 CANCEL
+* a3018  ~4.23s
+      1.13- 1.17 PARRY
+      1.17- 1.27 HIT j280 Attack: 160 physical  (only with SpEffect 20012000)
+      1.17- 1.27 HIT j281 Attack: 160 physical + 80 magic  (only with SpEffect 20012001)
+      1.27- 1.30 PARRY
+      1.30- 1.43 HIT j282 Attack: 140 physical  (only with SpEffect 20012000)
+      1.30- 1.43 HIT j283 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      1.63- 1.67 SPFX 20012118
+      1.67- 4.13 CANCEL
+* a3019  ~4.23s
+      0.00- 0.03 SPFX 20012219
+      0.93- 0.97 PARRY
+      0.97- 1.10 HIT j292 Attack: 150 physical  (only with SpEffect 20012000)
+      0.97- 1.10 HIT j293 Attack: 150 physical + 80 magic  (only with SpEffect 20012001)
+      1.07- 1.10 PARRY
+      1.13- 1.27 HIT j294 Attack: 140 physical  (only with SpEffect 20012000)
+      1.13- 1.27 HIT j295 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      1.53- 1.57 SPFX 20012119
+      1.57- 4.13 CANCEL
+* a3020  ~4.23s
+      0.00- 0.03 SPFX 20012220
+      1.10- 1.13 PARRY
+      1.13- 1.27 HIT j300 Ballista Bolt Bullet: 160 physical  (only with SpEffect 20012000)
+      1.13- 1.27 HIT j301 Attack: 160 physical + 80 magic  (only with SpEffect 20012001)
+      1.40- 1.43 PARRY
+      1.43- 1.57 HIT j302 Attack: 140 physical  (only with SpEffect 20012000)
+      1.43- 1.57 HIT j303 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      1.77- 1.80 SPFX 20012120
+      1.80- 4.13 CANCEL
+* a3021  ~6.77s
+      0.00- 0.03 SPFX 20012221
+      1.10- 1.13 PARRY
+      1.13- 1.23 HIT j310 Attack: 100 physical  (only with SpEffect 20012000)
+      1.13- 1.23 HIT j311 Attack: 100 physical + 80 fire  (only with SpEffect 20012001)
+      1.27- 1.30 PARRY
+      1.30- 1.47 HIT j312 Attack: 140 physical  (only with SpEffect 20012000)
+      1.30- 1.47 HIT j313 Attack: 140 physical + 80 magic  (only with SpEffect 20012001)
+      1.67- 1.70 PARRY
+      1.70- 1.83 HIT j314 Attack: 140 physical  (only with SpEffect 20012000)
+      1.70- 1.83 HIT j315 Attack: 140 physical + 80 magic  (only with SpEffect 20012001)
+      1.83- 1.87 PARRY
+      1.87- 1.97 HIT j316 Attack: 120 physical  (only with SpEffect 20012000)
+      1.87- 1.97 HIT j317 Attack: 120 physical + 80 fire  (only with SpEffect 20012001)
+      3.70- 3.73 PARRY
+      3.73- 3.90 HIT j318 Attack: 140 physical  (only with SpEffect 20012000)
+      3.73- 3.90 HIT j319 Attack: 140 physical + 80 magic  (only with SpEffect 20012001)
+      3.73- 3.90 BULLET j730 Bullet: 280 magic  (only with SpEffect 20012001)
+      3.73- 3.90 BULLET j930 ?: no damage  (only with SpEffect 20012001)
+      4.30- 4.33 SPFX 20012121
+      4.43- 6.30 CANCEL
+* a3022  ~7.00s
+      0.00- 0.03 SPFX 20012222
+      1.30- 1.33 PARRY
+      1.33- 1.43 HIT j320 Attack: 200 physical  (only with SpEffect 20012000)
+      1.33- 1.43 HIT j321 Attack: 200 physical + 80 magic + 80 fire  (only with SpEffect 20012001)
+      2.00- 2.03 PARRY
+      2.00- 2.13 HIT j322 Attack: 100 physical  (only with SpEffect 20012000)
+      2.00- 2.13 HIT j323 Attack: 100 physical + 80 fire  (only with SpEffect 20012001)
+      2.17- 2.20 PARRY
+      2.20- 2.33 HIT j324 Attack: 140 physical  (only with SpEffect 20012000)
+      2.20- 2.33 HIT j325 Attack: 140 physical + 80 magic  (only with SpEffect 20012001)
+      2.60- 2.63 PARRY
+      2.63- 2.73 HIT j326 Attack: 140 physical  (only with SpEffect 20012000)
+      2.63- 2.73 HIT j327 Attack: 140 physical + 80 magic  (only with SpEffect 20012001)
+      2.80- 2.83 PARRY
+      2.83- 3.00 HIT j328 Attack: 140 physical  (only with SpEffect 20012000)
+      2.83- 3.00 HIT j329 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      3.70- 3.73 PARRY
+      3.73- 3.87 HIT j120 Attack: 120 physical  (only with SpEffect 20012000)
+      3.73- 3.87 HIT j121 Attack: 120 physical + 80 magic  (only with SpEffect 20012001)
+      3.73- 3.87 HIT j122 Attack: 120 physical  (only with SpEffect 20012000)
+      3.73- 3.87 HIT j123 Attack: 120 physical + 80 fire  (only with SpEffect 20012001)
+      4.67- 4.70 SPFX 20012122
+      4.80- 6.67 CANCEL
+* a3024  ~5.47s
+      1.33- 1.50 HIT j340 Attack: 140 physical + 80 magic  (only with SpEffect 20012000)
+      1.33- 1.50 HIT j341 Attack: 140 physical  (only with SpEffect 20012001)
+      1.33- 1.50 HIT j342 Attack: 140 physical  (only with SpEffect 20012000)
+      1.33- 1.50 HIT j343 Attack: 140 physical + 80 fire  (only with SpEffect 20012001)
+      1.47- 1.50 SPFX 20012001
+      1.47- 1.50 SPFX 20012006
+      1.47- 1.50 SPFX 20012010
+      1.47- 1.50 SPFX 20012011
+* a3025  ~4.30s
+      0.00- 0.03 SPFX 20012225
+      0.00- 0.03 SPFX 20012081
+      1.47- 1.50 SPFX 20012125
+      1.50- 4.30 CANCEL
+* a3026  ~10.23s
+      0.77- 0.87 BULLET j620 Bullet: no damage
+      0.77- 0.87 BULLET j621 Bullet: 250 magic
+      0.77- 0.87 BULLET j920 ?: no damage
+      0.77- 0.90 HIT j360 Attack: 160 physical  (only with SpEffect 20012000)
+      0.77- 0.90 HIT j361 Attack: 160 physical + 80 magic  (only with SpEffect 20012000)
+      1.27- 1.40 HIT j362 Attack: 140 physical  (only with SpEffect 20012000)
+      1.27- 1.40 HIT j363 Attack: 140 physical + 80 magic  (only with SpEffect 20012000)
+      1.30- 1.40 BULLET j620 Bullet: no damage
+      1.30- 1.40 BULLET j621 Bullet: 250 magic
+      1.30- 1.40 BULLET j920 ?: no damage
+      2.03- 2.20 HIT j364 Attack: 130 physical  (only with SpEffect 20012000)
+      2.03- 2.20 HIT j365 Attack: 130 physical + 80 magic  (only with SpEffect 20012000)
+      2.10- 2.20 BULLET j730 Bullet: 280 magic
+      2.10- 2.20 BULLET j930 ?: no damage
+      2.60- 2.73 HIT j366 Attack: 130 physical  (only with SpEffect 20012000)
+      2.60- 2.73 HIT j367 Attack: 130 physical + 80 magic  (only with SpEffect 20012000)
+      2.63- 2.73 BULLET j730 Bullet: 280 magic
+      2.63- 2.73 BULLET j930 ?: no damage
+      4.57- 4.67 HIT j368 Attack: 160 physical  (only with SpEffect 20012000)
+      4.57- 4.67 HIT j369 Attack: 160 physical + 80 magic  (only with SpEffect 20012000)
+      4.57- 4.67 BULLET j600 Bullet: 250 magic
+      4.57- 4.67 BULLET j900 ?: no damage
+      6.40- 9.20 CANCEL
+* a3027  ~7.17s
+      0.30- 0.40 BULLET j680 Bullet: 160 fire
+      0.40- 0.50 BULLET j680 Bullet: 160 fire
+      0.50- 0.60 BULLET j680 Bullet: 160 fire
+      0.60- 0.70 BULLET j680 Bullet: 160 fire
+      0.63- 1.23 HIT j370 Attack: 100 physical  (only with SpEffect 20012000)
+      0.63- 1.23 HIT j371 Attack: 100 physical + 80 fire  (only with SpEffect 20012001)
+      0.67- 0.70 BULLET j660 Bullet: 140 fire / 120 fire
+      0.67- 0.77 BULLET j680 Bullet: 160 fire
+      0.77- 0.87 BULLET j680 Bullet: 160 fire
+      0.87- 0.97 BULLET j680 Bullet: 160 fire
+      0.97- 1.07 BULLET j680 Bullet: 160 fire
+      1.23- 1.27 BULLET j660 Bullet: 140 fire / 120 fire
+      1.27- 1.37 BULLET j680 Bullet: 160 fire
+      1.37- 1.47 BULLET j680 Bullet: 160 fire
+      1.43- 1.93 HIT j372 Attack: 100 physical  (only with SpEffect 20012000)
+      1.43- 1.93 HIT j373 Attack: 100 physical + 80 fire  (only with SpEffect 20012001)
+      1.47- 1.57 BULLET j680 Bullet: 160 fire
+      1.57- 1.67 BULLET j680 Bullet: 160 fire
+      1.60- 1.70 BULLET j680 Bullet: 160 fire
+      1.70- 1.80 BULLET j680 Bullet: 160 fire
+      1.80- 1.90 BULLET j680 Bullet: 160 fire
+      1.87- 1.90 BULLET j660 Bullet: 140 fire / 120 fire
+      1.90- 2.00 BULLET j680 Bullet: 160 fire
+      2.10- 2.20 BULLET j690 Bullet: 160 fire
+      2.20- 2.30 BULLET j690 Bullet: 160 fire
+      2.30- 2.40 BULLET j690 Bullet: 160 fire
+      2.30- 2.60 HIT j374 Attack: 120 physical  (only with SpEffect 20012000)
+      2.30- 2.60 HIT j375 Attack: 120 physical + 80 fire  (only with SpEffect 20012001)
+      2.37- 2.40 BULLET j660 Bullet: 140 fire / 120 fire
+      2.37- 2.47 BULLET j690 Bullet: 160 fire
+      2.40- 2.50 BULLET j690 Bullet: 160 fire
+      2.47- 2.57 BULLET j690 Bullet: 160 fire
+      2.57- 2.67 BULLET j690 Bullet: 160 fire
+      2.67- 2.77 BULLET j690 Bullet: 160 fire
+      3.73- 6.53 CANCEL
+* a3030  ~9.43s
+      0.00- 0.03 SPFX 20012218
+      0.00- 0.03 SPFX 20012080
+      2.63- 2.80 HIT j400 Attack: 340 magic
+      3.87- 4.10 HIT j401 Attack: 320 magic
+      5.07- 5.10 SPFX 20012130
+      5.10- 7.73 CANCEL
+* a3031  ~7.20s
+      0.67- 0.73 BULLET j710 Bullet: 60 magic  (only with SpEffect 20012001)
+      0.73- 0.80 BULLET j710 Bullet: 60 magic
+      0.80- 0.87 BULLET j710 Bullet: 60 magic  (only with SpEffect 20012001)
+      0.87- 0.90 SPFX 20012231
+      0.87- 0.93 BULLET j710 Bullet: 60 magic
+      0.93- 1.00 BULLET j710 Bullet: 60 magic  (only with SpEffect 20012001)
+      1.00- 1.07 BULLET j710 Bullet: 60 magic
+      1.07- 1.13 BULLET j710 Bullet: 60 magic  (only with SpEffect 20012001)
+      2.00- 4.93 CANCEL
+      2.73- 2.77 SPFX 20012131
+* a3032  ~7.20s
+      0.00- 0.03 SPFX 20012232
+      0.80- 0.87 BULLET j720 Bullet: 60 magic  (only with SpEffect 20012001)
+      0.83- 0.90 BULLET j721 Bullet: 60 magic
+      0.90- 0.97 BULLET j722 Bullet: 60 magic  (only with SpEffect 20012001)
+      0.93- 1.00 BULLET j722 Bullet: 60 magic
+      1.00- 1.07 BULLET j722 Bullet: 60 magic  (only with SpEffect 20012001)
+      1.03- 1.10 BULLET j723 Bullet: 60 magic
+      1.10- 1.17 BULLET j723 Bullet: 60 magic  (only with SpEffect 20012001)
+      1.87- 1.90 SPFX 20012132
+      1.90- 6.50 CANCEL
+* a3033  ~5.50s
+      0.00- 0.03 SPFX 20012233
+      1.63- 1.73 BULLET j730 Bullet: 280 magic
+      1.63- 1.73 BULLET j930 ?: no damage
+      1.63- 1.80 HIT j430 Attack: 100 magic
+      1.73- 1.77 SPFX 20012133
+* a3034  ~5.50s
+      1.50- 1.60 BULLET j730 Bullet: 280 magic
+      1.50- 1.60 BULLET j930 ?: no damage
+      1.50- 1.70 HIT j430 Attack: 100 magic
+      1.73- 1.77 SPFX 20012133
+* a3035  ~3.77s
+      0.00- 0.03 SPFX 20012235
+      0.73- 0.83 BULLET j750 Bullet: 230 magic
+      0.73- 0.83 BULLET j950 ?: no damage
+      0.73- 0.97 HIT j430 Attack: 100 magic
+      1.07- 1.10 SPFX 20012133
+* a3036  ~9.50s
+      0.00- 0.03 SPFX 20012236
+      0.00- 0.03 SPFX 20012082
+      1.40- 3.20 SPFX 20012016
+      1.53- 3.20 SPFX 20012015
+      2.53- 2.63 BULLET j760 Bullet: 150 magic
+      2.53- 2.63 BULLET j764 Bullet: 300 magic
+      3.47- 3.57 BULLET j762 Bullet: 150 magic
+  a5000  ~1.67s
+      0.77- 1.43 CANCEL
+  a5001  ~1.67s
+      0.77- 1.43 CANCEL
+  a5002  ~2.00s
+      1.10- 1.77 CANCEL
+  a5003  ~2.00s
+      1.10- 1.77 CANCEL
+  a6000  ~2.47s
+      0.00- 0.03 SPFX 20012245
+      0.00-99.00 SPFX 5025
+      0.77- 2.47 CANCEL
+  a6001  ~2.47s
+      0.00- 0.03 SPFX 20012246
+      0.93- 2.47 CANCEL
+  a6002  ~2.47s
+      0.00- 0.03 SPFX 20012247
+      0.90- 0.93 SPFX 20012139
+      0.93- 2.47 CANCEL
+  a6003  ~2.47s
+      0.00- 0.03 SPFX 20012248
+      0.90- 0.93 SPFX 20012139
+      0.93- 2.47 CANCEL
+  a7000  ~2.67s
+  a7400  ~3.37s
+      0.93- 3.37 CANCEL
+  a8500  ~3.73s
+      0.00- 1.00 SPFX 41
+      0.00- 1.83 SPFX 30 HKS - Unk Throw Def Invalid
+      0.00- 3.73 SPFX 52
+      0.00- 3.73 SPFX 40
+      2.50-99.00 CANCEL
+  a8501  ~3.73s
+      0.00- 1.00 SPFX 41
+      0.00- 1.83 SPFX 30 HKS - Unk Throw Def Invalid
+      0.00- 3.73 SPFX 52
+      0.00- 3.73 SPFX 40
+      2.50-99.00 CANCEL
+  a8700  ~9.73s
+      0.00- 1.00 SPFX 41
+      0.00- 3.73 SPFX 50
+      0.00- 3.73 SPFX 40
+      0.67- 3.73 SPFX 36
+      4.30- 5.20 CANCEL
+  a9000  ~0.10s
+  a9500  ~0.00s
+  a10000  ~6.03s
+  a10001  ~2.13s
+  a11010  ~7.93s
+      6.53- 7.93 CANCEL
+  a11011  ~4.97s
+  a11060  ~8.03s
+      6.63- 8.03 CANCEL
+  a11061  ~4.97s
+  a11070  ~7.07s
+      5.67- 7.07 CANCEL
+  a11071  ~4.97s
+  a12020  ~4.63s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 0.03 SPFX 5855
+      0.00- 1.00 SPFX 41
+      0.00- 3.73 SPFX 54
+      0.00- 3.73 SPFX 40
+      3.23- 4.63 CANCEL
+  a20010  ~3.30s
+      2.53- 3.30 CANCEL
+  a20011  ~3.30s
+      2.53- 3.30 CANCEL
+  a20021  ~3.80s
+      1.40- 1.53 HIT j510 Attack: 120 physical  (only with SpEffect 20012000)
+      1.40- 1.53 HIT j511 Attack: 120 physical + 80 magic  (only with SpEffect 20012001)
+      1.43- 1.50 BULLET j750 Bullet: 230 magic  (only with SpEffect 20012001)
+      1.43- 1.50 BULLET j950 ?: no damage  (only with SpEffect 20012001)
+      2.17- 3.70 CANCEL
+* a20022  ~3.80s
+      0.00- 0.03 SPFX 20012244
+      0.00- 0.03 SPFX 20012247
+      0.80- 1.00 HIT j520 Attack: 120 physical  (only with SpEffect 20012000)
+      0.80- 1.00 HIT j521 Attack: 120 physical + 80 magic  (only with SpEffect 20012001)
+      0.90- 0.97 BULLET j750 Bullet: 230 magic  (only with SpEffect 20012001)
+      0.90- 0.97 BULLET j950 ?: no damage  (only with SpEffect 20012001)
+      1.27- 2.80 CANCEL
+* a20023  ~3.80s
+      0.00- 0.03 SPFX 20012244
+      0.00- 0.03 SPFX 20012248
+      0.73- 0.93 HIT j530 Attack: 120 physical  (only with SpEffect 20012000)
+      0.73- 0.93 HIT j531 Attack: 120 physical + 80 magic  (only with SpEffect 20012001)
+      0.80- 0.87 BULLET j750 Bullet: 230 magic  (only with SpEffect 20012001)
+      0.80- 0.87 BULLET j950 ?: no damage  (only with SpEffect 20012001)
+      1.47- 3.00 CANCEL
+
+Animation ids in the AI scripts that this character does not have: 3023 3028 3029 3039

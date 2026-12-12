@@ -1,0 +1,38 @@
+{
+ "530000": {
+  "Act22": {
+   "a3032": "in front"
+  },
+  "Act40": {
+   "a3000": "≤12 m",
+   "a3001": "≤successDist",
+   "a3002": "≤successDist",
+   "a3003": "≤successDist",
+   "a3004": "≤successDist"
+  },
+  "Act41": {
+   "a3006": "≤12 m",
+   "a3007": "≤successDist"
+  },
+  "Act42": {
+   "a3018": "≤12 m"
+  },
+  "Act43": {
+   "a3009": "≤12 m",
+   "a3011": "≤successDist"
+  },
+  "Act44": {
+   "a3013": "≤12 m"
+  },
+  "Act45": {
+   "a3000": "≤12 m",
+   "a3001": "≤successDist",
+   "a3002": "≤successDist",
+   "a3027": "≤successDist"
+  },
+  "Act46": {
+   "a3000": "≤12 m",
+   "a3027": "≤successDist"
+  }
+ }
+}

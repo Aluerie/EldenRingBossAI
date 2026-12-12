@@ -1,0 +1,104 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  53000000: HP 2765 (2765 ×1), damage ×1, poise 120, radius 0.4 m
+  53000001: HP 20522 (2765 ×7.422), damage ×3.796, poise 120, radius 0.4 m
+  53000082: HP 29724 (2765 ×10.75), damage ×5.666, poise 120, radius 0.4 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  53000000:
+    5400
+    5300 No Stag
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    20012000
+    20012005
+    19632
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+  53000001:
+    5400
+    5300 No Stag
+    7200 Area Scaling - Tier 21 (Malenia)
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    20012000
+    20012005
+    19632
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+  53000082:
+    5400
+    5300 No Stag
+    20007050 SOTE - Area Scaling: Rauh Base / Charo's Hidden Grave
+    90400
+    95002
+    90030 NPC: Disable Death Blight
+    95012
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    20012000
+    20012005
+    19632
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+
+Map events that name him (entity 2048440800), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m61_48_44_00 event 2048442800
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2048440800
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 2048440800 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 6
+    3  Play SE  Entity ID: 2048440800 (him); Sound Type: 5; Sound ID: 888880000
+    4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 2048440800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  Handle Boss Defeat and Display Banner  Entity ID: 2048440800 (him); Banner Type: 15
+    6  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 2048440800; Desired Flag State: 1
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9190; Desired Flag State: 1
+    8  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+    9  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61190; Desired Flag State: 1
+   10  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   11  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 4925; Desired Flag State: 1
+   12  IF In/Outside Area  Result Condition Group: -15; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2048442400; Number of Target Characters: 1
+   13  IF In/Outside Area  Result Condition Group: -15; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2048442410; Number of Target Characters: 1
+   14  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -15
+   15  Suppress SE  Sound Type: 6; Unknown: 0; Is Suppression Active: 0
+
+== m61_48_44_00 event 2048442810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 2048440800
+    1  Change Character Enable State  Character Entity ID: 2048440800 (him); Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 2048440800 (him); Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 2048440800 (him); Should Receive Runes: 0
+    4  END Unconditionally  Execution End Type: 0
+    5  Label 0  
+    6  Set Character AI State  Entity ID: 2048440800 (him); Disabled/Enabled: 0
+    7  Set Character HP Bar Display  Entity ID: 2048440800 (him); Disabled/Enabled: 0
+    8  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2048442805
+    9  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2048442800; Number of Target Characters: 1
+   10  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   11  Label 2  
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 0.5
+   13  Set Character AI State  Entity ID: 2048440800 (him); Disabled/Enabled: 1
+   14  Set Network Update Rate  Entity ID: 2048440800 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   15  WAIT Fixed Time (Seconds)  Time (Seconds): 0.5
+   16  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 2048440800 (him); Slot Number: 0; Name ID: 905300000
+
+== m61_48_44_00 event 2048442811
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2048440800
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2048440800 (him); SpEffect ID: 20012001; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 2048442802; Desired Flag State: 1
+
+== m61_48_44_00 event 2048442840
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2048440800
+    1  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    2  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+    3  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 2048440800 (him); Area Entity ID: 2048442840; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    5  Set SpEffect  Entity ID: 2048440800 (him); SpEffect ID: 20012270
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 1.6
+    7  END Unconditionally  Execution End Type: 1

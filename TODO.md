@@ -19,6 +19,15 @@
 
 - [ ] Find what chains `a20005` into `a20006` (Stars of Darkness calling his copies). Neither the AI script nor `c9997.hks` names it.
 
+## 🦋 Malenia
+
+- [ ] Check in game what she does right after the bloom that opens phase 2. The event asks for a new pick while SpEffect 18404 is on, which should make it the flying thrusts (A12).
+- [ ] Check in game whether a four-slash dash picked as A9 has a follow-up: the act switches on SpEffect 16030, not the 18130 the animation sends.
+
+## 🌙 Rellana
+
+- [ ] Check in game that she doesn't start phase 2 while you stay 11–20 m away.
+
 ## 📊 Stats
 
 - [ ] A stats box like Sekiro's, with NG+ scaling, instead of the hand-written table.

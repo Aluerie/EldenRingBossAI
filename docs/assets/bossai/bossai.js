@@ -111,8 +111,8 @@
     return `<div class="ba-hits" style="--ba-sec:${(100 / span).toFixed(3)}%" title="Hits over time, a tick per second">${rows}</div>`;
   }
 
-  // A chart names its boss's HP thresholds: "tags": {"hp": "HP ≤ 80%", "low": "HP < 30%"}.
-  const tag = (data, x) => data.tags && data.tags[x] ? TAG[x].replace(/>[^<]*</, `>${esc(data.tags[x])}<`) : TAG[x];
+  // A chart names its boss's HP thresholds: "tags": {"hp": "HP ≤ 80%", "low": "HP < 30%"}. It can add tags of its own.
+  const tag = (data, x) => data.tags && data.tags[x] ? (TAG[x] || TAG.hp).replace(/>[^<]*</, `>${esc(data.tags[x])}<`) : TAG[x];
 
   function card(data, item, max) {
     const o = Object.assign({}, data.acts[item.a], item);
