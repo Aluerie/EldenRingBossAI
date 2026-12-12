@@ -1,0 +1,1817 @@
+{
+ "boss": "Morgott, the Omen King",
+ "chr": "c2130",
+ "scripts": {
+  "": "c2130/213005"
+ },
+ "tags": {
+  "hp": "HP ≤ 80%",
+  "low": "HP < 30%"
+ },
+ "acts": {
+  "A1": {
+   "n": "Slash",
+   "m": "a3000 → follow-up",
+   "cd": "20 s",
+   "d": "Walks to 6 m. 615 damage. Opens the sword combo."
+  },
+  "A2": {
+   "n": "Quick slash",
+   "m": "a3010 → follow-up",
+   "cd": "20 s",
+   "d": "Walks to 7 m. 588 damage."
+  },
+  "A3": {
+   "n": "Spear thrust",
+   "m": "a3015 → follow-up",
+   "cd": "10 s",
+   "d": "Walks to 9 m. A holy spear, 668 damage."
+  },
+  "A4": {
+   "n": "Turning slash → hammer",
+   "m": "a3004 → follow-up",
+   "cd": "hard 20 s; hard 10 s after a3004 as a follow-up",
+   "d": "Walks to 7.5 m. A slash (267), then the holy hammer (615). In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "A5": {
+   "n": "Slash and leap back",
+   "m": "a3039",
+   "cd": "30 s",
+   "d": "Walks to 5 m. 535 damage as he jumps away. Adds 3 to his tempo counter."
+  },
+  "A6": {
+   "n": "Two dagger cuts",
+   "m": "a3014 → follow-up",
+   "cd": "20 s",
+   "d": "Walks to 4 m. Holy daggers, 294 damage each."
+  },
+  "A8": {
+   "n": "Tail swipe",
+   "m": "a3038",
+   "cd": "hard 20 s",
+   "d": "Hits behind him, 454 damage."
+  },
+  "A10": {
+   "n": "Dash → slash and hammer",
+   "m": "a3018 → a3021 ↻ → a3019 / a3020",
+   "cd": "hard 50 s",
+   "d": "Walks to 16 m, then dashes for as long as you are in front of him and farther than 6.9 m, and strikes."
+  },
+  "A13": {
+   "n": "Two dagger throws",
+   "m": "a3037 → follow-up",
+   "cd": "10 s",
+   "d": "Daggers that split in flight, 294 damage each."
+  },
+  "A14": {
+   "n": "Bleed blade plunge",
+   "m": "a3008 → a3009 / follow-up",
+   "cd": "hard 40 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Runs to 12 m; from his blood sword 1096 damage and 70 bleed, then a blast (668 fire). In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "A15": {
+   "n": "Rain of spears",
+   "m": "a3023",
+   "cd": "50 s",
+   "t": [
+    "hp"
+   ],
+   "d": "Holy weapons rise around him and fall: 535 and 748 damage, plus a close burst (481). For 7 s after it he runs instead of walking and favours his dashes."
+  },
+  "A18": {
+   "n": "Spear toss",
+   "m": "a3006 → follow-up",
+   "cd": "10 s",
+   "d": "695 damage. In phase 2 the spot it hits bursts (748)."
+  },
+  "A19": {
+   "n": "Ten-hit flurry",
+   "m": "a3026",
+   "cd": "hard 40 s",
+   "t": [
+    "low"
+   ],
+   "d": "Daggers, sword and hammer; the last hammer deals 802 and sends out a shockwave (668 physical). In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "A20": {
+   "n": "Dash slash",
+   "m": "a3028 → follow-up",
+   "cd": "20 s",
+   "d": "Covers ground from up to 14 m, 722 damage."
+  },
+  "A21": {
+   "n": "Spear flurry",
+   "m": "a3029 → follow-up",
+   "cd": "hard 15 s",
+   "t": [
+    "hp"
+   ],
+   "d": "Four quick stabs (214 each), then a big thrust (668) with a slash."
+  },
+  "A23": {
+   "n": "Lunging slash",
+   "m": "a3033 → follow-up",
+   "cd": "20 s; hard 12 s after a3033 in the combo",
+   "d": "Dashes twice, then 722 damage."
+  },
+  "A24": {
+   "n": "Blood grab",
+   "m": "a3034",
+   "cd": "hard 30 s, also after a3036",
+   "t": [
+    "p2",
+    "grab"
+   ],
+   "d": "Walks to 13 m and reaches out. The throw deals 1203 damage and 70 bleed."
+  },
+  "A25": {
+   "n": "Step away → dagger → heavy slash",
+   "m": "a20005 → a20007 → a20006",
+   "cd": "hard 20 s",
+   "d": "Steps off, then cuts back in: 535 holy, then 802. In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "A26": {
+   "n": "Spear thrust or spear flurry",
+   "m": "a3015 / a3029",
+   "d": "The thrust when you are closer than 11.5 m, the flurry when farther."
+  },
+  "A40": {
+   "n": "Walk in",
+   "m": "walk",
+   "cd": "once",
+   "mv": 1,
+   "d": "The fight's first action: walks up to 10 m from you."
+  },
+  "A42": {
+   "n": "Turn around",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A43": {
+   "n": "Back step",
+   "m": "a6001",
+   "mv": 1,
+   "d": "Steps back if there is room. Adds 3 to his tempo counter."
+  },
+  "A44": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 2.5–3.5 s and resets his tempo counter. Picks again the moment you come close: 2.9 m, or 7.9 m if you were farther than 7.5 m."
+  },
+  "A47": {
+   "n": "Side step",
+   "m": "a6002 / a6003",
+   "mv": 1,
+   "d": "Steps around you, towards the side you are not on. Adds 3 to his tempo counter."
+  },
+  "a3001": {
+   "n": "Second slash",
+   "m": "a3001",
+   "d": "668 damage."
+  },
+  "a3002": {
+   "n": "Slash and step away",
+   "m": "a3002",
+   "d": "508 damage; adds 3 to his tempo counter."
+  },
+  "a3003": {
+   "n": "Two slashes",
+   "m": "a3003",
+   "d": "428 and 535 damage."
+  },
+  "a3004": {
+   "n": "Turning slash → hammer",
+   "m": "a3004",
+   "cd": "hard 10 s, shared with A4",
+   "d": "267 and 615 damage. In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "a3005": {
+   "n": "Heavy slash",
+   "m": "a3005",
+   "d": "695 damage."
+  },
+  "a3006": {
+   "n": "Spear toss",
+   "m": "a3006",
+   "d": "695 damage."
+  },
+  "a3007": {
+   "n": "Holy hammer",
+   "m": "a3007",
+   "d": "802 damage and a shockwave (668 physical). In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "a3009": {
+   "n": "Bleed blade, two swings",
+   "m": "a3009",
+   "t": [
+    "p2"
+   ],
+   "d": "Replaces the plunge: 588 and 828 damage, 40 bleed each, with a blast after each (668 fire)."
+  },
+  "a3010": {
+   "n": "Quick slash",
+   "m": "a3010",
+   "d": "588 damage."
+  },
+  "a3011": {
+   "n": "Follow-up slash",
+   "m": "a3011",
+   "d": "641 damage."
+  },
+  "a3012": {
+   "n": "Chasing slash",
+   "m": "a3012",
+   "d": "615 damage."
+  },
+  "a3013": {
+   "n": "Two-slash finisher",
+   "m": "a3013",
+   "d": "401 and 668 damage. In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "a3016": {
+   "n": "Slash after the spear",
+   "m": "a3016",
+   "d": "615 damage."
+  },
+  "a3018": {
+   "n": "Dash",
+   "m": "a3018",
+   "cd": "hard 50 s",
+   "d": "The A10 dash."
+  },
+  "a3019": {
+   "n": "Slash → hammer",
+   "m": "a3019",
+   "d": "481, then 802 and a shockwave (668 physical)."
+  },
+  "a3020": {
+   "n": "Four hits → hammer",
+   "m": "a3020",
+   "d": "267 and 321 twice, then 802 and a shockwave (668 physical). In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "a3021": {
+   "n": "Keep dashing",
+   "m": "a3021",
+   "mv": 1,
+   "d": "Another stretch of the dash, then the same check again."
+  },
+  "a3025": {
+   "n": "Dashing spear and cane",
+   "m": "a3025",
+   "d": "855 damage. In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "a3026": {
+   "n": "Ten-hit flurry",
+   "m": "a3026",
+   "d": "The same flurry as A19, at any HP. The last hammer deals 802."
+  },
+  "a3028": {
+   "n": "Dash slash",
+   "m": "a3028",
+   "d": "722 damage."
+  },
+  "a3029": {
+   "n": "Spear flurry",
+   "m": "a3029",
+   "t": [
+    "hp"
+   ],
+   "d": "Four stabs (214 each), then 668."
+  },
+  "a3031": {
+   "n": "Leaping hammer",
+   "m": "a3031",
+   "d": "802 holy and a ground blast of 802 physical. In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "a3033": {
+   "n": "Lunging slash",
+   "m": "a3033",
+   "d": "722 damage."
+  },
+  "a3035": {
+   "n": "Seven-hit combo",
+   "m": "a3035",
+   "d": "Seven quick hits; the last deals 668. In phase 2 it leaves a puddle of holy light that bursts (748)."
+  },
+  "a3036": {
+   "n": "Quick blood grab",
+   "m": "a3036",
+   "cd": "hard 35 s",
+   "t": [
+    "p2",
+    "grab"
+   ],
+   "d": "The throw deals 1203 damage and 70 bleed."
+  },
+  "a3037": {
+   "n": "Two dagger throws",
+   "m": "a3037",
+   "d": "294 damage each, splitting in flight."
+  },
+  "a20008": {
+   "n": "Dagger cut, leap back, throw",
+   "m": "a20008",
+   "d": "294 damage, then a thrown dagger (294). Adds 3 to his tempo counter."
+  },
+  "a20009": {
+   "n": "Two dagger slashes",
+   "m": "a20009",
+   "d": "347 damage each."
+  },
+  "a20007": {
+   "n": "Dagger → heavy slash",
+   "m": "a20007 → a20006",
+   "d": "535 holy, then 802 if you are still within 6.5 m. In phase 2 it leaves a puddle of holy light that bursts (748)."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "First action of the fight?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A40"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP at 80% or less, no rain of spears yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A15"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You knocked down within 15 m, in front of him (120°), A14 off cooldown?",
+     "kids": [
+      [
+       "yes, phase 2",
+       {
+        "pick": [
+         {
+          "a": "A14"
+         }
+        ]
+       }
+      ],
+      [
+       "yes, phase 1",
+       {
+        "note": "Nothing is in the roll: he waits until you are up"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Within 7 s of a rain of spears, you not behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "14 m+",
+          {
+           "pick": [
+            {
+             "a": "A10",
+             "w": 80
+            },
+            {
+             "a": "A20",
+             "w": 80
+            },
+            {
+             "a": "A13",
+             "w": 5
+            },
+            {
+             "a": "A18",
+             "w": 5
+            },
+            {
+             "a": "A21",
+             "w": 5
+            },
+            {
+             "a": "A1",
+             "w": 1
+            }
+           ]
+          }
+         ],
+         [
+          "8–14 m",
+          {
+           "pick": [
+            {
+             "a": "A10",
+             "w": 60
+            },
+            {
+             "a": "A20",
+             "w": 60
+            },
+            {
+             "a": "A13",
+             "w": 5
+            },
+            {
+             "a": "A18",
+             "w": 5
+            },
+            {
+             "a": "A1",
+             "w": 1
+            }
+           ]
+          }
+         ],
+         [
+          "≤ 8 m",
+          {
+           "pick": [
+            {
+             "a": "A10",
+             "w": 60,
+             "only": "in front of him (120°)"
+            },
+            {
+             "a": "A20",
+             "w": 60
+            },
+            {
+             "a": "A19",
+             "w": 60,
+             "only": "HP below 30%"
+            },
+            {
+             "a": "A13",
+             "w": 5,
+             "only": "over 7.5 m"
+            },
+            {
+             "a": "A1",
+             "w": 1
+            },
+            {
+             "a": "A2",
+             "w": 1
+            },
+            {
+             "a": "A3",
+             "w": 1,
+             "only": "5 m or more"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Tempo counter above 8, you within 5 m, 3 m free behind him?",
+     "kids": [
+      [
+       "yes, no step in the last second",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "also": "at weight 1 for 30 s after the last one"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Tempo counter above 4, room to a side?",
+     "kids": [
+      [
+       "over 7 m, in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A44",
+          "also": "71% of the time; otherwise the counter resets and he rolls below"
+         }
+        ]
+       }
+      ],
+      [
+       "under 14 m, within 1 s of a step",
+       {
+        "pick": [
+         {
+          "a": "A44"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You in front of him or to a side (240°)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "14 m+",
+          {
+           "pick": [
+            {
+             "a": "A21",
+             "w": 125,
+             "only": "HP at 80% or less"
+            },
+            {
+             "a": "A10",
+             "w": 60
+            },
+            {
+             "a": "A13",
+             "w": 50
+            },
+            {
+             "a": "A18",
+             "w": 50
+            },
+            {
+             "a": "A20",
+             "w": 50
+            },
+            {
+             "a": "A44",
+             "w": 40
+            },
+            {
+             "a": "A3",
+             "w": 30
+            },
+            {
+             "a": "A1",
+             "w": 15
+            },
+            {
+             "a": "A2",
+             "w": 15
+            }
+           ]
+          }
+         ],
+         [
+          "8–14 m",
+          {
+           "pick": [
+            {
+             "a": "A21",
+             "w": 150,
+             "only": "HP at 80% or less"
+            },
+            {
+             "a": "A10",
+             "w": 100
+            },
+            {
+             "a": "A13",
+             "w": 100
+            },
+            {
+             "a": "A14",
+             "w": 100,
+             "only": "phase 2"
+            },
+            {
+             "a": "A18",
+             "w": 100
+            },
+            {
+             "a": "A20",
+             "w": 80
+            },
+            {
+             "a": "A24",
+             "w": 80,
+             "only": "phase 2"
+            },
+            {
+             "a": "A3",
+             "w": 50
+            },
+            {
+             "a": "A44",
+             "w": 40
+            },
+            {
+             "a": "A2",
+             "w": 20
+            },
+            {
+             "a": "A1",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "5–8 m",
+          {
+           "pick": [
+            {
+             "a": "A14",
+             "w": 100,
+             "only": "phase 2"
+            },
+            {
+             "a": "A19",
+             "w": 60,
+             "only": "HP below 30%"
+            },
+            {
+             "a": "A20",
+             "w": 50
+            },
+            {
+             "a": "A24",
+             "w": 50,
+             "only": "phase 2"
+            },
+            {
+             "a": "A44",
+             "w": 40,
+             "only": "over 7.5 m"
+            },
+            {
+             "a": "A2",
+             "w": 20
+            },
+            {
+             "a": "A1",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "≤ 5 m",
+          {
+           "if": "Which side?",
+           "kids": [
+            [
+             "front (120°)",
+             {
+              "pick": [
+               {
+                "a": "A14",
+                "w": 100,
+                "only": "phase 2"
+               },
+               {
+                "a": "A43",
+                "w": 100,
+                "only": "tempo counter above 4, 4 m free behind him"
+               },
+               {
+                "a": "A15",
+                "w": 60,
+                "only": "HP at 80% or less"
+               },
+               {
+                "a": "A19",
+                "w": 60,
+                "only": "HP below 30%"
+               },
+               {
+                "a": "A6",
+                "w": 50
+               },
+               {
+                "a": "A24",
+                "w": 50,
+                "only": "phase 2"
+               },
+               {
+                "a": "A1",
+                "w": 40
+               },
+               {
+                "a": "A23",
+                "w": 30
+               },
+               {
+                "a": "A2",
+                "w": 25
+               },
+               {
+                "a": "A4",
+                "w": 20
+               },
+               {
+                "a": "A5",
+                "w": 20,
+                "only": "no step in the last second"
+               }
+              ]
+             }
+            ],
+            [
+             "his right",
+             {
+              "pick": [
+               {
+                "a": "A14",
+                "w": 100,
+                "only": "phase 2"
+               },
+               {
+                "a": "A15",
+                "w": 60,
+                "only": "HP at 80% or less"
+               },
+               {
+                "a": "A19",
+                "w": 60,
+                "only": "HP below 30%"
+               },
+               {
+                "a": "A2",
+                "w": 40
+               },
+               {
+                "a": "A4",
+                "w": 20
+               },
+               {
+                "a": "A23",
+                "w": 20
+               },
+               {
+                "a": "A47",
+                "w": 20
+               },
+               {
+                "a": "A5",
+                "w": 15,
+                "only": "no step in the last second"
+               },
+               {
+                "a": "A43",
+                "w": 10,
+                "also": "100 with the tempo counter above 4"
+               }
+              ]
+             }
+            ],
+            [
+             "his left",
+             {
+              "pick": [
+               {
+                "a": "A14",
+                "w": 100,
+                "only": "phase 2"
+               },
+               {
+                "a": "A15",
+                "w": 60,
+                "only": "HP at 80% or less"
+               },
+               {
+                "a": "A19",
+                "w": 60,
+                "only": "HP below 30%"
+               },
+               {
+                "a": "A5",
+                "w": 40,
+                "only": "no step in the last second"
+               },
+               {
+                "a": "A4",
+                "w": 30
+               },
+               {
+                "a": "A47",
+                "w": 30
+               },
+               {
+                "a": "A20",
+                "w": 20
+               },
+               {
+                "a": "A43",
+                "w": 15,
+                "also": "100 with the tempo counter above 4"
+               }
+              ]
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Behind him, distance?",
+     "kids": [
+      [
+       "≤ 3.9 m",
+       {
+        "pick": [
+         {
+          "a": "A15",
+          "w": 80,
+          "only": "HP at 80% or less"
+         },
+         {
+          "a": "A8",
+          "w": 55
+         },
+         {
+          "a": "A47",
+          "w": 30
+         }
+        ]
+       }
+      ],
+      [
+       "3.9–7 m",
+       {
+        "pick": [
+         {
+          "a": "A47",
+          "w": 50
+         },
+         {
+          "a": "A4",
+          "w": 50,
+          "only": "5 m or closer"
+         },
+         {
+          "a": "A15",
+          "w": 50,
+          "only": "5 m or closer, HP at 80% or less"
+         },
+         {
+          "a": "A23",
+          "w": 50,
+          "only": "on his right"
+         },
+         {
+          "a": "A20",
+          "w": 50,
+          "only": "on his left"
+         }
+        ]
+       }
+      ],
+      [
+       "7 m+",
+       {
+        "pick": [
+         {
+          "a": "A47",
+          "w": 80
+         },
+         {
+          "a": "A42",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "sword": {
+   "start": "A sword attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "Most sword hits*: you within 6.4 m in front (120°), A25 off cooldown?",
+      "kids": [
+       [
+        "39% of the time, checked before everything below",
+        {
+         "pick": [
+          {
+           "a": "A25"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a slash (a3000) or the slash after a spear (a3016)",
+      "kids": [
+       [
+        "≤ 7.9 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3001"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 5.2 m, front half",
+        {
+         "pick": [
+          {
+           "a": "a20008"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 7.9 m, to a side",
+        {
+         "pick": [
+          {
+           "a": "a3002"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the second slash (a3001)",
+      "kids": [
+       [
+        "≤ 6.9 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3033",
+           "p": 69,
+           "only": "closer than 5 m, 12 s since the last one"
+          },
+          {
+           "a": "a3012",
+           "p": 18,
+           "also": "59% without the lunge; only over 2.4 m"
+          },
+          {
+           "a": "a3003",
+           "also": "41% without the lunge",
+           "p": 13
+          }
+         ]
+        }
+       ],
+       [
+        "2.4–8.4 m, front half",
+        {
+         "pick": [
+          {
+           "a": "a3012"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 7.9 m, side or back",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ],
+       [
+        "up to 31 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 59
+          },
+          {
+           "a": "a3006",
+           "p": 41
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two slashes (a3003) or the follow-up slash (a3011)",
+      "kids": [
+       [
+        "≤ 7.9 m, front (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3005"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 5.2 m, front half",
+        {
+         "pick": [
+          {
+           "a": "a20008"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 7.9 m, to a side",
+        {
+         "pick": [
+          {
+           "a": "a3002"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the heavy slash (a3005)",
+      "kids": [
+       [
+        "2.4–8.4 m, front half",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 59,
+           "also": "33% if A25 was possible and didn't come"
+          },
+          {
+           "a": "a3007",
+           "p": 41,
+           "also": "if you are within 7.9 m"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 7.9 m, front (200°)",
+        {
+         "pick": [
+          {
+           "a": "a3007"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 6.9 m, any side",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ],
+       [
+        "up to 20.9 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "A26",
+           "p": 49,
+           "also": "17.9 m or closer"
+          },
+          {
+           "a": "a3037",
+           "p": 33
+          },
+          {
+           "a": "a3006",
+           "p": 18
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the quick slash (a3010)",
+      "kids": [
+       [
+        "≤ 8.4 m, front half",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 40,
+           "only": "over 4.5 m"
+          },
+          {
+           "a": "a20007",
+           "p": 30,
+           "also": "50% at 4.5 m or closer; only within 7.4 m in front (120°)"
+          },
+          {
+           "a": "a3011",
+           "also": "50% at 4.5 m or closer",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 6.9 m, side or back",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ],
+       [
+        "up to 20.9 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 64
+          },
+          {
+           "a": "a3006",
+           "p": 36
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the chasing slash (a3012)",
+      "kids": [
+       [
+        "≤ 5.2 m, front half",
+        {
+         "pick": [
+          {
+           "a": "a20008",
+           "p": 69,
+           "also": "49% if A25 was possible and didn't come"
+          },
+          {
+           "a": "a3013",
+           "p": 31,
+           "also": "if you are in front (120°)"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 9.4 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3013"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two-slash finisher (a3013) or A25's heavy slash (a20006): you come within 4.4 m in front (145°)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a20009"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the dash slash (a3028)",
+      "kids": [
+       [
+        "≤ 8.9 m, front half",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 49,
+           "also": "16% if A25 was possible and didn't come"
+          },
+          {
+           "a": "a3005",
+           "p": 51
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 5.2 m, behind",
+        {
+         "pick": [
+          {
+           "a": "a20008"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the lunging slash (a3033)",
+      "kids": [
+       [
+        "≤ 7.9 m, front (140°)",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 39,
+           "only": "over 2.4 m, right in front (40°)"
+          },
+          {
+           "a": "a3036",
+           "also": "otherwise, in phase 2 and off cooldown"
+          },
+          {
+           "a": "a3035",
+           "also": "otherwise"
+          }
+         ]
+        }
+       ],
+       [
+        "up to 19.9 m, front (60°), phase 2",
+        {
+         "pick": [
+          {
+           "a": "a3036"
+          }
+         ]
+        }
+       ],
+       [
+        "up to 15.9 m, front (60°)",
+        {
+         "pick": [
+          {
+           "a": "a3031",
+           "p": 59
+          },
+          {
+           "a": "a3006",
+           "p": 41
+          }
+         ]
+        }
+       ],
+       [
+        "farther, front (100°)",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 6.9 m, side or back",
+        {
+         "pick": [
+          {
+           "a": "a3002"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "special": {
+   "start": "Another attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "During the dash (a3018, a3021), you in front (120°)",
+      "kids": [
+       [
+        "≤ 6.9 m, phase 1",
+        {
+         "pick": [
+          {
+           "a": "a3019"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 6.9 m, phase 2 or within 7 s of the rain",
+        {
+         "pick": [
+          {
+           "a": "a3020"
+          }
+         ]
+        }
+       ],
+       [
+        "farther",
+        {
+         "pick": [
+          {
+           "a": "a3021"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a spear thrust (a3015) or flurry (a3029)",
+      "kids": [
+       [
+        "≤ 8.4 m, front half",
+        {
+         "pick": [
+          {
+           "a": "a3016"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 7.9 m, side or back",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ],
+       [
+        "16 m+, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3037",
+           "p": 64
+          },
+          {
+           "a": "a3006",
+           "p": 36
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the turning slash and hammer (a3004)",
+      "kids": [
+       [
+        "≤ 8.4 m, front half, first a3004 of this action",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 69
+          },
+          {
+           "a": "a3007",
+           "p": 31,
+           "also": "if you are within 7.9 m"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 7.9 m, front (200°)",
+        {
+         "pick": [
+          {
+           "a": "a3007"
+          }
+         ]
+        }
+       ],
+       [
+        "up to 20.9 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "A26",
+           "p": 49,
+           "also": "17.9 m or closer"
+          },
+          {
+           "a": "a3037",
+           "p": 33
+          },
+          {
+           "a": "a3006",
+           "p": 18
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the holy hammer (a3007): you within 4.9 m in front (200°)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3035"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After two dagger cuts (a3014) or slashes (a20009)",
+      "kids": [
+       [
+        "≤ 7.4 m, any side",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ],
+       [
+        "farther, front (100°)",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the spear toss (a3006)",
+      "kids": [
+       [
+        "≤ 7.9 m, right in front (60°)",
+        {
+         "pick": [
+          {
+           "a": "a3011"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 10.4 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3018",
+           "p": 59,
+           "only": "off cooldown"
+          },
+          {
+           "a": "a3033",
+           "also": "otherwise, 71% straight ahead, always to his left"
+          },
+          {
+           "a": "a3028",
+           "also": "otherwise, 29% straight ahead, always to his right"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 16.4 m, front right",
+        {
+         "pick": [
+          {
+           "a": "a3018",
+           "also": "off cooldown"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 17.9 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3029",
+           "p": 69,
+           "only": "HP at 80% or less"
+          },
+          {
+           "a": "a3025",
+           "also": "otherwise"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 18.9 m, front (100°)",
+        {
+         "pick": [
+          {
+           "a": "a3029",
+           "also": "only with HP at 80% or less"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the first dagger throw (a3037): you farther than 4.5 m?",
+      "kids": [
+       [
+        "phase 1",
+        {
+         "note": "59%: he throws the second dagger"
+        }
+       ],
+       [
+        "phase 2",
+        {
+         "note": "29%: he throws the second dagger"
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "Follows up right away, with the moves of the next check"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the dagger throws (a3037)",
+      "kids": [
+       [
+        "≤ 5.4 m, front (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 59
+          },
+          {
+           "a": "a3033",
+           "p": 41
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 10.4 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3018",
+           "p": 59,
+           "only": "straight ahead, off cooldown, after the second throw"
+          },
+          {
+           "a": "a3028",
+           "also": "otherwise, or to his right"
+          },
+          {
+           "a": "a3033",
+           "also": "otherwise, or to his left"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 5.9 m, side or back",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 12.9 m, front right",
+        {
+         "pick": [
+          {
+           "a": "a3018",
+           "p": 59,
+           "only": "off cooldown, after the second throw"
+          },
+          {
+           "a": "a3028",
+           "also": "otherwise"
+          }
+         ]
+        }
+       ],
+       [
+        "farther, front (100°)",
+        {
+         "pick": [
+          {
+           "a": "a3029",
+           "p": 59,
+           "only": "HP at 80% or less, 18.9 m or closer, after the second throw"
+          },
+          {
+           "a": "a3006",
+           "also": "otherwise"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "2 s into the bleed blade plunge (a3008), you 5.4–15 m away in front (120°)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3009"
+          }
+         ]
+        }
+       ],
+       [
+        "no",
+        {
+         "note": "The plunge goes through"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the bleed blade plunge (a3008)",
+      "kids": [
+       [
+        "you knocked down within 6 m",
+        {
+         "pick": [
+          {
+           "a": "a3026"
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–18.9 m, front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3031"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a hammer (a3007, a3019, a3020) or the two bleed swings (a3009): you knocked down within 6 m in front (160°)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3026"
+          }
+         ]
+        }
+       ],
+       [
+        "no, after a3019, 2.4–8.4 m in front",
+        {
+         "pick": [
+          {
+           "a": "a3012"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

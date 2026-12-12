@@ -1,0 +1,6 @@
+nav:
+  - "index.md"
+  - "Guide":
+    - "How to Read.md"
+  - "Bosses":
+    - "Morgott.md"

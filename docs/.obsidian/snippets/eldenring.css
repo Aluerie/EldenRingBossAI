@@ -1,0 +1,654 @@
+/* =====================================================================
+   Elden Ring Boss AI - shared styles
+   Used by Obsidian (as the "eldenring" CSS snippet) and by the website.
+   Edit colours and icons here; both places update.
+   ===================================================================== */
+
+:root,
+body {
+  /* Link colours by page type (frontmatter `type:`) */
+  --er-boss: #e06666;
+  --er-miniboss: #c79a1e;
+  --er-mechanic: #3a8fd6;
+  --er-item: #2aa198;
+
+  /* Highlight colours */
+  --er-perilous: #d93025;
+  --er-safe: #2e9e4f;
+  --er-punish: #b8860b;
+  --er-dim: #8a8a8a;
+
+  /* Table row tints */
+  --er-row-perilous: rgba(217, 48, 37, 0.12);
+  --er-row-safe: rgba(46, 158, 79, 0.12);
+  --er-row-punish: rgba(212, 160, 23, 0.14);
+  --er-table-head: rgba(201, 164, 76, 0.18);
+}
+
+/* =====================  Website theme colours  =======================
+   Gold accent. Obsidian ignores these; its accent colour is set
+   in Settings → Appearance.                                             */
+
+:root > * {
+  --md-primary-fg-color: #c9a44c;
+  --md-primary-fg-color--light: #e0c47a;
+  --md-primary-fg-color--dark: #a3822f;
+  --md-accent-fg-color: #d8b45a;
+  --md-accent-fg-color--transparent: rgba(216, 180, 90, 0.1);
+}
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #e0c47a;
+  /* Near-black neutral background, in the style of the Shibuya Sphinx theme */
+  --md-default-bg-color: #111113;
+  --md-default-bg-color--light: rgba(17, 17, 19, 0.54);
+  --md-default-bg-color--lighter: rgba(17, 17, 19, 0.26);
+  --md-default-bg-color--lightest: rgba(17, 17, 19, 0.07);
+  --md-default-fg-color: rgba(237, 238, 240, 0.88);
+  --md-default-fg-color--light: rgba(237, 238, 240, 0.6);
+  --md-default-fg-color--lighter: rgba(237, 238, 240, 0.34);
+  --md-default-fg-color--lightest: rgba(237, 238, 240, 0.1);
+  --md-code-bg-color: #18191b;
+}
+
+/* Header and footer blend into the page instead of being coloured bars:
+   see-through with a blur, separated by a thin line. */
+.md-header {
+  --md-primary-bg-color: var(--md-default-fg-color);
+  --md-primary-bg-color--light: var(--md-default-fg-color--light);
+  color: var(--md-default-fg-color);
+  background-color: color-mix(in srgb, var(--md-default-bg-color) 80%, transparent);
+  -webkit-backdrop-filter: saturate(1.5) blur(12px);
+  backdrop-filter: saturate(1.5) blur(12px);
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+.md-header,
+.md-header--shadow {
+  box-shadow: none;
+}
+@media screen and (min-width: 60em) {
+  .md-search__form {
+    background-color: var(--md-default-fg-color--lightest);
+    border-radius: 0.4rem;
+  }
+  .md-search__form:hover {
+    background-color: color-mix(in srgb, var(--md-default-fg-color) 16%, transparent);
+  }
+}
+.md-footer,
+.md-footer-meta {
+  --md-footer-fg-color: var(--md-default-fg-color);
+  --md-footer-fg-color--light: var(--md-default-fg-color--light);
+  --md-footer-fg-color--lighter: var(--md-default-fg-color--lighter);
+  background-color: var(--md-default-bg-color);
+}
+.md-footer {
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+/* Page banner: the section's cover art, cropped to a strip above the title. */
+.page-banner {
+  height: clamp(110px, 16vw, 220px);
+  margin: 0 0 0.5rem;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.page-banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
+  mask-image: linear-gradient(to bottom, #000 55%, transparent);
+}
+
+/* The home page's boss lists (cssclasses: boss-index): lists of page links become a grid of tiles.
+   Wikilinks are a.wikilink on the website, a.internal-link in Obsidian. */
+.boss-index ul:has(a.wikilink, a.internal-link) {
+  list-style: none; padding: 0; margin: 0.5em 0 1em;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0.35rem;
+}
+.md-typeset .boss-index ul:has(a.wikilink) { margin-left: 0; }
+.md-typeset .boss-index ul:has(a.wikilink) > li { margin: 0; }
+.boss-index ul:has(a.internal-link) .list-bullet { display: none; }
+.boss-index ul :is(a.wikilink, a.internal-link) {
+  display: flex; align-items: center; height: 100%;
+  padding: 0.3rem 0.6rem; border-radius: 6px; font-size: 0.85em; line-height: 1.3; font-weight: 600; text-decoration: none;
+  background: color-mix(in srgb, var(--md-default-fg-color, var(--text-normal)) 6%, transparent);
+  border: 1.5px solid color-mix(in srgb, var(--md-default-fg-color, var(--text-normal)) 15%, transparent);
+  transition: border-color 0.15s, transform 0.15s;
+}
+/* The home page fits on one screen: a thinner banner and tighter headings. */
+.boss-index .page-banner { height: clamp(60px, 7vw, 110px); }
+.md-typeset .boss-index h1 { margin-bottom: 0.6em; }
+.md-typeset .boss-index h2 { margin: 1em 0 0.4em; }
+.boss-index ul :is(a.wikilink, a.internal-link) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.boss-index ul :is(a.wikilink, a.internal-link):hover {
+  border-color: var(--md-accent-fg-color, var(--interactive-accent)); transform: translateY(-1px);
+}
+
+/* Wider pages: for wide charts and tables. */
+.md-grid {
+  max-width: 1600px;
+}
+
+/* =========================  Typed links  =============================
+   Website: added by website/hooks/obsidian.py.
+   Obsidian: added by the Supercharged Links plugin (target attribute: type). */
+
+[data-link-type="boss"],
+.md-typeset a[data-link-type="boss"] {
+  color: var(--er-boss);
+  font-weight: 600;
+}
+[data-link-type="boss"]::before {
+  content: "⚔ ";
+}
+
+[data-link-type="miniboss"],
+.md-typeset a[data-link-type="miniboss"] {
+  color: var(--er-miniboss);
+  font-weight: 600;
+}
+[data-link-type="miniboss"]::before {
+  content: "🗡 ";
+}
+
+[data-link-type="mechanic"],
+.md-typeset a[data-link-type="mechanic"] {
+  color: var(--er-mechanic);
+}
+[data-link-type="mechanic"]::before {
+  content: "◈ ";
+}
+
+[data-link-type="item"],
+.md-typeset a[data-link-type="item"] {
+  color: var(--er-item);
+}
+[data-link-type="item"]::before {
+  content: "◆ ";
+}
+
+.wikilink-missing {
+  color: var(--er-dim);
+  text-decoration: underline dotted;
+}
+
+/* ========================  Inline highlights  ========================
+   Usage: <span class="perilous">Thrust</span>                          */
+
+.perilous {
+  color: var(--er-perilous);
+  font-weight: 700;
+}
+.safe {
+  color: var(--er-safe);
+  font-weight: 600;
+}
+.punish {
+  color: var(--er-punish);
+  font-weight: 600;
+}
+.dim {
+  color: var(--er-dim);
+}
+
+/* ===========================  Text colours  ==========================
+   Colour classes, plus meaning-based aliases
+   to use in new notes:  <span class="boss">Margit</span>                */
+
+.c-red,       .boss       { --c: #e06666; }
+.c-darkred,   .ash        { --c: #990000; }
+.c-orange,    .act        { --c: #ff9900; }
+.c-magenta                { --c: #ff00ff; }
+.c-pink                   { --c: #ff3fc0; }
+.c-purple,    .consumable { --c: #9900ff; }
+.c-blue,      .spell      { --c: #4a86e8; }
+.c-royal                  { --c: #3c78d8; }
+.c-linkblue               { --c: #1155cc; }
+.c-gold,      .weapon     { --c: #bf9000; }
+.c-green,     .move       { --c: #188038; }
+.c-lightgreen             { --c: #93c47d; }
+.c-plum,      .status     { --c: #a64d79; }
+.c-grey                   { --c: #666666; }
+
+:is(.c-red, .c-darkred, .c-orange, .c-magenta, .c-pink, .c-purple, .c-blue, .c-royal,
+    .c-linkblue, .c-gold, .c-green, .c-lightgreen, .c-plum, .c-grey,
+    .boss, .ash, .act, .consumable, .spell, .weapon, .move, .status) {
+  color: var(--c);
+}
+
+/* Dark themes: lighten the colours so they stay readable. */
+:is(.theme-dark, [data-md-color-scheme="slate"])
+  :is(.c-red, .c-darkred, .c-orange, .c-magenta, .c-pink, .c-purple, .c-blue, .c-royal,
+      .c-linkblue, .c-gold, .c-green, .c-lightgreen, .c-plum, .c-grey,
+      .boss, .ash, .act, .consumable, .spell, .weapon, .move, .status) {
+  color: color-mix(in srgb, var(--c) 65%, white);
+}
+
+mark {
+  background-color: #fff2a8;
+  color: inherit;
+}
+:is(.theme-dark, [data-md-color-scheme="slate"]) mark {
+  background-color: rgba(255, 230, 0, 0.28);
+}
+
+/* Cell colours:  <td style="--bg:#fff2cc">                              */
+
+:is(td, th)[style*="--bg"] {
+  background-color: var(--bg) !important;
+}
+:is(.theme-dark, [data-md-color-scheme="slate"]) :is(td, th)[style*="--bg"] {
+  background-color: color-mix(in srgb, var(--bg) 28%, transparent) !important;
+}
+
+table img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===========================  Tables  ================================
+   Header tint everywhere; a row tints itself when it contains
+   a .perilous / .safe / .punish span.                                   */
+
+.md-typeset table:not([class]) th,
+.markdown-rendered table th,
+.cm-table-widget th {
+  background-color: var(--er-table-head);
+}
+
+table tr:has(.perilous) td {
+  background-color: var(--er-row-perilous);
+}
+table tr:has(.safe) td {
+  background-color: var(--er-row-safe);
+}
+table tr:has(.punish) td {
+  background-color: var(--er-row-punish);
+}
+
+/* ===========================  Media  ================================= */
+
+video.clip {
+  display: block;
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.video-embed {
+  margin: 1em 0;
+}
+.video-embed__frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  max-width: 100%;
+}
+.video-embed__frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 6px;
+}
+.video-embed figcaption {
+  font-size: 0.85em;
+  color: var(--er-dim);
+}
+
+/* ========================  Site icons on links  ======================
+   A brand logo in front of links to these sites. Logos: Simple Icons (CC0).
+   To add a site: copy a block, change the href match, icon and colour.    */
+
+a[href*="youtube.com"]::before,
+a[href*="youtu.be"]::before,
+a[href*="twitch.tv"]::before,
+a[href*="fxtwitch.seria.moe"]::before,
+a[href*="discord.com"]::before,
+a[href*="discord.gg"]::before,
+a[href*="github.com"]::before,
+a[href*="reddit.com"]::before,
+a[href*="drive.google.com"]::before,
+a[href*="docs.google.com"]::before,
+a[href*="docs.google.com/document"]::before,
+a[href*="docs.google.com/spreadsheets"]::before,
+a[href*="bilibili.com"]::before,
+a[href*="biligame.com"]::before,
+a[href*="fandom.com"]::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 0.3em;
+  vertical-align: -0.125em;
+  background-color: var(--link-brand, currentColor);
+  -webkit-mask: var(--link-icon) center / contain no-repeat;
+  mask: var(--link-icon) center / contain no-repeat;
+}
+
+a[href*="youtube.com"],
+a[href*="youtu.be"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z'/%3E%3C/svg%3E");
+  --link-brand: #ff0000;
+}
+
+a[href*="twitch.tv"],
+a[href*="fxtwitch.seria.moe"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z'/%3E%3C/svg%3E");
+  --link-brand: #9146ff;
+}
+
+a[href*="discord.com"],
+a[href*="discord.gg"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z'/%3E%3C/svg%3E");
+  --link-brand: #5865f2;
+}
+
+a[href*="github.com"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12'/%3E%3C/svg%3E");
+}
+
+a[href*="reddit.com"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z'/%3E%3C/svg%3E");
+  --link-brand: #ff4500;
+}
+
+a[href*="drive.google.com"],
+a[href*="docs.google.com"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z'/%3E%3C/svg%3E");
+  --link-brand: #4285f4;
+}
+
+a[href*="docs.google.com/document"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M14.727 6.727H14V0H4.91c-.905 0-1.637.732-1.637 1.636v20.728c0 .904.732 1.636 1.636 1.636h14.182c.904 0 1.636-.732 1.636-1.636V6.727h-6zm-.545 10.455H7.09v-1.364h7.09v1.364zm2.727-3.273H7.091v-1.364h9.818v1.364zm0-3.273H7.091V9.273h9.818v1.363zM14.727 6h6l-6-6v6z'/%3E%3C/svg%3E");
+  --link-brand: #4285f4;
+}
+
+a[href*="docs.google.com/spreadsheets"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z'/%3E%3C/svg%3E");
+  --link-brand: #34a853;
+}
+
+a[href*="bilibili.com"],
+a[href*="biligame.com"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c0-.373.129-.689.386-.947.258-.257.574-.386.947-.386zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373Z'/%3E%3C/svg%3E");
+  --link-brand: #00a1d6;
+}
+
+a[href*="fandom.com"] {
+  --link-icon: url("data:image/svg+xml,%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8.123.008a.431.431 0 00-.512.42v9.746L4.104 6.666a.432.432 0 00-.66.064.428.428 0 00-.071.239v10.064a2.387 2.387 0 00.701 1.694l4.565 4.57a2.4 2.4 0 001.693.703h3.34c.635 0 1.242-.252 1.691-.701l4.565-4.572a2.394 2.394 0 00.699-1.694V13.41a2.39 2.39 0 00-.7-1.693L8.343.125a.427.427 0 00-.219-.117zM9.646 12.51a.719.719 0 01.508.21l1.848 1.85 1.844-1.85a.714.714 0 011.015 0l1.32 1.321a.724.724 0 01.212.508v1.406a.72.72 0 01-.21.508l-3.68 3.7a.72.72 0 01-1.019 0l-3.668-3.7a.716.716 0 01-.209-.506v-1.408a.71.71 0 01.211-.506l1.32-1.322a.713.713 0 01.508-.211Z'/%3E%3C/svg%3E");
+  --link-brand: #fa005a;
+}
+
+/* ===================================================================
+   Boss AI flowcharts: drawn by assets/bossai/bossai.js on the website.
+   =================================================================== */
+.bossai-hint { color: var(--text-muted); font-style: italic; }
+.md-typeset .bossai-hint { display: none; }
+
+.bossai {
+  --ba-edge: var(--md-default-fg-color--light);
+  --ba-soft: var(--md-default-fg-color--light);
+  --ba-card: color-mix(in srgb, var(--md-default-fg-color) 6%, var(--md-default-bg-color));
+  --ba-cardS: color-mix(in srgb, var(--md-default-fg-color) 22%, transparent);
+  --ba-move: color-mix(in srgb, #3f8fb1 16%, var(--md-default-bg-color));
+  --ba-moveS: #3f8fb1;
+  --ba-dec: #d986cf;
+  --ba-red: #ff5b47;
+  --ba-blue: #7ea6ea;
+  --ba-gold: #e2b04a;
+  --ba-green: #8fcf7e;
+  container: bossai / inline-size;
+  position: relative;
+  overflow-x: auto;
+  margin: 1em 0 2em;
+  padding: 6px 4px 10px;
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+.bossai * { box-sizing: border-box; min-width: 0; }
+.bossai > .ba-index { display: none; } /* the moves for the search index, until the chart is drawn */
+.bossai > .ba-inner { position: relative; }
+.bossai .ba-edges { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+.bossai .ba-edges path { fill: none; stroke: var(--ba-edge); stroke-width: 1.6; }
+.bossai .ba-edges marker path { fill: var(--ba-edge); stroke: none; }
+.bossai .ba-edges text {
+  fill: var(--ba-soft); font-weight: 700; font-size: 12px;
+  paint-order: stroke; stroke: var(--md-default-bg-color); stroke-width: 5px;
+}
+.bossai .ba-br { display: flex; align-items: flex-start; gap: 44px; }
+.bossai .ba-pn { flex: 0 0 168px; display: flex; justify-content: center; position: relative; z-index: 1; }
+.bossai .ba-kids { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.bossai .ba-kid { position: relative; z-index: 1; }
+.bossai .ba-rung { position: relative; z-index: 1; margin-bottom: 46px; }
+.bossai .ba-rung:last-child { margin-bottom: 0; }
+.bossai .ba-no { display: none; }
+/* Branch label: a caption above the node it leads to. */
+.bossai .ba-el { font-size: 0.6rem; font-weight: 700; color: var(--ba-soft); margin: 0 0 3px 2px; line-height: 1.2; }
+.bossai .ba-dec {
+  /* A hexagon: the pointed sides read as a question, and the text gets the full width. */
+  width: 168px; min-height: 58px; padding: 8px 18px;
+  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%);
+  background: var(--ba-dec); color: #1b1418;
+  display: grid; place-items: center; text-align: center;
+  font-weight: 800; font-size: 0.68rem; line-height: 1.2;
+}
+.bossai .ba-start {
+  width: 168px; padding: 8px 10px; text-align: center; font-weight: 800;
+  background: color-mix(in srgb, #c58b3a 25%, var(--md-default-bg-color));
+  border: 1.5px solid #c58b3a; border-radius: 8px;
+}
+.bossai .ba-note { display: inline-block; color: var(--ba-soft); font-style: italic; padding: 8px 0; }
+.bossai .ba-grp { border: 1.5px dashed var(--ba-cardS); border-radius: 10px; padding: 8px; }
+.bossai .ba-gh { font-size: 0.6rem; font-weight: 700; color: var(--ba-soft); margin: 0 2px 6px; }
+.bossai .ba-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+.bossai .ba-card {
+  background: var(--ba-card); border: 1.5px solid var(--ba-cardS);
+  border-radius: 8px; padding: 9px 12px; max-width: 520px;
+}
+.bossai .ba-card.ba-mv { background: var(--ba-move); border-color: var(--ba-moveS); }
+.bossai .ba-card.ba-grab { border-color: var(--ba-red); border-width: 2px; }
+.bossai .ba-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 9px; }
+.md-typeset .bossai a.ba-id { font-weight: 800; color: var(--ba-soft); text-decoration: none; }
+.md-typeset .bossai a.ba-id:hover { color: var(--md-accent-fg-color); text-decoration: underline; }
+.bossai .ba-nm { font-weight: 700; }
+.bossai .ba-an { color: var(--ba-soft); font-size: 0.65rem; }
+/* A hard cooldown takes the move out of the roll; a soft one (every other) only drops it to weight 1. */
+.bossai .ba-hard { color: var(--ba-red); font-weight: 700; }
+/* An animation id with the game files' name for its hits: hover shows it, a tap spells it out. */
+.bossai .ba-aid { text-decoration: underline dotted; text-underline-offset: 2px; cursor: help; }
+.bossai .ba-aid.ba-open::after { content: " (" attr(data-n) ")"; font-style: italic; }
+/* The range check after an animation: the move only goes on past it when you are that close (and in front). */
+.bossai .ba-cond {
+  margin-left: 3px; padding: 0 4px; border: 1px solid var(--ba-cardS); border-radius: 4px;
+  font-size: 0.58rem; white-space: nowrap; cursor: help;
+}
+.bossai .ba-tag { font-size: 0.6rem; font-weight: 800; border-radius: 4px; padding: 0 6px; color: #111; }
+.bossai .ba-t-grab { background: var(--ba-red); color: #fff; }
+.bossai .ba-t-p2 { background: var(--ba-blue); }
+.bossai .ba-t-p3 { background: var(--ba-green); }
+.bossai .ba-t-hp { background: var(--ba-gold); }
+.bossai .ba-rc { color: var(--ba-gold); font-weight: 800; }
+.md-typeset .bossai .ba-d { margin: 3px 0 0; }
+/* Hit strips: a line per animation, a tick per second; bars are hitboxes, P above it: a parry catches it. */
+.bossai .ba-hits { margin-top: 4px; display: grid; gap: 1px; }
+.bossai .ba-hrow { display: flex; align-items: flex-end; gap: 6px; height: 17px; }
+.bossai .ba-hid { flex: 0 0 auto; min-width: 4.6em; font-size: 0.55rem; color: var(--ba-soft); line-height: 1; }
+.bossai .ba-hl {
+  position: relative; flex: 1; height: 7px; border-left: 1px solid var(--ba-cardS);
+  background:
+    linear-gradient(var(--ba-cardS), var(--ba-cardS)) left 50% / 100% 1px no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 calc(var(--ba-sec) - 1px), var(--ba-cardS) calc(var(--ba-sec) - 1px) var(--ba-sec));
+}
+.bossai .ba-h {
+  position: absolute; top: 0; height: 100%; min-width: 3px; border-radius: 2px;
+  background: var(--md-default-fg-color); cursor: help;
+}
+.bossai .ba-h.ba-h-p { background: var(--ba-gold); }
+.bossai .ba-h.ba-h-x { background: var(--ba-red); }
+.bossai .ba-h.ba-h-b { background: transparent; border: 1.5px solid currentColor; box-sizing: border-box; }
+.bossai .ba-h[data-s]::after {
+  content: attr(data-s); position: absolute; left: 0; bottom: 100%;
+  font: 800 0.5rem/1 var(--md-text-font-family); color: var(--ba-gold); font-style: normal;
+}
+.bossai .ba-meta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
+  margin-top: 6px; font-size: 0.65rem; color: var(--ba-soft);
+}
+.bossai .ba-meta b { color: var(--md-default-fg-color); white-space: nowrap; }
+.bossai .ba-w { flex: 0 0 110px; height: 6px; background: var(--ba-cardS); border-radius: 3px; overflow: hidden; }
+.bossai .ba-w i { display: block; height: 100%; background: var(--md-default-fg-color); border-radius: 3px; }
+/* The author's own notes, moved in from the page's "My notes" section. */
+.bossai .ba-notes:not(:empty) {
+  margin-top: 8px; padding: 6px 10px;
+  border-left: 3px solid var(--md-accent-fg-color);
+  background: color-mix(in srgb, var(--md-accent-fg-color) 10%, transparent);
+  border-radius: 0 6px 6px 0;
+}
+.bossai .ba-nh { font-size: 0.6rem; font-weight: 800; color: var(--md-accent-fg-color); text-transform: uppercase; letter-spacing: 0.04em; }
+.md-typeset .bossai .ba-notes > :not(.ba-nh) { margin: 0.3em 0; }
+.md-typeset .bossai .ba-notes ul { margin-left: 1.2em; }
+/* A chip's jump target flashes. */
+@keyframes ba-flash { from { box-shadow: 0 0 0 4px var(--md-accent-fg-color); } to { box-shadow: 0 0 0 4px transparent; } }
+.bossai .ba-card.ba-flash { animation: ba-flash 1.6s ease-out; }
+/* At a glance (data-tldr): the same chart, packed to fit a screen, with chips for cards. */
+.bossai.ba-tldr { margin: 0.6em 0 1.4em; }
+.bossai.ba-tldr .ba-br { gap: 26px; }
+.bossai.ba-tldr .ba-pn { flex-basis: 132px; }
+.bossai.ba-tldr .ba-kids { gap: 5px; }
+.bossai.ba-tldr .ba-rung { margin-bottom: 12px; }
+.bossai.ba-tldr .ba-dec, .bossai.ba-tldr .ba-start { width: 132px; min-height: 0; padding: 4px 14px; font-size: 0.6rem; }
+.bossai.ba-tldr .ba-start { padding: 3px 8px; }
+.bossai.ba-tldr .ba-el { display: inline-block; margin: 0 6px 0 0; }
+.bossai.ba-tldr .ba-kid { display: flex; align-items: flex-start; }
+.bossai.ba-tldr .ba-kid > .ba-el { flex: none; white-space: nowrap; margin-top: 4px; }
+.bossai.ba-tldr .ba-kid > :last-child { flex: 1; }
+.bossai.ba-tldr .ba-note { padding: 2px 0; }
+.bossai .ba-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.bossai .ba-chip {
+  display: inline-flex; align-items: baseline; gap: 5px;
+  padding: 1px 8px; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 0.65rem; font-weight: 600; color: inherit;
+  background: var(--ba-card); border: 1.5px solid var(--ba-cardS);
+}
+.bossai .ba-chip:hover { border-color: var(--md-accent-fg-color); }
+.bossai .ba-chip.ba-mv { background: var(--ba-move); border-color: var(--ba-moveS); }
+.bossai .ba-chip.ba-grab { border-color: var(--ba-red); border-width: 2px; }
+.bossai .ba-chip b { color: var(--ba-soft); font-weight: 800; }
+.bossai .ba-chip .ba-tag { padding: 0 4px; font-size: 0.55rem; }
+@container bossai (max-width: 860px) {
+  .bossai.ba-tldr .ba-rung { margin-bottom: 30px; }
+  .bossai.ba-tldr .ba-no { margin: -24px 0 8px 70px; }
+}
+/* The whole page gets the window's width. */
+.md-main__inner:has(.bossai) { max-width: 110rem; }
+/* Too narrow for the flowchart: an indented list instead. */
+@container bossai (max-width: 860px) {
+  .bossai .ba-edges { display: none; }
+  .bossai .ba-br { flex-direction: column; gap: 12px; }
+  .bossai .ba-pn { flex: none; justify-content: flex-start; }
+  .bossai .ba-kids { margin-left: 10px; padding-left: 14px; border-left: 2px solid var(--ba-edge); }
+  .bossai .ba-no { display: block; color: var(--ba-soft); font-weight: 700; margin: -30px 0 14px 100px; }
+  .bossai .ba-rung { margin-bottom: 40px; }
+}
+
+/* Boss stats tables: drawn by assets/bossai/stats.js. */
+.bossai-stats { margin: 0.8em 0 1.6em; font-size: 0.75rem; }
+.bossai-stats .bs-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 0.4em 0 0.2em; }
+.bossai-stats .bs-charm { display: inline-flex; align-items: center; gap: 0.35em; font-size: 0.7rem; font-weight: 700; cursor: pointer; }
+.bossai-stats .bs-fight {
+  margin-top: 0.8em; padding: 0.6em 0.9em; border-radius: 8px;
+  border: 1.5px solid color-mix(in srgb, var(--md-default-fg-color) 15%, transparent);
+}
+.bossai-stats .bs-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.8em; font-size: 0.85rem; }
+.bossai-stats .bs-head span { color: var(--md-default-fg-color--light); font-size: 0.7rem; }
+.bossai-stats .bs-res { font-size: 0.72rem; margin: 0.2em 0 0.3em; }
+.bossai-stats .bs-res span[title] { cursor: help; border-bottom: 1px dotted var(--md-default-fg-color--lighter); }
+.bossai-stats .bs-more { margin-top: 0.4em; color: var(--md-default-fg-color--light); }
+.bossai-stats .bs-more summary { cursor: pointer; font-size: 0.68rem; font-weight: 700; }
+.md-typeset .bossai-stats .bs-more p { margin: 0.3em 0 0; }
+/* Material draws every <details> as an admonition: a plain fold here. */
+.md-typeset .bossai-stats details.bs-more { border: 0; box-shadow: none; background: none; padding: 0; margin: 0.4em 0 0; font-size: inherit; }
+.md-typeset .bossai-stats details.bs-more > summary { padding: 0; margin: 0; background: none; border: 0; font-size: 0.68rem; }
+.md-typeset .bossai-stats details.bs-more > summary::before { display: none; }
+.md-typeset .bossai-stats details.bs-more > summary::after { position: static; display: inline-block; vertical-align: middle; margin-left: 0.2em; width: 0.9rem; height: 0.9rem; }
+.bossai-stats .bs-steps { display: flex; flex-wrap: wrap; gap: 4px; }
+.bossai-stats .bs-steps button {
+  font: inherit; font-size: 0.65rem; font-weight: 700; color: inherit; cursor: pointer;
+  padding: 1px 9px; border-radius: 999px; background: none;
+  border: 1.5px solid color-mix(in srgb, var(--md-default-fg-color) 22%, transparent);
+}
+.bossai-stats .bs-steps button.bs-on { background: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); color: var(--md-accent-bg-color, #111); }
+.bossai-stats .bs-tw { overflow-x: auto; }
+.md-typeset .bossai-stats .bs-table { display: table; margin: 0.3em 0 0; font-size: 0.7rem; border: 0; }
+.md-typeset .bossai-stats .bs-table :is(th, td) { padding: 0.2em 0.7em; text-align: right; font-variant-numeric: tabular-nums; }
+.md-typeset .bossai-stats .bs-table tr > th:first-child { text-align: left; white-space: nowrap; }
+
+/* "On this page" dropdown in the header, added by assets/page-toc.js on pages with hide: toc. */
+.ptoc { position: relative; align-self: center; }
+.ptoc[hidden] { display: none; }
+.md-header__button.ptoc-button {
+  display: flex; align-items: center; gap: 0.4rem;
+  margin: 0 0.4rem; padding: 0.3rem 0.6rem; border-radius: 0.4rem;
+  font: inherit; font-size: 0.7rem; color: inherit; cursor: pointer;
+  background: var(--md-default-fg-color--lightest);
+}
+.md-header__button.ptoc-button:hover { background: color-mix(in srgb, var(--md-default-fg-color) 16%, transparent); opacity: 1; }
+.ptoc-button svg { width: 1rem; height: 1rem; fill: currentColor; }
+@media screen and (max-width: 44.984375em) { .ptoc-button span { display: none; } }
+.ptoc-menu {
+  position: absolute; right: 0.4rem; top: calc(100% + 0.5rem); z-index: 5;
+  width: max-content; min-width: 14rem; max-width: min(24rem, 90vw); max-height: 70vh; overflow-y: auto;
+  padding: 0.4rem; border-radius: 0.5rem;
+  background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--lightest);
+  box-shadow: 0 0.6rem 1.6rem rgba(0, 0, 0, 0.35);
+  font-size: 0.7rem; line-height: 1.3;
+}
+.ptoc-menu[hidden] { display: none; }
+.ptoc-menu a { display: block; padding: 0.35rem 0.6rem; border-radius: 0.3rem; color: var(--md-default-fg-color--light); }
+.ptoc-menu a.ptoc-h3 { padding-left: 1.4rem; font-size: 0.65rem; }
+.ptoc-menu a:hover { color: var(--md-default-fg-color); background: var(--md-default-fg-color--lightest); }
+.ptoc-menu a.ptoc-current { color: var(--md-accent-fg-color); }
+
+/* Pages with hide: navigation keep the site navigation as a slide-out drawer behind the header's ☰ button,
+   the way Material shows it on small screens. */
+@media screen and (min-width: 76.25em) {
+  html:has(.md-sidebar--primary[hidden]) .md-header__button[for="__drawer"] { display: inline-block; }
+  .md-sidebar--primary[hidden] {
+    position: fixed; top: 0; left: -12.1rem; z-index: 5;
+    display: block; width: 12.1rem; height: 100%; padding: 0;
+    background-color: var(--md-default-bg-color);
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s;
+  }
+  [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary[hidden] {
+    box-shadow: var(--md-shadow-z3);
+    transform: translateX(12.1rem);
+  }
+  .md-sidebar--primary[hidden] .md-sidebar__scrollwrap {
+    position: absolute; inset: 0; margin: 0; max-height: none; height: auto;
+    padding: 1.2rem 0; overflow-y: auto;
+  }
+  html:has(.md-sidebar--primary[hidden]) .md-overlay {
+    position: fixed; top: 0; z-index: 5; width: 0; height: 0;
+    background-color: #0000008a; opacity: 0;
+    transition: width 0s 0.25s, height 0s 0.25s, opacity 0.25s;
+  }
+  html:has(.md-sidebar--primary[hidden]) [data-md-toggle="drawer"]:checked ~ .md-overlay {
+    width: 100%; height: 100%; opacity: 1;
+    transition: width 0s, height 0s, opacity 0.25s;
+  }
+}
+/* A move's clip: the "▶ clip" button opens it inside the card. */
+.bossai .ba-play {
+  margin-left: auto; font: inherit; font-size: 0.6rem; font-weight: 800; cursor: pointer;
+  color: var(--md-accent-fg-color); background: color-mix(in srgb, var(--md-accent-fg-color) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--md-accent-fg-color) 45%, transparent); border-radius: 4px; padding: 0 7px;
+}
+.bossai .ba-play:hover { background: color-mix(in srgb, var(--md-accent-fg-color) 26%, transparent); }
+.bossai .ba-video { display: block; width: 100%; aspect-ratio: 16 / 9; margin-top: 6px; border-radius: 6px; background: #000; }
+/* A card in a group is narrow, so while its clip is open it takes two columns, where two fit. */
+.bossai .ba-cards { container: ba-cards / inline-size; }
+@container ba-cards (min-width: 468px) {
+  .bossai .ba-card:has(> .ba-video) { grid-column: span 2; max-width: none; }
+}

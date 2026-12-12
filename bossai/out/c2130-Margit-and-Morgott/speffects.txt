@@ -1,0 +1,94 @@
+id	name
+30	HKS - Unk Throw Def Invalid
+31	Behavior - Counter Frames
+36
+40
+41
+46
+50
+52
+54
+441
+1000
+3000	[Item] Full Heal
+3039
+5020	PLAN_SP_EFFECT_PATROL_ANIME
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5033
+5034
+5360	No Stag
+5400
+5402	Animation Offset +2m - Generic
+5800
+5851
+5853
+5855
+5980
+6001
+6002
+6003
+6030	Enemy - Parry Resistance +1 (2 parries before riposte)
+6031	Enemy - Parry Resistance +2 (3 parries before riposte)
+6090
+6091
+6097
+6992	PLAN_SP_EFFECT_TRUNK_COLLAPSE
+7030	Area Scaling - Tier 04 (Stormveil Castle)
+7090	Area Scaling - Tier 10 (Mt. Gelmir / Capital Outskirts / Nokron)
+7110	Area Scaling - Tier 12 (Volcano Manor / Deeproot Depths / Nokstella)
+16200
+16201
+16202
+16203
+16204
+16205
+16208
+16209
+16210
+16211
+16212
+16213
+16214
+16215
+16216
+16217
+16218
+16219
+16220
+16221
+16222
+16223
+16226
+16227
+16230	Morgott Phase 2 - Animation Offset +1m
+16231
+16232
+16233
+16238
+16239
+16240
+16246
+16248
+16249
+18740
+20005	NPC: Poison
+20006	NPC: Poison
+20007	NPC: Poison
+20008	NPC: Poison
+20009	NPC: Poison
+30050	NPC: Cure Sleep
+90000	NPC: Disable Poison
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95000
+95010

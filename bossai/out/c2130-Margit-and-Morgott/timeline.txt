@@ -1,0 +1,913 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~3.33s
+      0.90- 0.93 PARRY
+      0.90- 1.07 HIT j100 Slash: 230 physical  (only with SpEffect 16204)
+      0.90- 1.07 HIT j105 Holy Buff Slash: 170 physical + 100 holy  (only with SpEffect 16230)
+      1.37- 1.43 SPFX 5025
+      1.43- 3.33 CANCEL
+* a3001  ~3.20s
+      1.00- 1.03 PARRY
+      1.00- 1.17 HIT j110 : 250 physical  (only with SpEffect 16204)
+      1.00- 1.17 HIT j115 : 190 physical + 100 holy  (only with SpEffect 16230)
+      1.53- 1.60 SPFX 5026
+      1.60- 3.20 CANCEL
+* a3002  ~3.50s
+      0.73- 0.77 PARRY
+      0.73- 0.93 HIT j120 : 190 physical  (only with SpEffect 16204)
+      0.73- 0.93 HIT j125 : 130 physical + 100 holy  (only with SpEffect 16230)
+      0.77- 1.97 HIT j10 : 0
+      2.57- 2.67 SPFX 16202
+      2.60- 3.50 CANCEL
+* a3003  ~4.50s
+      0.87- 0.90 PARRY
+      0.87- 1.03 HIT j130 : 160 physical  (only with SpEffect 16204)
+      0.87- 1.03 HIT j135 : 100 physical + 100 holy  (only with SpEffect 16230)
+      1.60- 1.63 PARRY
+      1.60- 1.73 HIT j131 : 200 physical  (only with SpEffect 16204)
+      1.60- 1.73 HIT j136 : 140 physical + 100 holy  (only with SpEffect 16230)
+      2.30- 2.40 SPFX 5027
+      2.33- 4.50 CANCEL
+* a3004  ~4.33s
+      1.63- 1.67 PARRY
+      1.63- 1.90 HIT j142 : 100 physical
+      1.93- 2.10 HIT j140 Hammer: 230 holy
+      1.93- 2.10 HIT j141 Hammer: 200 holy
+      3.10- 3.17 SPFX 16218
+      3.13- 4.33 CANCEL
+* a3005  ~3.40s
+      1.27- 1.30 PARRY
+      1.27- 1.43 HIT j150 : 260 physical  (only with SpEffect 16204)
+      1.27- 1.43 HIT j155 : 200 physical + 100 holy  (only with SpEffect 16230)
+      1.83- 1.93 SPFX 5031
+      1.93- 3.40 CANCEL
+* a3006  ~5.17s
+      2.43- 2.53 BULLET j160 Spear Toss: 260 holy
+      3.00- 3.10 SPFX 5033
+      3.10- 5.17 CANCEL
+* a3007  ~4.70s
+      1.87- 2.00 HIT j170 Hammer: 300 holy
+      1.87- 2.00 HIT j171 Hammer: 280 holy
+      2.00- 2.10 BULLET j480 Bullet: 250 physical
+      2.57- 2.63 SPFX 16212
+      2.57- 2.67 SPFX 16222
+      2.60- 4.70 CANCEL
+* a3008  ~7.70s
+      0.00- 2.83 SPFX 16209
+      2.03- 2.10 SPFX 16211
+      2.03- 7.70 CANCEL
+      2.70- 2.80 HIT j190 Bleed Blade: 150 physical + 260 fire
+      2.77- 2.87 BULLET j191 Bullet: 250 fire
+      3.40- 3.47 SPFX 16214
+* a3009  ~7.73s
+      0.00- 2.23 SPFX 16209
+      1.00- 1.13 HIT j195 Bleed Blade: 150 physical + 70 fire
+      1.03- 1.13 BULLET j197 : 250 fire
+      2.00- 2.13 HIT j196 Bleed Blade: 150 physical + 160 fire
+      2.03- 2.13 BULLET j198 : 250 fire
+      2.63- 2.70 SPFX 16212
+      2.67- 7.73 CANCEL
+* a3010  ~3.17s
+      0.83- 0.87 PARRY
+      0.83- 0.97 HIT j200 : 220 physical  (only with SpEffect 16204)
+      0.83- 0.97 HIT j205 : 160 physical + 100 holy  (only with SpEffect 16230)
+      1.07- 1.17 SPFX 5028
+      1.10- 3.17 CANCEL
+* a3011  ~2.83s
+      1.10- 1.13 PARRY
+      1.10- 1.23 HIT j210 : 240 physical  (only with SpEffect 16204)
+      1.10- 1.23 HIT j215 : 180 physical + 100 holy  (only with SpEffect 16230)
+      1.37- 1.47 SPFX 5027
+      1.47- 2.83 CANCEL
+* a3012  ~3.00s
+      0.93- 0.97 PARRY
+      0.93- 1.00 HIT j220 : 230 physical  (only with SpEffect 16204)
+      0.93- 1.00 HIT j225 : 170 physical + 100 holy  (only with SpEffect 16230)
+      1.10- 1.20 SPFX 5029
+      1.13- 3.00 CANCEL
+* a3013  ~4.33s
+      0.97- 1.00 PARRY
+      0.97- 1.10 HIT j230 : 150 physical
+      1.30- 1.97 SPFX 5853
+      1.87- 1.90 PARRY
+      1.87- 1.97 HIT j231 : 250 physical
+      2.27- 2.80 SPFX 16226
+      2.27- 4.33 CANCEL
+* a3014  ~4.87s
+      0.87- 1.00 HIT j640 Dagger: 110 holy
+      0.87- 1.00 HIT j641 Dagger: 90 holy
+      1.23- 1.37 HIT j640 Dagger: 110 holy
+      1.23- 1.37 HIT j641 Dagger: 90 holy
+      1.47- 1.53 SPFX 16220
+      1.50- 4.87 CANCEL
+* a3015  ~3.17s
+      0.83- 0.97 HIT j250 Spear: 250 holy
+      0.83- 0.97 HIT j251 Spear: 230 holy
+      0.90- 1.00 SPFX 5030
+      1.00- 3.17 CANCEL
+* a3016  ~3.27s
+      0.77- 0.80 PARRY
+      0.77- 0.87 HIT j260 : 230 physical  (only with SpEffect 16204)
+      0.77- 0.87 HIT j265 : 170 physical + 100 holy  (only with SpEffect 16230)
+      1.17- 1.27 SPFX 5025
+      1.27- 3.27 CANCEL
+* a3018  ~5.50s
+      0.73- 0.80 SPFX 5032
+      0.73- 1.87 SPFX 5034
+      0.73- 5.50 CANCEL
+      0.90- 0.97 SPFX 5032
+      1.13- 1.20 SPFX 5032
+      1.33- 1.40 SPFX 5032
+      1.57- 1.63 SPFX 5032
+      1.77- 1.83 SPFX 5032
+      1.97- 2.03 SPFX 5032
+      2.20- 2.27 SPFX 5032
+      2.47- 2.53 SPFX 5032
+      2.67- 2.73 SPFX 5032
+      2.97- 3.03 SPFX 5032
+      3.17- 3.23 SPFX 5032
+      3.47- 3.53 SPFX 5032
+      3.67- 3.73 SPFX 5032
+      3.97- 4.03 SPFX 5032
+* a3019  ~4.73s
+      0.70- 0.73 PARRY
+      0.70- 0.83 HIT j290 : 180 physical
+      1.87- 2.00 HIT j291 Hammer: 300 holy
+      1.87- 2.00 HIT j292 Hammer: 290 holy
+      2.00- 2.10 BULLET j480 Bullet: 250 physical
+      2.57- 2.63 SPFX 16213
+      2.60- 4.37 CANCEL
+* a3020  ~5.00s
+      0.67- 0.70 PARRY
+      0.67- 0.93 HIT j300 : 100 physical
+      1.03- 1.33 HIT j301 Hammer: 120 holy
+      1.30- 1.33 PARRY
+      1.30- 1.47 HIT j302 : 100 physical
+      1.47- 1.63 HIT j303 Hammer: 120 holy
+      2.53- 2.67 HIT j304 Hammer: 300 holy
+      2.67- 2.77 BULLET j480 Bullet: 250 physical
+      3.20- 3.27 SPFX 16212
+      3.23- 5.00 CANCEL
+* a3021  ~1.97s
+      0.17- 0.50 HIT j10 : 0
+      0.53- 0.60 SPFX 5032
+      0.57- 1.97 CANCEL
+* a3023  ~6.17s
+      0.00- 0.07 SPFX 5020 PLAN_SP_EFFECT_PATROL_ANIME
+      0.00- 0.10 BULLET j60 Flaoating Swords Rise: 200 holy
+      0.00- 0.10 BULLET j50 Floating Swords: 280 holy
+      3.47- 3.57 HIT j330 : 180 holy
+      5.60- 5.70 SPFX 16203
+      5.67- 6.17 CANCEL
+* a3024  ~11.83s
+      0.00- 0.10 BULLET j991 : no damage
+      0.00- 0.33 SPFX 16200
+      0.00- 1.20 SPFX 16230 Morgott Phase 2 - Animation Offset +1m
+      0.00- 8.00 SPFX 16240
+      0.00-99.00 SPFX 16249
+      0.00-99.00 SPFX 6091
+      4.53- 4.63 BULLET j341 Phase Shift Random Puddles: 250 holy
+      4.53- 4.63 BULLET j345 Phase Shift Self Puddle: 250 holy
+      5.17- 5.33 HIT j340 Phase Shift AoE: 300 holy
+      5.17- 5.50 SPFX 16205
+      5.27-99.00 SPFX 16208
+     11.17-11.83 CANCEL
+* a3025  ~4.67s
+      0.30- 1.50 HIT j10 : 0
+      0.30- 1.53 SPFX 5853
+      1.43- 1.53 HIT j350 Spear and Stick: 220 physical + 100 holy
+      4.37- 4.67 CANCEL
+* a3026  ~7.73s
+      1.13- 1.30 HIT j360 Dagger: 90 holy
+      1.37- 1.53 HIT j361 : 100 physical
+      1.43- 1.47 PARRY
+      1.67- 1.83 HIT j361 : 100 physical
+      1.73- 1.90 HIT j360 Dagger: 90 holy
+      1.77- 1.80 PARRY
+      2.20- 2.37 HIT j361 : 100 physical
+      2.27- 2.30 PARRY
+      2.97- 3.13 HIT j361 : 100 physical
+      3.03- 3.07 PARRY
+      3.07- 3.23 HIT j362 Sword: 95 holy
+      3.53- 3.70 HIT j361 : 100 physical
+      3.60- 3.63 PARRY
+      4.23- 4.40 HIT j361 : 100 physical
+      4.27- 4.30 PARRY
+      4.53- 4.70 HIT j362 Sword: 95 holy
+      4.80- 4.97 HIT j361 : 100 physical
+      4.87- 4.90 PARRY
+      5.13- 5.30 HIT j363 Hammer: 160 holy
+      6.23- 6.40 HIT j364 Hammer: 300 holy
+      6.40- 6.50 BULLET j480 Bullet: 250 physical
+      7.87-99.00 CANCEL
+* a3028  ~4.50s
+      0.10- 2.43 HIT j10 : 0
+      1.87- 1.90 PARRY
+      1.87- 2.07 HIT j380 : 270 physical  (only with SpEffect 16204)
+      1.87- 2.07 HIT j385 : 210 physical + 100 holy  (only with SpEffect 16230)
+      2.63- 2.70 SPFX 16232
+      2.67- 4.50 CANCEL
+* a3029  ~4.67s
+      1.27- 1.43 HIT j390 Spear: 80 holy
+      1.27- 1.43 HIT j391 Spear: 70 holy
+      1.50- 1.67 HIT j390 Spear: 80 holy
+      1.50- 1.67 HIT j391 Spear: 70 holy
+      1.73- 1.90 HIT j390 Spear: 80 holy
+      1.73- 1.90 HIT j391 Spear: 70 holy
+      1.97- 2.13 HIT j390 Spear: 80 holy
+      1.97- 2.13 HIT j391 Spear: 70 holy
+      2.33- 2.50 HIT j394 : 120 physical  (only with SpEffect 16204)
+      2.33- 2.50 HIT j395 : 60 physical + 100 holy  (only with SpEffect 16230)
+      2.33- 2.50 HIT j392 Spear: 250 holy
+      2.33- 2.50 HIT j393 Spear: 240 holy
+      2.90- 3.00 SPFX 5030
+      2.93- 4.67 CANCEL
+* a3031  ~6.60s
+      1.90- 1.97 HIT j770 Hammer Jump: 300 holy
+      1.93- 2.00 BULLET j771 Hammer Jump: 300 physical
+      3.37- 6.60 CANCEL
+* a3032  ~5.50s
+      0.70- 0.73 PARRY
+      0.70- 0.83 HIT j420 : 100 physical
+      0.93- 1.10 HIT j421 Sword: 95 holy
+      1.20- 1.23 PARRY
+      1.20- 1.33 HIT j420 : 100 physical
+      1.27- 2.50 SPFX 5853
+      1.40- 1.57 HIT j421 Sword: 95 holy
+      2.07- 2.23 HIT j423 Sword: 110 holy
+      2.40- 2.43 PARRY
+      2.40- 2.50 HIT j422 : 250 physical
+      5.00- 5.50 CANCEL
+* a3033  ~5.33s
+      0.03- 0.80 HIT j10 : 0
+      1.50- 2.40 HIT j10 : 0
+      1.57- 1.60 PARRY
+      1.57- 1.67 HIT j430 : 270 physical  (only with SpEffect 16204)
+      1.57- 1.67 HIT j435 : 210 physical + 100 holy  (only with SpEffect 16230)
+      2.57- 2.63 SPFX 16231
+      2.60- 5.33 CANCEL
+      2.67- 2.70 SPFX 16231
+      2.73- 2.77 SPFX 16231
+      2.80- 2.83 SPFX 16231
+      2.87- 2.90 SPFX 16231
+      2.93- 2.97 SPFX 16231
+      3.00- 3.03 SPFX 16231
+      3.07- 3.10 SPFX 16231
+      3.13- 3.17 SPFX 16231
+      3.20- 3.23 SPFX 16231
+      3.27- 3.30 SPFX 16231
+      3.33- 3.37 SPFX 16231
+      4.17- 4.73 SPFX 16202
+* a3034  ~5.20s
+      0.00- 2.57 SPFX 16209
+      1.67- 2.43 HIT j10 : 0
+      2.30- 2.53 HIT j970 Blood Grab: 0
+      4.03- 5.20 CANCEL
+* a3035  ~5.93s
+      0.40- 0.43 PARRY
+      0.40- 0.50 HIT j424 : 100 physical
+      1.10- 1.13 PARRY
+      1.10- 1.27 HIT j420 : 100 physical
+      1.37- 1.53 HIT j421 Sword: 95 holy
+      1.63- 1.67 PARRY
+      1.63- 1.77 HIT j420 : 100 physical
+      1.70- 2.93 SPFX 5853
+      1.83- 2.00 HIT j421 Sword: 95 holy
+      2.50- 2.67 HIT j423 Sword: 110 holy
+      2.83- 2.87 PARRY
+      2.83- 2.93 HIT j422 : 250 physical
+      5.43- 5.93 CANCEL
+* a3036  ~4.97s
+      0.00- 2.47 SPFX 16209
+      1.67- 2.43 HIT j10 : 0
+      2.27- 2.43 HIT j970 Blood Grab: 0
+      4.03- 4.70 CANCEL
+* a3037  ~6.90s
+      0.77- 0.80 BULLET j595 Dagger: 110 holy
+      0.77- 0.80 BULLET j596 Dagger Split: 110 holy
+      0.87- 0.97 SPFX 16216
+      0.90- 6.90 CANCEL
+      1.77- 1.80 BULLET j595 Dagger: 110 holy
+      1.77- 1.80 BULLET j596 Dagger Split: 110 holy
+      1.93- 2.03 SPFX 16217
+* a3038  ~3.43s
+      0.83- 1.17 HIT j740 Tail: 170 physical
+      1.87- 3.17 CANCEL
+* a3039  ~3.50s
+      0.83- 0.87 PARRY
+      0.87- 1.03 HIT j490 : 200 physical  (only with SpEffect 16204)
+      0.87- 1.03 HIT j495 : 140 physical + 100 holy  (only with SpEffect 16230)
+      1.37- 2.20 HIT j10 : 0
+      2.60- 2.70 SPFX 16202
+      2.63- 3.50 CANCEL
+  a4100  ~5.67s
+      0.00- 3.33 SPFX 16209
+      5.00- 5.67 CANCEL
+  a4101  ~5.67s
+  a5000  ~1.33s
+      0.67- 1.33 CANCEL
+  a5001  ~1.33s
+      0.67- 1.33 CANCEL
+  a5002  ~1.50s
+      1.00- 1.50 CANCEL
+  a5003  ~1.50s
+      1.00- 1.50 CANCEL
+* a6001  ~1.83s
+      0.17- 0.83 HIT j10 : 0
+      0.83- 0.93 SPFX 16202
+      0.90- 1.83 CANCEL
+* a6002  ~1.67s
+      0.07- 0.73 HIT j10 : 0
+      0.80- 0.90 SPFX 16202
+      0.83- 1.67 CANCEL
+* a6003  ~1.67s
+      0.07- 0.73 HIT j10 : 0
+      0.77- 0.87 SPFX 16202
+      0.83- 1.67 CANCEL
+  a7000  ~4.00s
+  a7400  ~2.33s
+      1.50- 2.33 CANCEL
+  a8500  ~5.17s
+      0.00- 1.83 SPFX 30 HKS - Unk Throw Def Invalid
+      0.00-99.00 SPFX 52
+      2.33-99.00 CANCEL
+  a8700  ~5.17s
+      0.00- 0.10 BULLET j991 : no damage
+      0.00- 3.60 SPFX 36
+      0.00-99.00 SPFX 50
+      4.67- 5.17 CANCEL
+* a9000  ~0.10s
+  a9500  ~0.00s
+  a10000  ~11.50s
+      0.00- 0.10 BULLET j991 : no damage
+  a10001  ~2.27s
+  a11010  ~6.00s
+      0.00- 3.00 SPFX 441
+      0.00-99.00 SPFX 16249
+      5.67- 6.00 CANCEL
+  a11011  ~10.50s
+  a11060  ~5.47s  (events imported from a11010)
+  a11061  ~9.07s  (events imported from a11011)
+  a11070  ~6.63s
+      0.00- 2.50 SPFX 441
+      0.00-99.00 SPFX 16249
+      5.10- 6.50 CANCEL
+  a11071  ~6.13s
+  a12020  ~3.37s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 0.03 SPFX 5855
+      0.00- 0.10 BULLET j991 : no damage
+      0.00-99.00 SPFX 54
+      3.33-99.00 CANCEL
+  a20000  ~2.63s
+      0.00-99.00 SPFX 16233
+      1.57- 2.63 CANCEL
+* a20005  ~1.67s
+      0.07- 0.73 HIT j10 : 0
+      0.60- 1.67 CANCEL
+      0.77- 0.87 SPFX 16202
+* a20006  ~6.57s
+      1.27- 1.93 SPFX 46
+      1.83- 1.87 PARRY
+      1.87- 1.93 HIT j450 : 300 physical
+      2.23- 2.73 SPFX 16226
+      2.23- 6.57 CANCEL
+* a20007  ~5.10s
+      0.63- 0.73 HIT j460 : 200 holy
+      0.77- 4.20 CANCEL
+* a20008  ~6.73s
+      0.70- 0.83 HIT j590 Dagger: 110 holy
+      0.70- 0.83 HIT j591 Dagger: 90 holy
+      1.67- 2.97 HIT j10 : 0
+      2.33- 2.43 BULLET j595 Dagger: 110 holy
+      2.33- 2.43 BULLET j596 Dagger Split: 110 holy
+      2.87- 6.73 CANCEL
+      3.43- 3.53 SPFX 16202
+* a20009  ~3.70s
+      0.30- 0.53 HIT j890 Dagger: 130 holy
+      0.30- 0.53 HIT j891 Dagger: 120 holy
+      1.00- 1.23 HIT j890 Dagger: 130 holy
+      1.00- 1.23 HIT j891 Dagger: 120 holy
+      1.60- 1.67 SPFX 16219
+      1.63- 3.70 CANCEL
+  a20010  ~8.03s
+      0.00- 0.10 BULLET j991 : no damage
+      5.97- 8.03 CANCEL
+  a20015  ~6.27s
+      0.00-99.00 SPFX 52
+      0.93- 1.00 SPFX 16223
+      0.97- 6.27 CANCEL
+  a30000  ~0.00s
+  a41000  ~0.00s
+  a41001  ~0.00s
+  a41002  ~0.00s
+* a001_3004  ~4.33s
+      1.60- 1.63 PARRY
+      1.60- 1.90 HIT j148 : 40 physical + 100 holy
+      1.93- 2.10 HIT j140 Hammer: 230 holy
+      1.93- 2.10 HIT j141 Hammer: 200 holy
+      2.10- 2.20 BULLET j175 Puddle: 280 holy
+      3.10- 3.17 SPFX 16218
+      3.13- 4.33 CANCEL
+* a001_3006  ~5.17s
+      2.43- 2.53 BULLET j165 Spear Toss: 260 holy / 280 holy
+      3.00- 3.10 SPFX 5033
+      3.10- 5.17 CANCEL
+* a001_3007  ~4.70s
+      1.87- 2.00 HIT j170 Hammer: 300 holy
+      1.87- 2.00 HIT j171 Hammer: 280 holy
+      2.00- 2.10 BULLET j480 Bullet: 250 physical
+      2.03- 2.13 BULLET j175 Puddle: 280 holy
+      2.57- 2.63 SPFX 16212
+      2.57- 2.67 SPFX 16222
+      2.60- 4.70 CANCEL
+* a001_3008  ~7.70s
+      0.00- 2.83 SPFX 16209
+      2.03- 2.10 SPFX 16211
+      2.03- 7.70 CANCEL
+      2.70- 2.80 HIT j190 Bleed Blade: 150 physical + 260 fire
+      2.77- 2.87 BULLET j191 Bullet: 250 fire
+      2.87- 2.97 BULLET j175 Puddle: 280 holy
+      3.40- 3.47 SPFX 16214
+* a001_3013  ~4.33s
+      0.97- 1.00 PARRY
+      0.97- 1.10 HIT j235 : 90 physical + 100 holy
+      1.30- 1.97 SPFX 5853
+      1.87- 1.90 PARRY
+      1.87- 1.97 HIT j236 : 190 physical + 100 holy
+      1.97- 2.07 BULLET j175 Puddle: 280 holy
+      2.27- 2.80 SPFX 16226
+      2.27- 4.33 CANCEL
+* a001_3019  ~4.73s
+      0.70- 0.73 PARRY
+      0.70- 0.83 HIT j295 : 120 physical + 100 holy
+      1.87- 2.03 HIT j291 Hammer: 300 holy
+      1.87- 2.03 HIT j292 Hammer: 290 holy
+      2.00- 2.10 BULLET j480 Bullet: 250 physical
+      2.03- 2.13 BULLET j175 Puddle: 280 holy
+      3.17- 4.37 CANCEL
+* a001_3020  ~5.00s
+      0.70- 0.73 PARRY
+      0.70- 0.93 HIT j305 : 40 physical + 100 holy
+      1.03- 1.33 HIT j301 Hammer: 120 holy
+      1.30- 1.33 PARRY
+      1.30- 1.47 HIT j309 : 40 physical + 100 holy
+      1.47- 1.63 HIT j303 Hammer: 120 holy
+      2.53- 2.70 HIT j304 Hammer: 300 holy
+      2.67- 2.77 BULLET j480 Bullet: 250 physical
+      2.67- 2.77 BULLET j175 Puddle: 280 holy
+      3.20- 3.27 SPFX 16212
+      3.23- 5.00 CANCEL
+* a001_3023  ~6.17s
+      0.00- 0.07 SPFX 5020 PLAN_SP_EFFECT_PATROL_ANIME
+      0.00- 0.10 BULLET j80 : 200 holy
+      0.00- 0.10 BULLET j70 : 280 holy
+      3.47- 3.57 HIT j330 : 180 holy
+      5.60- 5.70 SPFX 16203
+      5.67- 6.17 CANCEL
+* a001_3025  ~4.67s
+      0.30- 1.53 HIT j10 : 0
+      1.43- 1.53 HIT j356 Spear and Stick: 240 physical + 100 holy
+      1.50- 1.60 BULLET j175 Puddle: 280 holy
+      4.37- 4.67 CANCEL
+* a001_3026  ~10.53s
+      1.13- 1.30 HIT j360 Dagger: 90 holy
+      1.17- 1.30 HIT j531 Dagger: 90 holy
+      1.40- 1.43 PARRY
+      1.40- 1.53 HIT j365 : 40 physical + 100 holy
+      1.67- 1.70 PARRY
+      1.67- 1.83 HIT j365 : 40 physical + 100 holy
+      1.73- 1.90 HIT j360 Dagger: 90 holy
+      1.77- 1.90 HIT j531 Dagger: 90 holy
+      2.27- 2.30 PARRY
+      2.27- 2.37 HIT j365 : 40 physical + 100 holy
+      3.00- 3.03 PARRY
+      3.00- 3.13 HIT j365 : 40 physical + 100 holy
+      3.07- 3.23 HIT j362 Sword: 95 holy
+      3.10- 3.20 HIT j531 Dagger: 90 holy
+      3.57- 3.60 PARRY
+      3.57- 3.70 HIT j365 : 40 physical + 100 holy
+      4.23- 4.27 PARRY
+      4.23- 4.40 HIT j365 : 40 physical + 100 holy
+      4.50- 4.70 HIT j531 Dagger: 90 holy
+      4.53- 4.70 HIT j362 Sword: 95 holy
+      4.80- 4.83 PARRY
+      4.80- 4.97 HIT j365 : 40 physical + 100 holy
+      5.13- 5.30 HIT j363 Hammer: 160 holy
+      6.23- 6.40 HIT j364 Hammer: 300 holy
+      6.40- 6.50 BULLET j480 Bullet: 250 physical
+      6.40- 6.50 BULLET j175 Puddle: 280 holy
+      7.73-10.53 CANCEL
+* a001_3031  ~6.60s
+      0.53- 1.97 SPFX 5853
+      1.90- 1.97 HIT j770 Hammer Jump: 300 holy
+      1.93- 2.00 BULLET j771 Hammer Jump: 300 physical
+      2.00- 2.10 BULLET j175 Puddle: 280 holy
+      3.37- 6.60 CANCEL
+* a001_3032  ~5.50s
+      0.67- 0.70 PARRY
+      0.67- 0.83 HIT j425 : 40 physical + 100 holy
+      0.93- 1.10 HIT j421 Sword: 95 holy
+      1.20- 1.23 PARRY
+      1.20- 1.33 HIT j425 : 40 physical + 100 holy
+      1.27- 2.50 SPFX 5853
+      1.40- 1.57 HIT j421 Sword: 95 holy
+      2.07- 2.23 HIT j423 Sword: 110 holy
+      2.23- 2.33 BULLET j175 Puddle: 280 holy
+      2.40- 2.43 PARRY
+      2.40- 2.50 HIT j428 : 190 physical + 100 holy
+      5.00- 5.50 CANCEL
+* a001_3035  ~5.93s
+      0.40- 0.43 PARRY
+      0.40- 0.57 HIT j429 : 40 physical + 100 holy
+      1.10- 1.13 PARRY
+      1.10- 1.27 HIT j425 : 40 physical + 100 holy
+      1.37- 1.53 HIT j421 Sword: 95 holy
+      1.63- 1.67 PARRY
+      1.63- 1.77 HIT j425 : 40 physical + 100 holy
+      1.63- 2.87 SPFX 5853
+      1.83- 2.00 HIT j421 Sword: 95 holy
+      2.50- 2.67 HIT j423 Sword: 110 holy
+      2.83- 2.87 PARRY
+      2.83- 2.93 HIT j428 : 190 physical + 100 holy
+      2.90- 3.00 BULLET j175 Puddle: 280 holy
+      5.43- 5.93 CANCEL
+* a001_20006  ~6.57s
+      1.27- 1.93 SPFX 46
+      1.83- 1.87 PARRY
+      1.87- 1.93 HIT j455 : 240 physical + 100 holy
+      1.93- 2.03 BULLET j175 Puddle: 280 holy
+      2.23- 2.73 SPFX 16226
+      2.23- 6.57 CANCEL
+* a002_3000  ~4.93s
+      1.17- 1.33 HIT j500 : 190 physical
+      1.20- 1.23 PARRY
+      1.63- 1.70 SPFX 5025
+      1.67- 4.87 CANCEL
+      1.87- 1.93 SPFX 16213
+* a002_3001  ~5.67s
+      1.50- 1.53 PARRY
+      1.50- 1.63 HIT j510 : 170 physical
+      2.17- 2.23 SPFX 5026
+      2.20- 5.40 CANCEL
+      2.27- 2.33 SPFX 16213
+* a002_3002  ~7.53s
+      0.27- 0.33 SPFX 5032
+      0.27- 6.50 CANCEL
+      0.47- 0.53 SPFX 5032
+      0.70- 0.77 SPFX 5032
+      1.00- 1.07 SPFX 5032
+      1.27- 1.33 SPFX 5032
+      1.53- 1.60 SPFX 5032
+      1.80- 1.87 SPFX 5032
+      2.00- 2.07 SPFX 5032
+      2.23- 2.30 SPFX 5032
+      2.53- 2.60 SPFX 5032
+      2.83- 2.90 SPFX 5032
+      3.10- 3.17 SPFX 5032
+      3.30- 3.37 SPFX 5032
+      3.53- 3.60 SPFX 5032
+      3.73- 3.80 SPFX 5032
+      3.93- 4.00 SPFX 5032
+* a002_3003  ~4.60s
+      0.63- 0.83 HIT j530 Dagger: 110 holy
+      0.63- 0.83 HIT j531 Dagger: 90 holy
+      0.87- 0.93 SPFX 5027
+      0.90- 4.10 CANCEL
+* a002_3004  ~8.20s
+      1.37- 1.43 SPFX 5033
+      1.37- 7.60 CANCEL
+      1.57- 1.63 SPFX 5033
+      1.80- 1.87 SPFX 5033
+      1.97- 2.03 SPFX 5033
+      2.20- 2.27 SPFX 5033
+      2.40- 2.47 SPFX 5033
+      2.60- 2.67 SPFX 5033
+      2.80- 2.87 SPFX 5033
+      3.00- 3.07 SPFX 5033
+      3.17- 3.23 SPFX 5033
+      3.37- 3.43 SPFX 5033
+      3.57- 3.63 SPFX 5033
+      3.77- 3.83 SPFX 5033
+      3.97- 4.03 SPFX 5033
+      4.17- 4.23 SPFX 5033
+      4.37- 4.43 SPFX 5033
+      4.60- 4.67 SPFX 5033
+      4.80- 4.87 SPFX 5033
+      5.07- 5.13 SPFX 5033
+* a002_3005  ~5.17s
+      1.17- 1.20 PARRY
+      1.17- 1.33 HIT j550 : 190 physical
+      1.70- 1.77 SPFX 5029
+      1.73- 4.97 CANCEL
+      1.80- 1.87 SPFX 16213
+* a002_3006  ~5.33s
+      1.43- 1.47 PARRY
+      1.43- 1.63 HIT j560 : 190 physical
+      1.73- 1.80 SPFX 5028
+      1.77- 5.00 CANCEL
+      1.83- 1.90 SPFX 16213
+* a002_3007  ~5.57s
+      1.43- 1.47 PARRY
+      1.43- 1.60 HIT j570 : 190 physical
+      1.97- 2.03 SPFX 5029
+      2.00- 5.23 CANCEL
+      2.07- 2.13 SPFX 16213
+* a002_3008  ~7.23s
+      1.00- 1.67 SPFX 46
+      1.57- 1.60 PARRY
+      1.60- 1.67 HIT j580 Thrust Slam: 250 physical
+      1.67- 1.70 HIT j833 Thrust AoE Stab: 220 physical
+      1.83- 7.23 CANCEL
+      2.03- 2.10 SPFX 16212
+      2.07- 2.10 SPFX 16214
+      2.13- 2.17 SPFX 16214
+      2.20- 2.23 SPFX 16214
+      2.20- 2.30 SPFX 16222
+      2.27- 2.30 SPFX 16214
+      2.33- 2.37 SPFX 16214
+      2.40- 2.43 SPFX 16214
+      2.47- 2.50 SPFX 16214
+      2.53- 2.57 SPFX 16214
+      2.60- 2.63 SPFX 16214
+      2.67- 2.70 SPFX 16214
+      2.73- 2.77 SPFX 16214
+      2.80- 2.83 SPFX 16214
+      2.87- 2.90 SPFX 16214
+      2.93- 2.97 SPFX 16214
+      3.00- 3.03 SPFX 16214
+      3.07- 3.10 SPFX 16214
+      3.13- 3.17 SPFX 16214
+      3.20- 3.23 SPFX 16214
+      3.27- 3.30 SPFX 16214
+* a002_3009  ~6.73s
+      0.70- 0.83 HIT j590 Dagger: 110 holy
+      0.70- 0.83 HIT j591 Dagger: 90 holy
+      1.67- 2.97 HIT j10 : 0
+      2.33- 2.43 BULLET j595 Dagger: 110 holy
+      2.87- 6.73 CANCEL
+      3.43- 3.53 SPFX 16202
+* a002_3010  ~4.33s
+      1.60- 1.63 PARRY
+      1.60- 1.90 HIT j600 : 70 physical
+      1.93- 2.10 HIT j140 Hammer: 230 holy
+      1.93- 2.10 HIT j141 Hammer: 200 holy
+      3.10- 3.17 SPFX 16218
+      3.13- 4.33 CANCEL
+* a002_3011  ~4.83s
+      0.70- 0.73 PARRY
+      0.70- 0.83 HIT j610 : 150 physical
+      1.13- 1.20 SPFX 5030
+      1.17- 4.37 CANCEL
+      1.23- 1.30 SPFX 16213
+* a002_3012  ~7.20s
+      1.87- 1.90 PARRY
+      1.87- 1.93 HIT j620 : 250 physical
+      1.97- 7.20 CANCEL
+      2.23- 2.27 SPFX 16215
+      2.30- 2.33 SPFX 16215
+      2.37- 2.40 SPFX 16215
+      2.37- 2.47 SPFX 16222
+      2.43- 2.47 SPFX 16215
+      2.50- 2.53 SPFX 16215
+      2.57- 2.60 SPFX 16215
+      2.63- 2.67 SPFX 16215
+      2.70- 2.73 SPFX 16215
+      2.77- 2.80 SPFX 16215
+      2.83- 2.87 SPFX 16215
+      2.90- 2.93 SPFX 16215
+      2.97- 3.00 SPFX 16215
+      3.03- 3.07 SPFX 16215
+* a002_3013  ~4.70s
+      1.87- 2.03 HIT j170 Hammer: 300 holy
+      1.87- 2.03 HIT j171 Hammer: 280 holy
+      2.00- 2.10 BULLET j480 Bullet: 250 physical
+      3.67- 4.70 CANCEL
+* a002_3014  ~4.97s
+      0.87- 1.00 HIT j640 Dagger: 110 holy
+      0.87- 1.00 HIT j641 Dagger: 90 holy
+      1.23- 1.37 HIT j640 Dagger: 110 holy
+      1.23- 1.37 HIT j641 Dagger: 90 holy
+      1.47- 1.53 SPFX 5031
+      1.50- 4.70 CANCEL
+* a002_3015  ~6.87s
+      1.27- 1.93 SPFX 46
+      1.87- 1.90 PARRY
+      1.87- 1.93 HIT j650 : 250 physical
+      1.97- 6.87 CANCEL
+      2.23- 2.27 SPFX 16215
+      2.30- 2.33 SPFX 16215
+      2.37- 2.40 SPFX 16215
+      2.37- 2.47 SPFX 16222
+      2.43- 2.47 SPFX 16215
+      2.50- 2.53 SPFX 16215
+      2.57- 2.60 SPFX 16215
+      2.63- 2.67 SPFX 16215
+      2.70- 2.73 SPFX 16215
+      2.77- 2.80 SPFX 16215
+      2.83- 2.87 SPFX 16215
+      2.90- 2.93 SPFX 16215
+      2.97- 3.00 SPFX 16215
+* a002_3016  ~4.77s
+      0.43- 1.00 SPFX -1
+      0.83- 0.87 PARRY
+      0.83- 1.00 HIT j500 : 190 physical
+      1.33- 1.40 SPFX 16221
+      1.37- 4.57 CANCEL
+      1.53- 1.60 SPFX 16213
+* a002_3017  ~6.90s
+      0.77- 0.80 BULLET j595 Dagger: 110 holy
+      0.87- 0.97 SPFX 16216
+      0.90- 6.90 CANCEL
+      1.77- 1.80 BULLET j595 Dagger: 110 holy
+      1.93- 2.03 SPFX 16217
+* a002_3018  ~6.67s
+      0.93- 0.97 PARRY
+      0.93- 1.13 HIT j680 : 160 physical
+      1.67- 1.70 PARRY
+      1.67- 1.77 HIT j681 : 210 physical
+      1.97- 6.67 CANCEL
+* a002_3019  ~7.73s
+      0.93- 0.97 PARRY
+      0.93- 1.07 HIT j680 : 160 physical
+      1.93- 1.97 PARRY
+      1.93- 2.07 HIT j681 : 210 physical
+      3.13- 7.73 CANCEL
+* a002_3020  ~6.40s
+      1.30- 1.33 PARRY
+      1.30- 1.37 HIT j700 : 270 physical
+      2.13- 2.23 SPFX 16222
+      2.20- 6.40 CANCEL
+* a002_3021  ~7.70s
+      2.03- 2.10 SPFX 5034
+      2.03- 7.70 CANCEL
+      2.70- 2.80 HIT j720 : 270 physical
+      2.73- 2.77 PARRY
+      3.20- 3.30 SPFX 16222
+      3.23- 3.30 SPFX 16212
+* a002_3022  ~9.07s
+      1.13- 1.33 HIT j725 : 160 physical
+      1.17- 1.20 PARRY
+      1.90- 2.83 SPFX 5853
+      2.67- 2.70 PARRY
+      2.67- 2.83 HIT j726 : 210 physical
+      3.27- 3.37 SPFX 16222
+      3.30- 9.07 CANCEL
+* a002_3023  ~7.23s
+      0.63- 1.70 SPFX 46
+      1.60- 1.63 PARRY
+      1.60- 1.70 HIT j730 Thrust Slam: 250 physical
+      2.03- 2.10 SPFX 16212
+      2.07- 7.23 CANCEL
+      2.13- 2.17 SPFX 16214
+      2.20- 2.23 SPFX 16214
+      2.20- 2.30 SPFX 16222
+      2.27- 2.30 SPFX 16214
+      2.33- 2.37 SPFX 16214
+      2.40- 2.43 SPFX 16214
+      2.47- 2.50 SPFX 16214
+      2.53- 2.57 SPFX 16214
+      2.60- 2.63 SPFX 16214
+      2.67- 2.70 SPFX 16214
+      2.73- 2.77 SPFX 16214
+      2.80- 2.83 SPFX 16214
+      2.87- 2.90 SPFX 16214
+      2.93- 2.97 SPFX 16214
+      3.00- 3.03 SPFX 16214
+* a002_3024  ~3.43s
+      0.83- 1.17 HIT j740 Tail: 170 physical
+      1.67- 3.17 CANCEL
+* a002_3025  ~6.17s
+      0.83- 0.87 PARRY
+      0.87- 1.00 HIT j750 : 170 physical
+      1.43- 2.20 HIT j10 : 0
+      2.27- 6.17 CANCEL
+      2.60- 2.70 SPFX 16202
+* a002_3026  ~8.93s
+      0.43- 0.77 SPFX 16200
+      0.43- 0.77 SPFX 16205
+      0.43-99.00 SPFX 6091
+      2.60- 2.83 HIT j760 : 230 holy
+      2.90- 4.33 SPFX 5853
+      4.27- 4.33 HIT j770 Hammer Jump: 300 holy
+      4.30- 4.37 BULLET j771 Hammer Jump: 300 physical
+      5.70- 8.93 CANCEL
+* a002_3027  ~6.60s
+      0.47- 1.97 SPFX 5853
+      0.50- 2.10 HIT j10 : 0
+      1.90- 1.97 HIT j770 Hammer Jump: 300 holy
+      1.93- 2.00 BULLET j771 Hammer Jump: 300 physical
+      3.37- 6.60 CANCEL
+* a002_3029  ~10.03s
+      0.47- 1.90 SPFX -1
+      0.57- 1.87 HIT j10 : 0
+      1.73- 1.90 HIT j790 Floating Thrust Slam: 210 physical
+      4.87- 8.10 CANCEL
+* a002_3030  ~5.10s
+      0.63- 0.73 HIT j800 Sword: 150 holy
+      0.63- 0.73 HIT j801 Sword: 130 holy
+      0.73- 0.80 SPFX 16211
+      0.77- 4.20 CANCEL
+* a002_3031  ~6.33s
+      1.03- 1.07 HIT j20 : 220 physical + 100 holy
+      1.03- 1.13 HIT j810 Sword + Spear: 150 holy
+      1.63- 1.73 SPFX 16222
+      1.63- 6.33 CANCEL
+* a002_3032  ~5.10s
+      0.83- 0.90 HIT j820 Sword: 150 holy
+      0.83- 0.90 HIT j821 Sword: 130 holy
+      0.97- 1.03 SPFX 16211
+      1.00- 4.37 CANCEL
+      1.23- 1.30 SPFX 16213
+* a002_3033  ~5.50s
+      0.50- 0.63 HIT j830 Sword: 130 holy
+      0.50- 0.63 HIT j831 Sword: 120 holy
+      1.00- 1.03 PARRY
+      1.03- 1.07 HIT j832 Thrust: 220 physical
+      1.07- 1.10 HIT j833 Thrust AoE Stab: 220 physical
+      1.40- 1.47 SPFX 16212
+      1.43- 4.47 CANCEL
+      1.50- 1.53 SPFX 16214
+      1.57- 1.60 SPFX 16214
+      1.63- 1.67 SPFX 16214
+      1.70- 1.73 SPFX 16214
+      1.77- 1.80 SPFX 16214
+      1.83- 1.87 SPFX 16214
+      1.90- 1.93 SPFX 16214
+      1.97- 2.00 SPFX 16214
+      2.03- 2.07 SPFX 16214
+* a002_3034  ~7.30s
+      0.00- 2.83 HIT j990 : 0
+      1.17- 1.33 HIT j840 Spin Sword: 120 holy
+      1.17- 1.33 HIT j841 Spin Sword: 90 holy
+      1.50- 1.53 PARRY
+      1.50- 1.67 HIT j842 Spin: 120 physical
+      2.07- 2.23 HIT j840 Spin Sword: 120 holy
+      2.07- 2.23 HIT j841 Spin Sword: 90 holy
+      2.80- 2.83 PARRY
+      2.80- 2.97 HIT j843 Spin: 230 physical
+      4.10- 7.30 CANCEL
+* a002_3035  ~7.87s
+      0.50- 0.60 BULLET j950 ?: no damage
+      0.50- 0.60 BULLET j50 Floating Swords: 280 holy
+      2.30- 2.40 BULLET j850 ?: no damage
+      3.47- 3.57 HIT j851 Sword Stab Down: 120 holy
+      4.53- 4.63 SPFX 16203
+      4.67- 7.87 CANCEL
+* a002_3038  ~4.10s
+      0.33- 0.57 HIT j880 Dagger: 150 holy
+      0.33- 0.57 HIT j881 Dagger: 140 holy
+      0.63- 0.73 SPFX 16220
+      0.67- 4.10 CANCEL
+      1.10- 1.17 SPFX 16219
+* a002_3039  ~3.70s
+      0.30- 0.53 HIT j890 Dagger: 130 holy
+      0.30- 0.53 HIT j891 Dagger: 120 holy
+      1.00- 1.23 HIT j890 Dagger: 130 holy
+      1.00- 1.23 HIT j891 Dagger: 120 holy
+      1.30- 1.40 SPFX 16220
+      1.33- 3.70 CANCEL
+      1.60- 1.67 SPFX 16219
+  a002_5000  ~1.33s  (events imported from a5000)
+      0.60- 1.33 CANCEL
+  a002_5001  ~1.33s  (events imported from a5001)
+      0.60- 1.33 CANCEL
+  a002_5002  ~1.50s  (events imported from a5002)
+      0.87- 1.50 CANCEL
+  a002_5003  ~1.50s  (events imported from a5003)
+      0.87- 1.50 CANCEL
+* a002_6001  ~1.03s  (events imported from a6001)
+* a002_6002  ~1.43s  (events imported from a6002)
+* a002_6003  ~1.43s  (events imported from a6003)
+  a002_7000  ~4.00s  (events imported from a7000)
+  a002_7400  ~0.87s  (events imported from a7400)
+  a002_8500  ~4.83s  (events imported from a8500)
+  a002_8700  ~4.87s  (events imported from a8700)
+* a002_9000  ~0.10s  (events imported from a9000)
+  a002_9500  ~0.00s  (events imported from a9500)
+  a002_10000  ~11.50s
+  a002_10001  ~0.23s
+  a002_11010  ~5.47s  (events imported from a11010)
+      0.00- 3.00 SPFX 441
+  a002_11011  ~10.50s
+  a002_11060  ~5.47s  (events imported from a11010)
+  a002_11061  ~10.50s  (events imported from a002_11011)
+  a002_11070  ~5.30s  (events imported from a11070)
+      0.00- 2.50 SPFX 441
+  a002_11071  ~6.13s
+  a002_12020  ~3.33s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 0.03 SPFX 5855
+      0.00- 1.00 SPFX 41
+      0.00-99.00 SPFX 54
+      0.00-99.00 SPFX 40
+      3.33-99.00 CANCEL
+  a002_20000  ~6.63s
+      3.40- 6.63 CANCEL
+  a002_20015  ~6.27s
+      0.00-99.00 SPFX 52
+      1.53- 1.60 SPFX 16223
+      1.57- 6.27 CANCEL

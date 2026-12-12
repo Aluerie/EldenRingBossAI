@@ -1,0 +1,36 @@
+---
+hide:
+  - navigation
+---
+
+# 📖 How to read the charts
+
+Every boss page has the same parts: the charts at a glance, the boss's stats, then the full charts with a card for each move. This page explains them once.
+
+## 🔎 At a glance
+
+The page's charts, packed small. Each move is a chip with its share of its roll: `24%` means that move comes about one time in four when that roll happens. A `*` marks a move that is only sometimes in the roll (a distance check, a later phase), so its share is the share when every move of the roll is in. Click a chip to jump to its card in the full chart.
+
+## 🌳 The full charts
+
+- **Pink hexagons** are checks the AI script makes. Down the left edge, the checks run top to bottom and the first one that matches wins; the arrows to the right are its answers (yes, a distance, a side).
+- **A dashed box** is a roll: the boss picks one of its cards at random. By **weight**, a card with a bigger number (the bar under it) comes more often. By **chance**, the script gives a fixed percentage.
+- **Cooldowns.** A move used recently drops to weight 1 for its cooldown: it stays in the roll, but next to weights of 50 or 100 it all but disappears. A cooldown written in <span class="c-red">red</span> is *hard*: the move can't be picked at all until it runs out.
+
+## 🔗 Actions and follow-ups
+
+Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how an attack sequence starts. Then, at set points in his animations, the script checks where you are and may cut straight into another attack: those are the **follow-ups**. The answers of a follow-up check are tried top to bottom too, and the first that fits wins. When none does, the animation plays out and he picks a new action.
+
+**Angles** are the full width of a cone: "in front (120°)" means up to 60° to either side of where he faces, and "front half" is 180°.
+
+## 🃏 The cards
+
+- **The id** in the corner is the script's own name for the move: `A14` is its `Act14`. Follow-ups are named by their animation, `a3012`.
+- **Animations** come next, in the order they play: `a20005 → a20007`. Hover an animation id (or tap it) for what the game files call its hits.
+- **Range checks** after an animation, like `a20005 ≤6.5 m · front`: the move only goes on past that animation if it hit you, or if you are that close (and in front of him) as it ends.
+- **Marks:** a red border and <span class="c-red">Grab</span> for a grab; <span class="c-blue">Phase 2</span> for moves only in that phase; a gold mark for moves that need his HP below a threshold; a teal card for movement with no attack.
+- **"only if"** under the weight is a condition for the card to be in that roll at all.
+- **Damage** is what the attack deals on a first playthrough before your defence and damage negation, the area's multiplier included.
+- **Hit strips** under the animations, one line per animation that hits, with a tick every second: each bar is a hitbox while it is out. A <span class="c-gold">gold</span> bar with a **P** can be parried, a <span class="c-red">red</span> bar is a grab or can't be blocked, a white bar can be blocked but not parried, and a hollow bar is a projectile or an explosion. A projectile's bar is the moment it is fired, not when it lands. Hover a bar for its times.
+- **▶ clip** plays a short recording of the move, where one has been cut.
+- **Links:** click a card's id to link to that card; the page then opens scrolled to it.

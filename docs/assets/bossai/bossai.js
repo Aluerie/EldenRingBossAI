@@ -1,0 +1,338 @@
+/* Boss AI flowcharts.
+   A page places <div class="bossai" data-boss="c2130" data-chart="choice"></div>; this script loads
+   assets/bossai/c2130.json and draws that chart. Notes written under the page's "My notes" heading,
+   one ### heading per move whose text contains the move id (A14, a3012), are moved into the
+   matching cards. Add data-tldr for the chart at a glance: each roll as a row of chips with its share of the roll,
+   which jump to the full card when clicked. A card's id links to it: page/#A14 scrolls to that card and flashes it. */
+(() => {
+  const BASE = new URL(".", document.currentScript.src).href;
+  const cache = {};
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  // A card's cooldown text, "20 s; hard 10 s after a3004": the parts that say hard (the move can't be picked) in red.
+  const cooldown = cd => cd.split("; ").map(p => /\bhard\b/.test(p) ? `<span class="ba-hard">${esc(p)}</span>` : esc(p)).join("; ");
+  const TAG = {
+    grab: '<span class="ba-tag ba-t-grab">Grab</span>',
+    p2: '<span class="ba-tag ba-t-p2">Phase 2</span>',
+    p3: '<span class="ba-tag ba-t-p3">Phase 3</span>',
+    hp: '<span class="ba-tag ba-t-hp">Low HP</span>',
+    low: '<span class="ba-tag ba-t-hp">Low HP</span>',
+  };
+  // A14, a3012, a001_3012; a boss whose later phases run another script numbers those SA1, a partner fighting
+  // alongside him BA1, and a third script LA1.
+  const NOTE_ID = /\b([SBL]?A\d+|a\d{3}_\d{4,5}|a\d{4,5})\b/;
+  // Move clips live in the EldenRingClips repo's site. Previewing locally, serve that repo's folder on port 8001.
+  const LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
+  const CLIP_HOST = LOCAL ? "http://127.0.0.1:8001/" : "https://aluerie.github.io/EldenRingClips/";
+
+  function clipButton(data, key) {
+    const clip = data.media && data.media.clips[key];
+    if (!clip) return "";
+    const url = f => esc(CLIP_HOST + data.media.base + f);
+    return `<button class="ba-play" type="button" data-v="${url(clip.v)}" data-p="${url(clip.p)}">▶ clip</button>`;
+  }
+
+  // Clicking "▶ clip" opens the move's clip in its card, looping and muted; clicking again closes it.
+  function toggleClip(button) {
+    const card = button.closest(".ba-card");
+    const open = card.querySelector("video.ba-video");
+    if (open) {
+      open.remove();
+      button.textContent = "▶ clip";
+      return;
+    }
+    const video = document.createElement("video");
+    video.className = "ba-video";
+    Object.assign(video, {muted: true, loop: true, autoplay: true, playsInline: true, controls: true});
+    video.poster = button.dataset.p;
+    video.src = button.dataset.v;
+    button.closest(".ba-top").after(video);
+    button.textContent = "✕ clip";
+  }
+
+  // Animation ids on a card show what the game files call their hits (cXXXX.names.json, written by
+  // `python -m bossai`): on hover, or on a tap, which spells the name out after the id.
+  const ANIM_ID = /\b(a\d{3}_\d{4,5}|a\d{4,5})\b/g;
+  // With conds ({a20005: "≤6.5 m, in front"}), an animation the act's combo only goes on past under a check gets
+  // that check after it.
+  const animIds = (data, text, conds) => esc(text).replace(ANIM_ID, id => {
+    const name = data.names && data.names[id];
+    const shown = name ? `<span class="ba-aid" tabindex="0" title="${esc(name)}" data-n="${esc(name)}">${id}</span>` : id;
+    const cond = conds && conds[id];
+    if (!cond) return shown;
+    const words = cond.split(" / ").map(alt => alt.split(", ").map(part => part
+      .replace(/^≤/, "within ").replace(/^in front$/, "in front of him")).join(" and ")).join(", or ");
+    const title = `The move only goes on past ${id} if ${id} hit you or, as it ends, you are ${words}; `
+      + "otherwise he picks a new move.";
+    return `${shown}<span class="ba-cond" title="${esc(title)}">${esc(cond.replace(/(, )?in front/g, (_, sep) => (sep ? " · front" : "front")))}</span>`;
+  });
+
+  // The range checks of a card's act (cXXXX.combos.json, written by `python -m bossai`): the chart's "scripts"
+  // names the script each card prefix comes from, e.g. {"": "c2130/213005"}.
+  function combosOf(data, key) {
+    const m = /^([SBL]?)A(\d+)$/.exec(key);
+    const src = m && data.scripts && data.scripts[m[1]];
+    if (!src) return null;
+    const [chr, script] = src.split("/");
+    const fn = "Act" + m[2].padStart(2, "0");
+    const all = data.combos && data.combos[chr];
+    return (all && all[script] && all[script][fn]) || null;
+  }
+
+  // The model whose script runs a card: the chart's "scripts" by the card's prefix (BA12 is a partner's), the main
+  // script for follow-ups (a3012).
+  function chrOf(data, key) {
+    const m = /^([SBL]?)A\d+$/.exec(key);
+    const src = data.scripts && data.scripts[m ? m[1] : ""];
+    return src ? src.split("/")[0] : null;
+  }
+
+  // Hit strips (cXXXX.hits.json, written by `python -m bossai`): one line per animation of the card that hits, on a
+  // shared scale with a tick every second. A bar is a hitbox while it is out; P above it means a parry catches it.
+  // Marks: p parry, n can't be blocked, g grab, b a projectile or explosion.
+  const HIT_WORDS = {p: "can be parried", n: "can't be blocked", g: "grab", b: "projectile or explosion"};
+  function hitStrips(data, key, moves) {
+    const hits = data.hits && data.hits[chrOf(data, key)];
+    if (!hits) return "";
+    const ids = [...new Set(String(moves).match(ANIM_ID) || [])].filter(id => hits[id]);
+    if (!ids.length) return "";
+    const span = Math.max(1, Math.ceil(Math.max(...ids.flatMap(id => hits[id].map(h => h[1]))) + 0.15));
+    const pct = t => (t / span * 100).toFixed(2);
+    const rows = ids.map(id => {
+      const marks = hits[id].map(([start, end, m]) => {
+        const time = start === end ? `${start} s` : `${start}–${end} s`;
+        const words = [...m].map(c => HIT_WORDS[c]).filter(Boolean);
+        const cls = ["ba-h", /[ng]/.test(m) ? "ba-h-x" : m.includes("p") ? "ba-h-p" : "", m.includes("b") ? "ba-h-b" : ""];
+        const side = m.includes("p") ? "P" : "";
+        return `<i class="${cls.join(" ")}" style="left:${pct(start)}%;width:${pct(end - start)}%"`
+          + `${side ? ` data-s="${side}"` : ""} title="${esc([`${id} · ${time}`, ...words].join(" · "))}"></i>`;
+      }).join("");
+      return `<div class="ba-hrow"><span class="ba-hid">${id}</span><span class="ba-hl">${marks}</span></div>`;
+    }).join("");
+    return `<div class="ba-hits" style="--ba-sec:${(100 / span).toFixed(3)}%" title="Hits over time, a tick per second">${rows}</div>`;
+  }
+
+  // A chart names its boss's HP thresholds: "tags": {"hp": "HP ≤ 80%", "low": "HP < 30%"}.
+  const tag = (data, x) => data.tags && data.tags[x] ? TAG[x].replace(/>[^<]*</, `>${esc(data.tags[x])}<`) : TAG[x];
+
+  function card(data, item, max) {
+    const o = Object.assign({}, data.acts[item.a], item);
+    const t = o.t || [];
+    const cls = ["ba-card", t.includes("grab") ? "ba-grab" : "", o.mv ? "ba-mv" : ""].join(" ");
+    const id = /^[SBL]?A\d/.test(item.a) ? `<a class="ba-id" href="#${esc(item.a)}" title="Link to this card">${esc(item.a)}</a>` : "";
+    // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
+    const extra = (item.only ? `<span>only if ${esc(item.only)}</span>` : "") + (item.also ? `<span>${esc(item.also)}</span>` : "");
+    let meta = "";
+    if (item.w) {
+      meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${Math.max(4, item.w / max * 100)}%"></i></span>`
+        + `<b>weight ${item.w}</b>${extra}</div>`;
+    } else if (item.p) {  // a fixed chance in percent instead of a weight
+      meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${item.p}%"></i></span><b>${item.p}%</b>${extra}</div>`;
+    } else if (extra) {
+      meta = `<div class="ba-meta">${extra}</div>`;
+    }
+    return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
+      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? `<span class="ba-an">cooldown ${cooldown(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
+      + hitStrips(data, item.a, o.m)
+      + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
+  }
+
+  // The at-a-glance chart's chip: name, tags and the move's share of its roll ("*" marks a move that is only
+  // sometimes in it).
+  function chip(data, item, total) {
+    const o = Object.assign({}, data.acts[item.a], item);
+    const t = o.t || [];
+    const cls = ["ba-chip", t.includes("grab") ? "ba-grab" : "", o.mv ? "ba-mv" : ""].join(" ");
+    const phase = ["p2", "p3", "hp", "low"].filter(x => t.includes(x)).map(x => tag(data, x)).join("");
+    const share = item.p ? `<b>${item.p}%</b>` : item.w && total > item.w ? `<b>${Math.round(item.w / total * 100) || "<1"}%${item.only ? "*" : ""}</b>` : "";
+    const title = [item.a, item.only ? `only if ${item.only}` : "", item.also || ""].filter(Boolean).join(" · ");
+    return `<button type="button" class="${cls}" data-a="${esc(item.a)}" title="${esc(title)}">${esc(o.n)}${phase}${share}</button>`;
+  }
+
+  function build(data, tldr) {
+    let n = 0;
+    const edges = [];
+    const uid = () => "ba" + Math.random().toString(36).slice(2, 7) + n++;
+    function node(x) {
+      const id = uid();
+      if (x.if !== undefined) return {id, html: `<div class="ba-dec" id="${id}">${esc(x.if)}</div>`};
+      if (x.start !== undefined) return {id, html: `<div class="ba-start" id="${id}">${esc(x.start)}</div>`};
+      if (x.note !== undefined) return {id, html: `<span class="ba-note" id="${id}">${x.note}</span>`};
+      if (tldr) {
+        const total = x.pick.reduce((sum, i) => sum + (i.w || 0), 0);
+        return {id, html: `<div class="ba-chips" id="${id}">${x.pick.map(i => chip(data, i, total)).join("")}</div>`};
+      }
+      const max = Math.max(0, ...x.pick.map(i => i.w || 0));
+      const cards = x.pick.map(i => card(data, i, max)).join("");
+      if (x.pick.length === 1) return {id, html: `<div id="${id}">${cards}</div>`};
+      return {id, html: `<div class="ba-grp" id="${id}"><div class="ba-gh">One of these, ${max ? "by weight" : "by chance"}</div><div class="ba-cards">${cards}</div></div>`};
+    }
+    function tree(x) {
+      const me = node(x);
+      if (!x.kids) return me;
+      const kids = x.kids.map(([label, child]) => {
+        const r = tree(child);
+        // At a glance, the label sits in line before its node, so the arrow points at the label.
+        const kid = tldr ? uid() : null;
+        edges.push([me.id, kid || r.id, label, "h"]);
+        return `<div class="ba-kid"${kid ? ` id="${kid}"` : ""}>${label ? `<div class="ba-el">${esc(label)}</div>` : ""}${r.html}</div>`;
+      }).join("");
+      return {id: me.id, html: `<div class="ba-br"><div class="ba-pn">${me.html}</div><div class="ba-kids">${kids}</div></div>`};
+    }
+    function ladder(start, items) {
+      const s = node({start});
+      let prev = s.id;
+      let html = `<div class="ba-rung"><div class="ba-br"><div class="ba-pn">${s.html}</div></div></div>`;
+      items.forEach((t, i) => {
+        const r = tree(t);
+        edges.push([prev, r.id, i ? "no" : "", "v"]);
+        html += `${i ? '<div class="ba-no">no ↓</div>' : ""}<div class="ba-rung">${r.html}</div>`;
+        prev = r.id;
+      });
+      return html;
+    }
+    return {edges, ladder, tree};
+  }
+
+  function draw(el) {
+    const svg = el.querySelector(":scope > .ba-inner > svg");
+    if (!svg || getComputedStyle(svg).display === "none") return;
+    const inner = svg.parentElement;
+    const R = inner.getBoundingClientRect();
+    svg.setAttribute("width", inner.scrollWidth);
+    svg.setAttribute("height", inner.scrollHeight);
+    let s = "";
+    for (const [f, t, l, kind] of el._edges) {
+      const fa = document.getElementById(f), tb = document.getElementById(t);
+      if (!fa || !tb) continue;
+      const a = fa.getBoundingClientRect(), b = tb.getBoundingClientRect();
+      if (kind === "v") {
+        const x = a.left + a.width / 2 - R.left, y1 = a.bottom - R.top, y2 = b.top - R.top - 2;
+        s += `<path d="M${x} ${y1}V${y2}" marker-end="url(#${el._mid})"/>`;
+        if (l) s += `<text x="${x + 8}" y="${(y1 + y2) / 2 + 4}">${esc(l)}</text>`;
+      } else {
+        const x1 = a.right - R.left, y1 = a.top + a.height / 2 - R.top, x2 = b.left - R.left - 2;
+        const y2 = b.top + Math.min(b.height / 2, el._tldr ? 10 : 40) - R.top, mx = x1 + 18;
+        s += `<path d="M${x1} ${y1}H${mx}V${y2}H${x2}" marker-end="url(#${el._mid})"/>`;
+      }
+    }
+    svg.querySelector("g").innerHTML = s;
+  }
+
+  // Take the "My notes" section out of the page: {move id: [nodes]}.
+  function collectNotes(article) {
+    const notes = {};
+    const h2 = [...article.querySelectorAll("h2")].find(h => /my notes/i.test(h.textContent));
+    if (!h2) return notes;
+    let key = null, node = h2.nextElementSibling;
+    const remove = [h2];
+    while (node && node.tagName !== "H2") {
+      const next = node.nextElementSibling;
+      if (node.tagName === "H3") {
+        const m = node.textContent.match(NOTE_ID);
+        key = m ? m[1] : null;
+      } else if (key) {
+        (notes[key] = notes[key] || []).push(node);
+      }
+      remove.push(node);
+      node = next;
+    }
+    remove.forEach(x => x.remove());
+    return notes;
+  }
+
+  function fillNotes(root, notes) {
+    root.querySelectorAll(".ba-notes").forEach(box => {
+      const nodes = notes[box.dataset.k];
+      if (!nodes || !nodes.length) return;
+      box.innerHTML = '<div class="ba-nh">My notes</div>';
+      nodes.forEach(x => box.appendChild(x.cloneNode(true)));
+    });
+  }
+
+  // A chip in the at-a-glance chart scrolls to its move's card in the full chart, and flashes it.
+  function jump(chart, act) {
+    const a = CSS.escape(act);
+    const sel = `.bossai[data-chart="${CSS.escape(chart)}"]:not([data-tldr]) .ba-card[data-a="${a}"]`;
+    flash(document.querySelector(sel) || document.querySelector(`.bossai:not([data-tldr]) .ba-card[data-a="${a}"]`));
+  }
+
+  // A link to a card, page/#A14: once the charts are drawn, and whenever the hash changes.
+  function jumpToHash() {
+    const key = decodeURIComponent(location.hash.slice(1));
+    if (key) flash(document.querySelector(`.bossai:not([data-tldr]) .ba-card[data-a="${CSS.escape(key)}"]`));
+  }
+
+  function flash(target) {
+    if (!target) return;
+    target.scrollIntoView({behavior: "smooth", block: "center"});
+    target.classList.remove("ba-flash");
+    void target.offsetWidth;
+    target.classList.add("ba-flash");
+  }
+
+  async function render() {
+    const charts = [...document.querySelectorAll(".bossai[data-boss][data-chart]")];
+    if (!charts.length) return;
+    const article = charts[0].closest("article") || document.body;
+    const notes = collectNotes(article);
+    for (const el of charts) {
+      const boss = el.dataset.boss;
+      // The chart, plus its clips when the boss has any (cXXXX.clips.json, written by `python -m clips publish`)
+      // and the game files' attack names (cXXXX.names.json, written by `python -m bossai`).
+      const optional = name => fetch(BASE + boss + name).then(r => (r.ok ? r.json() : null)).catch(() => null);
+      cache[boss] = cache[boss] || Promise.all([
+        fetch(BASE + boss + ".json").then(r => r.json()),
+        optional(".clips.json"),
+        optional(".names.json"),
+      ]).then(([data, media, names]) => {
+        // Range checks come from each model the chart's scripts belong to (a chart can borrow another's script).
+        const chrs = [...new Set(Object.values(data.scripts || {}).map(s => s.split("/")[0]))];
+        // Hit timings too (cXXXX.hits.json): an interrupt or a partner's card times its hits with its own model's.
+        const each = file => Promise.all(chrs.map(c => fetch(BASE + c + file).then(r => (r.ok ? r.json() : null)).catch(() => null)))
+          .then(found => Object.fromEntries(chrs.map((c, i) => [c, found[i]])));
+        return Promise.all([each(".combos.json"), each(".hits.json")])
+          .then(([combos, hits]) => Object.assign(data, {media, names, combos, hits}));
+      });
+      let data;
+      try {
+        data = await cache[boss];
+      } catch (e) {
+        el.textContent = "Could not load the chart data.";
+        continue;
+      }
+      const spec = data.charts[el.dataset.chart];
+      if (!spec) {
+        el.textContent = `No chart "${el.dataset.chart}" in ${boss}.json.`;
+        continue;
+      }
+      const tldr = el.hasAttribute("data-tldr");
+      if (tldr) el.classList.add("ba-tldr");
+      const b = build(data, tldr);
+      const html = spec.ladder ? b.ladder(spec.start, spec.ladder) : b.tree(spec).html;
+      el._edges = b.edges;
+      el._tldr = tldr;
+      el._mid = "bam" + el.dataset.chart + (tldr ? "t" : "");
+      el.innerHTML = `<div class="ba-inner"><svg class="ba-edges" aria-hidden="true"><defs><marker id="${el._mid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs><g></g></svg>${html}</div>`;
+      if (!tldr) fillNotes(el, notes);
+      el.addEventListener("click", e => {
+        const button = e.target.closest(".ba-play");
+        if (button) toggleClip(button);
+        const aid = e.target.closest(".ba-aid");
+        if (aid) aid.classList.toggle("ba-open");
+        const link = e.target.closest("a.ba-id");
+        if (link && link.hash === location.hash) jumpToHash();  // no hashchange when the hash is already this card's
+        const chipped = e.target.closest(".ba-chip");
+        if (chipped) jump(el.dataset.chart, chipped.dataset.a);
+      });
+      new ResizeObserver(() => draw(el)).observe(el.firstElementChild);
+      draw(el);
+    }
+    if (document.fonts) document.fonts.ready.then(() => charts.forEach(draw));
+    jumpToHash();
+  }
+
+  // Material's instant navigation swaps pages without reloading scripts: document$ fires on every page.
+  window.addEventListener("hashchange", jumpToHash);
+  if (window.document$) window.document$.subscribe(render);
+  else document.addEventListener("DOMContentLoaded", render);
+})();

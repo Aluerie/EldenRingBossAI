@@ -1,0 +1,14 @@
+# Python / build
+.venv/
+.ruff_cache/
+__pycache__/
+.site/
+
+# Obsidian per-device state
+docs/.obsidian/workspace*.json
+docs/.obsidian/cache
+docs/.trash/
+
+# Windows folder icon
+desktop.ini
+

@@ -1,0 +1,25 @@
+{
+ "213000": {
+  "Act08": {
+   "a3024": "≤6 m, in front"
+  },
+  "Act09": {
+   "a3025": "≤SuccessDist, in front"
+  },
+  "Act21": {
+   "a3025": "≤SuccessDist, in front"
+  }
+ },
+ "213005": {
+  "Act25": {
+   "a20005": "≤6.5 m, in front",
+   "a20007": "≤6.5 m, in front"
+  },
+  "Act30": {
+   "a3010": "in front"
+  },
+  "Act31": {
+   "a3028": "in front"
+  }
+ }
+}

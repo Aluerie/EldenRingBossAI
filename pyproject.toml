@@ -1,0 +1,49 @@
+[project]
+name = "EldenRingBossAI"
+version = "0.1.0"
+description = "Elden Ring boss AI: game-file readers, AI extraction and the website that charts them"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.5.1",
+    "cryptography>=45",
+]
+
+[dependency-groups]
+website = [
+    "mkdocs>=1.6,<2",
+    "mkdocs-material>=9.6",
+    "mkdocs-callouts>=1.14",
+    "mkdocs-awesome-nav>=3.3",
+]
+clips = ["obsws-python>=1.8.1"]
+dev = ["ruff", "ty"]
+
+[tool.uv]
+default-groups = ["dev", "website"]
+package = false
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["bossai/out", "docs", ".site"]
+preview = true
+
+[tool.ruff.lint]
+explicit-preview-rules = true
+select = [
+    "E", "W", "F",  # pycodestyle, Pyflakes
+    "I",            # import order
+    "UP",           # pyupgrade
+    "B",            # bugbear
+    "SIM",          # simplify
+    "C4",           # comprehensions
+    "PTH",          # pathlib over os.path
+    "RUF",
+]
+ignore = [
+    "RUF001",  # en dashes and › in strings are meant
+    "PTH123",  # open(..., newline="") is fine
+]
+
+[tool.ty.src]
+exclude = ["bossai/out", "docs", ".site"]

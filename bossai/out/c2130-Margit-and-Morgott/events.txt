@@ -1,0 +1,423 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  21300000: HP 2521 (2521 ×1), damage ×1, poise 80, radius 0.9 m
+  21300014: HP 4175 (2521 ×1.656), damage ×1.495, poise 80, radius 0.9 m
+  21300033: HP 8193 (2521 ×3.25), damage ×2.279, poise 80, radius 0.9 m
+  21300500: HP 2521 (2521 ×1), damage ×1, poise 80, radius 0.9 m
+  21300534: HP 10399 (2521 ×4.125), damage ×2.673, poise 80, radius 0.9 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  21300000:
+    5402 Animation Offset +2m - Generic
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16248
+    16238
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+  21300014:
+    5402 Animation Offset +2m - Generic
+    5360 No Stag
+    7030 Area Scaling - Tier 04 (Stormveil Castle)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16248
+    16238
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+  21300033:
+    5402 Animation Offset +2m - Generic
+    5360 No Stag
+    7090 Area Scaling - Tier 10 (Mt. Gelmir / Capital Outskirts / Nokron)
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16248
+    16238
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+  21300500:
+    5400
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16246
+    16248
+    16204
+    16239
+    6031 Enemy - Parry Resistance +2 (3 parries before riposte)
+  21300534:
+    5400
+    5360 No Stag
+    7110 Area Scaling - Tier 12 (Volcano Manor / Deeproot Depths / Nokstella)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    16246
+    16248
+    16204
+    16239
+    6031 Enemy - Parry Resistance +2 (3 parries before riposte)
+
+Map events that name him (entity 10000850, 11000800, 1043520701), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== common_func event 9005845
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 0
+    1  Change Character Enable State  Character Entity ID: 0; Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 0; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 0; Should Receive Runes: 0
+    4  END Unconditionally  Execution End Type: 0
+    5  Label 0  
+    6  Set Character AI State  Entity ID: 0; Disabled/Enabled: 0
+    7  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11000801
+    8  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+    9  IF Entity In/Outside Radius Of Entity  Result Condition Group: 1; Desired State: 1; Target Entity ID A: 10000; Target Entity ID B: 11000800 (him); Target Distance: 20; Number of Target Characters: 1
+   10  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+   11  IF Damage Type  Result Condition Group: -1; Target Entity ID: 0; Attacker Entity ID: 10000; Damage Type: 0
+   12  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   13  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 11000801; Desired Flag State: 1
+   14  GOTO Unconditionally  Label: 2
+   15  Label 1  
+   16  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11002805
+   17  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 11002800; Number of Target Characters: 1
+   18  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   19  Label 2  
+   20  Set Character AI State  Entity ID: 11005800; Disabled/Enabled: 1
+   21  Set Network Update Rate  Entity ID: 11005800; Use Fixed Frequency: 1; Update Frequency: 0
+   22  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 11000800 (him); Slot Number: 0; Name ID: 0
+
+== m10_00_00_00 event 10002850
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 10000850
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000850 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+    3  Play SE  Entity ID: 10000850 (him); Sound Type: 5; Sound ID: 77777777
+    4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 10000850 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  Force Character Death  Entity ID: 10000850 (him); Should Receive Runes: 0
+    6  Handle Boss Defeat and Display Banner  Entity ID: 10000850 (him); Banner Type: 17
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 10000850; Desired Flag State: 1
+    8  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9100; Desired Flag State: 1
+    9  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   10  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61100; Desired Flag State: 1
+
+== m10_00_00_00 event 10002860
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 10000850
+    1  Change Character Enable State  Character Entity ID: 10000850 (him); Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 10000850 (him); Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 10000850 (him); Should Receive Runes: 0
+    4  END Unconditionally  Execution End Type: 0
+    5  Label 0  
+    6  Set Character AI State  Entity ID: 10000850 (him); Disabled/Enabled: 0
+    7  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+    8  Set Event Flag  Target Event Flag Type: 2; Target Event Flag ID: 0; Desired Flag State: 0
+    9  IF Character Type  Result Condition Group: -15; Target Entity ID: 10000; Target Type: 2; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Character Invade Type  Result Condition Group: -15; Target Entity ID: 10000; Invade Type (Unknown): 7; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Character Invade Type  Result Condition Group: -15; Target Entity ID: 10000; Invade Type (Unknown): 3; Comparison Type: 0; Number of Target Characters: 1
+   12  IF Character Invade Type  Result Condition Group: -15; Target Entity ID: 10000; Invade Type (Unknown): 4; Comparison Type: 0; Number of Target Characters: 1
+   13  IF Character Invade Type  Result Condition Group: -15; Target Entity ID: 10000; Invade Type (Unknown): 5; Comparison Type: 0; Number of Target Characters: 1
+   14  END IF Condition Group State (Uncompiled)  Execution End Type: 0; Desired Condition Group State: 1; Target Condition Group: -15
+   15  GOTO IF Event Flag  Label: 2; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+   16  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 10000851
+   17  Change Character Enable State  Character Entity ID: 10000850 (him); Disabled/Enabled: 0
+   18  Set Character Fade On Enable  Character Entity ID: 10000850 (him); State: 0
+   19  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+   20  IF Entity In/Outside Radius Of Entity  Result Condition Group: 1; Desired State: 1; Target Entity ID A: 10000850 (him); Target Entity ID B: 10000; Target Distance: 25; Number of Target Characters: 1
+   21  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+   22  IF Damage Type  Result Condition Group: -1; Target Entity ID: 10000850 (him); Attacker Entity ID: 0; Damage Type: 0
+   23  IF Condition Group  Result Condition Group: 10; Desired Condition Group State: 1; Target Condition Group: -1
+   24  IF Event Flag  Result Condition Group: 10; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 10000850
+   25  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 10
+   26  Set Character Fade On Enable  Character Entity ID: 10000850 (him); State: 0
+   27  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   28  Send Invading Phantoms Home  Unknown: 0
+   29  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+   30  Play Cutscene to Player and Warp  Cutscene ID: 10000010; Playback Method: 0; Area Entity ID: 10002852; Map ID: 10000000; Player Entity ID: 10000; Unknown14: 0; Unknown18: 0
+   31  SKIP Unconditionally  Number Of Skipped Lines: 1
+   32  Play Cutscene to Player  Cutscene ID: 10000010; Playback Method: 0; Player Entity ID: 10000
+   33  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   34  Change Character Enable State  Character Entity ID: 10000850 (him); Disabled/Enabled: 1
+   35  Force Animation Playback  Entity ID: 10000850 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   36  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 10000851; Desired Flag State: 1
+   37  GOTO Unconditionally  Label: 2
+   38  Label 1  
+   39  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 10002855
+   40  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 10002850; Number of Target Characters: 1
+   41  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   42  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   43  Send Invading Phantoms Home  Unknown: 0
+   44  Label 2  
+   45  Set Character AI State  Entity ID: 10000850 (him); Disabled/Enabled: 1
+   46  Set Network Update Rate  Entity ID: 10000850 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   47  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 10000850 (him); Slot Number: 0; Name ID: 902130000
+   48  Set Network-Connected Event Flag  Target Event Flag Type: 2; Target Event Flag ID: 0; Desired Flag State: 1
+
+== m10_00_00_00 event 10002861
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 10000850
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 10000850 (him); SpEffect ID: 16205; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 10002852; Desired Flag State: 1
+
+== m10_00_00_00 event 10002870
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 10000850
+    1  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    2  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+    3  IF Character HP Value  Result Condition Group: 1; Target Entity ID: 10000850 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    5  Set Character Default Backread State  Entity ID: 10000850 (him); Disabled/Enabled: 1
+    6  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 10002705
+    7  IF Elapsed Seconds  Result Condition Group: 2; Target Time (Seconds): 50
+    8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+    9  Set Character Default Backread State  Entity ID: 10000850 (him); Disabled/Enabled: 0
+
+== m11_00_00_00 event 11002800
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11000800
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 11000800 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+    3  Play SE  Entity ID: 11008000; Sound Type: 5; Sound ID: 888880000
+    4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 11000800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  Handle Boss Defeat and Display Banner  Entity ID: 11000800 (him); Banner Type: 16
+    6  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+    7  Trigger Multiplayer Event  Multiplayer Event ID: 0
+    8  Change Asset Enable State  Target Asset Entity ID: 11001820; State: 0
+    9  Activate Hit  Hit Entity ID: 11004821; State: 1
+   10  WAIT Fixed Time (Frames)  Time (Frames): 1
+   11  Activate Hit  Hit Entity ID: 11004820; State: 0
+   12  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 11000800; Desired Flag State: 1
+   13  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9104; Desired Flag State: 1
+   14  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   15  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61104; Desired Flag State: 1
+   16  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 10000850
+   17  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 10000850; Desired Flag State: 1
+   18  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9100
+   19  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9100; Desired Flag State: 1
+   20  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+   21  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 61100
+   22  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61100; Desired Flag State: 1
+   23  SKIP IF Event Flag  Number Of Skipped Lines: 3; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 10000850
+   24  Change Character Enable State  Character Entity ID: 10000850 (him); Disabled/Enabled: 0
+   25  Change Character Collision State  Entity ID: 10000850 (him); Disabled/Enabled: 0
+   26  Force Character Death  Entity ID: 10000850 (him); Should Receive Runes: 0
+   27  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+   28  Set Player Respawn Point  Respawn Area Entity ID: 11002020
+   29  Save Request  Dummy: 0
+
+== m11_00_00_00 event 11002810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11000800
+    1  Change Character Enable State  Character Entity ID: 11005800; Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 11005800; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 11005800; Should Receive Runes: 0
+    4  Change Asset Enable State  Target Asset Entity ID: 11001820; State: 0
+    5  Activate Hit  Hit Entity ID: 11004820; State: 0
+    6  Change Asset Enable State  Target Asset Entity ID: 11006830; State: 0
+    7  END Unconditionally  Execution End Type: 0
+    8  Label 0  
+    9  Set Character AI State  Entity ID: 11005800; Disabled/Enabled: 0
+   10  Change Asset Enable State  Target Asset Entity ID: 11001820; State: 0
+   11  Activate Hit  Hit Entity ID: 11004820; State: 0
+   12  Change Character Collision State  Entity ID: 11000800 (him); Disabled/Enabled: 0
+   13  IF Character Type  Result Condition Group: -15; Target Entity ID: 10000; Target Type: 2; Comparison Type: 0; Number of Target Characters: 1
+   14  IF Character Type  Result Condition Group: -15; Target Entity ID: 10000; Target Type: 15; Comparison Type: 0; Number of Target Characters: 1
+   15  IF Character Type  Result Condition Group: -15; Target Entity ID: 10000; Target Type: 16; Comparison Type: 0; Number of Target Characters: 1
+   16  IF Character Type  Result Condition Group: -15; Target Entity ID: 10000; Target Type: 18; Comparison Type: 0; Number of Target Characters: 1
+   17  IF Character Type  Result Condition Group: -15; Target Entity ID: 10000; Target Type: 17; Comparison Type: 0; Number of Target Characters: 1
+   18  END IF Condition Group State (Uncompiled)  Execution End Type: 0; Desired Condition Group State: 1; Target Condition Group: -15
+   19  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11000801
+   20  Warp Character and Copy Floor  Entity ID: 11000800 (him); Warp Entity Type: 1; Warp Destination Entity ID: 11002810; Dummypoly ID: -1; Entity ID to Copy Floor From: 11000800 (him)
+   21  Force Animation Playback  Entity ID: 11000800 (him); Animation ID: 30000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11002805
+   23  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 11002800; Number of Target Characters: 1
+   24  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   25  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   26  Send Invading Phantoms Home  Unknown: 0
+   27  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+   28  Play Cutscene to Player and Warp  Cutscene ID: 11000040; Playback Method: 0; Area Entity ID: 11002812; Map ID: 11000000; Player Entity ID: 10000; Unknown14: 0; Unknown18: 0
+   29  SKIP Unconditionally  Number Of Skipped Lines: 1
+   30  Play Cutscene to Player  Cutscene ID: 11000040; Playback Method: 0; Player Entity ID: 10000
+   31  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   32  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 11000801; Desired Flag State: 1
+   33  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   34  Set Camera Angle  X Angle: 14.42; Y Angle: -37.69
+   35  Change Asset Enable State  Target Asset Entity ID: 11006830; State: 0
+   36  Issue Short Warp Request  Entity ID: 11000800 (him); Warp Entity Type: 1; Warp Destination Entity ID: 11002811; Dummypoly ID: -1
+   37  Force Animation Playback  Entity ID: 11000800 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   38  GOTO Unconditionally  Label: 2
+   39  Label 1  
+   40  Change Asset Enable State  Target Asset Entity ID: 11006830; State: 0
+   41  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11002805
+   42  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 11002800; Number of Target Characters: 1
+   43  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   44  Label 2  
+   45  Change Character Collision State  Entity ID: 11000800 (him); Disabled/Enabled: 1
+   46  Set Character AI State  Entity ID: 11005800; Disabled/Enabled: 1
+   47  Set Network Update Rate  Entity ID: 11005800; Use Fixed Frequency: 1; Update Frequency: 0
+   48  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 11000800 (him); Slot Number: 0; Name ID: 902130002
+
+== m11_00_00_00 event 11002811
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11000800
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 11000800 (him); SpEffect ID: 16205; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 11002802; Desired Flag State: 1
+    4  Change Asset Enable State  Target Asset Entity ID: 11001820; State: 1
+    5  Activate Hit  Hit Entity ID: 11004820; State: 1
+    6  WAIT Fixed Time (Frames)  Time (Frames): 1
+    7  Activate Hit  Hit Entity ID: 11004821; State: 0
+    8  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 11000800 (him); Slot Number: 0; Name ID: 902130003
+
+== m11_00_00_00 event 11002860
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11000850
+    1  Change Character Enable State  Character Entity ID: 11005850; Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 11005850; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 11005850; Should Receive Runes: 0
+    4  END Unconditionally  Execution End Type: 0
+    5  Label 0  
+    6  Set Character AI State  Entity ID: 11005850; Disabled/Enabled: 0
+    7  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11000851
+    8  Force Animation Playback  Entity ID: 11000850; Animation ID: 30000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+    9  Change Character Enable State  Character Entity ID: 11000850; Disabled/Enabled: 0
+   10  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+   11  IF Entity In/Outside Radius Of Entity  Result Condition Group: 1; Desired State: 1; Target Entity ID A: 11000850; Target Entity ID B: 10000; Target Distance: 25; Number of Target Characters: 1
+   12  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+   13  IF Damage Type  Result Condition Group: -1; Target Entity ID: 10000850 (him); Attacker Entity ID: 0; Damage Type: 0
+   14  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   15  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 11000851; Desired Flag State: 1
+   16  Force Animation Playback  Entity ID: 11000850; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   17  Change Character Enable State  Character Entity ID: 11000850; Disabled/Enabled: 1
+   18  GOTO Unconditionally  Label: 2
+   19  Label 1  
+   20  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11002855
+   21  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 11002850; Number of Target Characters: 1
+   22  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   23  Label 2  
+   24  Set Character AI State  Entity ID: 11000850; Disabled/Enabled: 1
+   25  Set Network Update Rate  Entity ID: 11005850; Use Fixed Frequency: 1; Update Frequency: 0
+   26  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 11000850; Slot Number: 0; Name ID: 904720002
+
+== m60_43_52_00 event 1043522515
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1043520505
+    2  Set Character Talk Range  Entity ID: 1043520700; Range: 150
+    3  Set Character Talk Range  Entity ID: 1043520701 (him); Range: 150
+    4  WAIT For Event Flag  Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1043520505
+    5  Set Character Talk Range  Entity ID: 1043520700; Range: 17
+    6  Set Character Talk Range  Entity ID: 1043520701 (him); Range: 17
+    7  END Unconditionally  Execution End Type: 0
+
+== common_func template 11003715, started by:
+     m11_00_00_00 event 0, given 11000720
+   as run by the first of them:
+    0  Change Character Enable State  Character Entity ID: 11000720; Disabled/Enabled: 0
+    1  Set Character Backread State  Entity ID: 11000720; Removed: 1
+    2  Set Character Talk Range  Entity ID: 11000720; Range: 17
+    3  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11000800
+    4  GOTO Unconditionally  Label: 1
+    5  Label 0  
+    6  Set Character Talk Range  Entity ID: 11000720; Range: 120
+    7  Change Character Enable State  Character Entity ID: 11000720; Disabled/Enabled: 1
+    8  Set Character Backread State  Entity ID: 11000720; Removed: 0
+    9  Issue Short Warp Request  Entity ID: 11000720; Warp Entity Type: 1; Warp Destination Entity ID: 11002721; Dummypoly ID: -1
+   10  Force Animation Playback  Entity ID: 11000720; Animation ID: 930000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   11  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11009405
+   12  Force Animation Playback  Entity ID: 11000720; Animation ID: 930002; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   13  END Unconditionally  Execution End Type: 0
+   14  Label 1  
+   15  WAIT For Event Flag  Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11000800
+   16  Set Character Talk Range  Entity ID: 11000720; Range: 120
+   17  Change Character Enable State  Character Entity ID: 11000720; Disabled/Enabled: 1
+   18  Set Character Backread State  Entity ID: 11000720; Removed: 0
+   19  Issue Short Warp Request  Entity ID: 11000720; Warp Entity Type: 2; Warp Destination Entity ID: 11000800 (him); Dummypoly ID: 900
+   20  Force Animation Playback  Entity ID: 11000720; Animation ID: 930000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   21  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11009405
+   22  Force Animation Playback  Entity ID: 11000720; Animation ID: 930002; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   23  END Unconditionally  Execution End Type: 0
+
+== common_func template 1043522500, started by:
+     m60_43_52_00 event 0, given 1043520700 1043520701 1043520505 1043522500 1043522500
+   as run by the first of them:
+    0  Change Character Enable State  Character Entity ID: 1043520701 (him); Disabled/Enabled: 0
+    1  Set Character Gravity  Entity ID: 1043520701 (him); Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 1043520701 (him); Disabled/Enabled: 0
+    3  Set Character AI State  Entity ID: 1043520701 (him); Disabled/Enabled: 0
+    4  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1043520505
+    5  Force Animation Playback  Entity ID: 1043520700; Animation ID: 30029; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  Set Character AI State  Entity ID: 1043520700; Disabled/Enabled: 0
+    7  IF Character Type  Result Condition Group: 9; Target Entity ID: 10000; Target Type: 2; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Character Has SpEffect  Result Condition Group: 9; Target Entity ID: 10000; SpEffect ID: 3710; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    9  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 9
+   10  IF Character Type  Result Condition Group: -1; Target Entity ID: 10000; Target Type: 0; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Character Type  Result Condition Group: -1; Target Entity ID: 10000; Target Type: 8; Comparison Type: 0; Number of Target Characters: 1
+   12  IF Character Type  Result Condition Group: -1; Target Entity ID: 10000; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1043522500; Number of Target Characters: 1
+   14  IF Character Backread Status  Result Condition Group: 1; Target Entity ID: 1043520700; Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   15  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+   16  IF Damage Type  Result Condition Group: -2; Target Entity ID: 1043520700; Attacker Entity ID: 0; Damage Type: 0
+   17  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 1043520700; State Info: 436; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   18  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 1043520700; State Info: 2; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   19  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 1043520700; State Info: 5; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   20  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 1043520700; State Info: 6; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   21  IF Character Has State Info  Result Condition Group: -2; Target Entity ID: 1043520700; State Info: 260; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 1
+   23  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   24  WAIT Fixed Time (Seconds)  Time (Seconds): 0.5
+   25  IF Character HP Value  Result Condition Group: 15; Target Entity ID: 1043520700; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   26  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 15
+   27  Set Character AI State  Entity ID: 1043520700; Disabled/Enabled: 1
+   28  Force Animation Playback  Entity ID: 1043520700; Animation ID: 20030; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Comparison Type: 0; Number of Target Characters: 1
+   29  Set Lock On Point  Entity ID: 1043520700; Lock On Dummypoly ID: 220; Desired State: 0
+   30  Set SpEffect  Entity ID: 1043520700; SpEffect ID: 9730
+   31  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   32  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1043520700; Dummypoly ID: 900; SFX ID: 636615
+   33  Force Animation Playback  Entity ID: 1043520700; Animation ID: 20030; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Comparison Type: 0; Number of Target Characters: 1
+   34  Issue Short Warp Request  Entity ID: 1043520701 (him); Warp Entity Type: 2; Warp Destination Entity ID: 1043520700; Dummypoly ID: 900
+   35  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   36  Force Animation Playback  Entity ID: 1043520700; Animation ID: 20030; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Comparison Type: 0; Number of Target Characters: 1
+   37  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   38  Force Animation Playback  Entity ID: 1043520700; Animation ID: 20030; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Comparison Type: 0; Number of Target Characters: 1
+   39  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   40  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1043522500; Desired Flag State: 1
+   41  END Unconditionally  Execution End Type: 0
+   42  Label 0  
+   43  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1043522506; Desired Flag State: 1
+   44  END Unconditionally  Execution End Type: 0
+
+== common_func template 1043522505, started by:
+     m60_43_52_00 event 0, given 1043520505 1043520700 1043520701 1043522500
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1043520505
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1043522500
+    2  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 1043522700
+    3  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 1043522506
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    5  Change Character Enable State  Character Entity ID: 1043520701 (him); Disabled/Enabled: 1
+    6  Set Character Gravity  Entity ID: 1043520701 (him); Disabled/Enabled: 1
+    7  Set SpEffect  Entity ID: 1043520701 (him); SpEffect ID: 9732
+    8  Force Character Death  Entity ID: 1043520700; Should Receive Runes: 0
+    9  Set Character Gravity  Entity ID: 1043520700; Disabled/Enabled: 0
+   10  Change Character Enable State  Character Entity ID: 1043520700; Disabled/Enabled: 0
+   11  Set Character AI State  Entity ID: 1043520700; Disabled/Enabled: 0
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 0.4
+   13  Set Character AI State  Entity ID: 1043520701 (him); Disabled/Enabled: 1
+   14  Change Character Collision State  Entity ID: 1043520701 (him); Disabled/Enabled: 1
+   15  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 1043520701 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   16  Issue Short Warp Request  Entity ID: 1043520700; Warp Entity Type: 2; Warp Destination Entity ID: 1043520701 (him); Dummypoly ID: 900
+   17  Change Character Enable State  Character Entity ID: 1043520700; Disabled/Enabled: 1
+   18  Change Character Collision State  Entity ID: 1043520700; Disabled/Enabled: 1
+   19  Set Character Gravity  Entity ID: 1043520700; Disabled/Enabled: 1
+   20  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1043520505; Desired Flag State: 1
+   21  END Unconditionally  Execution End Type: 0
