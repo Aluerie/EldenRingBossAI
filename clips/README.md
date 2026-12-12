@@ -6,7 +6,7 @@ The clips are cut out of screen recordings using an animation log. The log says 
 
 ## 🧰 Setup
 
-- **An animation logger.** ⚠️ Elden Ring has none yet: SekiroTool's **Log Animations** checkbox has to be ported to a tool for this game, such as TarnishedTool. See [The animation log](#-the-animation-log) for what it must write.
+- **TarnishedTool with the animation log**: the `current-animation` branch of [the fork](https://github.com/Aluerie/TarnishedTool/tree/current-animation). Its **Log** checkbox is on the Target tab, next to **Current Animation**; target options must be on.
 - **OBS** recording to `D:\recordings`, with **Tools → WebSocket Server Settings → Enable WebSocket server** on. Put the server password in `~\.obs-websocket-password` (only the password, one line); it never goes in the repo.
 - **ffmpeg** on the `PATH`. With an NVIDIA GPU it decodes the recordings on the GPU, about 3× faster.
 - `uv sync --group clips`.
@@ -24,14 +24,15 @@ One CSV file per session in `ANIMATION_LOGS` (`%AppData%\TarnishedTool\Animation
 | `act` | The act its AI chose last, e.g. `14` |
 | `animation` | The animation id with its group, e.g. `1003008` for a001_3008 |
 | `new_target` | `1` on the first row after a new lock-on, a new log or a loading screen (that animation was already playing), else `0` |
+| `restart` | `1` when the same animation started over, else `0` |
 
-It should go on logging the last enemy locked on after the lock is lost.
+It goes on logging the last enemy locked on after the lock is lost, and stays on through loading screens.
 
 ## 🎬 Recording
 
 1. Turn the animation log on, and lock on to the boss.
 2. `uv run python -m clips record` starts an OBS recording; press Enter to stop it. It also writes `<video>.sync.json` next to the video, which lines the video's time up with the log's.
-3. Force each act a few times with the tool, rare ones included. Turn off any overlays first: they end up in the clips.
+3. Force each act a few times with the tool's **Loop Act**, rare ones included. Turn off any overlays first: they end up in the clips.
 
 Only recordings made with `clips record` are used: one started from OBS itself has no `.sync.json`.
 
