@@ -33,8 +33,11 @@ local M = {}
 function M.HasSpecialEffectId(_, t, i) local s = t=="TARGET_SELF" and cfg.me or t=="TARGET_ENE_0" and cfg.you or cfg.ev; return s ~= nil and s[i] == true end
 function M.GetSpecialEffectActivateInterruptId(_, i) return cfg.sig ~= nil and cfg.sig[i] == true end
 function M.GetSpecialEffectInactivateInterruptId(_, i) return false end
-function M.GetDist() return cfg.d end
+function M.GetDist(_, t) if t == "TARGET_FRI_0" and cfg.fd then return cfg.fd end; return cfg.d end
 M.GetDistXZ = M.GetDist; M.GetDistAtoB = M.GetDist
+-- group fights: thinkAttr_doAdmirer is on whenever a role is given
+function M.GetTeamOrder() return cfg.role or "ROLE_TYPE_None" end
+function M.GetExcelParam(_, k) if k == "AI_EXCEL_THINK_PARAM_TYPE__thinkAttr_doAdmirer" and cfg.role then return 1 end; return 0 end
 function M.GetDistYSigned() return 0 end
 function M.GetRandam_Int(_, a, b) return rint(a, b) end
 function M.GetRandam_Float(_, a, b) return a + (b - a) * u() end
@@ -78,7 +81,7 @@ goal = setmetatable({}, {__index = function(t, k)
   end end
   return function() return 0 end end})
 setmetatable(_G, {__index = function(t, k)
-  if string.find(k, "^AI_") or string.find(k, "^TARGET_") or string.find(k, "^INTERUPT_") or string.find(k, "^GOAL_") or string.find(k, "^GUARD_") or string.find(k, "^AI") then return k end
+  if string.find(k, "^AI_") or string.find(k, "^TARGET_") or string.find(k, "^INTERUPT_") or string.find(k, "^GOAL_") or string.find(k, "^GUARD_") or string.find(k, "^ROLE_TYPE_") or string.find(k, "^ORDER_TYPE_") or string.find(k, "^AI") then return k end
   undefined[k] = true; return nil end})
 function simrun(what, n, idx)
   NN = n; local res, errs, ob = {}, {}, {}

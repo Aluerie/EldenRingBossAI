@@ -1,0 +1,3087 @@
+{
+ "boss": "Godskin Noble",
+ "chr": "c3570",
+ "scripts": {
+  "": "c3570/357000"
+ },
+ "tags": {
+  "hp": "HP < 60%",
+  "p2": "After the fire burst"
+ },
+ "acts": {
+  "A1": {
+   "n": "Two thrusts",
+   "m": "a3000 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Thrusts at 0.8 s and 1.5 s: 561 each."
+  },
+  "A2": {
+   "n": "Lunging thrust",
+   "m": "a3001 → follow-up",
+   "cd": "10 s",
+   "d": "Approaches to 7.2 m for at most 3 s, running from 32.2 m away (after the fire burst he runs at any distance). Lunges 2.9 m: 561, 0.9 s in."
+  },
+  "A3": {
+   "n": "Two backstepping thrusts",
+   "m": "a3002 → follow-up",
+   "cd": "10 s",
+   "d": "Steps 4.2 m back while thrusting: 481 at 0.8 s, 561 at 1.7 s."
+  },
+  "A4": {
+   "n": "Quick thrust",
+   "m": "a3033 → follow-up",
+   "cd": "10 s",
+   "d": "561, 1 s in."
+  },
+  "A5": {
+   "n": "Stepping thrust",
+   "m": "a3034 → follow-up",
+   "cd": "10 s",
+   "d": "Steps 2.5 m: 561, 1.2 s in."
+  },
+  "A6": {
+   "n": "Two stepping thrusts",
+   "m": "a3005 → follow-up",
+   "cd": "10 s",
+   "d": "481 at 1.4 s, 561 at 2.5 s, carrying him 6.1 m forward."
+  },
+  "A7": {
+   "n": "Tail swipe",
+   "m": "a3007 / a3008",
+   "cd": "10 s",
+   "d": "a3007 if you are on his right half, a3008 on his left. A swipe behind him, 0.8–1.2 s in: 615 strike. It has no parry window."
+  },
+  "A9": {
+   "n": "Two slams",
+   "m": "a3012",
+   "cd": "10 s",
+   "d": "Slams his rapier down twice, at 0.9 s and 2.2 s: 668 each."
+  },
+  "A10": {
+   "n": "Thrust flurry",
+   "m": "a3015",
+   "cd": "25 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Seven thrusts from 0.9 s to 3 s, carrying him 9.8 m forward: 347 each, the last 481."
+  },
+  "A11": {
+   "n": "Floating slam",
+   "m": "a3016",
+   "cd": "55 s; 10 s after the roll (a3020)",
+   "t": [
+    "p2"
+   ],
+   "d": "Rises; at 1.5 s a push out to 4 m that deals no damage. Lands at 4 s: 1,203 strike that can't be blocked, and a shockwave out to 9.5 m (615)."
+  },
+  "A12": {
+   "n": "Roll",
+   "m": "a3020",
+   "cd": "55 s; 10 s after the floating slam (a3016)",
+   "t": [
+    "p2"
+   ],
+   "d": "A slam at 2.9 s (668 strike), then he rolls 16 m: three hits of 615 strike. At 3.6 s SpEffect 15517 starts the roll proper: for 9 s his next actions roll on (A23), then he ends it (A24)."
+  },
+  "A13": {
+   "n": "Fire pillars",
+   "m": "a3026 → follow-up",
+   "cd": "30 s",
+   "d": "Steps 2.7 m back and, at 1.1 s, sends nine flames out in a ring, 40° apart. Each becomes a pillar of fire for 6 s that burns every 0.5 s: 347 fire."
+  },
+  "A14": {
+   "n": "Fireball",
+   "m": "a3027",
+   "cd": "3.5 s",
+   "d": "Approaches to 28.2 m for at most 3 s (running, after the fire burst). Behind his partner, he first steps aside. At 1.7 s a fireball that turns a little toward you: 508 fire, bursting for 214 fire."
+  },
+  "A15": {
+   "n": "Fire burst",
+   "m": "a3029 → follow-up",
+   "cd": "999 s: once",
+   "t": [
+    "hp"
+   ],
+   "d": "A burst of fire around him at 2.3 s, out to 5.5 m: 347 fire. It puts SpEffect 15501 on him for good, in place of 15500: his second table, running approaches, and the roll and floating slam."
+  },
+  "A16": {
+   "n": "Slam",
+   "m": "a3031",
+   "cd": "30 s",
+   "d": "855, 1.7 s in, 3 m ahead."
+  },
+  "A17": {
+   "n": "Long lunging thrust",
+   "m": "a3032",
+   "cd": "30 s",
+   "d": "Lunges 7.9 m: 855, 1.9 s in."
+  },
+  "A18": {
+   "n": "Slap",
+   "m": "a3035",
+   "cd": "10 s; also after a3037",
+   "d": "615 strike, 1.4 s in. It has no parry window."
+  },
+  "A19": {
+   "n": "Belly bump",
+   "m": "a3037",
+   "cd": "10 s; also after a3035",
+   "d": "A bump with his belly, 0.4 s in. It deals no damage, but its stagger level is 5."
+  },
+  "A20": {
+   "n": "Bring his partner back",
+   "m": "a3038",
+   "cd": "5 s",
+   "d": "Only in the Godskin Duo, while the event script asks for it (SpEffect 15504). At 3.2 s SpEffect 15506 tells the event script to bring his partner back. See the Duo page."
+  },
+  "A21": {
+   "n": "Roar",
+   "m": "a3039",
+   "cd": "5 s",
+   "d": "Only while his partner is asleep (SpEffect 5110). A roar at 1.4 s, out to 30 m, with no damage: it wakes his partner (SpEffect 15502), who gets up (a12002)."
+  },
+  "A22": {
+   "n": "Belly fire",
+   "m": "a3028",
+   "cd": "15 s; 10 s after the belly bump (a3037)",
+   "t": [
+    "p2"
+   ],
+   "d": "Fire bursts from his belly 0.4 s in, 2 m around him: 454 fire. Follow-up: if you are getting up, knocked down or thrown (SpEffect 90) within 5 m in front of him (120°) at 1.2 s, the slam (a3031)."
+  },
+  "A23": {
+   "n": "Roll on",
+   "m": "a3021",
+   "t": [
+    "p2"
+   ],
+   "d": "Picked while SpEffects 15517 and 15518 are on him, 9 s from the roll's start. Rolls 20.7 m in 1.5 s: four hits of 615 strike."
+  },
+  "A24": {
+   "n": "End of the roll",
+   "m": "a3022",
+   "t": [
+    "p2"
+   ],
+   "d": "Picked in the last 1.5 s of SpEffect 15517. Rolls on 12.6 m and stops: two hits of 615 strike. It also cuts into the roll at once when you are getting up, knocked down or thrown (SpEffect 90) within 5 m in front of him (150°)."
+  },
+  "A30": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Strafes around you for 2–2.5 s. Without room on either side he walks in to 4 m instead, and without room ahead he backs off 5 m."
+  },
+  "A31": {
+   "n": "Step back",
+   "m": "a6001",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "4 m back. No damage."
+  },
+  "A32": {
+   "n": "Side step",
+   "m": "a6002 / a6003",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "3.7 m to the side away from you. No damage."
+  },
+  "A33": {
+   "n": "Walk in",
+   "m": "walk",
+   "mv": 1,
+   "d": "For 2.5 s. Walks to 4 m; runs to 6 m from 7.5 m away, unless his HP is full. After the fire burst he runs to 6 m from 7.5 m away at any HP. In a team role he walks to 6 m, or runs to 10 m from 10 m away unless his HP is full. In the reactions below, a 2 s run at you, to 4 m."
+  },
+  "a3000": {
+   "n": "Two thrusts",
+   "m": "a3000",
+   "d": "561 at 0.8 s and 1.5 s."
+  },
+  "a3001": {
+   "n": "Lunging thrust",
+   "m": "a3001",
+   "d": "Lunges 2.9 m: 561, 0.9 s in."
+  },
+  "a3003": {
+   "n": "Quick thrust",
+   "m": "a3003",
+   "d": "561, 0.4 s in."
+  },
+  "a3004": {
+   "n": "Stepping thrust",
+   "m": "a3004",
+   "d": "Steps 2.5 m: 561, 1.2 s in."
+  },
+  "a3006": {
+   "n": "Backhand thrust",
+   "m": "a3006",
+   "d": "Steps 2.7 m: 615, 0.6 s in."
+  },
+  "a3009": {
+   "n": "Slam",
+   "m": "a3009",
+   "d": "855, 1.7 s in, 3.2 m ahead."
+  },
+  "a3010": {
+   "n": "Long lunging thrust",
+   "m": "a3010",
+   "d": "Lunges 7.4 m: 855, 1.9 s in."
+  },
+  "a3011": {
+   "n": "Triple thrust",
+   "m": "a3011",
+   "d": "374 at 0.4 s, 374 at 0.7 s, 481 at 1.3 s."
+  },
+  "a3012": {
+   "n": "Two slams",
+   "m": "a3012",
+   "d": "668 at 0.9 s and 2.2 s."
+  },
+  "a3013": {
+   "n": "Veering slam",
+   "m": "a3013",
+   "d": "855, 1.7 s in, 3.4 m ahead and 2.3 m to his left."
+  },
+  "a3014": {
+   "n": "Long lunging thrust",
+   "m": "a3014",
+   "d": "Lunges 7.9 m, veering a little to his left: 855, 1.9 s in."
+  },
+  "a3015": {
+   "n": "Thrust flurry",
+   "m": "a3015",
+   "d": "Seven thrusts from 0.9 s to 3 s, 9.8 m forward: 347 each, the last 481."
+  },
+  "a3016": {
+   "n": "Floating slam",
+   "m": "a3016",
+   "d": "A push out to 4 m at 1.5 s (no damage); lands at 4 s: 1,203 strike that can't be blocked, and a shockwave out to 9.5 m (615)."
+  },
+  "a3020": {
+   "n": "Roll",
+   "m": "a3020",
+   "d": "A slam at 2.9 s (668 strike), then a 16 m roll: three hits of 615 strike. It starts the roll proper (SpEffect 15517), as A12 does."
+  },
+  "a3027": {
+   "n": "Fireball",
+   "m": "a3027",
+   "d": "At 1.7 s: 508 fire, bursting for 214 fire."
+  },
+  "a3030": {
+   "n": "Backstep thrust",
+   "m": "a3030",
+   "d": "Steps 3.9 m back: 561, 1.2 s in."
+  },
+  "a3031": {
+   "n": "Slam",
+   "m": "a3031",
+   "d": "855, 1.7 s in, 3 m ahead."
+  },
+  "a3032": {
+   "n": "Long lunging thrust",
+   "m": "a3032",
+   "d": "Lunges 7.9 m: 855, 1.9 s in."
+  },
+  "a3035": {
+   "n": "Slap",
+   "m": "a3035",
+   "d": "615 strike, 1.4 s in. No parry window."
+  },
+  "a3036": {
+   "n": "Two backstepping thrusts",
+   "m": "a3036",
+   "d": "Steps 4.9 m back: 561 at 0.5 s, 508 at 1.6 s."
+  },
+  "a3037": {
+   "n": "Belly bump",
+   "m": "a3037",
+   "d": "No damage; stagger level 5."
+  },
+  "a6001": {
+   "n": "Step back",
+   "m": "a6001",
+   "mv": 1,
+   "d": "4 m back. No damage."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Rolling (SpEffect 15517: from 3.6 s into the roll, for 10.5 s)?",
+     "kids": [
+      [
+       "first 9 s (SpEffect 15518 too)",
+       {
+        "pick": [
+         {
+          "a": "A23"
+         }
+        ]
+       }
+      ],
+      [
+       "last 1.5 s",
+       {
+        "pick": [
+         {
+          "a": "A24"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Does he have a team role (watching or surrounding)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The team role chart below"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "After the fire burst (SpEffect 15501)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The next chart"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP below 60%?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A15"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "if": "In front of him (120°)?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "A14",
+             "w": 50
+            },
+            {
+             "a": "A2",
+             "w": 30
+            },
+            {
+             "a": "A33",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "A32",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "7.5–10 m",
+       {
+        "if": "In front of him (120°)?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "A14",
+             "w": 50
+            },
+            {
+             "a": "A2",
+             "w": 30
+            },
+            {
+             "a": "A33",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "A32",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "4–7.5 m",
+       {
+        "if": "In front of him (120°)?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "A2",
+             "w": 50
+            },
+            {
+             "a": "A33",
+             "w": 30
+            },
+            {
+             "a": "A30",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "A32",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "2.5–4 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (120°)",
+          {
+           "pick": [
+            {
+             "a": "A30",
+             "w": 20
+            },
+            {
+             "a": "A1",
+             "w": 15
+            },
+            {
+             "a": "A4",
+             "w": 15
+            },
+            {
+             "a": "A5",
+             "w": 15
+            },
+            {
+             "a": "A6",
+             "w": 15
+            },
+            {
+             "a": "A16",
+             "w": 10
+            },
+            {
+             "a": "A17",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "his left",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 50
+            },
+            {
+             "a": "A32",
+             "w": 30
+            },
+            {
+             "a": "A16",
+             "w": 10
+            },
+            {
+             "a": "A17",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "his right",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 50
+            },
+            {
+             "a": "A32",
+             "w": 30
+            },
+            {
+             "a": "A16",
+             "w": 10
+            },
+            {
+             "a": "A17",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "behind (60°)",
+          {
+           "pick": [
+            {
+             "a": "A7",
+             "w": 70
+            },
+            {
+             "a": "A32",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "under 2.5 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (120°)",
+          {
+           "pick": [
+            {
+             "a": "A9",
+             "w": 30
+            },
+            {
+             "a": "A13",
+             "w": 30
+            },
+            {
+             "a": "A3",
+             "w": 20
+            },
+            {
+             "a": "A18",
+             "w": 10
+            },
+            {
+             "a": "A19",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "his left",
+          {
+           "pick": [
+            {
+             "a": "A32",
+             "w": 40
+            },
+            {
+             "a": "A3",
+             "w": 20
+            },
+            {
+             "a": "A9",
+             "w": 20
+            },
+            {
+             "a": "A13",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "his right",
+          {
+           "pick": [
+            {
+             "a": "A32",
+             "w": 40
+            },
+            {
+             "a": "A3",
+             "w": 20
+            },
+            {
+             "a": "A9",
+             "w": 20
+            },
+            {
+             "a": "A13",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "behind (60°)",
+          {
+           "pick": [
+            {
+             "a": "A7",
+             "w": 70
+            },
+            {
+             "a": "A32",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "burst": {
+   "start": "He picks a new action, after the fire burst",
+   "ladder": [
+    {
+     "if": "Rolling (SpEffect 15517: from 3.6 s into the roll, for 10.5 s)?",
+     "kids": [
+      [
+       "first 9 s (SpEffect 15518 too)",
+       {
+        "pick": [
+         {
+          "a": "A23"
+         }
+        ]
+       }
+      ],
+      [
+       "last 1.5 s",
+       {
+        "pick": [
+         {
+          "a": "A24"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Does he have a team role (watching or surrounding)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The team role chart below"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "if": "In front of him (120°)?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "A14",
+             "w": 50
+            },
+            {
+             "a": "A2",
+             "w": 30
+            },
+            {
+             "a": "A33",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "A32",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "7.5–10 m",
+       {
+        "if": "In front of him (120°)?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "A12",
+             "w": 100
+            },
+            {
+             "a": "A14",
+             "w": 50
+            },
+            {
+             "a": "A2",
+             "w": 30
+            },
+            {
+             "a": "A33",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "A32",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "4–7.5 m",
+       {
+        "if": "In front of him (120°)?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "A10",
+             "w": 150
+            },
+            {
+             "a": "A12",
+             "w": 100
+            },
+            {
+             "a": "A2",
+             "w": 50
+            },
+            {
+             "a": "A33",
+             "w": 30
+            },
+            {
+             "a": "A30",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "A32",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "2.5–4 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (120°)",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 100
+            },
+            {
+             "a": "A12",
+             "w": 100
+            },
+            {
+             "a": "A30",
+             "w": 20
+            },
+            {
+             "a": "A1",
+             "w": 15
+            },
+            {
+             "a": "A4",
+             "w": 15
+            },
+            {
+             "a": "A5",
+             "w": 15
+            },
+            {
+             "a": "A6",
+             "w": 15
+            },
+            {
+             "a": "A16",
+             "w": 10
+            },
+            {
+             "a": "A17",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "his left",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 100
+            },
+            {
+             "a": "A12",
+             "w": 100
+            },
+            {
+             "a": "A5",
+             "w": 50
+            },
+            {
+             "a": "A32",
+             "w": 30
+            },
+            {
+             "a": "A16",
+             "w": 10
+            },
+            {
+             "a": "A17",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "his right",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 100
+            },
+            {
+             "a": "A12",
+             "w": 100
+            },
+            {
+             "a": "A1",
+             "w": 50
+            },
+            {
+             "a": "A32",
+             "w": 30
+            },
+            {
+             "a": "A16",
+             "w": 10
+            },
+            {
+             "a": "A17",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "behind (60°)",
+          {
+           "pick": [
+            {
+             "a": "A7",
+             "w": 70
+            },
+            {
+             "a": "A32",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "under 2.5 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (120°)",
+          {
+           "pick": [
+            {
+             "a": "A22",
+             "w": 150
+            },
+            {
+             "a": "A11",
+             "w": 100
+            },
+            {
+             "a": "A12",
+             "w": 100
+            },
+            {
+             "a": "A9",
+             "w": 35
+            },
+            {
+             "a": "A13",
+             "w": 35
+            },
+            {
+             "a": "A3",
+             "w": 20
+            },
+            {
+             "a": "A18",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "his left",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 100
+            },
+            {
+             "a": "A12",
+             "w": 100
+            },
+            {
+             "a": "A32",
+             "w": 40
+            },
+            {
+             "a": "A3",
+             "w": 20
+            },
+            {
+             "a": "A9",
+             "w": 20
+            },
+            {
+             "a": "A13",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "his right",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 100
+            },
+            {
+             "a": "A12",
+             "w": 100
+            },
+            {
+             "a": "A32",
+             "w": 40
+            },
+            {
+             "a": "A3",
+             "w": 20
+            },
+            {
+             "a": "A9",
+             "w": 20
+            },
+            {
+             "a": "A13",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "behind (60°)",
+          {
+           "pick": [
+            {
+             "a": "A7",
+             "w": 70
+            },
+            {
+             "a": "A32",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "group": {
+   "start": "He picks a new action with a team role",
+   "ladder": [
+    {
+     "if": "Are you facing him (he is in the 120° in front of you)?",
+     "kids": [
+      [
+       "no, under 4 m",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "no, 4 m+",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 80
+         },
+         {
+          "a": "A33",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "15 m+",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 60
+         },
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A14",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "10–15 m",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 45
+         },
+         {
+          "a": "A14",
+          "w": 35
+         },
+         {
+          "a": "A2",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "7.5–10 m",
+       {
+        "pick": [
+         {
+          "a": "A14",
+          "w": 40
+         },
+         {
+          "a": "A30",
+          "w": 40
+         },
+         {
+          "a": "A2",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "4–7.5 m",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 50
+         },
+         {
+          "a": "A31",
+          "w": 30
+         },
+         {
+          "a": "A2",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "2.5–4 m",
+       {
+        "pick": [
+         {
+          "a": "A31",
+          "w": 55
+         },
+         {
+          "a": "A2",
+          "w": 25
+         },
+         {
+          "a": "A13",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "under 2.5 m",
+       {
+        "pick": [
+         {
+          "a": "A31",
+          "w": 60
+         },
+         {
+          "a": "A13",
+          "w": 40
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "extras": {
+   "start": "Added to the roll, whichever table it came from",
+   "kids": [
+    [
+     "",
+     {
+      "if": "The Duo's event script asks him to bring his partner back (SpEffect 15504)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A20",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His partner is asleep (SpEffect 5110)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A21",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "follow": {
+   "start": "An attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the two thrusts (a3000), at 1.7 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3030",
+           "p": 70
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 65
+          },
+          {
+           "a": "a3004",
+           "p": 35
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the lunging thrust (a3001), at 1.0 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 40
+          },
+          {
+           "a": "a3030",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 50
+          },
+          {
+           "a": "a3004",
+           "p": 30
+          },
+          {
+           "a": "a3009",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two backstepping thrusts (a3002), at 1.8 s",
+      "kids": [
+       [
+        "3.5–7 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 65
+          },
+          {
+           "a": "a3004",
+           "p": 35
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the quick thrust (a3003), at 0.5 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3030",
+           "p": 70
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 50
+          },
+          {
+           "a": "a3010",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the stepping thrust (a3004), at 1.4 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "p": 70
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 40
+          },
+          {
+           "a": "a3009",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "5–6 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "5–6 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 50
+          },
+          {
+           "a": "a3010",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "6–9 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 70
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two stepping thrusts (a3005), at 2.9 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "p": 60
+          },
+          {
+           "a": "a3009",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 60
+          },
+          {
+           "a": "a3010",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the backhand thrust (a3006), at 0.9 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3013",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3013",
+           "p": 70
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 50
+          },
+          {
+           "a": "a3014",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the fire pillars (a3026), at 2.9 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 60
+          },
+          {
+           "a": "a3031",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5.5 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3031",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "5.5–7 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 50
+          },
+          {
+           "a": "a3032",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "7–10 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 60
+          },
+          {
+           "a": "a3032",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "10–20 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the fire burst (a3029), at 4.1 s",
+      "kids": [
+       [
+        "≤ 3.5 m, all around",
+        {
+         "pick": [
+          {
+           "a": "a3016",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–20 m, all around",
+        {
+         "pick": [
+          {
+           "a": "a3020",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the quick thrust (a3033), at 1.1 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3030",
+           "p": 70
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3000",
+           "p": 20
+          },
+          {
+           "a": "a3003",
+           "p": 20
+          },
+          {
+           "a": "a3004",
+           "p": 20
+          },
+          {
+           "a": "a3010",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the stepping thrust (a3034), at 1.4 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "p": 70
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 50
+          },
+          {
+           "a": "a3009",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "5–6 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "5–6 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 50
+          },
+          {
+           "a": "a3010",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "6–9 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 70
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "follow2": {
+   "start": "An attack reaches its follow-up point, after the fire burst",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the two thrusts (a3000), at 1.7 s",
+      "kids": [
+       [
+        "≤ 4 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 4 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3030",
+           "p": 70
+          }
+         ]
+        }
+       ],
+       [
+        "4–7 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "4–7 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 50
+          },
+          {
+           "a": "a3004",
+           "p": 30
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the lunging thrust (a3001), at 1.0 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 40
+          },
+          {
+           "a": "a3030",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 40
+          },
+          {
+           "a": "a3004",
+           "p": 30
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          },
+          {
+           "a": "a3009",
+           "p": 10
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two backstepping thrusts (a3002), at 1.8 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (50%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 30
+          },
+          {
+           "a": "a3004",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the quick thrust (a3003), at 0.5 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 40
+          },
+          {
+           "a": "a3030",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 60
+          },
+          {
+           "a": "a3010",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the stepping thrust (a3004), at 1.4 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "p": 70
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 40
+          },
+          {
+           "a": "a3009",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "5–6 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "5–6 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 40
+          },
+          {
+           "a": "a3010",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "6–9 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 70
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two stepping thrusts (a3005), at 2.9 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "p": 40
+          },
+          {
+           "a": "a3009",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 60
+          },
+          {
+           "a": "a3010",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the backhand thrust (a3006), at 0.9 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 50
+          },
+          {
+           "a": "a3013",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 50
+          },
+          {
+           "a": "a3013",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 50
+          },
+          {
+           "a": "a3014",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the fire pillars (a3026), at 2.9 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 50
+          },
+          {
+           "a": "a3016",
+           "p": 30
+          },
+          {
+           "a": "a3031",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5.5 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3015",
+           "p": 40
+          },
+          {
+           "a": "a3016",
+           "p": 20
+          },
+          {
+           "a": "a3020",
+           "p": 20
+          },
+          {
+           "a": "a3031",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "5.5–7 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 30
+          },
+          {
+           "a": "a3032",
+           "p": 30
+          },
+          {
+           "a": "a3015",
+           "p": 20
+          },
+          {
+           "a": "a3020",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "7–10 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 40
+          },
+          {
+           "a": "a3032",
+           "p": 40
+          },
+          {
+           "a": "a3020",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "10–20 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 70
+          },
+          {
+           "a": "a3020",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the fire burst (a3029), at 4.1 s",
+      "kids": [
+       [
+        "≤ 3.5 m, all around",
+        {
+         "pick": [
+          {
+           "a": "a3016",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–20 m, all around",
+        {
+         "pick": [
+          {
+           "a": "a3020",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the backstep thrust (a3030), at 1.5 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 40
+          },
+          {
+           "a": "a3011",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5.5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 40
+          },
+          {
+           "a": "a3009",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "5.5–7 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 40
+          },
+          {
+           "a": "a3010",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "7–10 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 70
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the quick thrust (a3033), at 1.1 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 40
+          },
+          {
+           "a": "a3030",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–7 m, in front (120°) (15%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          },
+          {
+           "a": "a3000",
+           "p": 15
+          },
+          {
+           "a": "a3003",
+           "p": 15
+          },
+          {
+           "a": "a3004",
+           "p": 15
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the stepping thrust (a3034), at 1.4 s",
+      "kids": [
+       [
+        "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 3.5 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "p": 70
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "3.5–5 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 40
+          },
+          {
+           "a": "a3009",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "5–6 m, in front (120°), you down (SpEffect 30 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 50
+          },
+          {
+           "a": "a3011",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "5–6 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 40
+          },
+          {
+           "a": "a3010",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "6–9 m, in front (120°) (30%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 70
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the belly fire (a3028), at 1.2 s",
+      "kids": [
+       [
+        "≤ 5 m, in front (120°), you down (SpEffect 90 on you)",
+        {
+         "pick": [
+          {
+           "a": "a3031",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react": {
+   "start": "You do something while he is between attacks (no SpEffect 5039), before the fire burst",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You use an item",
+      "kids": [
+       [
+        "4–7 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 40
+          },
+          {
+           "a": "a3032",
+           "p": 40
+          }
+         ]
+        }
+       ],
+       [
+        "7–10 m, in front (120°) (10%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 40,
+           "also": "after a short strafe"
+          },
+          {
+           "a": "a3032",
+           "p": 30
+          },
+          {
+           "a": "a3001",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "10–15 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 80,
+           "also": "after a short strafe"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A projectile comes at him",
+      "kids": [
+       [
+        "≤ 4 m, in front (120°)",
+        {
+         "note": "Nothing"
+        }
+       ],
+       [
+        "4–7 m, in front (120°) (10%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 60
+          },
+          {
+           "a": "a3032",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "7–10 m, in front (120°) (10%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "A33",
+           "p": 60,
+           "also": "a 2 s run at you, to 4 m"
+          },
+          {
+           "a": "a3032",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "10 m+ in front, or anywhere not in front (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "A33",
+           "p": 80,
+           "also": "a 2 s run at you, to 4 m"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You hit him",
+      "kids": [
+       [
+        "≤ 2 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 40
+          },
+          {
+           "a": "a3035",
+           "p": 20
+          },
+          {
+           "a": "a3037",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You start an attack",
+      "kids": [
+       [
+        "2.5–5 m, in front (120°) (60%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a6001",
+           "p": 40
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react2": {
+   "start": "The same, after the fire burst",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You use an item",
+      "kids": [
+       [
+        "4–7 m, in front (120°) (10%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 30
+          },
+          {
+           "a": "a3015",
+           "p": 30
+          },
+          {
+           "a": "a3032",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "7–10 m, in front (120°) (10%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 40,
+           "also": "after a short strafe"
+          },
+          {
+           "a": "a3032",
+           "p": 30
+          },
+          {
+           "a": "a3001",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "10–15 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3027",
+           "p": 80,
+           "also": "after a short strafe"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A projectile comes at him",
+      "kids": [
+       [
+        "≤ 4 m, in front (120°)",
+        {
+         "note": "Nothing"
+        }
+       ],
+       [
+        "4–7 m, in front (120°) (10%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 50
+          },
+          {
+           "a": "a3020",
+           "p": 30
+          },
+          {
+           "a": "a3032",
+           "p": 10
+          }
+         ]
+        }
+       ],
+       [
+        "7–10 m, in front (120°) (10%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "A33",
+           "p": 50,
+           "also": "a 2 s run at you, to 4 m"
+          },
+          {
+           "a": "a3020",
+           "p": 30
+          },
+          {
+           "a": "a3032",
+           "p": 10
+          }
+         ]
+        }
+       ],
+       [
+        "10 m+ in front, or anywhere not in front (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "A33",
+           "p": 80,
+           "also": "a 2 s run at you, to 4 m"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You hit him",
+      "kids": [
+       [
+        "≤ 2 m, in front (120°) (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 60
+          },
+          {
+           "a": "a3035",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You start an attack",
+      "kids": [
+       [
+        "2.5–5 m, in front (120°) (60%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a6001",
+           "p": 40
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -115,7 +115,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m12_05_00_00 event 12052800
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12050800
-    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 12050800 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 12050800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  WAIT Fixed Time (Seconds)  Time (Seconds): 4
     3  Play SE  Entity ID: 12050800 (him); Sound Type: 5; Sound ID: 888880000
     4  IF Player Is In World Type  Result Condition Group: 2; World Type: 0
@@ -225,7 +225,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m35_00_00_00 event 35002800
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 35000800
-    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 35000800 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 35000800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  WAIT Fixed Time (Seconds)  Time (Seconds): 4
     3  Play SE  Entity ID: 35000800 (him); Sound Type: 5; Sound ID: 888880000
     4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 35000800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
@@ -273,7 +273,7 @@ Runs of shared common_func templates come after the map's own events.
    31  WAIT Fixed Time (Seconds)  Time (Seconds): 1
    32  Set Character AI State  Entity ID: 35000800 (him); Disabled/Enabled: 1
    33  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 35000800
-   34  IF Character HP Ratio  Result Condition Group: 1; Target Entity ID: 35000800 (him); Comparison Type: 0; Target HP Ratio: 0.6; Number of Target Characters: 1
+   34  IF Character HP Ratio  Result Condition Group: 1; Target Entity ID: 35000800 (him); Comparison Type: 5; Target HP Ratio: 0.6; Comparison Type 2: 0; Number of Target Characters: 1
    35  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
    36  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 35002802; Desired Flag State: 1
 

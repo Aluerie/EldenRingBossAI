@@ -1,0 +1,76 @@
+id	name
+30	HKS - Unk Throw Def Invalid
+31	Behavior - Counter Frames
+33
+36
+46
+50
+52
+54
+441
+3000	[Item] Full Heal
+3039
+4301	Enemy: Fade After Death (Boss)
+4302	Enemy: Fade After Death (Blue)
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5033
+5034
+5035
+5036
+5037
+5038
+5039
+5080
+5081	PLAN_SP_EFFECT_INITIAL_STANDBY
+5091
+5110	PLAN_SP_EFFECT_ANIME_SLEEPING
+5150
+5300	No Stag
+5360	No Stag
+5400
+5401	Animation Offset +1m - Generic
+5800
+5850
+5980
+6001
+6002
+6003
+7100	Area Scaling - Tier 11 (Leyndell / SE Caelid)
+7110	Area Scaling - Tier 12 (Volcano Manor / Deeproot Depths / Nokstella)
+7120	Area Scaling - Tier 13 (Mountaintops)
+7140	Area Scaling - Tier 15 (Farum Azula)
+12002
+15451
+15452	Godskin Apostle - Sleep Awake
+15500
+15501
+15504
+15505
+15506
+15507
+15508
+15512
+15513
+15517
+15518
+15519
+90000	NPC: Disable Poison
+90010	NPC: Disable Scarlet Rot
+90020	NPC: Disable Blood Loss
+90030	NPC: Disable Death Blight
+90040	NPC: Disable Frostbite
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90400
+95000
+95010
+95020
+102304
+102309

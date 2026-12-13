@@ -1,0 +1,374 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  35600000: HP 2033 (2033 ×1), damage ×1, poise 80, radius 0.7 m
+  35600030: HP 7528 (2033 ×3.703), damage ×2.473, poise 80, radius 0.7 m
+  35600040: HP 4891 (2033 ×2.406), damage ×1.831, poise 80, radius 0.7 m
+  35600042: HP 13597 (2033 ×6.688), damage ×3.585, poise 80, radius 0.7 m
+  35600100: HP 1016 (1016 ×1), damage ×1, poise 80, radius 0.7 m
+  35600172: HP 6668 (1016 ×6.563), damage ×3.53, poise 80, radius 0.7 m
+  35600900: HP 4015 (4015 ×1), damage ×1, poise 80, radius 0.7 m
+  35600950: HP 9848 (2033 ×4.844), damage ×3.244, poise 80, radius 0.7 m
+  35600972: HP 26350 (4015 ×6.563), damage ×3.53, poise 80, radius 0.7 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  35600000:
+    5400
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    15450
+    15460
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+    102304
+    102309
+  35600030:
+    5400
+    5300 No Stag
+    5360 No Stag
+    7100 Area Scaling - Tier 11 (Leyndell / SE Caelid)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    95020
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    15450
+    15460
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+    102304
+    102309
+    4301 Enemy: Fade After Death (Boss)
+  35600040:
+    5400
+    5300 No Stag
+    5360 No Stag
+    7070 Area Scaling - Tier 08 (Caelid)
+    90030 NPC: Disable Death Blight
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    15450
+    15460
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+    102304
+    102309
+  35600042:
+    5400
+    5300 No Stag
+    5360 No Stag
+    7150 Area Scaling - Tier 16 (Dragonbarrow / Ashen Capital)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    95020
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    15450
+    15460
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+    102304
+    102309
+    4301 Enemy: Fade After Death (Boss)
+  35600100:
+    5400
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    15450
+    15460
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+    102304
+    102309
+  35600172:
+    5401 Animation Offset +1m - Generic
+    5300 No Stag
+    5360 No Stag
+    7140 Area Scaling - Tier 15 (Farum Azula)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    95020
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    15450
+    15460
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+    102304
+    102309
+    4301 Enemy: Fade After Death (Boss)
+  35600900:
+    5400
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    15450
+    15460
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+    102304
+    102309
+  35600950:
+    5400
+    5300 No Stag
+    5360 No Stag
+    7120 Area Scaling - Tier 13 (Mountaintops)
+    90400
+    90000 NPC: Disable Poison
+    90010 NPC: Disable Scarlet Rot
+    90020 NPC: Disable Blood Loss
+    90030 NPC: Disable Death Blight
+    90040 NPC: Disable Frostbite
+    95020
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    15450
+    15460
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+    102304
+    102309
+    4302 Enemy: Fade After Death (Blue)
+  35600972:
+    5400
+    5300 No Stag
+    5360 No Stag
+    7140 Area Scaling - Tier 15 (Farum Azula)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    95020
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    15450
+    15460
+    6030 Enemy - Parry Resistance +1 (2 parries before riposte)
+    102304
+    102309
+    4301 Enemy: Fade After Death (Boss)
+
+Map events that name him (entity 13000851, 31220801, 34130800, 1042550800), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m13_00_00_00 event 13002850
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000850
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 13000850; Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
+    2  Force Character Death  Entity ID: 13000851 (him); Should Receive Runes: 0
+    3  Force Character Death  Entity ID: 13000852; Should Receive Runes: 0
+    4  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002854; Desired Flag State: 1
+    5  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+    6  Play SE  Entity ID: 13000850; Sound Type: 5; Sound ID: 888880000
+    7  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 13000850; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  Handle Boss Defeat and Display Banner  Entity ID: 13000850; Banner Type: 17
+    9  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13000850; Desired Flag State: 1
+   10  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9114; Desired Flag State: 1
+   11  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   12  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61114; Desired Flag State: 1
+
+== m13_00_00_00 event 13002860
+    0  GOTO IF Event Flag  Label: 6; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 13000850
+    1  Change Character Enable State  Character Entity ID: 13000850; Disabled/Enabled: 0
+    2  Change Character Enable State  Character Entity ID: 13000851 (him); Disabled/Enabled: 0
+    3  Change Character Enable State  Character Entity ID: 13000852; Disabled/Enabled: 0
+    4  Change Character Collision State  Entity ID: 13000850; Disabled/Enabled: 0
+    5  Change Character Collision State  Entity ID: 13000851 (him); Disabled/Enabled: 0
+    6  Change Character Collision State  Entity ID: 13000852; Disabled/Enabled: 0
+    7  Force Character Death  Entity ID: 13000850; Should Receive Runes: 0
+    8  Force Character Death  Entity ID: 13000851 (him); Should Receive Runes: 0
+    9  Force Character Death  Entity ID: 13000852; Should Receive Runes: 0
+   10  END Unconditionally  Execution End Type: 0
+   11  Label 6  
+   12  Set Character AI State  Entity ID: 13000851 (him); Disabled/Enabled: 0
+   13  Set Character AI State  Entity ID: 13000852; Disabled/Enabled: 0
+   14  Change Character Enable State  Character Entity ID: 13000850; Disabled/Enabled: 0
+   15  Set Character Gravity  Entity ID: 13000850; Disabled/Enabled: 0
+   16  Change Character Collision State  Entity ID: 13000850; Disabled/Enabled: 0
+   17  GOTO IF Event Flag  Label: 7; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000851
+   18  Change Character Enable State  Character Entity ID: 13000851 (him); Disabled/Enabled: 0
+   19  Change Character Enable State  Character Entity ID: 13000852; Disabled/Enabled: 0
+   20  Force Animation Playback  Entity ID: 13000851 (him); Animation ID: 30001; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   21  Force Animation Playback  Entity ID: 13000852; Animation ID: 30001; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+   23  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 13002851; Number of Target Characters: 1
+   24  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+   25  IF Damage Type  Result Condition Group: -1; Target Entity ID: 13000851 (him); Attacker Entity ID: 10000; Damage Type: 0
+   26  IF Damage Type  Result Condition Group: -1; Target Entity ID: 13000852; Attacker Entity ID: 10000; Damage Type: 0
+   27  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   28  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13000851; Desired Flag State: 1
+   29  Change Character Enable State  Character Entity ID: 13000851 (him); Disabled/Enabled: 1
+   30  Change Character Enable State  Character Entity ID: 13000852; Disabled/Enabled: 1
+   31  Force Animation Playback  Entity ID: 13000851 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   32  Force Animation Playback  Entity ID: 13000852; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   33  GOTO Unconditionally  Label: 8
+   34  label 7  
+   35  IF Event Flag  Result Condition Group: -2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13002855
+   36  IF In/Outside Area  Result Condition Group: -2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 13002850; Number of Target Characters: 1
+   37  IF In/Outside Area  Result Condition Group: -2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 13002852; Number of Target Characters: 1
+   38  IF In/Outside Area  Result Condition Group: -2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 13002853; Number of Target Characters: 1
+   39  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   40  Label 8  
+   41  Change Character Enable State  Character Entity ID: 13000850; Disabled/Enabled: 1
+   42  Set Character AI State  Entity ID: 13000850; Disabled/Enabled: 0
+   43  Set Character AI State  Entity ID: 13000851 (him); Disabled/Enabled: 1
+   44  Set Character AI State  Entity ID: 13000852; Disabled/Enabled: 1
+   45  Set Network Update Rate  Entity ID: 13000850; Use Fixed Frequency: 1; Update Frequency: 0
+   46  Set Network Update Rate  Entity ID: 13000851 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   47  Set Network Update Rate  Entity ID: 13000852; Use Fixed Frequency: 1; Update Frequency: 0
+   48  Create Referred Damage Pair  Source Entity ID: 13005851; Target Entity ID: 13000850
+   49  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 13000850; Slot Number: 0; Name ID: 903575000
+
+== m13_00_00_00 event 13002892
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000850
+    2  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13002854
+    3  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 13000851 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 13000852; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 13002944
+    6  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 13002945
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    8  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000850
+    9  WAIT Fixed Time (Seconds)  Time (Seconds): 10
+   10  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000850
+   11  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13002854
+   12  Randomly Set Event Flag In Range  Event Flag ID Min: 13002875; Event Flag ID Max: 13002876; Flag State: 1
+   13  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13002875
+   14  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13002876
+   15  Label 0  
+   16  Invoke Enemy Generator  Generator Entity ID: 13003851
+   17  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002873; Desired Flag State: 1
+   18  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002875; Desired Flag State: 0
+   19  END Unconditionally  Execution End Type: 1
+   20  Label 1  
+   21  Invoke Enemy Generator  Generator Entity ID: 13003852
+   22  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002874; Desired Flag State: 1
+   23  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002876; Desired Flag State: 0
+   24  END Unconditionally  Execution End Type: 1
+
+== m31_22_00_00 event 31222810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 31220800
+    1  Change Character Enable State  Character Entity ID: 31220801 (him); Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 31220801 (him); Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 31220801 (him); Should Receive Runes: 0
+    4  Change Character Enable State  Character Entity ID: 31220800; Disabled/Enabled: 0
+    5  Change Character Collision State  Entity ID: 31220800; Disabled/Enabled: 0
+    6  Force Character Death  Entity ID: 31220800; Should Receive Runes: 0
+    7  Change Character Enable State  Character Entity ID: 31220802; Disabled/Enabled: 0
+    8  Change Character Collision State  Entity ID: 31220802; Disabled/Enabled: 0
+    9  Force Character Death  Entity ID: 31220802; Should Receive Runes: 0
+   10  Change Character Enable State  Character Entity ID: 31220803; Disabled/Enabled: 0
+   11  Change Character Collision State  Entity ID: 31220803; Disabled/Enabled: 0
+   12  Force Character Death  Entity ID: 31220803; Should Receive Runes: 0
+   13  END Unconditionally  Execution End Type: 0
+   14  Label 0  
+   15  Set Character AI State  Entity ID: 31220800; Disabled/Enabled: 0
+   16  Set Character AI State  Entity ID: 31220801 (him); Disabled/Enabled: 0
+   17  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 31222805
+   18  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 31222800; Number of Target Characters: 1
+   19  IF Damage Type  Result Condition Group: -1; Target Entity ID: 31220800; Attacker Entity ID: 10000; Damage Type: 0
+   20  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   21  Change Character Collision State  Entity ID: 31220801 (him); Disabled/Enabled: 1
+   22  Set Network Update Rate  Entity ID: 31220801 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   23  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 31220801 (him); Slot Number: 0; Name ID: 903560310
+   24  WAIT Fixed Time (Seconds)  Time (Seconds): 1.5
+   25  Set Character AI State  Entity ID: 31220801 (him); Disabled/Enabled: 1
+   26  Set SpEffect  Entity ID: 31220803; SpEffect ID: 297810 [Spirit Summon]
+   27  Change Character Collision State  Entity ID: 31220803; Disabled/Enabled: 0
+   28  Set Network Update Rate  Entity ID: 31220803; Use Fixed Frequency: 1; Update Frequency: 0
+
+== m31_22_00_00 event 31222811
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 31220800
+    1  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 31220801 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Display Boss Health Bar  Disabled/Enabled: 0; Entity ID: 31220801 (him); Slot Number: 0; Name ID: 903560310
+    3  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 31222842; Desired Flag State: 1
+    4  WAIT Fixed Time (Seconds)  Time (Seconds): 5
+    5  Set Generator State  Generator Entity ID: 31223307; Disabled/Enabled: 1
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+    7  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 31222820; Desired Flag State: 1
+    8  Set Character AI State  Entity ID: 31220802; Disabled/Enabled: 1
+    9  Change Character Collision State  Entity ID: 31220802; Disabled/Enabled: 1
+   10  Set Network Update Rate  Entity ID: 31220802; Use Fixed Frequency: 1; Update Frequency: 0
+   11  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 31220802; Slot Number: 0; Name ID: 903570310
+
+== m34_13_00_00 event 34132800
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 34130800
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 34130800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+    3  Play SE  Entity ID: 34130800 (him); Sound Type: 5; Sound ID: 888880000
+    4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 34130800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  Handle Boss Defeat and Display Banner  Entity ID: 34130800 (him); Banner Type: 17
+    6  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 34130800; Desired Flag State: 1
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9173; Desired Flag State: 1
+    8  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+    9  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61173; Desired Flag State: 1
+
+== m34_13_00_00 event 34132810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 34130800
+    1  Change Character Enable State  Character Entity ID: 34130800 (him); Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 34130800 (him); Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 34130800 (him); Should Receive Runes: 0
+    4  END Unconditionally  Execution End Type: 0
+    5  Label 0  
+    6  Set Character AI State  Entity ID: 34130800 (him); Disabled/Enabled: 0
+    7  Change Character Collision State  Entity ID: 34130800 (him); Disabled/Enabled: 0
+    8  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 34132805
+    9  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 34132800; Number of Target Characters: 1
+   10  IF Damage Type  Result Condition Group: -1; Target Entity ID: 34130800 (him); Attacker Entity ID: 10000; Damage Type: 0
+   11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   12  Set Character AI State  Entity ID: 34130800 (him); Disabled/Enabled: 1
+   13  Change Character Collision State  Entity ID: 34130800 (him); Disabled/Enabled: 1
+   14  Set Network Update Rate  Entity ID: 34130800 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   15  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 34130800 (him); Slot Number: 0; Name ID: 903560000
+
+== common_func template 13002890, started by:
+     m13_00_00_00 event 0, given 13002944 13000851 13000852 15504
+     m13_00_00_00 event 0, given 13002945 13000852 13000851 15454
+   as run by the first of them:
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000850
+    2  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13002854
+    3  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 13002944
+    4  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 13000851 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 20
+    7  IF Character HP Value  Result Condition Group: -1; Target Entity ID: 13000852; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
+    8  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    9  END Unconditionally  Execution End Type: 1
+   10  Label 0  
+   11  Set SpEffect  Entity ID: 13000852; SpEffect ID: 15504
+   12  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002944; Desired Flag State: 1
+   13  END Unconditionally  Execution End Type: 1
+
+== common_func template 13002891, started by:
+     m13_00_00_00 event 0, given 13002944 13003851 13000852 15506 13000851 13002873
+     m13_00_00_00 event 0, given 13002945 13003852 13000851 15456 13000852 13002874
+   as run by the first of them:
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000850
+    2  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13002854
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 13000852; SpEffect ID: 15506; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 13000852; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    6  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13002944
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    8  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000850
+    9  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13002854
+   10  Invoke Enemy Generator  Generator Entity ID: 13003851
+   11  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002944; Desired Flag State: 0
+   12  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002873; Desired Flag State: 1
+   13  Set Network Update Rate  Entity ID: 13000851 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   14  END Unconditionally  Execution End Type: 1

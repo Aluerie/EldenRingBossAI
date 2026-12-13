@@ -93,7 +93,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m20_01_00_00 event 20012800
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 20010800
-    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 20010800 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 20010800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  WAIT Fixed Time (Seconds)  Time (Seconds): 4
     3  Play SE  Entity ID: 20018000; Sound Type: 5; Sound ID: 888880000
     4  IF Player Is In World Type  Result Condition Group: 2; World Type: 0
@@ -174,7 +174,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m20_01_00_00 event 20012811
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 20010800
-    1  IF Character HP Ratio  Result Condition Group: 1; Target Entity ID: 20010801 (him); Comparison Type: 0; Target HP Ratio: 0.65; Number of Target Characters: 1
+    1  IF Character HP Ratio  Result Condition Group: 1; Target Entity ID: 20010801 (him); Comparison Type: 5; Target HP Ratio: 0.65; Comparison Type 2: 0; Number of Target Characters: 1
     2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     3  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 20012841; Desired Flag State: 1
     4  WAIT Fixed Time (Real Frames)  Number of Frames: 1
@@ -256,7 +256,7 @@ Runs of shared common_func templates come after the map's own events.
     2  Set Character Invincibility  Entity ID: 20010790; Disabled/Enabled: 1
     3  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
     4  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 20010800
-    5  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 20010800 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    5  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 20010800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
     6  Change Character Enable State  Character Entity ID: 20010790; Disabled/Enabled: 1
     7  WAIT Fixed Time (Real Frames)  Number of Frames: 1
     8  Issue Short Warp Request  Entity ID: 20010790; Warp Entity Type: 2; Warp Destination Entity ID: 20010800 (him); Dummypoly ID: 6

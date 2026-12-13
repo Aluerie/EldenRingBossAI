@@ -5,7 +5,8 @@ uv run --no-project --python 3.13 --with lupa --with click python -m bossai.sim 
 
 The fake answers every question from `cfg`: `d` distance, `hp` HP rate, `ang` your angle from his front (0, 90 right,
 180 behind), `me`/`you`/`ev` SpEffects on him, you or the event target, `int` the interrupts that fired, `num` his
-numbered slots, `passed` seconds since each animation (for SetCoolTime), `guard` whether you guard. Random numbers are
+numbered slots, `passed` seconds since each animation (for SetCoolTime), `guard` whether you guard, `role` his
+team role in a group fight (`ROLE_TYPE_Kankyaku`), `fd` the distance to his partner. Random numbers are
 drawn evenly over the runs, so 1,000 runs give the odds to about 0.1%.
 """
 

@@ -18,7 +18,7 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 1. - [x] Margit
    - [x] Mohg, Lord of Blood and Mohg, the Omen (c4800)
 2. - [x] Godfrey (Golden Shade, c4720); Godfrey, First Elden Lord and Hoarah Loux (c4720, c4721)
-3. - [ ] Godskin Noble; Godskin Duo (Noble and Apostle)
+3. - [x] Godskin Noble; Godskin Duo (Noble and Apostle)
 4. - [ ] Royal Knight Loretta and Loretta, Knight of the Haligtree (c3252)
 5. - [ ] Elden Beast (on the Radagon page); Starscourge Radahn
 6. - [ ] Godrick the Grafted (c4750); Red Wolf of Radagon; Rennala, Queen of the Full Moon
@@ -32,6 +32,11 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 - [ ] Find what SpEffect 51 on you is: Hoarah Loux's follow-ups treat it like being down (90). By its params you take 20% more damage (stateInfo 434).
 - [ ] Check in game that the damage pair passes Godfrey's damage on to Hoarah Loux one for one, and how much of the bar is left when Hoarah Loux appears.
 - [ ] Check in game whether Hoarah Loux's grabs stay at weight 1 for 20 s after his entrance grab (a20020, played by the event script).
+
+## 👥 Godskin Duo
+
+- [ ] Check in game which Godskin gets a team role in the Duo, and when: with one, the script never starts the fire burst.
+- [ ] Check in game that a Godskin brought back by the event script comes back with full HP of his own, and that the bar keeps what it had.
 
 ## 🦯 Margit
 

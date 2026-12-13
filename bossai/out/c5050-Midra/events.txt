@@ -86,7 +86,7 @@ Runs of shared common_func templates come after the map's own events.
    13  END Unconditionally  Execution End Type: 0
    14  Label 0  
    15  Set SpEffect  Entity ID: 28000100; SpEffect ID: 9531
-   16  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 28000801 (him); Comparison Type: 0; Target HP: 1; Number of Target Characters: 1
+   16  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 28000801 (him); Comparison Type: 3; Target HP: 1; Comparison Type 2: 0; Number of Target Characters: 1
    17  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 28003811; Desired Flag State: 1
    18  Change Character Enable State  Character Entity ID: 28000800; Disabled/Enabled: 1
    19  Change Character Collision State  Entity ID: 28000801 (him); Disabled/Enabled: 0
@@ -156,7 +156,7 @@ Runs of shared common_func templates come after the map's own events.
    11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
    12  WAIT Fixed Time (Frames)  Time (Frames): 1
    13  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 28002802
-   14  IF Character HP Value  Result Condition Group: -10; Target Entity ID: 28000801 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   14  IF Character HP Value  Result Condition Group: -10; Target Entity ID: 28000801 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    15  IF Event Flag  Result Condition Group: -10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 28002802
    16  IF Event Flag  Result Condition Group: -10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 28000800
    17  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -10

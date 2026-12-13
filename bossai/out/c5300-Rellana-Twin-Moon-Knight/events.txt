@@ -52,7 +52,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m61_48_44_00 event 2048442800
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2048440800
-    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 2048440800 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 2048440800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  WAIT Fixed Time (Seconds)  Time (Seconds): 6
     3  Play SE  Entity ID: 2048440800 (him); Sound Type: 5; Sound ID: 888880000
     4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 2048440800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1

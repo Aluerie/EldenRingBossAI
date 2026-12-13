@@ -30,15 +30,24 @@ def state(f):
         click.option("--hp", default=1.0, help="His HP rate, 0 to 1."),
         click.option("--ang", default=0.0, help="Your angle from his front: 0 in front, 90 right, 180 behind."),
         click.option("--num", default="", help="His numbered slots: 0=1,2=1."),
+        click.option("--role", default="", help="His team role: Kankyaku (watching), Torimaki (surrounding)."),
+        click.option("--fd", default=-1.0, help="Distance to his partner (TARGET_FRI_0); below 0: the same as to you."),
         click.option("--runs", default=1000, help="Runs per answer."),
     ]):
         f = opt(f)
     return f
 
 
-def setup(script: str, runs: int, me: str, you: str, hp: float, ang: float, num: str) -> tuple[Sim, dict]:
+def setup(
+    script: str, runs: int, me: str, you: str, hp: float, ang: float, num: str, role: str, fd: float
+) -> tuple[Sim, dict]:
     sim = Sim(find_script(script), runs)
-    return sim, {"me": ints(me), "you": ints(you), "hp": hp, "ang": ang, "num": slots(num)}
+    cfg = {"me": ints(me), "you": ints(you), "hp": hp, "ang": ang, "num": slots(num)}
+    if role:
+        cfg["role"] = f"ROLE_TYPE_{role}"
+    if fd >= 0:
+        cfg["fd"] = fd
+    return sim, cfg
 
 
 def report(sim: Sim) -> None:

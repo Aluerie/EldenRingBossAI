@@ -49,7 +49,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m28_00_00_00 event 28000800
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 28000800
-    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 28000800 (him); Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 28000800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  WAIT Fixed Time (Seconds)  Time (Seconds): 4
     3  Play SE  Entity ID: 28000800 (him); Sound Type: 5; Sound ID: 888880000
     4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 28000800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
@@ -113,7 +113,7 @@ Runs of shared common_func templates come after the map's own events.
    13  END Unconditionally  Execution End Type: 0
    14  Label 0  
    15  Set SpEffect  Entity ID: 28000100; SpEffect ID: 9531
-   16  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 28000801; Comparison Type: 0; Target HP: 1; Number of Target Characters: 1
+   16  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 28000801; Comparison Type: 3; Target HP: 1; Comparison Type 2: 0; Number of Target Characters: 1
    17  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 28003811; Desired Flag State: 1
    18  Change Character Enable State  Character Entity ID: 28000800 (him); Disabled/Enabled: 1
    19  Change Character Collision State  Entity ID: 28000801; Disabled/Enabled: 0

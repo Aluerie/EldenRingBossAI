@@ -82,7 +82,7 @@ Before publishing a chart, `uv run python -m bossai.tools check cXXXX` lists the
 
 1. Find its model with `uv run python -m bossai.tools boss <name>`, then `uv run python -m bossai cXXXX`. Read its `README.md` reference, `events.txt` (stats, phases, map events) and the battle script.
 2. Run the script with the simulator to get the weights and the follow-ups right, instead of adding them up by hand. `lupa` has no wheels for Python 3.14 yet, so it runs on 3.13 outside the project: `uv run --no-project --python 3.13 --with lupa --with click python -m bossai.sim ...`
-   - `weights cXXXX --me 20010612 --hp 0.4 --num 0=1`: every act's weight at each distance, with its share. `--me` takes the SpEffects on him (phase flags, cooldown flags), `--you` the ones on you, `--ang` your angle (180: behind him).
+   - `weights cXXXX --me 20010612 --hp 0.4 --num 0=1`: every act's weight at each distance, with its share. `--me` takes the SpEffects on him (phase flags, cooldown flags), `--you` the ones on you, `--ang` your angle (180: behind him), `--role` a team role in a group fight (`Kankyaku`, `Torimaki`), `--fd` the distance to his partner.
    - `signal cXXXX 20010600`: what `Interrupt` does with that follow-up signal, by distance band.
    - `act cXXXX 3,8 --d 5`: what each act queues, and the signals it switches on.
    - `interrupt cXXXX Shoot`: the reactions to other interrupts, by distance band.

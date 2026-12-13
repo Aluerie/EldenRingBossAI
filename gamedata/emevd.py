@@ -87,6 +87,8 @@ def decode(ins):
         at += -at % size
         if at + size > len(ins.args):
             break
+        if arg in out:  # HP checks have two "Comparison Type"s: the HP's, then the count's
+            arg += " 2"
         (out[arg],) = struct.unpack_from("<" + fmt, ins.args, at)
         at += size
     return name, out
