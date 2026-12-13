@@ -19,13 +19,18 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
    - [x] Mohg, Lord of Blood and Mohg, the Omen (c4800)
 2. - [x] Godfrey (Golden Shade, c4720); Godfrey, First Elden Lord and Hoarah Loux (c4720, c4721)
 3. - [x] Godskin Noble; Godskin Duo (Noble and Apostle)
-4. - [ ] Royal Knight Loretta and Loretta, Knight of the Haligtree (c3252)
+4. - [x] Royal Knight Loretta and Loretta, Knight of the Haligtree (c3252)
 5. - [ ] Elden Beast (on the Radagon page); Starscourge Radahn
 6. - [ ] Godrick the Grafted (c4750); Red Wolf of Radagon; Rennala, Queen of the Full Moon
 7. - [ ] Draconic Tree Sentinel; Fire Giant; Rykard, Lord of Blasphemy
 8. - [ ] Dragonlord Placidusax; Lichdragon Fortissax; Regal Ancestor Spirit
 9. - [ ] Beast Clergyman and Maliketh; Commander Niall; Valiant Gargoyles (c4770)
 10. - [ ] Sir Gideon Ofnir; Fia's Champions; Mimic Tear. All run the shared `029999_battle.lua` on `c0000`, which reads each NPC's move chances (`GetNPCActProb`) from a param: the extractor needs an option to name their NpcParam rows, and a way to read those chances and their equipment. Mimic Tear copies your equipment, so only how it chooses can be charted.
+
+## 🐎 Loretta
+
+- [ ] Check in game that Royal Knight Loretta changes phase below 50% HP (a3009) like the Haligtree's: her script picks it, and her animations are the same.
+- [ ] Check in game that the Haligtree's arrow timer works as read: 20 s after the phase change, then 20 s after each phase 2 arrow (SpEffects 13803 to 13805).
 
 ## 🦁 Godfrey
 

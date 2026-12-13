@@ -1,0 +1,73 @@
+id	name
+31	Behavior - Counter Frames
+46
+50
+52
+54
+89	HKS - Unk Toughness Increase
+1000
+3000	[Item] Full Heal
+4301	Enemy: Fade After Death (Boss)
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5033
+5034
+5035
+5036
+5037
+5038
+5039
+5080
+5081	PLAN_SP_EFFECT_INITIAL_STANDBY
+5110	PLAN_SP_EFFECT_ANIME_SLEEPING
+5324	NPC: Damage Level Override
+5364	Light Stag 4 XL Hits
+5400
+5401	Animation Offset +1m - Generic
+5800
+5843
+5851
+5855
+5980
+6000	Enemy - Pushed by Rolls
+6001
+6002
+6003
+7060	Area Scaling - Tier 07 (Liurnia / Caria Manor / Academy)
+7180	Area Scaling - Tier 19 (Haligtree Roots)
+13703
+13800
+13801
+13802
+13803
+13804
+13805
+13810
+13811
+13812
+13813
+13814
+13815
+13816
+13817
+13822
+13823
+13824
+30050	NPC: Cure Sleep
+90000	NPC: Disable Poison
+90010	NPC: Disable Scarlet Rot
+90020	NPC: Disable Blood Loss
+90030	NPC: Disable Death Blight
+90040	NPC: Disable Frostbite
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95000
+95010

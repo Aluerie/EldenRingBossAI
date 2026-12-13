@@ -22,6 +22,7 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - [[Godfrey|🦁 Godfrey, First Elden Lord, Hoarah Loux and the Golden Shade]]
 - [[Godskin Duo|👥 Godskin Duo and the Godskin Apostle]]
 - [[Godskin Noble|🧵 Godskin Noble]]
+- [[Loretta|🐎 Loretta, Knight of the Haligtree]]
 - [[Malenia|🦋 Malenia, Blade of Miquella]]
 - [[Messmer|🐍 Messmer the Impaler]]
 - [[Midra|🔥 Midra, Lord of Frenzied Flame]]
@@ -29,6 +30,7 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - [[Radagon|🔨 Radagon of the Golden Order]]
 - [[Radahn|☄️ Promised Consort Radahn]]
 - [[Rellana|🌙 Rellana, Twin Moon Knight]]
+- [[Royal Knight Loretta|👻 Royal Knight Loretta]]
 
 ## 🔗 See also
 

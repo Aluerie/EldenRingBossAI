@@ -1,0 +1,5872 @@
+{
+ "boss": "Loretta",
+ "chr": "c3252",
+ "scripts": {
+  "": "c3252/325200",
+  "S": "c3252/325210"
+ },
+ "tags": {
+  "hp": "HP < 50%",
+  "mhp": "HP < 80%",
+  "p2": "Phase 2"
+ },
+ "acts": {
+  "A1": {
+   "n": "Slash",
+   "m": "a3000 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Slash at 1.2 s: 683."
+  },
+  "A2": {
+   "n": "Charging slash",
+   "m": "a3003 → follow-up",
+   "cd": "10 s",
+   "d": "Gallops to 8.9 m for at most 3 s. Charges 12.9 m; the slash at 1.3 s, 10.7 m in: 949."
+  },
+  "A3": {
+   "n": "Stepping heavy slash",
+   "m": "a3004 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Steps 2.9 m; slash at 1.8 s: 949."
+  },
+  "A4": {
+   "n": "Hoof stomp",
+   "m": "a3005",
+   "cd": "20 s",
+   "d": "No approach. Strike at 2.0 s: 759. No parry window."
+  },
+  "A5": {
+   "n": "Slash and homing swords",
+   "m": "a3006 → follow-up",
+   "cd": "10 s, hard; also after a3025 (10 s) and a3027 (15 s)",
+   "d": "No approach. Slash at 1.1 s: 873; then 5 homing swords at 2.2–2.4 s, 304 each. In phase 2 (a001_3006), 8 swords."
+  },
+  "A6": {
+   "n": "Quick slash",
+   "m": "a3007 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Slash at 1.0 s: 759."
+  },
+  "A7": {
+   "n": "Veering slash",
+   "m": "a3008 → follow-up",
+   "cd": "10 s",
+   "d": "Gallops to 5.4 m for at most 3 s. Veers 4.2 m forward and 5.8 m to the side; slash at 0.9 s: 873."
+  },
+  "A8": {
+   "n": "Phase change",
+   "m": "a3009 → a3025",
+   "t": [
+    "hp"
+   ],
+   "d": "No damage. At 1.2 s phase 2 starts for good: SpEffect 13801 replaces 13800, and 5401 moves her onto the a001_ animations. At 2.2 s she casts the homing swords (a3025, as a001_3025) wherever you are. 13803 starts the arrow timer (20 s)."
+  },
+  "A9": {
+   "n": "Magic halberd charge",
+   "m": "a3011",
+   "cd": "15 s",
+   "t": [
+    "mhp"
+   ],
+   "d": "No approach. Charges 17 m: 380 physical + 759 magic at 0.9 s, 380 physical + 1,139 magic at 1.6 s, 11.2 m in."
+  },
+  "A10": {
+   "n": "Buck",
+   "m": "a3012",
+   "cd": "15 s",
+   "d": "No approach. A kick behind her at 0.6 s: 683, strike."
+  },
+  "A11": {
+   "n": "Homing swords (opening)",
+   "m": "a3013",
+   "cd": "1 s; hard after a3006 and a3025 (10 s), a3027 (15 s)",
+   "d": "Gallops to 10.9 m for at most 3 s. 5 homing swords at 2.5–2.8 s, 304 each. Starts phase 1 (SpEffect 13800)."
+  },
+  "A12": {
+   "n": "Slash to her left",
+   "m": "a3019 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Slash at 1.0 s: 759."
+  },
+  "A13": {
+   "n": "Thrust to her left",
+   "m": "a3020 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Thrust at 1.1 s: 683, pierce."
+  },
+  "A14": {
+   "n": "Heavy slash",
+   "m": "a3023 → follow-up",
+   "cd": "15 s",
+   "d": "No approach. Moves 3 m; slash at 2.0 s: 1,139."
+  },
+  "A15": {
+   "n": "Soul dart",
+   "m": "a3024 → follow-up",
+   "cd": "4 s; also 15 s after a3026",
+   "d": "No approach. A dart at 0.8 s: 569. In phase 2 (a001_3024), five darts."
+  },
+  "A16": {
+   "n": "Homing swords",
+   "m": "a3025 → follow-up",
+   "cd": "10 s, hard; also after a3006 (10 s) and a3027 (15 s)",
+   "d": "No approach. 5 swords at 1.7–1.9 s, 304 each. In phase 2 (a001_3025), 8 swords."
+  },
+  "A17": {
+   "n": "Leaping soul dart",
+   "m": "a3026",
+   "cd": "15 s; also after a3027",
+   "d": "No approach. Leaps 13 m back; a dart at 0.8 s: 569. In phase 2 (a001_3026), five darts."
+  },
+  "A18": {
+   "n": "Leaping homing swords",
+   "m": "a3027",
+   "cd": "15 s; hard after a3006 and a3025 (10 s)",
+   "d": "No approach. Leaps 13 m back; 5 swords at 1.7–1.9 s, 304 each. In phase 2 (a001_3027), 8 swords."
+  },
+  "A19": {
+   "n": "Greatbow arrow",
+   "m": "a3028",
+   "cd": "20 s; also after a3029",
+   "d": "No approach. An arrow at 2.4 s: 1,518, and 1,518 from its explosion. In phase 2 (a001_3028), four arrows, and the arrow timer starts again (SpEffect 13805).",
+   "t": [
+    "mhp"
+   ]
+  },
+  "A20": {
+   "n": "Leaping greatbow arrow",
+   "m": "a3029",
+   "cd": "20 s; also after a3028",
+   "d": "No approach. Leaps 14.5 m back; an arrow at 2.0 s: 1,518, and 1,518 from its explosion. In phase 2 (a001_3029), four arrows, and the arrow timer starts again (SpEffect 13805).",
+   "t": [
+    "mhp"
+   ]
+  },
+  "A21": {
+   "n": "Gallop",
+   "m": "a3030 / a3031",
+   "cd": "1 s; also 15 s after a3026 and a3027",
+   "mv": 1,
+   "d": "11.4 m forward: a3030 when you are on her right, a3031 otherwise. No damage."
+  },
+  "A22": {
+   "n": "Long halberd charge",
+   "m": "a3034",
+   "cd": "20 s",
+   "d": "No approach. Charges 12.9 m: 380 physical + 759 magic at 2.1 s, 380 physical + 1,139 magic at 3.3 s and at 5.0 s.",
+   "t": [
+    "p2"
+   ]
+  },
+  "A40": {
+   "n": "Gallop forward",
+   "m": "a6000",
+   "cd": "1 s; also 15 s after a3026 and a3027",
+   "mv": 1,
+   "d": "11.4 m forward. No damage."
+  },
+  "A42": {
+   "n": "Side gallop",
+   "m": "a6002 / a6003",
+   "mv": 1,
+   "d": "7.2 m to the side: a6002 when you are on her right, a6003 otherwise. No damage."
+  },
+  "a3000": {
+   "n": "Slash",
+   "m": "a3000",
+   "d": "Slash at 1.2 s: 683."
+  },
+  "a3001": {
+   "n": "Thrust",
+   "m": "a3001",
+   "d": "Thrust at 0.7 s: 683, pierce."
+  },
+  "a3002": {
+   "n": "Slash",
+   "m": "a3002",
+   "d": "Slash at 1.2 s: 759."
+  },
+  "a3003": {
+   "n": "Charging slash",
+   "m": "a3003",
+   "d": "Charges 12.9 m; the slash at 1.3 s, 10.7 m in: 949."
+  },
+  "a3004": {
+   "n": "Stepping heavy slash",
+   "m": "a3004",
+   "d": "Steps 2.9 m; slash at 1.8 s: 949."
+  },
+  "a3006": {
+   "n": "Slash and homing swords",
+   "m": "a3006",
+   "d": "Slash at 1.1 s: 873; 5 homing swords at 2.2–2.4 s, 304 each. In phase 2, 8."
+  },
+  "a3007": {
+   "n": "Quick slash",
+   "m": "a3007",
+   "d": "Slash at 1.0 s: 759."
+  },
+  "a3011": {
+   "n": "Magic halberd charge",
+   "m": "a3011",
+   "d": "Charges 17 m: 380 physical + 759 magic at 0.9 s, 380 physical + 1,139 magic at 1.6 s."
+  },
+  "a3015": {
+   "n": "Thrust",
+   "m": "a3015",
+   "d": "Thrust at 1.1 s: 683, pierce."
+  },
+  "a3016": {
+   "n": "Quick slash",
+   "m": "a3016",
+   "d": "Slash at 0.7 s: 759."
+  },
+  "a3017": {
+   "n": "Homing swords and slash",
+   "m": "a3017",
+   "d": "5 homing swords at 1.0–1.2 s, 304 each; slash at 1.6 s: 873. In phase 2 (a001_3017), 8 swords."
+  },
+  "a3018": {
+   "n": "Homing swords and slash",
+   "m": "a3018",
+   "d": "5 homing swords at 0.7–0.9 s, 304 each; slash at 1.7 s: 873. In phase 2 (a001_3018), 8 swords."
+  },
+  "a3019": {
+   "n": "Slash to her left",
+   "m": "a3019",
+   "d": "Slash at 1.0 s: 759."
+  },
+  "a3020": {
+   "n": "Thrust to her left",
+   "m": "a3020",
+   "d": "Thrust at 1.1 s: 683, pierce."
+  },
+  "a3021": {
+   "n": "Quick slash to her left",
+   "m": "a3021",
+   "d": "Slash at 0.5 s: 759."
+  },
+  "a3022": {
+   "n": "Slash to her left",
+   "m": "a3022",
+   "d": "Slash at 0.8 s: 873."
+  },
+  "a3023": {
+   "n": "Heavy slash",
+   "m": "a3023",
+   "d": "Moves 3 m; slash at 2.0 s: 1,139."
+  },
+  "a3024": {
+   "n": "Soul dart",
+   "m": "a3024",
+   "d": "A dart at 0.8 s: 569. In phase 2, five darts."
+  },
+  "a3025": {
+   "n": "Homing swords",
+   "m": "a3025",
+   "d": "5 swords at 1.7–1.9 s, 304 each. In phase 2 (a001_3025), 8 swords."
+  },
+  "a3026": {
+   "n": "Leaping soul dart",
+   "m": "a3026",
+   "d": "Leaps 13 m back; a dart at 0.8 s: 569. In phase 2, five darts."
+  },
+  "a3028": {
+   "n": "Greatbow arrow",
+   "m": "a3028",
+   "d": "An arrow at 2.4 s: 1,518, and 1,518 from its explosion. In phase 2 (a001_3028), four arrows; the arrow timer starts again."
+  },
+  "a3029": {
+   "n": "Leaping greatbow arrow",
+   "m": "a3029",
+   "d": "Leaps 14.5 m back; an arrow at 2.0 s: 1,518, and 1,518 from its explosion. In phase 2 (a001_3029), four arrows; the arrow timer starts again."
+  },
+  "a3034": {
+   "n": "Long halberd charge",
+   "m": "a3034",
+   "d": "Charges 12.9 m: 380 physical + 759 magic at 2.1 s, 380 physical + 1,139 magic at 3.3 s and at 5.0 s."
+  },
+  "a6001": {
+   "n": "Step back",
+   "m": "a6001",
+   "mv": 1,
+   "d": "13 m back. No damage."
+  },
+  "SA1": {
+   "n": "Slash",
+   "m": "a3000 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Slash at 1.2 s: 316."
+  },
+  "SA2": {
+   "n": "Charging slash",
+   "m": "a3003 → follow-up",
+   "cd": "10 s",
+   "d": "Gallops to 8.9 m for at most 3 s. Charges 12.9 m; the slash at 1.3 s, 10.7 m in: 440."
+  },
+  "SA3": {
+   "n": "Stepping heavy slash",
+   "m": "a3004 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Steps 2.9 m; slash at 1.8 s: 440."
+  },
+  "SA4": {
+   "n": "Hoof stomp",
+   "m": "a3005",
+   "cd": "20 s",
+   "d": "No approach. Strike at 2.0 s: 352. No parry window."
+  },
+  "SA5": {
+   "n": "Slash and homing swords",
+   "m": "a3006 → follow-up",
+   "cd": "10 s, hard; also after a3025 (10 s) and a3027 (15 s)",
+   "d": "No approach. Slash at 1.1 s: 404; then 5 homing swords at 2.2–2.4 s, 141 each. In phase 2 (a001_3006), 8 swords."
+  },
+  "SA6": {
+   "n": "Quick slash",
+   "m": "a3007 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Slash at 1.0 s: 352."
+  },
+  "SA7": {
+   "n": "Veering slash",
+   "m": "a3008 → follow-up",
+   "cd": "10 s",
+   "d": "Gallops to 5.4 m for at most 3 s. Veers 4.2 m forward and 5.8 m to the side; slash at 0.9 s: 404."
+  },
+  "SA8": {
+   "n": "Phase change",
+   "m": "a3009 → a3025",
+   "t": [
+    "hp"
+   ],
+   "d": "No damage. At 1.2 s phase 2 starts for good: SpEffect 13801 replaces 13800, and 5401 moves her onto the a001_ animations. At 2.2 s she casts the homing swords (a3025, as a001_3025) wherever you are."
+  },
+  "SA9": {
+   "n": "Magic halberd charge",
+   "m": "a3011",
+   "cd": "15 s",
+   "t": [
+    "mhp"
+   ],
+   "d": "No approach. Charges 17 m: 176 physical + 352 magic at 0.9 s, 176 physical + 527 magic at 1.6 s, 11.2 m in."
+  },
+  "SA10": {
+   "n": "Buck",
+   "m": "a3012",
+   "cd": "15 s",
+   "d": "No approach. A kick behind her at 0.6 s: 316, strike."
+  },
+  "SA11": {
+   "n": "Homing swords (opening)",
+   "m": "a3013",
+   "cd": "1 s; hard after a3006 and a3025 (10 s), a3027 (15 s)",
+   "d": "Gallops to 10.9 m for at most 3 s. 5 homing swords at 2.5–2.8 s, 141 each. Starts phase 1 (SpEffect 13800)."
+  },
+  "SA12": {
+   "n": "Slash to her left",
+   "m": "a3019 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Slash at 1.0 s: 352."
+  },
+  "SA13": {
+   "n": "Thrust to her left",
+   "m": "a3020 → follow-up",
+   "cd": "10 s",
+   "d": "No approach. Thrust at 1.1 s: 316, pierce."
+  },
+  "SA14": {
+   "n": "Heavy slash",
+   "m": "a3023 → follow-up",
+   "cd": "15 s",
+   "d": "No approach. Moves 3 m; slash at 2.0 s: 527."
+  },
+  "SA15": {
+   "n": "Soul dart",
+   "m": "a3024 → follow-up",
+   "cd": "4 s; also 15 s after a3026",
+   "d": "No approach. A dart at 0.8 s: 264. In phase 2 (a001_3024), five darts."
+  },
+  "SA16": {
+   "n": "Homing swords",
+   "m": "a3025 → follow-up",
+   "cd": "10 s, hard; also after a3006 (10 s) and a3027 (15 s)",
+   "d": "No approach. 5 swords at 1.7–1.9 s, 141 each. In phase 2 (a001_3025), 8 swords."
+  },
+  "SA17": {
+   "n": "Leaping soul dart",
+   "m": "a3026",
+   "cd": "15 s; also after a3027",
+   "d": "No approach. Leaps 13 m back; a dart at 0.8 s: 264. In phase 2 (a001_3026), five darts."
+  },
+  "SA18": {
+   "n": "Leaping homing swords",
+   "m": "a3027",
+   "cd": "15 s; hard after a3006 and a3025 (10 s)",
+   "d": "No approach. Leaps 13 m back; 5 swords at 1.7–1.9 s, 141 each. In phase 2 (a001_3027), 8 swords."
+  },
+  "SA19": {
+   "n": "Greatbow arrow",
+   "m": "a3035",
+   "cd": "20 s; also after a3036",
+   "d": "No approach. An arrow at 2.4 s: 703, and 703 from its explosion. a3035 has a3028's events; she has no a001_ version, so it stays one arrow in phase 2.",
+   "t": [
+    "p2"
+   ]
+  },
+  "SA20": {
+   "n": "Leaping greatbow arrow",
+   "m": "a3036",
+   "cd": "20 s; also after a3035",
+   "d": "No approach. Leaps 14.5 m back; an arrow at 2.0 s: 703, and 703 from its explosion. a3036 has a3029's events; one arrow in phase 2 too.",
+   "t": [
+    "p2"
+   ]
+  },
+  "SA21": {
+   "n": "Gallop",
+   "m": "a3030 / a3031",
+   "cd": "1 s; also 15 s after a3026 and a3027",
+   "mv": 1,
+   "d": "11.4 m forward: a3030 when you are on her right, a3031 otherwise. Without 2 m of ground ahead, 7.2 m to the side (a6002, or a6003 without room on her left), or else 13 m back (a6001). No damage."
+  },
+  "SA40": {
+   "n": "Gallop forward",
+   "m": "a6000",
+   "cd": "1 s; also 15 s after a3026 and a3027",
+   "mv": 1,
+   "d": "11.4 m forward. Without 2 m of ground ahead, 7.2 m to the side (a6002, or a6003 without room on her left), or else 13 m back (a6001). No damage."
+  },
+  "SA42": {
+   "n": "Side gallop",
+   "m": "a6002 / a6003",
+   "mv": 1,
+   "d": "7.2 m to the side: a6002 when you are on her right, a6003 otherwise. No damage."
+  },
+  "a3035": {
+   "n": "Greatbow arrow",
+   "m": "a3035",
+   "d": "An arrow at 2.4 s: 1,518, and 1,518 from its explosion (a3028's events). One arrow in phase 2 too."
+  },
+  "a3036": {
+   "n": "Leaping greatbow arrow",
+   "m": "a3036",
+   "d": "Leaps 14.5 m back; an arrow at 2.0 s: 1,518, and 1,518 from its explosion (a3029's events). One arrow in phase 2 too."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "Phase 2 (SpEffect 13801)?",
+     "kids": [
+      [
+       "arrow ready (SpEffect 13804)",
+       {
+        "note": "The arrow chart below"
+       }
+      ],
+      [
+       "arrow not ready",
+       {
+        "note": "The phase 2 chart below"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Has she cast the opening homing swords (SpEffect 13800)?",
+     "kids": [
+      [
+       "no, HP full",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "12 m+",
+          {
+           "if": "In front of her (100°)?",
+           "kids": [
+            [
+             "yes",
+             {
+              "pick": [
+               {
+                "a": "A11",
+                "w": 80
+               },
+               {
+                "a": "A21",
+                "w": 10
+               },
+               {
+                "a": "A40",
+                "w": 10
+               }
+              ]
+             }
+            ],
+            [
+             "no",
+             {
+              "pick": [
+               {
+                "a": "A42",
+                "w": 100
+               }
+              ]
+             }
+            ]
+           ]
+          }
+         ],
+         [
+          "under 12 m",
+          {
+           "if": "Where are you?",
+           "kids": [
+            [
+             "in front (100°) or her left or her right",
+             {
+              "pick": [
+               {
+                "a": "A11",
+                "w": 100
+               }
+              ]
+             }
+            ],
+            [
+             "behind (40°)",
+             {
+              "pick": [
+               {
+                "a": "A42",
+                "w": 100
+               }
+              ]
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "no, HP below 99%",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°) or her left or her right",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "A42",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP below 50%?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°) or her right",
+          {
+           "pick": [
+            {
+             "a": "A8",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "her left or behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "A42",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP below 80%?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The 50–80% chart below"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "20 m+",
+       {
+        "if": "In front of her (100°)?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "A15",
+             "w": 20
+            },
+            {
+             "a": "A16",
+             "w": 20
+            },
+            {
+             "a": "A21",
+             "w": 20
+            },
+            {
+             "a": "A40",
+             "w": 20
+            },
+            {
+             "a": "A2",
+             "w": 10
+            },
+            {
+             "a": "A7",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "A42",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "15–20 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "A15",
+             "w": 30
+            },
+            {
+             "a": "A16",
+             "w": 30
+            },
+            {
+             "a": "A2",
+             "w": 10
+            },
+            {
+             "a": "A7",
+             "w": 10
+            },
+            {
+             "a": "A21",
+             "w": 10
+            },
+            {
+             "a": "A40",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left or behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "A42",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "A16",
+             "w": 70
+            },
+            {
+             "a": "A42",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "10–15 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "A15",
+             "w": 25
+            },
+            {
+             "a": "A16",
+             "w": 25
+            },
+            {
+             "a": "A42",
+             "w": 20
+            },
+            {
+             "a": "A2",
+             "w": 10
+            },
+            {
+             "a": "A7",
+             "w": 10
+            },
+            {
+             "a": "A21",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left or behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "A42",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "A16",
+             "w": 70
+            },
+            {
+             "a": "A42",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "7.5–10 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "A2",
+             "w": 40
+            },
+            {
+             "a": "A15",
+             "w": 20
+            },
+            {
+             "a": "A16",
+             "w": 20
+            },
+            {
+             "a": "A7",
+             "w": 10
+            },
+            {
+             "a": "A42",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left or behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "A42",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "A42",
+             "w": 50
+            },
+            {
+             "a": "A16",
+             "w": 30
+            },
+            {
+             "a": "A2",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "4–7.5 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "A2",
+             "w": 40
+            },
+            {
+             "a": "A15",
+             "w": 30
+            },
+            {
+             "a": "A42",
+             "w": 20
+            },
+            {
+             "a": "A7",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left",
+          {
+           "pick": [
+            {
+             "a": "A17",
+             "w": 40
+            },
+            {
+             "a": "A18",
+             "w": 40
+            },
+            {
+             "a": "A42",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "A2",
+             "w": 50
+            },
+            {
+             "a": "A16",
+             "w": 30
+            },
+            {
+             "a": "A42",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "A42",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "under 4 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "A7",
+             "w": 50
+            },
+            {
+             "a": "A17",
+             "w": 20
+            },
+            {
+             "a": "A18",
+             "w": 20
+            },
+            {
+             "a": "A4",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left",
+          {
+           "pick": [
+            {
+             "a": "A12",
+             "w": 20
+            },
+            {
+             "a": "A13",
+             "w": 20
+            },
+            {
+             "a": "A17",
+             "w": 20
+            },
+            {
+             "a": "A18",
+             "w": 20
+            },
+            {
+             "a": "A4",
+             "w": 10
+            },
+            {
+             "a": "A42",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 10
+            },
+            {
+             "a": "A3",
+             "w": 10
+            },
+            {
+             "a": "A4",
+             "w": 10
+            },
+            {
+             "a": "A5",
+             "w": 10
+            },
+            {
+             "a": "A6",
+             "w": 10
+            },
+            {
+             "a": "A7",
+             "w": 10
+            },
+            {
+             "a": "A14",
+             "w": 10
+            },
+            {
+             "a": "A17",
+             "w": 10
+            },
+            {
+             "a": "A18",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "A10",
+             "w": 70
+            },
+            {
+             "a": "A42",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "p1hp": {
+   "if": "Distance?",
+   "kids": [
+    [
+     "20 m+",
+     {
+      "if": "In front of her (100°)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 100
+          },
+          {
+           "a": "A15",
+           "w": 20
+          },
+          {
+           "a": "A16",
+           "w": 20
+          },
+          {
+           "a": "A21",
+           "w": 20
+          },
+          {
+           "a": "A40",
+           "w": 20
+          },
+          {
+           "a": "A2",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "no",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "15–20 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 100
+          },
+          {
+           "a": "A15",
+           "w": 30
+          },
+          {
+           "a": "A16",
+           "w": 30
+          },
+          {
+           "a": "A2",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          },
+          {
+           "a": "A21",
+           "w": 10
+          },
+          {
+           "a": "A40",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 100
+          },
+          {
+           "a": "A16",
+           "w": 70
+          },
+          {
+           "a": "A42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "10–15 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 100
+          },
+          {
+           "a": "A15",
+           "w": 25
+          },
+          {
+           "a": "A16",
+           "w": 25
+          },
+          {
+           "a": "A42",
+           "w": 20
+          },
+          {
+           "a": "A2",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          },
+          {
+           "a": "A21",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 100
+          },
+          {
+           "a": "A16",
+           "w": 70
+          },
+          {
+           "a": "A42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "7.5–10 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 100
+          },
+          {
+           "a": "A2",
+           "w": 40
+          },
+          {
+           "a": "A15",
+           "w": 20
+          },
+          {
+           "a": "A16",
+           "w": 20
+          },
+          {
+           "a": "A7",
+           "w": 10
+          },
+          {
+           "a": "A42",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 100
+          },
+          {
+           "a": "A42",
+           "w": 50
+          },
+          {
+           "a": "A16",
+           "w": 30
+          },
+          {
+           "a": "A2",
+           "w": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "4–7.5 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A20",
+           "w": 100
+          },
+          {
+           "a": "A9",
+           "w": 35
+          },
+          {
+           "a": "A15",
+           "w": 25
+          },
+          {
+           "a": "A42",
+           "w": 20
+          },
+          {
+           "a": "A2",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left",
+        {
+         "pick": [
+          {
+           "a": "A20",
+           "w": 100
+          },
+          {
+           "a": "A17",
+           "w": 40
+          },
+          {
+           "a": "A18",
+           "w": 40
+          },
+          {
+           "a": "A42",
+           "w": 20
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A20",
+           "w": 100
+          },
+          {
+           "a": "A9",
+           "w": 40
+          },
+          {
+           "a": "A16",
+           "w": 30
+          },
+          {
+           "a": "A42",
+           "w": 20
+          },
+          {
+           "a": "A2",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "under 4 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A20",
+           "w": 100
+          },
+          {
+           "a": "A7",
+           "w": 50
+          },
+          {
+           "a": "A17",
+           "w": 20
+          },
+          {
+           "a": "A18",
+           "w": 20
+          },
+          {
+           "a": "A4",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left",
+        {
+         "pick": [
+          {
+           "a": "A20",
+           "w": 100
+          },
+          {
+           "a": "A12",
+           "w": 20
+          },
+          {
+           "a": "A13",
+           "w": 20
+          },
+          {
+           "a": "A17",
+           "w": 20
+          },
+          {
+           "a": "A18",
+           "w": 20
+          },
+          {
+           "a": "A4",
+           "w": 10
+          },
+          {
+           "a": "A42",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A20",
+           "w": 100
+          },
+          {
+           "a": "A14",
+           "w": 20
+          },
+          {
+           "a": "A1",
+           "w": 10
+          },
+          {
+           "a": "A3",
+           "w": 10
+          },
+          {
+           "a": "A4",
+           "w": 10
+          },
+          {
+           "a": "A5",
+           "w": 10
+          },
+          {
+           "a": "A6",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          },
+          {
+           "a": "A17",
+           "w": 10
+          },
+          {
+           "a": "A18",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A10",
+           "w": 70
+          },
+          {
+           "a": "A42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "p2": {
+   "if": "Distance?",
+   "kids": [
+    [
+     "20 m+",
+     {
+      "if": "In front of her (100°)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A15",
+           "w": 20
+          },
+          {
+           "a": "A16",
+           "w": 20
+          },
+          {
+           "a": "A21",
+           "w": 20
+          },
+          {
+           "a": "A40",
+           "w": 20
+          },
+          {
+           "a": "A2",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "no",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "15–20 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A15",
+           "w": 30
+          },
+          {
+           "a": "A16",
+           "w": 30
+          },
+          {
+           "a": "A2",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          },
+          {
+           "a": "A21",
+           "w": 10
+          },
+          {
+           "a": "A40",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A16",
+           "w": 70
+          },
+          {
+           "a": "A42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "10–15 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A15",
+           "w": 25
+          },
+          {
+           "a": "A16",
+           "w": 25
+          },
+          {
+           "a": "A42",
+           "w": 20
+          },
+          {
+           "a": "A2",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          },
+          {
+           "a": "A21",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A16",
+           "w": 70
+          },
+          {
+           "a": "A42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "7.5–10 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A2",
+           "w": 40
+          },
+          {
+           "a": "A15",
+           "w": 20
+          },
+          {
+           "a": "A16",
+           "w": 20
+          },
+          {
+           "a": "A7",
+           "w": 10
+          },
+          {
+           "a": "A42",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 50
+          },
+          {
+           "a": "A16",
+           "w": 30
+          },
+          {
+           "a": "A2",
+           "w": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "4–7.5 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A9",
+           "w": 35
+          },
+          {
+           "a": "A15",
+           "w": 25
+          },
+          {
+           "a": "A42",
+           "w": 20
+          },
+          {
+           "a": "A2",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left",
+        {
+         "pick": [
+          {
+           "a": "A17",
+           "w": 40
+          },
+          {
+           "a": "A18",
+           "w": 40
+          },
+          {
+           "a": "A42",
+           "w": 20
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A9",
+           "w": 40
+          },
+          {
+           "a": "A16",
+           "w": 30
+          },
+          {
+           "a": "A42",
+           "w": 20
+          },
+          {
+           "a": "A2",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "under 4 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A22",
+           "w": 100
+          },
+          {
+           "a": "A7",
+           "w": 50
+          },
+          {
+           "a": "A17",
+           "w": 20
+          },
+          {
+           "a": "A18",
+           "w": 20
+          },
+          {
+           "a": "A4",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left",
+        {
+         "pick": [
+          {
+           "a": "A22",
+           "w": 100
+          },
+          {
+           "a": "A12",
+           "w": 20
+          },
+          {
+           "a": "A13",
+           "w": 20
+          },
+          {
+           "a": "A17",
+           "w": 20
+          },
+          {
+           "a": "A18",
+           "w": 20
+          },
+          {
+           "a": "A4",
+           "w": 10
+          },
+          {
+           "a": "A42",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A22",
+           "w": 100
+          },
+          {
+           "a": "A14",
+           "w": 20
+          },
+          {
+           "a": "A1",
+           "w": 10
+          },
+          {
+           "a": "A3",
+           "w": 10
+          },
+          {
+           "a": "A4",
+           "w": 10
+          },
+          {
+           "a": "A5",
+           "w": 10
+          },
+          {
+           "a": "A6",
+           "w": 10
+          },
+          {
+           "a": "A7",
+           "w": 10
+          },
+          {
+           "a": "A17",
+           "w": 10
+          },
+          {
+           "a": "A18",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A10",
+           "w": 70
+          },
+          {
+           "a": "A42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "arrow": {
+   "if": "Distance?",
+   "kids": [
+    [
+     "20 m+",
+     {
+      "if": "In front of her (100°)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "no",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "7.5–20 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°) or her right",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "4–7.5 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "A20",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "A22",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "under 4 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°) or her right",
+        {
+         "pick": [
+          {
+           "a": "A20",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "A42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "follow": {
+   "start": "An attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the slash (a3000), at 1.2 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the slash (a3000), at 2.2 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 50
+          },
+          {
+           "a": "a3007",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the thrust (a3001), at 1.1 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 20
+          },
+          {
+           "a": "a3007",
+           "p": 20
+          },
+          {
+           "a": "a3015",
+           "p": 20
+          },
+          {
+           "a": "a3017",
+           "p": 20
+          },
+          {
+           "a": "a3018",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the thrust (a3001), at 1.4 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3015",
+           "p": 50
+          },
+          {
+           "a": "a3017",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the slash (a3002), at 2.3 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°), HP 80% or more",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 25
+          },
+          {
+           "a": "a3007",
+           "p": 25
+          },
+          {
+           "a": "a3015",
+           "p": 25
+          },
+          {
+           "a": "a3017",
+           "p": 25
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 5 m, on her right (160°), HP below 80%",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 20
+          },
+          {
+           "a": "a3007",
+           "p": 20
+          },
+          {
+           "a": "a3011",
+           "p": 20
+          },
+          {
+           "a": "a3015",
+           "p": 20
+          },
+          {
+           "a": "a3017",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the charging slash (a3003), at 1.7 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the stepping heavy slash (a3004), at 2.5 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 50
+          },
+          {
+           "a": "a3018",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the quick slash (a3007), at 1.6 s",
+      "kids": [
+       [
+        "≤ 7.5 m, on her left (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3016",
+           "p": 40
+          },
+          {
+           "a": "a3001",
+           "p": 30
+          },
+          {
+           "a": "a3002",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the veering slash (a3008), at 1.5 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "p": 25
+          },
+          {
+           "a": "a3003",
+           "p": 15
+          },
+          {
+           "a": "a3004",
+           "p": 15
+          },
+          {
+           "a": "a3006",
+           "p": 15
+          },
+          {
+           "a": "a3007",
+           "p": 15
+          },
+          {
+           "a": "a3015",
+           "p": 15
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the phase change (a3009), at 2.2 s",
+      "kids": [
+       [
+        "anywhere",
+        {
+         "pick": [
+          {
+           "a": "a3025",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the thrust (a3015), at 1.2 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 50
+          },
+          {
+           "a": "a3016",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the thrust (a3015), at 1.9 s",
+      "kids": [
+       [
+        "≤ 5 m, on her right (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3007",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the quick slash (a3016), at 0.9 s",
+      "kids": [
+       [
+        "≤ 5 m, in front (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the slash to her left (a3019), at 1.1 s",
+      "kids": [
+       [
+        "≤ 5 m, on her left (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3022",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the thrust to her left (a3020), at 1.2 s",
+      "kids": [
+       [
+        "≤ 5 m, on her left (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3021",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the heavy slash (a3023), at 2.8 s",
+      "kids": [
+       [
+        "≤ 5 m, on her left (160°)",
+        {
+         "pick": [
+          {
+           "a": "a3019",
+           "p": 50
+          },
+          {
+           "a": "a3020",
+           "p": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "magic": {
+   "start": "A sorcery or a sword attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the slash and homing swords (a3006), at 2.5 s",
+      "kids": [
+       [
+        "Phase 1, HP 80% or more",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3000",
+              "p": 20
+             },
+             {
+              "a": "a3004",
+              "p": 20
+             },
+             {
+              "a": "a3007",
+              "p": 20
+             },
+             {
+              "a": "a3023",
+              "p": 20
+             },
+             {
+              "a": "a3026",
+              "p": 20
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 1 below 80%, or phase 2 (arrow not ready)",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3029",
+              "p": 40
+             },
+             {
+              "a": "a3026",
+              "p": 20
+             },
+             {
+              "a": "a3000",
+              "p": 10
+             },
+             {
+              "a": "a3004",
+              "p": 10
+             },
+             {
+              "a": "a3007",
+              "p": 10
+             },
+             {
+              "a": "a3023",
+              "p": 10
+             }
+            ]
+           }
+          ],
+          [
+           "up to 15 m, on her right (160°) (30%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3028",
+              "p": 70
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 2, arrow ready (SpEffect 13804)",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3029",
+              "p": 50
+             },
+             {
+              "a": "a3034",
+              "p": 50
+             }
+            ]
+           }
+          ],
+          [
+           "5–15 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3028",
+              "p": 100
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the slash and homing swords (a3006), at 2.9 s",
+      "kids": [
+       [
+        "Phase 1, HP 80% or more",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 7.5 m, on her left (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3023",
+              "p": 50
+             },
+             {
+              "a": "a3026",
+              "p": 50
+             }
+            ]
+           }
+          ],
+          [
+           "up to 15 m, on her left (160°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 1, HP below 80%",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 7.5 m, on her left (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3023",
+              "p": 40
+             },
+             {
+              "a": "a3029",
+              "p": 40
+             },
+             {
+              "a": "a3026",
+              "p": 20
+             }
+            ]
+           }
+          ],
+          [
+           "up to 15 m, on her left (160°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3028",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 2, arrow not ready",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 7.5 m, on her left (160°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3023",
+              "p": 80
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 2, arrow ready (SpEffect 13804)",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 7.5 m, on her left (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3029",
+              "p": 50
+             },
+             {
+              "a": "a3034",
+              "p": 50
+             }
+            ]
+           }
+          ],
+          [
+           "7.5–15 m, on her left (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3028",
+              "p": 100
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the homing swords and slash (a3017), at 2.6 s: phase 2 only",
+      "kids": [
+       [
+        "Phase 2, arrow not ready",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 25
+             },
+             {
+              "a": "a3004",
+              "p": 15
+             },
+             {
+              "a": "a3007",
+              "p": 15
+             },
+             {
+              "a": "a3011",
+              "p": 15
+             },
+             {
+              "a": "a3015",
+              "p": 15
+             },
+             {
+              "a": "a3023",
+              "p": 15
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, on her right (160°) (30%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 70
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 2, arrow ready (SpEffect 13804)",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3029",
+              "p": 50
+             },
+             {
+              "a": "a3034",
+              "p": 50
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3028",
+              "p": 100
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the homing swords and slash (a3018), at 2.1 s: phase 2 only",
+      "kids": [
+       [
+        "Phase 2, arrow not ready",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 20
+             },
+             {
+              "a": "a3001",
+              "p": 10
+             },
+             {
+              "a": "a3002",
+              "p": 10
+             },
+             {
+              "a": "a3004",
+              "p": 10
+             },
+             {
+              "a": "a3007",
+              "p": 10
+             },
+             {
+              "a": "a3015",
+              "p": 10
+             },
+             {
+              "a": "a3017",
+              "p": 10
+             },
+             {
+              "a": "a3023",
+              "p": 10
+             },
+             {
+              "a": "a3026",
+              "p": 10
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 2, arrow ready (SpEffect 13804)",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3029",
+              "p": 50
+             },
+             {
+              "a": "a3034",
+              "p": 50
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3028",
+              "p": 100
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the soul dart (a3024) at 1.0 s, and in phase 2 the homing swords (a001_3025) at 2.9 s",
+      "kids": [
+       [
+        "HP 80% or more",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 7.5 m, in front (160°)",
+           {
+            "note": "Nothing"
+           }
+          ],
+          [
+           "7.5–17.5 m, in front (120°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "HP below 80%",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 7.5 m, in front (160°)",
+           {
+            "note": "Nothing"
+           }
+          ],
+          [
+           "7.5–9 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 60
+             },
+             {
+              "a": "a3024",
+              "p": 20
+             }
+            ]
+           }
+          ],
+          [
+           "9–17.5 m, in front (120°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the homing swords (a3025), at 2.9 s: phase 1 only",
+      "kids": [
+       [
+        "HP 80% or more",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (160°)",
+           {
+            "note": "Nothing"
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "HP below 80%",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (160°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 60
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 70
+             },
+             {
+              "a": "a3024",
+              "p": 30
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react": {
+   "start": "You start an attack while she is between attacks (no SpEffect 5039)",
+   "kids": [
+    [
+     "≤ 2.5 m, in front (240°)",
+     {
+      "note": "Nothing"
+     }
+    ],
+    [
+     "2.5–4.5 m, in front (240°) (60%: nothing)",
+     {
+      "pick": [
+       {
+        "a": "a6001",
+        "p": 40
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "rk-choice": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "Phase 2 (SpEffect 13801)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The phase 2 chart below"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Has she cast the opening homing swords (SpEffect 13800)?",
+     "kids": [
+      [
+       "no, HP full",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "12 m+",
+          {
+           "if": "In front of her (100°)?",
+           "kids": [
+            [
+             "yes",
+             {
+              "pick": [
+               {
+                "a": "SA11",
+                "w": 80
+               },
+               {
+                "a": "SA21",
+                "w": 10
+               },
+               {
+                "a": "SA40",
+                "w": 10
+               }
+              ]
+             }
+            ],
+            [
+             "no",
+             {
+              "pick": [
+               {
+                "a": "SA42",
+                "w": 100
+               }
+              ]
+             }
+            ]
+           ]
+          }
+         ],
+         [
+          "under 12 m",
+          {
+           "if": "Where are you?",
+           "kids": [
+            [
+             "in front (100°) or her left or her right",
+             {
+              "pick": [
+               {
+                "a": "SA11",
+                "w": 100
+               }
+              ]
+             }
+            ],
+            [
+             "behind (40°)",
+             {
+              "pick": [
+               {
+                "a": "SA42",
+                "w": 100
+               }
+              ]
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "no, HP below 99%",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°) or her left or her right",
+          {
+           "pick": [
+            {
+             "a": "SA11",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "SA42",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP below 50%?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°) or her right",
+          {
+           "pick": [
+            {
+             "a": "SA8",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "her left or behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "SA42",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP below 80%?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The 50–80% chart below"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "20 m+",
+       {
+        "if": "In front of her (100°)?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "SA15",
+             "w": 20
+            },
+            {
+             "a": "SA16",
+             "w": 20
+            },
+            {
+             "a": "SA21",
+             "w": 20
+            },
+            {
+             "a": "SA40",
+             "w": 20
+            },
+            {
+             "a": "SA2",
+             "w": 10
+            },
+            {
+             "a": "SA7",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "SA42",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "15–20 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "SA15",
+             "w": 30
+            },
+            {
+             "a": "SA16",
+             "w": 30
+            },
+            {
+             "a": "SA2",
+             "w": 10
+            },
+            {
+             "a": "SA7",
+             "w": 10
+            },
+            {
+             "a": "SA21",
+             "w": 10
+            },
+            {
+             "a": "SA40",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left or behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "SA42",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "SA16",
+             "w": 70
+            },
+            {
+             "a": "SA42",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "10–15 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "SA15",
+             "w": 25
+            },
+            {
+             "a": "SA16",
+             "w": 25
+            },
+            {
+             "a": "SA42",
+             "w": 20
+            },
+            {
+             "a": "SA2",
+             "w": 10
+            },
+            {
+             "a": "SA7",
+             "w": 10
+            },
+            {
+             "a": "SA21",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left or behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "SA42",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "SA16",
+             "w": 70
+            },
+            {
+             "a": "SA42",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "7.5–10 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "SA2",
+             "w": 40
+            },
+            {
+             "a": "SA15",
+             "w": 20
+            },
+            {
+             "a": "SA16",
+             "w": 20
+            },
+            {
+             "a": "SA7",
+             "w": 10
+            },
+            {
+             "a": "SA42",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left or behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "SA42",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "SA42",
+             "w": 50
+            },
+            {
+             "a": "SA16",
+             "w": 30
+            },
+            {
+             "a": "SA2",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "4–7.5 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "SA2",
+             "w": 40
+            },
+            {
+             "a": "SA15",
+             "w": 30
+            },
+            {
+             "a": "SA42",
+             "w": 20
+            },
+            {
+             "a": "SA7",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left",
+          {
+           "pick": [
+            {
+             "a": "SA17",
+             "w": 40
+            },
+            {
+             "a": "SA18",
+             "w": 40
+            },
+            {
+             "a": "SA42",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "SA2",
+             "w": 50
+            },
+            {
+             "a": "SA16",
+             "w": 30
+            },
+            {
+             "a": "SA42",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "SA42",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "under 4 m",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "in front (100°)",
+          {
+           "pick": [
+            {
+             "a": "SA7",
+             "w": 50
+            },
+            {
+             "a": "SA17",
+             "w": 20
+            },
+            {
+             "a": "SA18",
+             "w": 20
+            },
+            {
+             "a": "SA4",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her left",
+          {
+           "pick": [
+            {
+             "a": "SA12",
+             "w": 20
+            },
+            {
+             "a": "SA13",
+             "w": 20
+            },
+            {
+             "a": "SA17",
+             "w": 20
+            },
+            {
+             "a": "SA18",
+             "w": 20
+            },
+            {
+             "a": "SA4",
+             "w": 10
+            },
+            {
+             "a": "SA42",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "her right",
+          {
+           "pick": [
+            {
+             "a": "SA1",
+             "w": 10
+            },
+            {
+             "a": "SA3",
+             "w": 10
+            },
+            {
+             "a": "SA4",
+             "w": 10
+            },
+            {
+             "a": "SA5",
+             "w": 10
+            },
+            {
+             "a": "SA6",
+             "w": 10
+            },
+            {
+             "a": "SA7",
+             "w": 10
+            },
+            {
+             "a": "SA14",
+             "w": 10
+            },
+            {
+             "a": "SA17",
+             "w": 10
+            },
+            {
+             "a": "SA18",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "behind (40°)",
+          {
+           "pick": [
+            {
+             "a": "SA10",
+             "w": 70
+            },
+            {
+             "a": "SA42",
+             "w": 30
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "rk-p1hp": {
+   "if": "Distance?",
+   "kids": [
+    [
+     "20 m+",
+     {
+      "if": "In front of her (100°)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "SA15",
+           "w": 20
+          },
+          {
+           "a": "SA16",
+           "w": 20
+          },
+          {
+           "a": "SA21",
+           "w": 20
+          },
+          {
+           "a": "SA40",
+           "w": 20
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "no",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "15–20 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA15",
+           "w": 30
+          },
+          {
+           "a": "SA16",
+           "w": 30
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          },
+          {
+           "a": "SA21",
+           "w": 10
+          },
+          {
+           "a": "SA40",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA16",
+           "w": 70
+          },
+          {
+           "a": "SA42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "10–15 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA15",
+           "w": 25
+          },
+          {
+           "a": "SA16",
+           "w": 25
+          },
+          {
+           "a": "SA42",
+           "w": 20
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          },
+          {
+           "a": "SA21",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA16",
+           "w": 70
+          },
+          {
+           "a": "SA42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "7.5–10 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA2",
+           "w": 40
+          },
+          {
+           "a": "SA15",
+           "w": 20
+          },
+          {
+           "a": "SA16",
+           "w": 20
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          },
+          {
+           "a": "SA42",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 50
+          },
+          {
+           "a": "SA16",
+           "w": 30
+          },
+          {
+           "a": "SA2",
+           "w": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "4–7.5 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA9",
+           "w": 35
+          },
+          {
+           "a": "SA15",
+           "w": 25
+          },
+          {
+           "a": "SA42",
+           "w": 20
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left",
+        {
+         "pick": [
+          {
+           "a": "SA17",
+           "w": 40
+          },
+          {
+           "a": "SA18",
+           "w": 40
+          },
+          {
+           "a": "SA42",
+           "w": 20
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA9",
+           "w": 40
+          },
+          {
+           "a": "SA16",
+           "w": 30
+          },
+          {
+           "a": "SA42",
+           "w": 20
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "under 4 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA7",
+           "w": 50
+          },
+          {
+           "a": "SA17",
+           "w": 20
+          },
+          {
+           "a": "SA18",
+           "w": 20
+          },
+          {
+           "a": "SA4",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left",
+        {
+         "pick": [
+          {
+           "a": "SA12",
+           "w": 20
+          },
+          {
+           "a": "SA13",
+           "w": 20
+          },
+          {
+           "a": "SA17",
+           "w": 20
+          },
+          {
+           "a": "SA18",
+           "w": 20
+          },
+          {
+           "a": "SA4",
+           "w": 10
+          },
+          {
+           "a": "SA42",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA14",
+           "w": 20
+          },
+          {
+           "a": "SA1",
+           "w": 10
+          },
+          {
+           "a": "SA3",
+           "w": 10
+          },
+          {
+           "a": "SA4",
+           "w": 10
+          },
+          {
+           "a": "SA5",
+           "w": 10
+          },
+          {
+           "a": "SA6",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          },
+          {
+           "a": "SA17",
+           "w": 10
+          },
+          {
+           "a": "SA18",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA10",
+           "w": 70
+          },
+          {
+           "a": "SA42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "rk-p2": {
+   "if": "Distance?",
+   "kids": [
+    [
+     "20 m+",
+     {
+      "if": "In front of her (100°)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "SA19",
+           "w": 100
+          },
+          {
+           "a": "SA15",
+           "w": 20
+          },
+          {
+           "a": "SA16",
+           "w": 20
+          },
+          {
+           "a": "SA21",
+           "w": 20
+          },
+          {
+           "a": "SA40",
+           "w": 20
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "no",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "15–20 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA19",
+           "w": 100
+          },
+          {
+           "a": "SA15",
+           "w": 30
+          },
+          {
+           "a": "SA16",
+           "w": 30
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          },
+          {
+           "a": "SA21",
+           "w": 10
+          },
+          {
+           "a": "SA40",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA19",
+           "w": 100
+          },
+          {
+           "a": "SA16",
+           "w": 70
+          },
+          {
+           "a": "SA42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "10–15 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA19",
+           "w": 100
+          },
+          {
+           "a": "SA15",
+           "w": 25
+          },
+          {
+           "a": "SA16",
+           "w": 25
+          },
+          {
+           "a": "SA42",
+           "w": 20
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          },
+          {
+           "a": "SA21",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA19",
+           "w": 100
+          },
+          {
+           "a": "SA16",
+           "w": 70
+          },
+          {
+           "a": "SA42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "7.5–10 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA19",
+           "w": 100
+          },
+          {
+           "a": "SA2",
+           "w": 40
+          },
+          {
+           "a": "SA15",
+           "w": 20
+          },
+          {
+           "a": "SA16",
+           "w": 20
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          },
+          {
+           "a": "SA42",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left or behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA19",
+           "w": 100
+          },
+          {
+           "a": "SA42",
+           "w": 50
+          },
+          {
+           "a": "SA16",
+           "w": 30
+          },
+          {
+           "a": "SA2",
+           "w": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "4–7.5 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA20",
+           "w": 100
+          },
+          {
+           "a": "SA9",
+           "w": 35
+          },
+          {
+           "a": "SA15",
+           "w": 25
+          },
+          {
+           "a": "SA42",
+           "w": 20
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left",
+        {
+         "pick": [
+          {
+           "a": "SA20",
+           "w": 100
+          },
+          {
+           "a": "SA17",
+           "w": 40
+          },
+          {
+           "a": "SA18",
+           "w": 40
+          },
+          {
+           "a": "SA42",
+           "w": 20
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA20",
+           "w": 100
+          },
+          {
+           "a": "SA9",
+           "w": 40
+          },
+          {
+           "a": "SA16",
+           "w": 30
+          },
+          {
+           "a": "SA42",
+           "w": 20
+          },
+          {
+           "a": "SA2",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA42",
+           "w": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "under 4 m",
+     {
+      "if": "Where are you?",
+      "kids": [
+       [
+        "in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "SA20",
+           "w": 100
+          },
+          {
+           "a": "SA7",
+           "w": 50
+          },
+          {
+           "a": "SA17",
+           "w": 20
+          },
+          {
+           "a": "SA18",
+           "w": 20
+          },
+          {
+           "a": "SA4",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her left",
+        {
+         "pick": [
+          {
+           "a": "SA20",
+           "w": 100
+          },
+          {
+           "a": "SA12",
+           "w": 20
+          },
+          {
+           "a": "SA13",
+           "w": 20
+          },
+          {
+           "a": "SA17",
+           "w": 20
+          },
+          {
+           "a": "SA18",
+           "w": 20
+          },
+          {
+           "a": "SA4",
+           "w": 10
+          },
+          {
+           "a": "SA42",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "her right",
+        {
+         "pick": [
+          {
+           "a": "SA20",
+           "w": 100
+          },
+          {
+           "a": "SA14",
+           "w": 20
+          },
+          {
+           "a": "SA1",
+           "w": 10
+          },
+          {
+           "a": "SA3",
+           "w": 10
+          },
+          {
+           "a": "SA4",
+           "w": 10
+          },
+          {
+           "a": "SA5",
+           "w": 10
+          },
+          {
+           "a": "SA6",
+           "w": 10
+          },
+          {
+           "a": "SA7",
+           "w": 10
+          },
+          {
+           "a": "SA17",
+           "w": 10
+          },
+          {
+           "a": "SA18",
+           "w": 10
+          }
+         ]
+        }
+       ],
+       [
+        "behind (40°)",
+        {
+         "pick": [
+          {
+           "a": "SA10",
+           "w": 70
+          },
+          {
+           "a": "SA42",
+           "w": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "rk-magic": {
+   "start": "A sorcery or a sword attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the slash and homing swords (a3006), at 2.5 s",
+      "kids": [
+       [
+        "Phase 1",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3000",
+              "p": 20
+             },
+             {
+              "a": "a3004",
+              "p": 20
+             },
+             {
+              "a": "a3007",
+              "p": 20
+             },
+             {
+              "a": "a3023",
+              "p": 20
+             },
+             {
+              "a": "a3026",
+              "p": 20
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 2",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3036",
+              "p": 40
+             },
+             {
+              "a": "a3026",
+              "p": 20
+             },
+             {
+              "a": "a3000",
+              "p": 10
+             },
+             {
+              "a": "a3004",
+              "p": 10
+             },
+             {
+              "a": "a3007",
+              "p": 10
+             },
+             {
+              "a": "a3023",
+              "p": 10
+             }
+            ]
+           }
+          ],
+          [
+           "up to 15 m, on her right (160°) (30%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3035",
+              "p": 70
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the slash and homing swords (a3006), at 2.9 s",
+      "kids": [
+       [
+        "Phase 1, HP 80% or more",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 7.5 m, on her left (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3023",
+              "p": 50
+             },
+             {
+              "a": "a3026",
+              "p": 50
+             }
+            ]
+           }
+          ],
+          [
+           "up to 15 m, on her left (160°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 1, HP below 80%",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 7.5 m, on her left (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3023",
+              "p": 60
+             },
+             {
+              "a": "a3026",
+              "p": 40
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 2",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 7.5 m, on her left (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3023",
+              "p": 40
+             },
+             {
+              "a": "a3036",
+              "p": 40
+             },
+             {
+              "a": "a3026",
+              "p": 20
+             }
+            ]
+           }
+          ],
+          [
+           "up to 15 m, on her left (160°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3035",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the homing swords and slash (a3017), at 2.6 s",
+      "kids": [
+       [
+        "Phase 1, HP 80% or more",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3004",
+              "p": 20
+             },
+             {
+              "a": "a3007",
+              "p": 20
+             },
+             {
+              "a": "a3015",
+              "p": 20
+             },
+             {
+              "a": "a3023",
+              "p": 20
+             },
+             {
+              "a": "a3026",
+              "p": 20
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 1, HP below 80%",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 20
+             },
+             {
+              "a": "a3026",
+              "p": 20
+             },
+             {
+              "a": "a3004",
+              "p": 15
+             },
+             {
+              "a": "a3007",
+              "p": 15
+             },
+             {
+              "a": "a3015",
+              "p": 15
+             },
+             {
+              "a": "a3023",
+              "p": 15
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 2",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3036",
+              "p": 40
+             },
+             {
+              "a": "a3004",
+              "p": 10
+             },
+             {
+              "a": "a3007",
+              "p": 10
+             },
+             {
+              "a": "a3011",
+              "p": 10
+             },
+             {
+              "a": "a3015",
+              "p": 10
+             },
+             {
+              "a": "a3023",
+              "p": 10
+             },
+             {
+              "a": "a3026",
+              "p": 10
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, on her right (160°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3035",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the homing swords and slash (a3018), at 2.1 s",
+      "kids": [
+       [
+        "Phase 1, HP 80% or more",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3015",
+              "p": 20
+             },
+             {
+              "a": "a3026",
+              "p": 20
+             },
+             {
+              "a": "a3001",
+              "p": 10
+             },
+             {
+              "a": "a3002",
+              "p": 10
+             },
+             {
+              "a": "a3004",
+              "p": 10
+             },
+             {
+              "a": "a3007",
+              "p": 10
+             },
+             {
+              "a": "a3017",
+              "p": 10
+             },
+             {
+              "a": "a3023",
+              "p": 10
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 1, HP below 80%",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 20
+             },
+             {
+              "a": "a3001",
+              "p": 10
+             },
+             {
+              "a": "a3002",
+              "p": 10
+             },
+             {
+              "a": "a3004",
+              "p": 10
+             },
+             {
+              "a": "a3007",
+              "p": 10
+             },
+             {
+              "a": "a3015",
+              "p": 10
+             },
+             {
+              "a": "a3017",
+              "p": 10
+             },
+             {
+              "a": "a3023",
+              "p": 10
+             },
+             {
+              "a": "a3026",
+              "p": 10
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "Phase 2",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3026",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 80
+             }
+            ]
+           }
+          ],
+          [
+           "≤ 5 m, on her right (160°)",
+           {
+            "pick": [
+             {
+              "a": "a3001",
+              "p": 10
+             },
+             {
+              "a": "a3002",
+              "p": 10
+             },
+             {
+              "a": "a3004",
+              "p": 10
+             },
+             {
+              "a": "a3007",
+              "p": 10
+             },
+             {
+              "a": "a3011",
+              "p": 10
+             },
+             {
+              "a": "a3015",
+              "p": 10
+             },
+             {
+              "a": "a3017",
+              "p": 10
+             },
+             {
+              "a": "a3023",
+              "p": 10
+             },
+             {
+              "a": "a3026",
+              "p": 10
+             },
+             {
+              "a": "a3036",
+              "p": 10
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, on her right (160°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3035",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the soul dart (a3024) at 1.0 s, and in phase 2 the homing swords (a001_3025) at 2.9 s",
+      "kids": [
+       [
+        "HP 80% or more",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 7.5 m, in front (160°)",
+           {
+            "note": "Nothing"
+           }
+          ],
+          [
+           "7.5–17.5 m, in front (120°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "HP below 80%",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 7.5 m, in front (160°)",
+           {
+            "note": "Nothing"
+           }
+          ],
+          [
+           "7.5–9 m, in front (120°) (20%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 60
+             },
+             {
+              "a": "a3024",
+              "p": 20
+             }
+            ]
+           }
+          ],
+          [
+           "9–17.5 m, in front (120°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the homing swords (a3025), at 2.9 s: phase 1 only",
+      "kids": [
+       [
+        "HP 80% or more",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (160°)",
+           {
+            "note": "Nothing"
+           }
+          ],
+          [
+           "5–10 m, in front (120°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3024",
+              "p": 60
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ],
+       [
+        "HP below 80%",
+        {
+         "if": "Where are you?",
+         "kids": [
+          [
+           "≤ 5 m, in front (160°) (40%: nothing)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 60
+             }
+            ]
+           }
+          ],
+          [
+           "5–10 m, in front (120°)",
+           {
+            "pick": [
+             {
+              "a": "a3011",
+              "p": 70
+             },
+             {
+              "a": "a3024",
+              "p": 30
+             }
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "prefixes": [
+  {
+   "p": "S",
+   "npc": [
+    32520921
+   ]
+  }
+ ]
+}

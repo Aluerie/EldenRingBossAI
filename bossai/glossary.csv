@@ -426,3 +426,49 @@ speffect:356000_battle:5036,"follow-up point of the slash and leap back a3030"
 speffect:356000_battle:5037,"follow-up point of the two veering slashes a3031"
 speffect:356000_battle:5038,"follow-up point of the two slashes a3032"
 speffect:5110,"asleep: a sleep animation is playing"
+speffect:325200_battle:5025,first follow-up point of the slash a3000
+speffect:325200_battle:5026,second follow-up point of the slash a3000
+speffect:325200_battle:5027,first follow-up point of the thrust a3001
+speffect:325200_battle:5028,second follow-up point of the thrust a3001
+speffect:325200_battle:5029,follow-up point of the slash a3002
+speffect:325200_battle:5030,follow-up point of the charging slash a3003
+speffect:325200_battle:5031,follow-up point of the stepping heavy slash a3004
+speffect:325200_battle:5032,first follow-up point of the slash and homing swords a3006
+speffect:325200_battle:5033,second follow-up point of the slash and homing swords a3006
+speffect:325200_battle:5034,follow-up point of the quick slash a3007
+speffect:325200_battle:5035,follow-up point of the veering slash a3008
+speffect:325200_battle:5036,the phase change a3009 goes on into the homing swords a3025
+speffect:325200_battle:5037,first follow-up point of the thrust a3015
+speffect:325200_battle:5038,second follow-up point of the thrust a3015
+speffect:325210_battle:5025,first follow-up point of the slash a3000
+speffect:325210_battle:5026,second follow-up point of the slash a3000
+speffect:325210_battle:5027,first follow-up point of the thrust a3001
+speffect:325210_battle:5028,second follow-up point of the thrust a3001
+speffect:325210_battle:5029,follow-up point of the slash a3002
+speffect:325210_battle:5030,follow-up point of the charging slash a3003
+speffect:325210_battle:5031,follow-up point of the stepping heavy slash a3004
+speffect:325210_battle:5032,first follow-up point of the slash and homing swords a3006
+speffect:325210_battle:5033,second follow-up point of the slash and homing swords a3006
+speffect:325210_battle:5034,follow-up point of the quick slash a3007
+speffect:325210_battle:5035,follow-up point of the veering slash a3008
+speffect:325210_battle:5036,the phase change a3009 goes on into the homing swords a3025
+speffect:325210_battle:5037,first follow-up point of the thrust a3015
+speffect:325210_battle:5038,second follow-up point of the thrust a3015
+speffect:13800,phase 1: the opening homing swords a3013 give it
+speffect:13801,"phase 2, for good: the phase change a3009 gives it, in place of 13800"
+speffect:13802,a visual effect of the phase change a3009
+speffect:13803,"the arrow timer: 20 s from the phase change or from a phase 2 arrow, then 13804"
+speffect:13804,arrow ready: her next action comes from the arrow table (Haligtree only); a phase 2 arrow ends it
+speffect:13805,"a phase 2 arrow (a001_3028, a001_3029) restarts the arrow timer: 13803 after 0.1 s"
+speffect:13806,a visual effect while the Caria Manor event moves her (2 s)
+speffect:13810,follow-up point of the quick slash a3016
+speffect:13811,follow-up point of the homing swords and slash a3017
+speffect:13812,follow-up point of the homing swords and slash a3018
+speffect:13813,follow-up point of the slash a3019
+speffect:13814,follow-up point of the thrust a3020
+speffect:13815,follow-up point of the heavy slash a3023
+speffect:13816,"follow-up point of the soul dart a3024, and in phase 2 of the homing swords a001_3025"
+speffect:13817,follow-up point of the homing swords a3025 in phase 1
+speffect:13822,"Royal Knight Loretta's starting look (stateInfo 432, a visual effect)"
+speffect:13823,"Loretta, Knight of the Haligtree starts with it (stateInfo 420)"
+speffect:13824,Royal Knight Loretta starts with it (stateInfo 421)

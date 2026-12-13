@@ -1,0 +1,503 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~4.50s
+      0.00- 3.17 SPFX 5039
+      0.00- 4.50 SPFX 5843
+      0.50- 1.17 SPFX 46
+      1.20- 1.30 SPFX 5025
+      1.23- 1.30 PARRY
+      1.23- 1.33 HIT j100 Sickle: 180 physical
+      1.27- 4.50 CANCEL
+      2.20- 2.30 SPFX 5026
+* a3001  ~3.83s
+      0.00- 2.67 SPFX 5039
+      0.00- 3.83 SPFX 5843
+      0.33- 0.63 SPFX 46
+      0.70- 0.77 PARRY
+      0.70- 0.80 HIT j110 Sickle: 180 physical
+      1.07- 1.17 SPFX 5027
+      1.17- 3.83 CANCEL
+      1.40- 1.50 SPFX 5028
+* a3002  ~4.17s
+      0.00- 2.83 SPFX 5039
+      0.00- 4.17 SPFX 5843
+      0.50- 1.13 SPFX 46
+      1.17- 1.23 PARRY
+      1.17- 1.30 HIT j120 Sickle: 200 physical
+      2.27- 2.37 SPFX 5029
+      2.37- 4.17 CANCEL
+* a3003  ~3.83s
+      0.00- 3.00 SPFX 5039
+      0.00- 3.83 SPFX 5843
+      0.50- 1.17 HIT j905 Obj: 0
+      0.67- 1.23 SPFX 46
+      1.30- 1.37 PARRY
+      1.30- 1.47 HIT j130 Sickle: 250 physical
+      1.67- 1.77 SPFX 5030
+      1.77- 3.83 CANCEL
+* a3004  ~4.33s
+      0.00- 3.50 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.83- 1.77 SPFX 46
+      1.83- 1.90 PARRY
+      1.83- 1.93 HIT j140 Sickle: 250 physical
+      2.50- 2.60 SPFX 5031
+      2.60- 4.33 CANCEL
+* a3005  ~3.17s
+      0.00- 2.50 SPFX 5039
+      0.00- 3.17 SPFX 5843
+      0.67- 1.97 SPFX 46
+      2.03- 2.17 HIT j150 : 200 physical
+      2.33- 3.17 CANCEL
+* a3006  ~4.17s
+      0.00- 3.50 SPFX 5039
+      0.00- 4.17 SPFX 5843
+      0.67- 1.03 SPFX 46
+      1.10- 1.17 PARRY
+      1.10- 1.23 HIT j160 Sickle: 230 physical
+      1.57- 2.10 SPFX 46
+      2.17- 2.27 BULLET j161 Homing Swords: 80 magic
+      2.23- 2.33 BULLET j161 Homing Swords: 80 magic
+      2.30- 2.40 BULLET j161 Homing Swords: 80 magic
+      2.33- 2.43 BULLET j161 Homing Swords: 80 magic
+      2.40- 2.50 BULLET j161 Homing Swords: 80 magic
+      2.47- 2.57 SPFX 5032
+      2.57- 4.17 CANCEL
+      2.93- 3.03 SPFX 5033
+* a3007  ~3.67s
+      0.00- 2.83 SPFX 5039
+      0.00- 3.67 SPFX 5843
+      0.33- 0.90 SPFX 46
+      0.97- 1.03 PARRY
+      0.97- 1.07 HIT j170 Sickle: 200 physical
+      1.60- 1.70 SPFX 5034
+      1.70- 3.67 CANCEL
+* a3008  ~3.00s
+      0.00- 2.33 SPFX 5039
+      0.00- 3.00 SPFX 5843
+      0.17- 0.83 HIT j905 Obj: 0
+      0.47- 0.83 SPFX 46
+      0.90- 0.97 PARRY
+      0.90- 1.07 HIT j180 Sickle: 230 physical
+      1.47- 1.57 SPFX 5035
+      1.57- 3.00 CANCEL
+* a3009  ~3.17s
+      0.00- 2.33 SPFX 5039
+      0.00- 3.17 SPFX 5843
+      1.23- 1.33 SPFX 5401 Animation Offset +1m - Generic
+      1.23- 1.33 SPFX 13801
+      1.23- 1.33 SPFX 13802
+      1.23- 1.33 SPFX 13803
+      2.20- 2.30 SPFX 5036
+      2.30- 3.17 CANCEL
+  a3010  ~4.10s
+* a3011  ~5.17s
+      0.00- 4.00 SPFX 5039
+      0.00- 5.17 SPFX 5843
+      0.47- 0.80 SPFX 46
+      0.87- 1.03 HIT j190 Magic Halberd: 100 physical + 200 magic
+      1.00- 1.50 HIT j905 Obj: 0
+      1.63- 1.70 PARRY
+      1.63- 1.77 HIT j191 Magic Halberd: 100 physical + 300 magic
+      4.33- 5.17 CANCEL
+* a3012  ~2.50s
+      0.00- 1.33 SPFX 5039
+      0.00- 2.50 SPFX 5843
+      0.50- 0.57 SPFX 46
+      0.63- 0.80 HIT j200 Buck: 180 physical
+      1.67- 2.50 CANCEL
+* a3013  ~4.83s
+      0.00- 0.10 SPFX 13800
+      0.00- 4.00 SPFX 5039
+      0.00- 4.83 SPFX 5843
+      0.83- 2.47 SPFX 46
+      2.53- 2.63 BULLET j210 Homing Swords: 80 magic
+      2.60- 2.70 BULLET j210 Homing Swords: 80 magic
+      2.67- 2.77 BULLET j210 Homing Swords: 80 magic
+      2.70- 2.80 BULLET j210 Homing Swords: 80 magic
+      2.77- 2.87 BULLET j210 Homing Swords: 80 magic
+      4.33- 4.83 CANCEL
+* a3015  ~4.17s
+      0.00- 2.67 SPFX 5039
+      0.00- 4.17 SPFX 5843
+      0.67- 1.07 SPFX 46
+      1.13- 1.20 PARRY
+      1.13- 1.23 HIT j220 Sickle: 180 physical
+      1.23- 1.33 SPFX 5037
+      1.33- 4.17 CANCEL
+      1.93- 2.03 SPFX 5038
+* a3016  ~3.33s
+      0.00- 1.83 SPFX 5039
+      0.00- 3.33 SPFX 5843
+      0.50- 0.63 SPFX 46
+      0.70- 0.77 PARRY
+      0.70- 0.83 HIT j230 Sickle: 200 physical
+      0.93- 1.03 SPFX 13810
+      1.03- 3.33 CANCEL
+* a3017  ~4.83s
+      0.00- 3.83 SPFX 5039
+      0.00- 4.83 SPFX 5843
+      0.67- 0.93 SPFX 46
+      1.00- 1.10 BULLET j240 Homing Swords: 80 magic
+      1.07- 1.17 BULLET j240 Homing Swords: 80 magic
+      1.13- 1.23 BULLET j240 Homing Swords: 80 magic
+      1.17- 1.27 BULLET j240 Homing Swords: 80 magic
+      1.23- 1.33 BULLET j240 Homing Swords: 80 magic
+      1.60- 1.67 PARRY
+      1.60- 1.70 HIT j242 Sickle: 230 physical
+      2.63- 2.73 SPFX 13811
+      2.73- 4.83 CANCEL
+* a3018  ~4.33s
+      0.00- 3.00 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.67- 0.77 BULLET j250 Homing Swords: 80 magic
+      0.73- 0.83 BULLET j250 Homing Swords: 80 magic
+      0.80- 0.90 BULLET j250 Homing Swords: 80 magic
+      0.83- 0.93 BULLET j250 Homing Swords: 80 magic
+      0.90- 1.00 BULLET j250 Homing Swords: 80 magic
+      1.33- 1.67 SPFX 46
+      1.73- 1.80 PARRY
+      1.73- 1.90 HIT j252 Sickle: 230 physical
+      2.13- 2.23 SPFX 13812
+      2.23- 4.33 CANCEL
+* a3019  ~3.00s
+      0.00- 2.00 SPFX 5039
+      0.00- 3.00 SPFX 5843
+      0.50- 0.93 SPFX 46
+      1.00- 1.07 PARRY
+      1.00- 1.10 HIT j260 Sickle: 200 physical
+      1.13- 1.23 SPFX 13813
+      1.20- 3.00 CANCEL
+* a3020  ~3.50s
+      0.00- 2.00 SPFX 5039
+      0.00- 3.50 SPFX 5843
+      0.67- 1.00 SPFX 46
+      1.07- 1.13 PARRY
+      1.07- 1.17 HIT j270 Sickle: 180 physical
+      1.23- 1.33 SPFX 13814
+      1.33- 3.50 CANCEL
+* a3021  ~2.33s
+      0.00- 1.50 SPFX 5039
+      0.00- 2.33 SPFX 5843
+      0.33- 0.43 SPFX 46
+      0.50- 0.57 PARRY
+      0.50- 0.60 HIT j280 Sickle: 200 physical
+      1.10- 2.33 CANCEL
+* a3022  ~2.67s
+      0.00- 1.50 SPFX 5039
+      0.00- 2.67 SPFX 5843
+      0.53- 0.77 SPFX 46
+      0.83- 0.90 PARRY
+      0.83- 0.93 HIT j290 Sickle: 230 physical
+      1.10- 2.67 CANCEL
+* a3023  ~4.33s
+      0.00- 3.33 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.67- 1.90 SPFX 46
+      1.67- 1.83 HIT j905 Obj: 0
+      1.97- 2.03 PARRY
+      1.97- 2.10 HIT j300 Sickle: 300 physical
+      2.80- 2.90 SPFX 13815
+      2.90- 4.33 CANCEL
+* a3024  ~3.00s
+      0.00- 1.50 SPFX 5039
+      0.00- 3.00 SPFX 5843
+      0.33- 0.73 SPFX 46
+      0.80- 0.90 BULLET j310 Soul Dart: 150 magic
+      1.03- 1.13 SPFX 13816
+      1.13- 3.00 CANCEL
+* a3025  ~3.50s
+      0.00- 3.00 SPFX 5039
+      0.00- 3.50 SPFX 5843
+      1.00- 1.60 SPFX 46
+      1.67- 1.77 BULLET j320 Homing Swords: 80 magic
+      1.73- 1.83 BULLET j320 Homing Swords: 80 magic
+      1.80- 1.90 BULLET j320 Homing Swords: 80 magic
+      1.83- 1.93 BULLET j320 Homing Swords: 80 magic
+      1.90- 2.00 BULLET j320 Homing Swords: 80 magic
+      2.90- 3.00 SPFX 13817
+      3.00- 3.50 CANCEL
+* a3026  ~3.83s
+      0.00- 2.67 SPFX 5039
+      0.00- 3.83 SPFX 5843
+      0.50- 0.73 SPFX 46
+      0.50- 1.83 HIT j905 Obj: 0
+      0.80- 0.90 BULLET j330 Jumping Soul Dart: 150 magic
+      3.00- 3.83 CANCEL
+* a3027  ~3.83s
+      0.00- 2.83 SPFX 5039
+      0.00- 3.83 SPFX 5843
+      0.50- 1.83 HIT j905 Obj: 0
+      0.83- 1.60 SPFX 46
+      1.67- 1.77 BULLET j340 Homing Swords: 80 magic
+      1.73- 1.83 BULLET j340 Homing Swords: 80 magic
+      1.80- 1.90 BULLET j340 Homing Swords: 80 magic
+      1.83- 1.93 BULLET j340 Homing Swords: 80 magic
+      1.90- 2.00 BULLET j340 Homing Swords: 80 magic
+      3.17- 3.83 CANCEL
+* a3028  ~4.83s
+      0.00- 4.00 SPFX 5039
+      0.00- 4.83 SPFX 5843
+      0.67- 2.33 SPFX 46
+      2.40- 2.50 BULLET j350 Greatbow Single: 400 magic
+      4.33- 4.83 CANCEL
+* a3029  ~4.83s
+      0.00- 3.67 SPFX 5039
+      0.00- 4.83 SPFX 5843
+      0.50- 2.67 HIT j905 Obj: 0
+      0.67- 1.93 SPFX 46
+      2.00- 2.10 BULLET j360 Jumping Greatbow Single: 400 magic
+      4.00- 4.83 CANCEL
+* a3030  ~2.50s
+      0.00- 0.67 SPFX 5039
+      0.00- 2.50 SPFX 5843
+      0.33- 0.87 HIT j905 Obj: 0
+      1.03- 2.50 CANCEL
+* a3031  ~2.50s
+      0.00- 0.67 SPFX 5039
+      0.00- 2.50 SPFX 5843
+      0.33- 0.87 HIT j905 Obj: 0
+      1.03- 2.50 CANCEL
+  a3032  ~2.73s  (events imported from a6002)
+  a3033  ~2.70s  (events imported from a6003)
+* a3034  ~8.17s
+      0.00- 3.50 SPFX 5843
+      0.00- 7.33 SPFX 5039
+      0.50- 2.03 SPFX 46
+      1.83- 5.00 HIT j905 Obj: 0
+      2.07- 2.13 PARRY
+      2.07- 2.27 HIT j370 Magic Halberd: 100 physical + 200 magic
+      3.33- 3.40 PARRY
+      3.33- 3.57 HIT j371 Magic Halberd: 100 physical + 300 magic
+      4.83- 8.17 SPFX 5843
+      4.97- 5.03 PARRY
+      4.97- 5.07 HIT j372 Magic Halberd: 100 physical + 300 magic
+      7.67- 8.17 CANCEL
+* a3035  ~4.83s  (events imported from a3028)
+      0.00- 4.00 SPFX 5039
+      0.00- 4.83 SPFX 5843
+      0.67- 2.33 SPFX 46
+      2.40- 2.50 BULLET j350 Greatbow Single: 400 magic
+      4.33- 4.83 CANCEL
+* a3036  ~4.83s  (events imported from a3029)
+      0.00- 3.67 SPFX 5039
+      0.00- 4.83 SPFX 5843
+      0.50- 2.67 HIT j905 Obj: 0
+      0.67- 1.93 SPFX 46
+      2.00- 2.10 BULLET j360 Jumping Greatbow Single: 400 magic
+      4.00- 4.83 CANCEL
+  a5000  ~1.50s
+      0.67- 1.50 CANCEL
+  a5001  ~1.50s
+      0.67- 1.50 CANCEL
+  a5002  ~1.83s
+      1.17- 1.83 CANCEL
+  a5003  ~1.83s
+      1.17- 1.83 CANCEL
+  a5020  ~1.17s
+      0.67- 1.17 CANCEL
+  a5021  ~1.17s
+      0.67- 1.17 CANCEL
+  a5022  ~1.50s
+      1.00- 1.50 CANCEL
+  a5023  ~1.50s
+      1.00- 1.50 CANCEL
+* a6000  ~2.50s
+      0.00- 0.67 SPFX 5039
+      0.00- 2.50 SPFX 5843
+      0.33- 0.87 HIT j905 Obj: 0
+      1.03- 2.50 CANCEL
+* a6001  ~4.00s
+      0.00- 1.83 SPFX 5039
+      0.00- 4.00 SPFX 5843
+      0.50- 1.83 HIT j905 Obj: 0
+      2.17- 4.00 CANCEL
+* a6002  ~3.00s
+      0.00- 0.83 SPFX 5039
+      0.00- 3.00 SPFX 5843
+      0.33- 1.00 HIT j905 Obj: 0
+      1.17- 3.00 CANCEL
+* a6003  ~3.00s
+      0.00- 0.83 SPFX 5039
+      0.00- 3.00 SPFX 5843
+      0.33- 1.00 HIT j905 Obj: 0
+      1.17- 3.00 CANCEL
+  a6100  ~2.17s
+      0.33- 1.03 SPFX 89 HKS - Unk Toughness Increase
+      1.50- 2.17 CANCEL
+  a7000  ~1.17s
+  a7100  ~0.83s
+  a7400  ~1.83s
+      0.67- 1.83 CANCEL
+  a7600  ~4.47s
+  a8030  ~1.17s
+      0.40- 1.17 CANCEL
+  a8040  ~1.67s
+      0.80- 1.67 CANCEL
+  a8050  ~1.83s
+      1.17- 1.83 CANCEL
+  a8100  ~2.83s
+      2.33- 2.83 CANCEL
+  a8140  ~1.83s
+      1.17- 1.83 CANCEL
+  a8200  ~3.50s
+      0.60- 3.50 CANCEL
+  a8220  ~3.50s
+      0.60- 3.50 CANCEL
+  a8500  ~2.83s
+      0.00- 2.83 SPFX 52
+      1.00- 2.00 SPFX 13703
+      2.33- 2.83 CANCEL
+  a8501  ~2.83s
+      0.00- 2.83 SPFX 52
+      1.00- 2.00 SPFX 13703
+      2.33- 2.83 CANCEL
+  a8700  ~4.83s
+      0.00- 4.83 SPFX 50
+      1.00- 3.33 SPFX 13703
+      4.33- 4.83 CANCEL
+  a9000  ~0.10s
+  a9200  ~0.00s
+  a9210  ~0.00s
+  a9500  ~0.00s
+  a10000  ~4.87s
+  a10001  ~1.00s
+  a12020  ~3.97s
+      0.00- 0.03 SPFX 5855
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 3.83 SPFX 54
+      3.33- 3.83 CANCEL
+  a20000  ~3.33s
+      2.67- 3.33 CANCEL
+  a20001  ~3.33s
+      2.83- 3.33 CANCEL
+  a20002  ~3.33s
+      2.67- 3.33 CANCEL
+  a20003  ~3.33s
+      2.67- 3.33 CANCEL
+  a20010  ~6.30s
+      3.50- 3.83 CANCEL
+  a20011  ~1.50s
+      1.17- 1.50 CANCEL
+  a30000  ~0.33s
+      0.00-99.00 SPFX 5080
+  a30001  ~4.17s
+      0.00-99.00 SPFX 5080
+  a40100  ~0.00s
+  a40101  ~0.00s
+* a001_3006  ~4.17s
+      0.00- 3.50 SPFX 5039
+      0.00- 4.17 SPFX 5843
+      0.67- 1.03 SPFX 46
+      1.10- 1.17 PARRY
+      1.10- 1.23 HIT j160 Sickle: 230 physical
+      1.57- 2.10 SPFX 46
+      2.17- 2.27 BULLET j400 Homing Swords: 80 magic
+      2.20- 2.30 BULLET j405 Homing Swords: 80 magic
+      2.23- 2.33 BULLET j400 Homing Swords: 80 magic
+      2.27- 2.37 BULLET j405 Homing Swords: 80 magic
+      2.30- 2.40 BULLET j400 Homing Swords: 80 magic
+      2.33- 2.43 BULLET j400 Homing Swords: 80 magic
+      2.37- 2.47 BULLET j405 Homing Swords: 80 magic
+      2.40- 2.50 BULLET j400 Homing Swords: 80 magic
+      2.47- 2.57 SPFX 5032
+      2.57- 4.17 CANCEL
+      2.93- 3.03 SPFX 5033
+* a001_3017  ~4.83s
+      0.00- 3.83 SPFX 5039
+      0.00- 4.83 SPFX 5843
+      0.67- 0.93 SPFX 46
+      1.00- 1.10 BULLET j410 Homing Swords: 80 magic
+      1.03- 1.13 BULLET j415 Homing Swords: 80 magic
+      1.07- 1.17 BULLET j410 Homing Swords: 80 magic
+      1.10- 1.20 BULLET j415 Homing Swords: 80 magic
+      1.13- 1.23 BULLET j410 Homing Swords: 80 magic
+      1.17- 1.27 BULLET j410 Homing Swords: 80 magic
+      1.20- 1.30 BULLET j415 Homing Swords: 80 magic
+      1.23- 1.33 BULLET j410 Homing Swords: 80 magic
+      1.60- 1.67 PARRY
+      1.60- 1.70 HIT j242 Sickle: 230 physical
+      2.63- 2.73 SPFX 13811
+      2.73- 4.83 CANCEL
+* a001_3018  ~4.33s
+      0.00- 3.00 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.67- 0.77 BULLET j420 Homing Swords: 80 magic
+      0.70- 0.80 BULLET j425 Homing Swords: 80 magic
+      0.73- 0.83 BULLET j420 Homing Swords: 80 magic
+      0.77- 0.87 BULLET j425 Homing Swords: 80 magic
+      0.80- 0.90 BULLET j420 Homing Swords: 80 magic
+      0.83- 0.93 BULLET j420 Homing Swords: 80 magic
+      0.87- 0.97 BULLET j425 Homing Swords: 80 magic
+      0.90- 1.00 BULLET j420 Homing Swords: 80 magic
+      1.33- 1.67 SPFX 46
+      1.73- 1.80 PARRY
+      1.73- 1.90 HIT j252 Sickle: 230 physical
+      2.13- 2.23 SPFX 13812
+      2.23- 4.33 CANCEL
+* a001_3024  ~3.00s
+      0.00- 1.50 SPFX 5039
+      0.00- 3.00 SPFX 5843
+      0.33- 0.73 SPFX 46
+      0.80- 0.90 BULLET j430 X Soul Dart: 150 magic
+      0.80- 0.90 BULLET j431 X Soul Dart: 150 magic
+      1.03- 1.13 SPFX 13816
+      1.13- 3.00 CANCEL
+* a001_3025  ~3.50s
+      0.00- 3.00 SPFX 5039
+      0.00- 3.50 SPFX 5843
+      1.00- 1.60 SPFX 46
+      1.67- 1.77 BULLET j440 Homing Swords: 80 magic
+      1.70- 1.80 BULLET j445 Homing Swords: 80 magic
+      1.73- 1.83 BULLET j440 Homing Swords: 80 magic
+      1.77- 1.87 BULLET j445 Homing Swords: 80 magic
+      1.80- 1.90 BULLET j440 Homing Swords: 80 magic
+      1.83- 1.93 BULLET j440 Homing Swords: 80 magic
+      1.87- 1.97 BULLET j445 Homing Swords: 80 magic
+      1.90- 2.00 BULLET j440 Homing Swords: 80 magic
+      2.90- 3.00 SPFX 13816
+      3.00- 3.50 CANCEL
+* a001_3026  ~3.83s
+      0.00- 2.67 SPFX 5039
+      0.00- 3.83 SPFX 5843
+      0.50- 0.73 SPFX 46
+      0.50- 1.83 HIT j905 Obj: 0
+      0.80- 0.90 BULLET j450 Jumping X Soul Dart: 150 magic
+      0.80- 0.90 BULLET j451 Jumping X Soul Dart: 150 magic
+      3.00- 3.83 CANCEL
+* a001_3027  ~3.83s
+      0.00- 2.83 SPFX 5039
+      0.00- 3.83 SPFX 5843
+      0.50- 1.83 HIT j905 Obj: 0
+      0.83- 1.60 SPFX 46
+      1.67- 1.77 BULLET j460 Homing Swords: 80 magic
+      1.70- 1.80 BULLET j465 Homing Swords: 80 magic
+      1.73- 1.83 BULLET j460 Homing Swords: 80 magic
+      1.77- 1.87 BULLET j465 Homing Swords: 80 magic
+      1.80- 1.90 BULLET j460 Homing Swords: 80 magic
+      1.83- 1.93 BULLET j460 Homing Swords: 80 magic
+      1.87- 1.97 BULLET j465 Homing Swords: 80 magic
+      1.90- 2.00 BULLET j460 Homing Swords: 80 magic
+      3.17- 3.83 CANCEL
+* a001_3028  ~4.83s
+      0.00- 4.00 SPFX 5039
+      0.00- 4.83 SPFX 5843
+      0.67- 2.33 SPFX 46
+      2.40- 2.50 BULLET j470 Bullet: 400 magic
+      2.40- 2.50 BULLET j472 Bullet: 400 magic
+      2.40- 2.50 SPFX 13805
+      4.33- 4.83 CANCEL
+* a001_3029  ~5.00s
+      0.00- 3.67 SPFX 5039
+      0.00- 4.83 SPFX 5843
+      0.50- 2.67 HIT j905 Obj: 0
+      0.67- 1.93 SPFX 46
+      2.00- 2.10 BULLET j480 Bullet: 400 magic
+      2.00- 2.10 BULLET j482 Bullet: 400 magic
+      2.00- 2.10 SPFX 13805
+      4.00- 4.83 CANCEL
+
+Animation ids in the AI scripts that this character does not have: 3014
