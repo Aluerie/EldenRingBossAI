@@ -16,7 +16,7 @@
 Grouped by session; bosses on one line share a model or a script. `bossai.tools boss <name>` finds the model.
 
 1. - [x] Margit
-   - [ ] Mohg, Lord of Blood and Mohg, the Omen (c4800)
+   - [x] Mohg, Lord of Blood and Mohg, the Omen (c4800)
 2. - [ ] Godfrey (Golden Shade, c4720); Godfrey, First Elden Lord and Hoarah Loux (c4720, c4721)
 3. - [ ] Godskin Noble; Godskin Duo (Noble and Apostle)
 4. - [ ] Royal Knight Loretta and Loretta, Knight of the Haligtree (c3252)
@@ -30,6 +30,11 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 ## 🦯 Margit
 
 - [ ] Check in game that a projectile doesn't make him drop a walk and run: his walks lack the marker (SpEffect 16233) the script waits for.
+
+## 🩸 Mohg
+
+- [ ] Check in game what the phase change's three cries do to you. By their params, SpEffects 10660–10662 take 40%, 40% and 50% of your HP and build up 999 blood loss, but their target fields are off (all of them for 10662).
+- [ ] Find what state 440 is: SpEffects 10665–10667, the cries' second effect on you, only work under it.
 
 ## 🌌 Astel
 

@@ -1,0 +1,80 @@
+id	name
+31	Behavior - Counter Frames
+35
+36
+50
+54
+55
+89	HKS - Unk Toughness Increase
+441
+1000
+3000	[Item] Full Heal
+3039
+5016
+5037
+5080
+5300	No Stag
+5360	No Stag
+5851
+5855
+5980
+6090
+6091
+6097
+7130	Area Scaling - Tier 14 (Moonlight Altar / Leyndell Sewers)
+7180	Area Scaling - Tier 19 (Haligtree Roots)
+9600
+9601
+9602
+9910
+10555
+10600
+10601
+10602
+10603
+10604
+10605
+10606
+10607
+10608
+10610
+10611
+10612
+10620
+10630
+10631	Mohg Phase 2 - Animation Offset +1m
+10635
+10636
+10637
+10640
+10641
+10642
+10643
+10645
+10646
+10647
+10648
+10655
+10656
+10657
+10669
+10680
+10695
+16454
+16455
+16456
+16482	Fallingstar Beast - Ground AoE Alert
+17603	(Gargoyles) Evading Backwards - Don't Take Certain Actions
+17635	(Gargoyles) Evading Sideways - Don't Take Certain Actions
+30050	NPC: Cure Sleep
+90000	NPC: Disable Poison
+90010	NPC: Disable Scarlet Rot
+90020	NPC: Disable Blood Loss
+90030	NPC: Disable Death Blight
+90040	NPC: Disable Frostbite
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95001
+95010

@@ -283,3 +283,42 @@ speffect:513000_battle:20010695,he comes back from the serpent's a3000 or a3002;
 speffect:513000_battle:20010697,follow-up point of a3015
 speffect:513000_battle:20010698,"follow-up point of a3023 after a fan of fire, phase 2"
 speffect:513000_battle:20010699,"follow-up point of a3024 after a fan of fire, phase 2"
+speffect:480000_battle:10555,"read by the backing away (A23), then unused"
+speffect:480000_battle:10600,follow-up point of the slash a3013
+speffect:480000_battle:10601,"follow-up point of the leaps back a3022, a3028: the long rush a3034"
+speffect:480000_battle:10602,follow-up point of the quick slash a3006
+speffect:480000_battle:10603,"follow-up point of a3007, a3008, a3010"
+speffect:480000_battle:10604,"follow-up point of the slashes a3012, a3013 and the blood pool a3017"
+speffect:480000_battle:10605,follow-up point of the long rush a3034
+speffect:480000_battle:10606,follow-up point of the backstep slash a3026 (phase 2 only)
+speffect:480000_battle:10607,"follow-up point of the charges a3020, a3031"
+speffect:480000_battle:10608,"follow-up point of the slash and thrust a3029: the lunging thrust a3030, beyond 7 m"
+speffect:480000_battle:10610,"he walked back or strafed: no backing away or strafing for 5 s"
+speffect:480000_battle:10611,he walked back: no backing away for 10 s
+speffect:480000_battle:10612,he strafed: no strafing for 10 s
+speffect:480000_battle:10620,"would start the leap back or the charging thrust, but only a3036 sends it and nothing plays a3036"
+speffect:480000_battle:10630,"phase 2 is on (Lord of Blood): his phase 2 table, always running, +10% attack"
+speffect:480000_battle:10631,"his weapon is on fire (phase 2): animation group a001_, and 6 m more range on his checks"
+speffect:480000_battle:10635,"Mohg, the Omen: his own table, no marks or phase change"
+speffect:480000_battle:10640,the marks can start: every Mohg row starts with it
+speffect:480000_battle:10641,first mark given (HP below 90%)
+speffect:480000_battle:10642,second mark given (HP below 70%)
+speffect:480000_battle:10643,"third mark given (HP below 50%): the phase change comes next"
+speffect:480000_battle:10645,first cry of the phase change: the event script hurts you
+speffect:480000_battle:10646,second cry of the phase change: the event script hurts you
+speffect:480000_battle:10647,third cry of the phase change: the event script hurts you
+speffect:480000_battle:10648,"end of the phase change: the event script puts a visual effect on you (10653)"
+speffect:480000_battle:10649,"observed, but nothing gives it"
+speffect:480000_battle:16454,"sent by the blood launch a3014 and the blood pool a3016, but nothing answers it"
+speffect:480000_battle:16456,"follow-up point of the hand explosion a3011"
+speffect:480000_battle:16482,"observed, but nothing answers it"
+speffect:480000_battle:5037,"observed, but nothing answers it"
+speffect:480000_battle:17603,he is strafing: a hit stops the strafe
+named:480000_battle:Attack_Cnt,"attacks since his last strafe: more weight to backing away and strafing"
+named:480000_battle:c4800_DashRate,"chance in % to run when he approaches: 0, or 100 in phase 2"
+named:480000_battle:c4800_enchDist,"range added to his checks: 0, or 6 with his weapon on fire"
+named:480000_battle:c4800flag_surrender,never set: read once and thrown away
+number:480000_battle:3,"side of his last strafe (1, 2), or 0 after an attack"
+number:480000_battle:4,never read
+number:480000_battle:10,never read
+number:480000_battle:15,never read

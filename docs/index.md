@@ -22,6 +22,7 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - [[Malenia|🦋 Malenia, Blade of Miquella]]
 - [[Messmer|🐍 Messmer the Impaler]]
 - [[Midra|🔥 Midra, Lord of Frenzied Flame]]
+- [[Mohg|🩸 Mohg, Lord of Blood and Mohg, the Omen]]
 - [[Radagon|🔨 Radagon of the Golden Order]]
 - [[Radahn|☄️ Promised Consort Radahn]]
 - [[Rellana|🌙 Rellana, Twin Moon Knight]]

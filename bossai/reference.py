@@ -79,6 +79,8 @@ ATTACK_GOALS = {
 # Scripts write 999 or 9999 for "no range check".
 NO_RANGE = 999
 RADIUS = re.compile(r"\b\w+:GetMapHitRadius\(TARGET_SELF\)")
+# A named slot read inside a distance: ai:GetStringIndexedNumber("c4800_enchDist").
+SLOT_READ = re.compile(r'\b\w+:GetStringIndexedNumber\("(\w+)"\)')
 # With this failure option a failed goal lets the next subgoal play anyway.
 GO_ON = "AI_GOAL_FAILED_END_OPT__PARENT_NEXT_SUB_GOAL"
 
@@ -299,21 +301,21 @@ class Reference:
             return ""
         # [goal, life, animation, target, successDist, ...]
         args = call_args(line, m.start() + len("AddSubGoal"))
-        parts = []
+        parts, ranges = [], []
         if len(args) > 4:
             dist = RADIUS.sub("r", self.expr(name, args[4], n).strip("`"))
             # 9999, or 999 - r: no range check either way.
             lead = re.match(r"\d+(?:\.\d+)?", dist)
             if not (lead and float(lead[0]) >= NO_RANGE):
-                value = arith(dist, self.radius)
-                if value is not None:
-                    parts.append(f"≤{value:g} m")
+                values = [arith(case, self.radius) for case in self.slot_cases(dist)]
+                if None not in values:
+                    ranges = [f"≤{v:g} m" for v in dict.fromkeys(values)]
                 elif re.fullmatch(r"[A-Za-z_]\w*", dist) and not any(
                     re.search(rf"\b{dist}\s*=[^=]", t) for t in self.s.lines
                 ):
-                    parts.append("≤? m")  # a global nothing sets, such as Margit's SuccessDist
+                    ranges = ["≤? m"]  # a global nothing sets, such as Margit's SuccessDist
                 else:
-                    parts.append("≤" + re.sub(r"\s*([-+])\s*", r"\1", dist))
+                    ranges = ["≤" + re.sub(r"\s*([-+])\s*", r"\1", dist)]
         angle = ATTACK_GOALS[goal]
         if angle is None:
             angle = self.expr(name, args[7], n).strip("`") if len(args) > 7 else "0"
@@ -322,7 +324,23 @@ class Reference:
             parts.append("in front")
         elif angle not in ("180", "360"):
             parts.append(f"within {angle}° of his front")
-        return ", ".join(parts)
+        # A range that depends on a named slot is one check per value the slot can hold, as alternatives.
+        return " / ".join(", ".join([rng, *parts]) for rng in ranges) if ranges else ", ".join(parts)
+
+    def slot_cases(self, dist):
+        """The distance text once per value of the named slot it reads (Mohg's c4800_enchDist is 0, or 6 in
+        phase 2), when the scripts only ever set that slot to plain numbers; else the text as it is."""
+        m = SLOT_READ.search(dist)
+        if not m:
+            return [dist]
+        values = []
+        for line in self.s.lines:
+            for v in re.finditer(rf'SetStringIndexedNumber\("{re.escape(m[1])}",\s*([^)]*)\)', line):
+                if not re.fullmatch(r"-?\d+(?:\.\d+)?", v[1].strip()):
+                    return [dist]
+                values.append(v[1].strip())
+        cases = [SLOT_READ.sub(value, dist, count=1) for value in dict.fromkeys(values)]
+        return [c for case in cases for c in self.slot_cases(case)] or [dist]
 
     def followed(self, name, n):
         """Whether another subgoal plays after the one on line n: one later in its block, or after the block,

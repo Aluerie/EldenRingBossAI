@@ -99,7 +99,9 @@ def signal(script: str, signals: str, top: float, step: float, runs: int, **kw) 
     sim, cfg = setup(script, runs, **kw)
     for sig in ints(signals):
         click.echo(f"== {sig}")
-        for a, b, key in sweep(sim, step, top, **(cfg | {"me": (sig, *cfg["me"]), "int": (ACTIVATE_SPEFFECT,)})):
+        # The signal is on him (HasSpecialEffectId) and is what activated (GetSpecialEffectActivateInterruptId).
+        fired = {"me": (sig, *cfg["me"]), "sig": (sig,), "int": (ACTIVATE_SPEFFECT,)}
+        for a, b, key in sweep(sim, step, top, **(cfg | fired)):
             click.echo(f"  {a:g}-{b:g} m: {key}")
         report(sim)
 
