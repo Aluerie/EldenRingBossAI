@@ -1,0 +1,124 @@
+"""Ask a battle script what it does: uv run --no-project --python 3.13 --with lupa --with click python -m bossai.sim
+
+SCRIPT is a cXXXX id (its script in bossai/out/) or a path to a decompiled *_battle.lua.
+"""
+
+import click
+
+from bossai.sim import Sim, find_script, show, sweep
+
+ACTIVATE_SPEFFECT = "INTERUPT_ActivateSpecialEffect"
+
+
+def ints(text: str) -> tuple[int, ...]:
+    return tuple(int(x) for x in text.split(",") if x)
+
+
+def floats(text: str) -> tuple[float, ...]:
+    return tuple(float(x) for x in text.split(",") if x)
+
+
+def slots(text: str) -> dict[int, float]:
+    return {int(k): float(v) for k, v in (x.split("=") for x in text.split(",") if x)}
+
+
+def state(f):
+    """The options every command shares."""
+    for opt in reversed([
+        click.option("--me", default="", help="SpEffects on him, comma-separated (phase flags, cooldowns)."),
+        click.option("--you", default="", help="SpEffects on you, comma-separated (90: you are getting up)."),
+        click.option("--hp", default=1.0, help="His HP rate, 0 to 1."),
+        click.option("--ang", default=0.0, help="Your angle from his front: 0 in front, 90 right, 180 behind."),
+        click.option("--num", default="", help="His numbered slots: 0=1,2=1."),
+        click.option("--runs", default=1000, help="Runs per answer."),
+    ]):
+        f = opt(f)
+    return f
+
+
+def setup(script: str, runs: int, me: str, you: str, hp: float, ang: float, num: str) -> tuple[Sim, dict]:
+    sim = Sim(find_script(script), runs)
+    return sim, {"me": ints(me), "you": ints(you), "hp": hp, "ang": ang, "num": slots(num)}
+
+
+def report(sim: Sim) -> None:
+    if sim.errors:
+        click.echo(f"  script errors: {sim.errors}")
+
+
+@click.group()
+def main() -> None:
+    """Run a decompiled battle script against a fake AI and print the odds of what it does."""
+
+
+@main.command()
+@click.argument("script")
+@click.option("--d", "dists", default="1,3,5,7,9,12,16,20,30", help="Distances to try, comma-separated.")
+@state
+def weights(script: str, dists: str, runs: int, **kw) -> None:
+    """The weights Activate gives each act at each distance, and their shares."""
+    sim, cfg = setup(script, runs, **kw)
+    for d in floats(dists):
+        w = {k: v for k, v in sim.weights(d=d, **cfg).items() if v}
+        total = sum(w.values()) or 1
+        click.echo(
+            f"{d:>5g} m  "
+            + "  ".join(f"A{a}:{v:g} ({100 * v / total:.0f}%)" for a, v in sorted(w.items(), key=lambda x: -x[1]))
+        )
+    if sim.undefined or sim.unknown:
+        click.echo(f"undefined globals: {sorted(sim.undefined)}; unknown ai methods: {sorted(sim.unknown)}")
+
+
+@main.command("act")
+@click.argument("script")
+@click.argument("acts", default="")
+@click.option("--d", "dists", default="3,12", help="Distances to try, comma-separated.")
+@state
+def act_(script: str, acts: str, dists: str, runs: int, **kw) -> None:
+    """What each act queues (all of 1-60 by default), and the follow-up signals it switches on."""
+    sim, cfg = setup(script, runs, **kw)
+    for i in ints(acts) or range(1, 61):
+        for d in floats(dists):
+            try:
+                out = sim.act(i, d=d, **cfg)
+            except Exception:
+                break  # no such act
+            seen = sorted(set().union(*sim.observed.values())) if sim.observed else []
+            click.echo(f"A{i} at {d:g} m: {show(out)}" + (f"  observes {seen}" if seen else ""))
+            report(sim)
+
+
+@main.command("signal")
+@click.argument("script")
+@click.argument("signals")
+@click.option("--top", default=25.0, help="Farthest distance.")
+@click.option("--step", default=0.5, help="Distance step.")
+@state
+def signal(script: str, signals: str, top: float, step: float, runs: int, **kw) -> None:
+    """Interrupt's answer to follow-up SIGNALS (SpEffects, comma-separated), by distance band."""
+    sim, cfg = setup(script, runs, **kw)
+    for sig in ints(signals):
+        click.echo(f"== {sig}")
+        for a, b, key in sweep(sim, step, top, **(cfg | {"me": (sig, *cfg["me"]), "int": (ACTIVATE_SPEFFECT,)})):
+            click.echo(f"  {a:g}-{b:g} m: {key}")
+        report(sim)
+
+
+@main.command("interrupt")
+@click.argument("script")
+@click.argument("kinds")
+@click.option("--top", default=25.0, help="Farthest distance.")
+@click.option("--step", default=0.5, help="Distance step.")
+@state
+def interrupt(script: str, kinds: str, top: float, step: float, runs: int, **kw) -> None:
+    """Interrupt's answer to other KINDS (Shoot, FindAttack, Damaged...: comma-separated), by distance band."""
+    sim, cfg = setup(script, runs, **kw)
+    for kind in kinds.split(","):
+        click.echo(f"== {kind}")
+        for a, b, key in sweep(sim, step, top, **(cfg | {"int": (f"INTERUPT_{kind}",)})):
+            click.echo(f"  {a:g}-{b:g} m: {key}")
+        report(sim)
+
+
+if __name__ == "__main__":
+    main()
