@@ -1,0 +1,345 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~3.03s
+      0.00- 1.33 SPFX 5039
+      0.50- 0.70 SPFX 46
+      0.77- 0.90 HIT j100 : 230 physical
+      0.93- 1.03 SPFX 5025
+      1.03- 2.33 CANCEL
+* a3002  ~4.00s
+      0.00- 2.00 SPFX 5039
+      0.83- 1.07 SPFX 46
+      1.13- 1.23 HIT j110 : 200 physical
+      1.47- 1.60 HIT j111 : 200 physical
+      1.50- 1.60 SPFX 5026
+      1.60- 2.83 CANCEL
+* a3004  ~4.00s
+      0.00- 2.50 SPFX 5039
+      1.00- 1.13 SPFX 46
+      1.20- 1.47 HIT j120 : 250 physical
+      1.37- 1.47 SPFX 5027
+      1.47- 3.33 CANCEL
+* a3005  ~2.67s
+      0.00- 1.97 SPFX 5039
+      1.17- 1.40 SPFX 46
+      1.47- 1.63 HIT j130 : 310 physical
+      1.60- 1.70 BULLET j140 Bullet - Stomp: 200 physical
+      1.87- 1.97 SPFX 5028
+      1.97- 2.67 CANCEL
+* a3006  ~3.50s
+      0.00- 2.50 SPFX 5039
+      1.17- 1.30 SPFX 46
+      1.37- 1.47 HIT j150 : 350 physical
+      1.43- 1.53 BULLET j160 Bullet: 210 physical
+      2.83- 3.50 CANCEL
+* a3007  ~4.00s
+      0.00- 2.33 SPFX 5039
+      1.17- 1.37 SPFX 46
+      1.43- 1.57 HIT j170 : 310 physical
+      1.90- 2.00 SPFX 5029
+      2.00- 3.33 CANCEL
+* a3008  ~4.00s
+      0.00- 1.50 SPFX 5039
+      0.67- 0.87 SPFX 46
+      0.93- 1.07 HIT j180 : 210 physical
+      1.23- 1.33 SPFX 5030
+      1.33- 2.50 CANCEL
+* a3010  ~7.83s
+      0.00- 6.33 SPFX 5039
+      0.67- 7.83 CANCEL
+      1.83- 2.13 SPFX 46
+      2.20- 2.27 HIT j190 : 160 physical
+      2.53- 2.63 HIT j191 : 160 physical
+      2.83- 2.97 HIT j192 : 160 physical
+      3.27- 3.43 SPFX 46
+      3.50- 3.57 HIT j193 : 160 physical
+      3.77- 3.90 HIT j194 : 160 physical
+      4.20- 4.30 HIT j195 : 160 physical
+      4.63- 4.77 SPFX 46
+      4.83- 5.03 HIT j196 : 250 physical
+      5.67- 5.77 SPFX 5032
+* a3011  ~4.00s
+      0.00- 1.67 SPFX 5039
+      0.67- 0.87 SPFX 46
+      0.93- 1.17 HIT j200 : 260 physical
+      1.40- 1.50 SPFX 5033
+      1.50- 2.67 CANCEL
+* a3012  ~4.73s
+      0.00- 2.47 SPFX 5039
+      1.33- 1.57 SPFX 46
+      1.63- 1.73 HIT j210 : 280 physical
+      1.70- 1.80 BULLET j220 Bullet: 190 physical
+      2.07- 2.17 SPFX 5034
+      2.17- 3.83 CANCEL
+* a3013  ~4.00s
+      0.00- 2.33 SPFX 5039
+      1.00- 1.23 SPFX 46
+      1.30- 1.40 HIT j230 : 280 physical
+      1.90- 2.00 SPFX 5035
+      2.00- 3.50 CANCEL
+* a3016  ~4.00s
+      0.00- 2.33 SPFX 5039
+      1.17- 1.37 SPFX 46
+      1.43- 1.53 HIT j240 : 130 physical
+      2.67- 3.67 CANCEL
+* a3017  ~5.00s
+      0.00- 3.33 SPFX 5039
+      1.83- 2.00 SPFX 46
+      2.07- 2.13 HIT j250 : 130 physical
+      3.67- 5.00 CANCEL
+* a3018  ~4.00s
+      0.00- 1.17 SPFX 5039
+      0.50- 0.67 SPFX 46
+      0.73- 0.83 HIT j260 : 310 physical
+      0.80- 0.90 BULLET j270 Bullet: 200 physical
+      1.07- 1.17 SPFX 5036
+      1.17- 2.17 CANCEL
+* a3019  ~4.00s
+      0.00- 2.50 SPFX 5039
+      1.33- 1.57 SPFX 46
+      1.63- 1.70 HIT j280 : 130 physical
+      2.83- 4.00 CANCEL
+* a3020  ~4.17s
+      0.00- 3.00 SPFX 5039
+      1.00- 1.27 SPFX 46
+      1.33- 1.40 HIT j290 : 130 physical
+      3.33- 4.17 CANCEL
+* a3022  ~9.33s
+      0.00- 9.33 SPFX 5039
+      3.67- 3.83 SPFX 46
+      3.90- 4.00 HIT j300 : 320 physical
+      3.97- 4.07 BULLET j310 Bullet: 130 physical
+      3.97- 4.07 BULLET j600 HUGE 50: 140 physical
+      3.97- 4.07 SPFX 5401 Animation Offset +1m - Generic
+      3.97- 4.07 SPFX 12290 Godfrey/Hoarah Loux Phase 2 - VFX
+      5.67- 5.93 SPFX 46
+      6.00- 6.10 HIT j301 : 320 physical
+      6.07- 6.17 BULLET j311 ?: no damage
+      6.07- 6.17 BULLET j600 HUGE 50: 140 physical
+      8.40- 8.50 SPFX 5037
+      8.50- 9.33 CANCEL
+* a3024  ~4.00s
+      0.00- 2.33 SPFX 5039
+      0.83- 1.10 SPFX 46
+      1.17- 1.27 HIT j330 : 200 physical
+      1.60- 1.70 HIT j331 : 200 physical
+      1.90- 2.00 SPFX 5038
+      2.00- 3.33 CANCEL
+* a3026  ~3.00s
+      0.00- 1.83 SPFX 5039
+      0.67- 0.93 SPFX 46
+      1.00- 1.07 HIT j340 keek: 270 physical
+      1.57- 1.67 SPFX 12230
+      1.67- 3.00 CANCEL
+* a3030  ~4.33s
+      0.00- 2.50 SPFX 5039
+      1.00- 1.13 SPFX 46
+      1.20- 1.30 BULLET j350 Bullet - Roar: no damage
+      1.73- 1.83 SPFX 12231
+      1.83- 4.33 CANCEL
+* a3031  ~4.50s
+      0.00- 3.50 SPFX 5039
+      1.17- 1.40 SPFX 46
+      1.47- 1.57 HIT j360 : 310 physical
+      1.53- 1.63 BULLET j370 Bullet: 190 physical
+      1.97- 2.07 SPFX 12232
+      2.07- 4.50 CANCEL
+* a3032  ~5.33s
+      0.00- 4.17 SPFX 5039
+      0.67- 0.97 SPFX 46
+      1.03- 1.13 HIT j380 : 200 physical
+      1.47- 1.53 SPFX 46
+      1.60- 1.70 HIT j381 : 200 physical
+      3.00- 3.27 SPFX 46
+      3.33- 3.43 HIT j382 : 310 physical
+      3.40- 3.50 BULLET j390 Bullet: 200 physical
+      3.73- 3.83 SPFX 12233
+      3.83- 5.33 CANCEL
+* a3033  ~4.67s
+      0.00- 3.17 SPFX 5039
+      1.83- 2.10 SPFX 46
+      2.17- 2.33 HIT j400 : 130 physical
+      3.50- 4.50 CANCEL
+* a3034  ~3.20s
+      0.00- 1.67 SPFX 5039
+      0.67- 0.90 SPFX 46
+      0.97- 1.07 HIT j410 : 250 physical
+      1.03- 1.13 BULLET j420 Bullet: 200 physical
+      1.23- 1.33 SPFX 12234
+      1.33- 3.17 CANCEL
+* a3035  ~4.87s
+      0.00- 3.83 SPFX 5039
+      1.27- 1.50 SPFX 46
+      1.57- 1.67 HIT j430 : 250 physical
+      1.63- 1.73 BULLET j431 Bullet: 200 physical
+      2.23- 2.47 SPFX 46
+      2.53- 2.67 HIT j432 : 280 physical
+      2.73- 2.83 SPFX 12235
+      2.83- 4.83 CANCEL
+      3.63- 3.73 SPFX 12239
+* a3036  ~4.33s
+      0.00- 3.33 SPFX 5039
+      1.20- 1.43 SPFX 46
+      1.50- 1.60 HIT j440 : 280 physical
+      1.57- 1.67 BULLET j441 Bullet: 190 physical
+      1.90- 2.00 SPFX 12236
+      2.00- 4.33 CANCEL
+* a3037  ~3.50s
+      0.00- 2.33 SPFX 5039
+      0.93- 1.17 SPFX 46
+      1.23- 1.33 HIT j450 : 250 physical
+      1.30- 1.40 BULLET j451 Bullet: 200 physical
+      1.57- 1.67 SPFX 12237
+      1.67- 3.50 CANCEL
+* a3038  ~7.50s
+      0.00- 6.67 SPFX 5039
+      0.67- 1.50 SPFX 12298
+      1.33- 1.57 SPFX 46
+      1.63- 1.73 HIT j460 : 320 physical
+      1.70- 1.80 BULLET j470 Bullet: 120 physical
+      2.47- 2.70 SPFX 46
+      2.77- 2.87 HIT j461 : 320 physical
+      2.83- 2.93 BULLET j471 Bullet: 120 physical
+      2.83- 2.93 BULLET j480 Bullet: 320 physical
+      5.00- 5.23 SPFX 46
+      5.30- 5.40 HIT j462 : 320 physical
+      5.30- 5.40 BULLET j472 Bullet: 320 physical
+      6.40- 6.50 SPFX 12238
+      6.40- 6.50 SPFX 12294
+      6.50- 7.50 CANCEL
+  a4100  ~10.67s
+      6.00- 6.83 CANCEL
+  a4101  ~6.17s
+      5.33- 6.17 CANCEL
+  a4110  ~10.67s
+      4.67- 5.67 CANCEL
+  a4111  ~1.83s
+      1.17- 1.83 CANCEL
+  a4120  ~10.67s
+      6.00- 6.83 CANCEL
+  a4121  ~6.17s
+      5.33- 6.17 CANCEL
+  a5000  ~4.00s
+      0.50- 1.17 CANCEL
+  a5001  ~4.00s
+      0.50- 1.17 CANCEL
+  a5002  ~4.00s
+      0.83- 1.83 CANCEL
+  a5003  ~4.00s
+      0.83- 1.83 CANCEL
+* a6000  ~1.83s
+      0.00- 0.67 SPFX 5039
+      1.00- 1.83 CANCEL
+* a6001  ~4.00s
+      0.00- 0.67 SPFX 5039
+      1.00- 1.83 CANCEL
+* a6002  ~1.90s
+      0.00- 0.83 SPFX 5039
+      1.17- 1.83 CANCEL
+* a6003  ~1.90s
+      0.00- 0.83 SPFX 5039
+      1.17- 1.83 CANCEL
+  a7000  ~4.00s
+  a7400  ~4.00s
+      0.50- 3.00 CANCEL
+  a8700  ~4.83s
+      0.00- 4.83 SPFX 50
+      0.83- 3.33 SPFX 36
+      4.33- 4.83 CANCEL
+  a9000  ~0.10s
+  a9500  ~0.00s
+  a10000  ~6.07s
+  a10001  ~0.03s
+  a11060  ~6.00s
+      0.00- 3.33 SPFX 441
+      5.33- 6.00 CANCEL
+  a11061  ~4.37s
+  a11070  ~6.17s
+      0.00- 3.00 SPFX 441
+      5.33- 6.17 CANCEL
+  a11071  ~3.53s
+  a12020  ~3.97s
+      0.00- 0.10 SPFX 5855
+      0.00- 0.10 SPFX 30050 NPC: Cure Sleep
+      0.00- 2.67 SPFX 5039
+      0.00- 3.83 SPFX 54
+      3.33- 3.83 CANCEL
+* a20020  ~5.57s
+      0.00- 3.83 SPFX 5039
+      2.13- 2.30 SPFX 46
+      2.37- 2.47 HIT j250 : 130 physical
+      4.17- 5.33 CANCEL
+  a41000  ~0.00s
+  a41001  ~0.00s
+  a41002  ~0.00s
+* a001_3005  ~2.67s
+      0.00- 1.97 SPFX 5039
+      1.17- 1.40 SPFX 46
+      1.47- 1.63 HIT j130 : 310 physical
+      1.60- 1.70 BULLET j600 HUGE 50: 140 physical
+      1.87- 1.97 SPFX 5028
+      1.97- 2.67 CANCEL
+* a001_3018  ~4.00s
+      0.00- 1.17 SPFX 5039
+      0.50- 0.67 SPFX 46
+      0.50- 0.67 SPFX 46
+      0.73- 0.83 HIT j260 : 310 physical
+      0.80- 0.90 BULLET j600 HUGE 50: 140 physical
+      1.07- 1.17 SPFX 5036
+      1.17- 2.17 CANCEL
+* a001_3032  ~5.33s
+      0.00- 4.17 SPFX 5039
+      0.67- 0.97 SPFX 46
+      1.03- 1.13 HIT j380 : 200 physical
+      1.47- 1.53 SPFX 46
+      1.60- 1.70 HIT j381 : 200 physical
+      3.00- 3.27 SPFX 46
+      3.33- 3.43 HIT j382 : 310 physical
+      3.40- 3.50 BULLET j600 HUGE 50: 140 physical
+      3.73- 3.83 SPFX 12233
+      3.83- 5.33 CANCEL
+* a001_3034  ~4.00s
+      0.00- 1.67 SPFX 5039
+      0.67- 0.90 SPFX 46
+      0.97- 1.07 HIT j410 : 250 physical
+      1.03- 1.13 BULLET j600 HUGE 50: 140 physical
+      1.23- 1.33 SPFX 12234
+      1.33- 3.17 CANCEL
+* a001_3035  ~4.83s
+      0.00- 3.83 SPFX 5039
+      1.27- 1.50 SPFX 46
+      1.57- 1.67 HIT j430 : 250 physical
+      1.63- 1.73 BULLET j600 HUGE 50: 140 physical
+      2.23- 2.47 SPFX 46
+      2.53- 2.67 HIT j432 : 280 physical
+      2.73- 2.83 SPFX 12235
+      2.83- 4.83 CANCEL
+      3.63- 3.73 SPFX 12239
+* a001_3037  ~3.50s
+      0.00- 2.33 SPFX 5039
+      0.93- 1.17 SPFX 46
+      1.23- 1.33 HIT j450 : 250 physical
+      1.30- 1.40 BULLET j600 HUGE 50: 140 physical
+      1.57- 1.67 SPFX 12237
+      1.67- 3.50 CANCEL
+* a001_3038  ~7.50s
+      0.00- 6.67 SPFX 5039
+      0.67- 1.50 SPFX 12298
+      1.33- 1.57 SPFX 46
+      1.63- 1.73 HIT j460 : 320 physical
+      1.70- 1.80 BULLET j470 Bullet: 120 physical
+      1.70- 1.80 BULLET j600 HUGE 50: 140 physical
+      2.47- 2.70 SPFX 46
+      2.77- 2.87 HIT j461 : 320 physical
+      2.83- 2.93 BULLET j471 Bullet: 120 physical
+      2.83- 2.93 BULLET j480 Bullet: 320 physical
+      2.83- 2.93 BULLET j600 HUGE 50: 140 physical
+      5.00- 5.23 SPFX 46
+      5.30- 5.40 HIT j462 : 320 physical
+      5.30- 5.40 BULLET j472 Bullet: 320 physical
+      6.40- 6.50 SPFX 12238
+      6.40- 6.50 SPFX 12294
+      6.50- 7.50 CANCEL

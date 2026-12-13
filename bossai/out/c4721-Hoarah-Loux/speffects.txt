@@ -1,0 +1,58 @@
+id	name
+31	Behavior - Counter Frames
+36
+46
+50
+54
+441
+1000
+3000	[Item] Full Heal
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5033
+5034
+5035
+5036
+5037
+5038
+5039
+5110	PLAN_SP_EFFECT_ANIME_SLEEPING
+5300	No Stag
+5360	No Stag
+5400
+5401	Animation Offset +1m - Generic
+5800
+5851
+5855
+5980
+6000	Enemy - Pushed by Rolls
+6001
+6002
+6003
+7160	Area Scaling - Tier 17 (Consecrated Snowfield)
+12230
+12231
+12232
+12233
+12234
+12235
+12236
+12237
+12238
+12239
+12290	Godfrey/Hoarah Loux Phase 2 - VFX
+12294
+12298
+30050	NPC: Cure Sleep
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90400
+95000
+95010

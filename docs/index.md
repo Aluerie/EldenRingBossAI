@@ -19,6 +19,7 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - [[Margit|🦯 Margit, the Fell Omen]]
 - [[Morgott|👑 Morgott, the Omen King]]
 - [[Astel|🌌 Astel, Naturalborn of the Void and Stars of Darkness]]
+- [[Godfrey|🦁 Godfrey, First Elden Lord, Hoarah Loux and the Golden Shade]]
 - [[Malenia|🦋 Malenia, Blade of Miquella]]
 - [[Messmer|🐍 Messmer the Impaler]]
 - [[Midra|🔥 Midra, Lord of Frenzied Flame]]

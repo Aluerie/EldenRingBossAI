@@ -1,0 +1,75 @@
+id	name
+31	Behavior - Counter Frames
+36
+46
+50
+54
+441
+1000
+3000	[Item] Full Heal
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5033
+5034
+5035
+5036
+5037
+5038
+5039
+5080
+5081	PLAN_SP_EFFECT_INITIAL_STANDBY
+5110	PLAN_SP_EFFECT_ANIME_SLEEPING
+5300	No Stag
+5360	No Stag
+5400
+5401	Animation Offset +1m - Generic
+5800
+5851
+5855
+5980
+6000	Enemy - Pushed by Rolls
+6002
+6003
+7110	Area Scaling - Tier 12 (Volcano Manor / Deeproot Depths / Nokstella)
+7160	Area Scaling - Tier 17 (Consecrated Snowfield)
+12200
+12201
+12202
+12203
+12204
+12205
+12206
+12207
+12208
+12209
+12210
+12211
+12212
+12213
+12214
+12215
+12216
+12290	Godfrey/Hoarah Loux Phase 2 - VFX
+12291
+12293
+12294
+12295
+12296
+12297
+30050	NPC: Cure Sleep
+90000	NPC: Disable Poison
+90010	NPC: Disable Scarlet Rot
+90020	NPC: Disable Blood Loss
+90030	NPC: Disable Death Blight
+90040	NPC: Disable Frostbite
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90400
+95000
+95010

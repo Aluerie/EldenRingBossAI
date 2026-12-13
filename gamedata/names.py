@@ -10,7 +10,7 @@ from gamedata.params import names
 
 BAR = "Display Boss Health Bar"
 # Models whose health bar names share no words: c2130 is both Margit and Morgott.
-OVERRIDES = {"c2130": "Margit and Morgott"}
+OVERRIDES = {"c2130": "Margit and Morgott", "c4721": "Hoarah Loux"}
 
 
 @cache

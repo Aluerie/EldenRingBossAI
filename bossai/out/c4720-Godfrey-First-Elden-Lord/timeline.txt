@@ -1,0 +1,326 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~4.60s
+      0.00- 2.67 SPFX 5039
+      0.83- 1.03 SPFX 46
+      1.10- 1.20 HIT j100 Axe: 280 physical
+      1.83- 2.03 SPFX 46
+      2.10- 2.30 HIT j101 Axe: 240 physical
+      2.20- 2.30 SPFX 5025
+      2.30- 4.00 CANCEL
+* a3001  ~4.60s
+      0.00- 2.83 SPFX 5039
+      1.00- 1.20 SPFX 46
+      1.27- 1.40 HIT j110 Axe: 250 physical
+      2.00- 2.17 SPFX 46
+      2.23- 2.33 HIT j111 Foot: 250 physical
+      2.30- 2.40 BULLET j112 Bullet - Stomp: 200 physical
+      2.40- 2.50 SPFX 5028
+      2.50- 4.17 CANCEL
+* a3002  ~4.60s
+      0.00- 2.00 SPFX 5039
+      0.67- 0.83 SPFX 46
+      0.90- 1.10 HIT j120 Axe: 260 physical
+      1.27- 1.37 SPFX 5029
+      1.37- 3.50 CANCEL
+* a3003  ~4.60s
+      0.00- 2.00 SPFX 5039
+      1.17- 1.37 SPFX 46
+      1.43- 1.67 HIT j130 Axe: 230 physical
+      1.60- 1.70 SPFX 5030
+      1.70- 3.17 CANCEL
+* a3004  ~4.60s
+      0.00- 2.00 SPFX 5039
+      0.83- 1.03 SPFX 46
+      1.10- 1.20 HIT j140 Axe: 230 physical
+      1.73- 1.83 SPFX 5031
+      1.83- 3.50 CANCEL
+* a3005  ~4.60s
+      0.00- 2.17 SPFX 5039
+      0.67- 0.80 SPFX 46
+      0.87- 0.97 HIT j150 Axe: 260 physical
+      1.20- 1.30 SPFX 5032
+      1.30- 3.67 CANCEL
+* a3007  ~4.60s
+      0.00- 2.83 SPFX 5039
+      1.33- 1.53 SPFX 46
+      1.60- 1.70 HIT j160 Axe: 270 physical
+      3.50- 4.33 CANCEL
+* a3009  ~5.33s
+      0.00- 4.00 SPFX 5039
+      1.00- 1.17 SPFX 46
+      1.23- 1.33 HIT j170 Foot: 250 physical
+      1.30- 1.40 BULLET j172 Bullet: 200 physical
+      2.50- 2.73 SPFX 46
+      2.80- 3.00 HIT j171 Axe: 240 physical
+      3.07- 3.17 SPFX 5034
+      3.17- 5.33 CANCEL
+* a3010  ~4.00s
+      0.00- 2.83 SPFX 5039
+      0.67- 0.90 SPFX 46
+      0.97- 1.07 HIT j180 Axe: 280 physical
+      1.23- 1.37 HIT j181 Axe: 90 physical
+      1.40- 1.53 HIT j181 Axe: 90 physical
+      1.57- 1.70 HIT j181 Axe: 90 physical
+      1.73- 1.87 HIT j181 Axe: 90 physical
+      2.10- 2.23 HIT j182 Axe: 280 physical
+      2.40- 2.50 SPFX 5034
+      2.50- 4.00 CANCEL
+* a3011  ~8.17s
+      0.00- 7.00 SPFX 5039
+      1.67- 1.87 SPFX 46
+      1.93- 2.03 HIT j190 Axe: 320 physical
+      2.00- 2.10 BULLET j192 Bullet: 120 physical
+      3.83- 4.03 SPFX 46
+      4.10- 4.20 BULLET j193 Bullet: 120 physical
+      4.10- 4.20 BULLET j200 Bullet: 320 physical
+      5.83- 6.03 SPFX 46
+      6.10- 6.20 HIT j191 Axe: 320 physical
+      6.10- 6.20 BULLET j194 Bullet - Huge Pullup: 320 physical
+      6.73- 6.83 SPFX 5036
+      6.73- 6.83 SPFX 12294
+      6.83- 8.17 CANCEL
+* a3012  ~3.00s
+      0.00- 1.83 SPFX 5039
+      0.50- 0.73 SPFX 46
+      0.80- 0.90 HIT j220 Axe: 240 physical
+      1.23- 1.33 SPFX 5037
+      1.33- 3.00 CANCEL
+* a3014  ~8.17s
+      0.00- 7.00 SPFX 5039
+      1.67- 1.87 SPFX 46
+      1.93- 2.03 HIT j230 Axe: 320 physical
+      2.00- 2.10 BULLET j192 Bullet: 120 physical
+      3.67- 3.93 SPFX 46
+      4.00- 4.10 BULLET j193 Bullet: 120 physical
+      4.00- 4.10 BULLET j200 Bullet: 320 physical
+      5.67- 5.87 SPFX 46
+      5.93- 6.03 HIT j231 Axe: 320 physical
+      5.93- 6.03 BULLET j194 Bullet - Huge Pullup: 320 physical
+      6.73- 6.83 SPFX 12200
+      6.73- 6.83 SPFX 12294
+      6.83- 7.83 CANCEL
+* a3015  ~5.23s
+      0.00- 3.17 SPFX 5039
+      1.00- 1.23 SPFX 46
+      1.30- 1.40 HIT j240 Axe: 240 physical
+      1.90- 2.00 SPFX 12201
+      2.00- 4.67 CANCEL
+* a3016  ~7.23s
+      0.00- 4.17 SPFX 5039
+      1.00- 1.30 SPFX 46
+      1.37- 1.70 HIT j250 Axe: 240 physical
+      1.70- 1.80 BULLET j251 Bullet: no damage
+      3.90- 4.00 SPFX 12202
+      4.00- 5.50 CANCEL
+* a3017  ~6.07s
+      0.00- 1.33 SPFX 5039
+      0.50- 0.70 SPFX 46
+      0.77- 0.87 HIT j260 Axe: 180 physical
+      1.10- 1.20 SPFX 12203
+      1.20- 2.83 CANCEL
+* a3018  ~6.07s
+      0.00- 2.53 SPFX 5039
+      0.67- 0.83 SPFX 46
+      0.90- 1.10 HIT j270 Axe: 190 physical
+      1.43- 1.57 SPFX 46
+      1.63- 1.83 HIT j271 Axe: 200 physical
+      1.67- 1.77 SPFX 12205
+      1.77- 3.50 CANCEL
+      2.00- 2.10 SPFX 12206
+* a3019  ~8.33s
+      0.00- 8.33 SPFX 5039
+      3.47- 3.73 SPFX 46
+      3.80- 3.90 HIT j280 Axe: 280 physical
+      3.87- 3.97 BULLET j281 Phase Shift: 280 physical
+      3.87- 3.97 SPFX 5401 Animation Offset +1m - Generic
+      3.87- 3.97 SPFX 12290 Godfrey/Hoarah Loux Phase 2 - VFX
+      3.90- 4.00 BULLET j400 HUGE 50: 140 physical
+      7.57- 7.67 SPFX 12207
+      7.67- 8.33 CANCEL
+* a3020  ~3.17s
+      0.00- 2.17 SPFX 5039
+      1.17- 1.37 SPFX 46
+      1.43- 1.67 HIT j290 Axe: 230 physical
+      1.73- 1.83 SPFX 12208
+      1.83- 3.17 CANCEL
+* a3021  ~4.00s
+      0.00- 2.17 SPFX 5039
+      0.67- 0.90 SPFX 46
+      0.97- 1.23 HIT j300 Axe: 230 physical
+      1.57- 1.67 SPFX 12209
+      1.67- 3.67 CANCEL
+* a3030  ~3.00s
+      0.00- 1.67 SPFX 5039
+      0.53- 0.77 SPFX 46
+      0.83- 1.00 HIT j310 Axe: 180 physical
+      1.23- 1.33 SPFX 12210
+      1.33- 3.00 CANCEL
+* a3031  ~4.50s
+      0.00- 3.17 SPFX 5039
+      0.83- 1.10 SPFX 46
+      1.17- 1.27 HIT j320 Axe: 280 physical
+      1.23- 1.33 BULLET j321 Bullet: no damage
+      2.07- 2.17 SPFX 12211
+      2.17- 4.50 CANCEL
+  a3032  ~4.67s
+  a3033  ~4.53s
+* a3034  ~4.00s
+      0.00- 1.83 SPFX 5039
+      0.67- 0.90 SPFX 46
+      0.97- 1.07 HIT j350 Foot: 240 physical
+      1.03- 1.13 BULLET j351 Bullet: 200 physical
+      1.23- 1.33 SPFX 12212
+      1.33- 3.50 CANCEL
+  a5000  ~4.00s
+      0.50- 1.17 CANCEL
+  a5001  ~4.00s
+      0.50- 1.17 CANCEL
+  a5002  ~4.00s
+      0.67- 1.83 CANCEL
+  a5003  ~4.00s
+      0.67- 1.83 CANCEL
+* a6000  ~4.00s
+      0.00- 2.33 SPFX 5039
+      1.50- 1.63 SPFX 46
+      1.70- 1.80 HIT j360 Foot: 250 physical
+      1.77- 1.87 BULLET j361 Bullet: 200 physical
+      2.07- 2.17 SPFX 12213
+      2.17- 4.00 CANCEL
+* a6002  ~4.00s
+      0.00- 2.00 SPFX 5039
+      1.33- 1.53 SPFX 46
+      1.57- 1.67 HIT j370 Foot: 250 physical
+      1.63- 1.73 BULLET j371 Bullet - Non Full Screen: 200 physical
+      1.90- 2.00 SPFX 12214
+      2.00- 3.33 CANCEL
+* a6003  ~4.00s
+      0.00- 2.17 SPFX 5039
+      1.33- 1.50 SPFX 46
+      1.57- 1.67 HIT j380 Foot: 250 physical
+      1.63- 1.73 BULLET j381 Bullet: 200 physical
+      2.07- 2.17 SPFX 12215
+      2.17- 3.33 CANCEL
+  a7000  ~4.00s
+  a7400  ~4.00s
+      0.50- 2.17 CANCEL
+  a8700  ~5.50s
+      0.00- 4.33 SPFX 5039
+      0.00- 5.50 SPFX 50
+      0.83- 3.83 SPFX 36
+      4.83- 5.50 CANCEL
+  a9000  ~0.10s
+  a9500  ~0.00s
+  a10000  ~5.50s
+  a10001  ~0.17s
+  a11060  ~6.00s
+      0.00- 3.33 SPFX 441
+      5.33- 6.00 CANCEL
+  a11061  ~4.43s
+  a11062  ~4.43s
+  a11070  ~6.50s
+      0.00- 2.67 SPFX 441
+      5.83- 6.50 CANCEL
+  a11071  ~3.83s
+  a12020  ~3.83s
+      0.00- 0.10 SPFX 5855
+      0.00- 0.10 SPFX 30050 NPC: Cure Sleep
+      0.00- 2.67 SPFX 5039
+      0.00- 3.83 SPFX 54
+      3.17- 3.83 CANCEL
+  a20000  ~3.17s
+      2.83- 3.17 CANCEL
+  a20020  ~5.00s
+      0.00- 3.83 SPFX 5039
+      2.00- 2.30 SPFX 46
+      2.37- 2.50 HIT j181 Axe: 90 physical
+      2.53- 2.67 HIT j181 Axe: 90 physical
+      2.70- 2.83 HIT j181 Axe: 90 physical
+      2.87- 3.00 HIT j181 Axe: 90 physical
+      3.17- 3.30 HIT j182 Axe: 280 physical
+      3.57- 3.67 SPFX 12216
+      3.67- 5.00 CANCEL
+  a30000  ~3.17s
+      0.00-99.00 SPFX 5080
+  a30010  ~3.17s
+      0.00- 3.17 SPFX 12293
+  a41000  ~0.00s
+  a41001  ~0.00s
+  a41002  ~0.00s
+* a001_3001  ~5.33s
+      0.00- 2.83 SPFX 5039
+      1.00- 1.20 SPFX 46
+      1.27- 1.40 HIT j110 Axe: 250 physical
+      2.00- 2.17 SPFX 46
+      2.23- 2.33 HIT j111 Foot: 250 physical
+      2.30- 2.40 BULLET j400 HUGE 50: 140 physical
+      2.40- 2.50 SPFX 5028
+      2.50- 4.17 CANCEL
+* a001_3009  ~5.60s
+      0.00- 4.00 SPFX 5039
+      1.00- 1.17 SPFX 46
+      1.23- 1.33 HIT j170 Foot: 250 physical
+      1.30- 1.40 BULLET j400 HUGE 50: 140 physical
+      2.50- 2.73 SPFX 46
+      2.80- 3.00 HIT j171 Axe: 240 physical
+      3.07- 3.17 SPFX 5034
+      3.17- 5.33 CANCEL
+* a001_3011  ~8.17s
+      0.00- 7.00 SPFX 5039
+      1.67- 1.87 SPFX 46
+      1.93- 2.03 HIT j190 Axe: 320 physical
+      2.00- 2.10 BULLET j192 Bullet: 120 physical
+      3.83- 4.03 SPFX 46
+      4.10- 4.20 BULLET j400 HUGE 50: 140 physical
+      4.10- 4.20 BULLET j200 Bullet: 320 physical
+      5.83- 6.03 SPFX 46
+      6.10- 6.20 HIT j191 Axe: 320 physical
+      6.10- 6.20 BULLET j194 Bullet - Huge Pullup: 320 physical
+      6.73- 6.83 SPFX 5036
+      6.73- 6.83 SPFX 12294
+      6.83- 8.17 CANCEL
+* a001_3014  ~8.17s
+      0.00- 7.00 SPFX 5039
+      1.67- 1.87 SPFX 46
+      1.93- 2.03 HIT j220 Axe: 240 physical
+      2.00- 2.10 BULLET j192 Bullet: 120 physical
+      3.67- 3.93 SPFX 46
+      4.00- 4.10 BULLET j400 HUGE 50: 140 physical
+      4.00- 4.10 BULLET j200 Bullet: 320 physical
+      5.67- 5.87 SPFX 46
+      5.93- 6.03 HIT j221 ?: no damage
+      5.93- 6.03 BULLET j194 Bullet - Huge Pullup: 320 physical
+      6.73- 6.83 SPFX 12200
+      6.73- 6.83 SPFX 12294
+      6.83- 7.83 CANCEL
+* a001_3034  ~5.60s
+      0.00- 1.83 SPFX 5039
+      0.67- 0.90 SPFX 46
+      0.97- 1.07 HIT j350 Foot: 240 physical
+      1.03- 1.13 BULLET j400 HUGE 50: 140 physical
+      1.23- 1.33 SPFX 12212
+      1.33- 3.50 CANCEL
+* a001_6000  ~4.70s
+      0.00- 2.33 SPFX 5039
+      1.50- 1.63 SPFX 46
+      1.70- 1.80 HIT j360 Foot: 250 physical
+      1.77- 1.87 BULLET j400 HUGE 50: 140 physical
+      2.07- 2.17 SPFX 12213
+      2.17- 4.00 CANCEL
+* a001_6002  ~4.70s
+      0.00- 2.00 SPFX 5039
+      1.33- 1.53 SPFX 46
+      1.57- 1.67 HIT j370 Foot: 250 physical
+      1.63- 1.73 BULLET j400 HUGE 50: 140 physical
+      1.90- 2.00 SPFX 12214
+      2.00- 3.33 CANCEL
+* a001_6003  ~4.70s
+      0.00- 2.17 SPFX 5039
+      1.33- 1.50 SPFX 46
+      1.57- 1.67 HIT j380 Foot: 250 physical
+      1.63- 1.73 BULLET j400 HUGE 50: 140 physical
+      2.07- 2.17 SPFX 12215
+      2.17- 3.33 CANCEL

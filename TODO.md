@@ -17,7 +17,7 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 
 1. - [x] Margit
    - [x] Mohg, Lord of Blood and Mohg, the Omen (c4800)
-2. - [ ] Godfrey (Golden Shade, c4720); Godfrey, First Elden Lord and Hoarah Loux (c4720, c4721)
+2. - [x] Godfrey (Golden Shade, c4720); Godfrey, First Elden Lord and Hoarah Loux (c4720, c4721)
 3. - [ ] Godskin Noble; Godskin Duo (Noble and Apostle)
 4. - [ ] Royal Knight Loretta and Loretta, Knight of the Haligtree (c3252)
 5. - [ ] Elden Beast (on the Radagon page); Starscourge Radahn
@@ -26,6 +26,12 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 8. - [ ] Dragonlord Placidusax; Lichdragon Fortissax; Regal Ancestor Spirit
 9. - [ ] Beast Clergyman and Maliketh; Commander Niall; Valiant Gargoyles (c4770)
 10. - [ ] Sir Gideon Ofnir; Fia's Champions; Mimic Tear. All run the shared `029999_battle.lua` on `c0000`, which reads each NPC's move chances (`GetNPCActProb`) from a param: the extractor needs an option to name their NpcParam rows, and a way to read those chances and their equipment. Mimic Tear copies your equipment, so only how it chooses can be charted.
+
+## 🦁 Godfrey
+
+- [ ] Find what SpEffect 51 on you is: Hoarah Loux's follow-ups treat it like being down (90). By its params you take 20% more damage (stateInfo 434).
+- [ ] Check in game that the damage pair passes Godfrey's damage on to Hoarah Loux one for one, and how much of the bar is left when Hoarah Loux appears.
+- [ ] Check in game whether Hoarah Loux's grabs stay at weight 1 for 20 s after his entrance grab (a20020, played by the event script).
 
 ## 🦯 Margit
 
