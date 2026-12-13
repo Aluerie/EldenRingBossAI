@@ -45,9 +45,5 @@ ignore = [
     "PTH123",  # open(..., newline="") is fine
 ]
 
-[tool.ruff.lint.per-file-ignores]
-# Chart builders are mostly card text: long lines, and small lambdas for the damage formula.
-"bossai/charts/c*.py" = ["E501", "E731"]
-
 [tool.ty.src]
 exclude = ["bossai/out", "docs", ".site"]

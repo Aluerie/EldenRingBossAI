@@ -76,7 +76,7 @@ A boss's flowchart is data in `docs/assets/bossai/cXXXX.json`, drawn by `bossai.
 
 The page goes in `docs/` and in `docs/.nav.yml`: copy `Morgott.md`. `data-tldr` on a chart's div draws it at a glance, with chips for cards.
 
-Write a chart in Python rather than JSON: `bossai/charts/cXXXX.py` builds it with small helpers (`act` for a card, `w`/`p` for a card in a roll, `roll`, `q` for a check, `fu` for a follow-up chart), and `uv run python -m bossai.charts cXXXX` writes the JSON. It prints the cards a chart names that don't exist, and the cards no chart uses: both should be `-`. Every chart has a builder except Morgott's.
+Before publishing a chart, check that every card a chart names exists in `acts`, and that every card in `acts` is used by some chart.
 
 ## 🔬 Analysing a new boss
 
@@ -94,4 +94,4 @@ Write a chart in Python rather than JSON: `bossai/charts/cXXXX.py` builds it wit
    - `motion cXXXX [anims]`: how far he moves, at each hit and at the end. Animations sampled at 60 fps are halved.
    - `bullets <base>`, `throws <chr number>`, `player-anims <ids>` (what his grab does to you), `squeeze <script> <first> <last>` (a long `Interrupt` made short).
    - `shots <pages> --out <folder>`, with `uv run --with playwright`: builds the site and screenshots every chart, with the page's console errors.
-4. Write the chart builder, add the page, its nav and index entries, and lines in `glossary.csv` for the SpEffects the reference leaves unexplained. Run `python -m bossai cXXXX` again so the Meaning columns fill in, and write the summary on top of its `README.md`.
+4. Write the chart's JSON, add the page, its nav and index entries, and lines in `glossary.csv` for the SpEffects the reference leaves unexplained. Run `python -m bossai cXXXX` again so the Meaning columns fill in, and write the summary on top of its `README.md`.

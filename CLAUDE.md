@@ -23,7 +23,7 @@ How Elden Ring's bosses pick their moves: scripts that read the game files, and 
 
 `uv run python -m bossai cXXXX` extracts a boss into `bossai/out/cXXXX-Name/`, committed together with a hand-written summary on top of its `README.md`. `bossai/README.md` explains the files, the scripts and the chart format. All game and tool paths are in `gamedata/paths.py`. Never write to the game's install folder.
 
-To analyse a new boss, follow "Analysing a new boss" in `bossai/README.md`: the simulator (`bossai.sim`), the lookups (`bossai.tools`) and the chart builders (`bossai/charts/`). Edit a chart through its builder, never its JSON. Pitfalls met before:
+To analyse a new boss, follow "Analysing a new boss" in `bossai/README.md`: the simulator (`bossai.sim`) and the lookups (`bossai.tools`). Pitfalls met before:
 
 - A boss with two phases is often two entities with different NpcParam rows. Take each phase's stats from the row its entity uses (`python -m bossai cXXXX` prints which entity has which row), not from the row names.
 - Many attacks are sampled at 60 fps: take distances from `bossai.tools motion`, not from frame counts.
