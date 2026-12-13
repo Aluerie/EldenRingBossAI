@@ -56,6 +56,7 @@ function M.AddObserveSpecialEffectAttribute(_, t, i) if t == "TARGET_SELF" then 
 function M.Replaning() add("REPLAN") end
 function M.GetMapHitRadius() return cfg.r or 0.4 end
 for _, k in ipairs{"GetExistMeshOnLineDistEx","GetExistMeshOnLineDistSpecifyAngleEx","GetExistMeshOnLineDistSpecifyAngle"} do M[k] = function() return 99 end end
+function M.IsExistMeshOnLine() return true end  -- open ground all round, like the distances above
 function M.GetToTargetAngle() return cfg.ang or 0 end
 function M.IsInsideObserve() return cfg.area == true end
 function M.GetEventRequest() return cfg.event or -1 end

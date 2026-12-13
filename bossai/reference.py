@@ -306,7 +306,14 @@ class Reference:
             lead = re.match(r"\d+(?:\.\d+)?", dist)
             if not (lead and float(lead[0]) >= NO_RANGE):
                 value = arith(dist, self.radius)
-                parts.append(f"≤{value:g} m" if value is not None else "≤" + re.sub(r"\s*([-+])\s*", r"\1", dist))
+                if value is not None:
+                    parts.append(f"≤{value:g} m")
+                elif re.fullmatch(r"[A-Za-z_]\w*", dist) and not any(
+                    re.search(rf"\b{dist}\s*=[^=]", t) for t in self.s.lines
+                ):
+                    parts.append("≤? m")  # a global nothing sets, such as Margit's SuccessDist
+                else:
+                    parts.append("≤" + re.sub(r"\s*([-+])\s*", r"\1", dist))
         angle = ATTACK_GOALS[goal]
         if angle is None:
             angle = self.expr(name, args[7], n).strip("`") if len(args) > 7 else "0"
@@ -360,16 +367,17 @@ class Reference:
 
     def combos(self):
         """{act function: {"a3001": "≤3.3 m, in front"}}: per act, the checks that keep it going, keyed by
-        animation as the chart cards write it (a3001, without the a001_ group). Two branches that check the same
-        animation differently are joined with " / "."""
+        animation as the chart cards write it: in the group the script plays (a002_3001 for Margit), without a later
+        phase's swapped-in group (Morgott's a3001, not a001_3001). Two branches that check the same animation
+        differently are joined with " / "."""
         out = {}
         for name, _, _ in self.s.funcs:
             if not re.fullmatch(r"Act\d+", name):
                 continue
             conds = defaultdict(list)
             for aid, cond in self.steps_of(name):
-                if cond and cond not in conds[f"a{aid}"]:
-                    conds[f"a{aid}"].append(cond)
+                if cond and cond not in conds[self.label(aid)]:
+                    conds[self.label(aid)].append(cond)
             if conds:
                 out[name] = {a: " / ".join(c) for a, c in conds.items()}
         return out

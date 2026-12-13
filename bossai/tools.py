@@ -272,11 +272,12 @@ def root_motion(data: bytes) -> list[tuple[float, float, float, float]] | None:
     return best
 
 
-def _lengths(chr_: str) -> dict[int, float]:
-    lengths: dict[int, float] = {}
+def _lengths(chr_: str) -> dict[tuple[int, int], float]:
+    """{(group, number): seconds} from timeline.txt, where a3000 is group 0 and a002_3000 group 2."""
+    lengths: dict[tuple[int, int], float] = {}
     for f in OUT.glob(f"{chr_}-*/timeline.txt"):
-        for a, t in re.findall(r"(?m)^\W*a(\d+)\s+~([\d.]+)s", f.read_text("utf-8")):
-            lengths.setdefault(int(a), float(t))
+        for g, a, t in re.findall(r"(?m)^\W*a(?:(\d{3})_)?(\d+)\s+~([\d.]+)s", f.read_text("utf-8")):
+            lengths.setdefault((int(g or 0), int(a)), float(t))
     return lengths
 
 
@@ -298,14 +299,14 @@ def motion(chr_: str, anims: tuple[str, ...]) -> None:
             if not m or (want and int(m[2]) not in want):
                 continue
             group, n = int(m[1]), int(m[2])
-            h = hits.get(f"a{n}") or hits.get(f"a{group:03d}_{n}") or []
+            h = hits.get(f"a{group:03d}_{n}" if group else f"a{n}", [])
             if not want and not h:
                 continue
             v = root_motion(data)
             if not v:
                 continue
             length = (len(v) - 1) / 30
-            if (t := lengths.get(n)) and length > 1.3 * t:
+            if (t := lengths.get((group, n), lengths.get((0, n)))) and length > 1.3 * t:
                 length /= 2
 
             def at(t: float, v=v, length=length) -> tuple[float, float, float, float]:
