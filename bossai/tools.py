@@ -121,6 +121,65 @@ def find(chr_: str, ids: tuple[str, ...]) -> None:
                         click.echo(f"{name} a{a} {e.start:.2f}-{e.end:.2f}s {e.name} {e.args}")
 
 
+@main.command()
+@click.argument("query")
+def boss(query: str) -> None:
+    """Which model and NpcParam rows a boss uses, by part of its name: health bar names and Smithbox row names.
+
+    A row id of 8 digits starts with its model (47200000 is c4720). Human-shaped NPCs have 9-digit rows on the
+    player's model, c0000, and most run the shared script 029999_battle.lua: their think row's battle goal says.
+    """
+    from gamedata.fmg import npc_names
+    from gamedata.names import health_bars
+
+    q = query.lower()
+    bars = set(health_bars().values())
+    for i, n in sorted(npc_names().items()):
+        if q in n.lower() and i in bars:
+            click.echo(f"health bar {i}: {n}")
+    think = param("NpcThinkParam")
+    models: dict[str, list[str]] = {}
+    for i, n in sorted(names("NpcParam").items()):
+        if n and q in n.lower():
+            model = "c0000" if i >= 100_000_000 else f"c{i // 10000:04d}"
+            goal = think[i]["battleGoalID"] if i in think else None
+            models.setdefault(model, []).append(f"{i} {n}" + (f" (battle {goal})" if goal else ""))
+    for model, rows in models.items():
+        click.echo(f"{model}:")
+        for r in rows:
+            click.echo(f"  {r}")
+
+
+def _picked(node: object, found: set[str]) -> set[str]:
+    """Every card a chart's nodes name: the `a` of each item in a pick."""
+    if isinstance(node, dict):
+        if isinstance(node.get("a"), str):
+            found.add(node["a"])
+        for v in node.values():
+            _picked(v, found)
+    elif isinstance(node, list):
+        for v in node:
+            _picked(v, found)
+    return found
+
+
+@main.command()
+@click.argument("chr_", required=False)
+def check(chr_: str | None) -> None:
+    """Check a chart's JSON (every chart when CHR_ is left out): cards its charts name that `acts` lacks, and cards
+    in `acts` no chart uses. Both should be empty."""
+    files = [CHARTS / f"{chr_}.json"] if chr_ else sorted(CHARTS.glob("c[0-9][0-9][0-9][0-9].json"))
+    bad = False
+    for f in files:
+        data = json.loads(f.read_text(encoding="utf-8"))
+        named = _picked(data["charts"], set())
+        missing, unused = sorted(named - set(data["acts"])), sorted(set(data["acts"]) - named)
+        bad |= bool(missing or unused)
+        click.echo(f"{f.stem}: missing {', '.join(missing) or '-'}; unused {', '.join(unused) or '-'}")
+    if bad:
+        sys.exit(1)
+
+
 @main.command("player-anims")
 @click.argument("anims", nargs=-1, required=True)
 def player_anims(anims: tuple[str, ...]) -> None:
