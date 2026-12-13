@@ -30,6 +30,31 @@ speffect:213005_battle:16222,follow-up point of a3007
 speffect:213005_battle:16223,"follow-up point of a20015, which nothing found plays for him"
 speffect:213005_battle:16231,"follow-up point of a3033, sent over and over for 0.8 s"
 speffect:213005_battle:16232,follow-up point of a3028
+speffect:213000_battle:5025,follow-up point of a3000
+speffect:213000_battle:5026,follow-up point of a3001
+speffect:213000_battle:5027,follow-up point of the dagger slash a3003
+speffect:213000_battle:5028,follow-up point of a3006
+speffect:213000_battle:5029,follow-up point of a3005 and a3007
+speffect:213000_battle:5030,follow-up point of a3011
+speffect:213000_battle:5031,follow-up point of the daggers a3014
+speffect:213000_battle:5032,"follow-up point of the dash a3002, which his script never plays"
+speffect:213000_battle:5033,"follow-up point of the dash a3004, sent over and over while he runs"
+speffect:213000_battle:5034,follow-up point of the delayed slash a3021
+speffect:213000_battle:16205,he has started phase 2: the Stormveil event sets a flag (10002852)
+speffect:213000_battle:16211,follow-up point of the golden sword slashes a3030 and a3032
+speffect:213000_battle:16212,"follow-up point of a3008, a3021 and a3033, if you are down"
+speffect:213000_battle:16213,"second follow-up point of most cane slashes, for the dagger and leap back a3009"
+speffect:213000_battle:16214,"follow-up point of a3008 and a3033, sent over and over for 1.2 s"
+speffect:213000_battle:16215,"follow-up point of the heavy slashes a3012 and a3015, sent over and over for 0.8 s"
+speffect:213000_battle:16216,follow-up point of the first dagger throw of a3017
+speffect:213000_battle:16217,follow-up point of the second dagger throw of a3017
+speffect:213000_battle:16218,follow-up point of the holy hammer a3010
+speffect:213000_battle:16219,second follow-up point of the quick daggers a3038 and a3039
+speffect:213000_battle:16220,"follow-up point of the quick daggers a3038 and a3039, if you are down"
+speffect:213000_battle:16221,follow-up point of the dash slash a3016
+speffect:213000_battle:16222,"in phase 2, the point of his heavy attacks where the leaping hammer can follow while you get up"
+speffect:213000_battle:16223,"follow-up point of a20015, which his script never plays"
+speffect:213000_battle:16233,"Morgott's walking marker: Margit's own walks never send it, so his reaction to projectiles never fires"
 number:213005_battle:5,"tempo counter: +1 per pick, +3 per step away; high values bring A44, A43 and A5"
 number:213005_battle:6,counts follow-up points; every 4th adds 1 to the tempo counter
 number:213005_battle:7,1 once the fight's first action is picked

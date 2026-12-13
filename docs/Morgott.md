@@ -8,7 +8,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How Morgott, the Omen King of Leyndell, picks his next move, read from his decompiled AI script (`213005_battle.lua`) and his animation timelines. Margit shares his model but runs a script of his own (`213000_battle.lua`), so this page is about Morgott only.
+How Morgott, the Omen King of Leyndell, picks his next move, read from his decompiled AI script (`213005_battle.lua`) and his animation timelines. Margit shares his model but runs a script of his own (`213000_battle.lua`): he has [[Margit|🦯 a page of his own]].
 
 New to these charts? [[How to Read|📖 How to read them]].
 

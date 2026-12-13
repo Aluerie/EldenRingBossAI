@@ -15,7 +15,7 @@
 
 Grouped by session; bosses on one line share a model or a script. `bossai.tools boss <name>` finds the model.
 
-1. - [ ] Margit: same model as Morgott, script `213000_battle.lua` (already extracted), animation group `a002_`. His cards would be `SA…`, or a chart file of his own.
+1. - [x] Margit
    - [ ] Mohg, Lord of Blood and Mohg, the Omen (c4800)
 2. - [ ] Godfrey (Golden Shade, c4720); Godfrey, First Elden Lord and Hoarah Loux (c4720, c4721)
 3. - [ ] Godskin Noble; Godskin Duo (Noble and Apostle)
@@ -26,6 +26,10 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 8. - [ ] Dragonlord Placidusax; Lichdragon Fortissax; Regal Ancestor Spirit
 9. - [ ] Beast Clergyman and Maliketh; Commander Niall; Valiant Gargoyles (c4770)
 10. - [ ] Sir Gideon Ofnir; Fia's Champions; Mimic Tear. All run the shared `029999_battle.lua` on `c0000`, which reads each NPC's move chances (`GetNPCActProb`) from a param: the extractor needs an option to name their NpcParam rows, and a way to read those chances and their equipment. Mimic Tear copies your equipment, so only how it chooses can be charted.
+
+## 🦯 Margit
+
+- [ ] Check in game that a projectile doesn't make him drop a walk and run: his walks lack the marker (SpEffect 16233) the script waits for.
 
 ## 🌌 Astel
 

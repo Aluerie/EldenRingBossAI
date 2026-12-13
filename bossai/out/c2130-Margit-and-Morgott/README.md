@@ -8,6 +8,21 @@ Two bosses on one model, with a script each:
 | Margit (Capital Outskirts) | 1043520701 | 21300033 | `213000` | group `a002_` |
 | Morgott, the Omen King | 11000800 | 21300534 | `213005` | group `a000_`, in phase 2 `a001_` |
 
+## 🦯 Margit (`213000_battle.lua`)
+
+- **A copy of an early Morgott script** (its goal is still named `Morgott213000_Battle`), playing group `a002_` (starting SpEffect 5402). His chart cards are `SA…` in `c2130.json`.
+- **Phase change.** Below 65% HP without 16200, A21 gets weight 10,000,000. It plays a3026, which sends 16200 (phase 2, permanent) and 6091 (no more Shackle stuns) at 0.43 s, and 16205, which makes the Stormveil event set flag 10002852.
+- **Phase 2** unlocks A13–A15 (slot 0 is never set, so the `GetNumber(0) == 0` check always zeroes them in phase 1), removes A7, and opens the phase 2 branches of `Interrupt`.
+- **Tempo counter** is number slot 7: +1 per pick, +1 per four signals in one action, +3 for A5 and a3009, +2 for A47; above 4 the strafe A44, above 8 the leap back A5.
+- **Once per action:** slot 2 limits a3016/a3017 and slot 1 limits a3010/a3013; `Activate` resets both. A Shoot interrupt clears slot 2.
+
+### 🐛 Quirks
+
+- A9 and A21 pass `SuccessDist`, a global nothing sets, as the distance that keeps a3025 going.
+- His projectile reaction needs SpEffect 16233, which only the group 0 walks (Morgott's) send: it never fires, so `Run_Odds` stays 0 and he never runs.
+- `16218`'s third branch needs slot 1 above 1, but slot 1 never goes past 1. `16210` and `5032` (from a3002) are watched, but nothing he plays sends them. `16223` comes from a20015, which his script never plays.
+- Acts 6, 10, 11, 16, 17, 18, 19, 41, 43, 45 and 46 are never weighted, or always zeroed (A16 at L244).
+
 ## 👑 Morgott (`213005_battle.lua`)
 
 - **Openers and follow-ups.** `Activate` picks an opener by distance and side. Nearly every attack then sends a SpEffect at its follow-up point, and `Interrupt` cuts into the next attack by where you are. No combo is fixed, apart from A25 (a20005 → a20007 → a20006).
@@ -64,7 +79,7 @@ Plays animation group `a002_`.
 | 6 | `Act06` | 389–407 | a002_3028 |  | a002_3028, 30 s, soft (L250) | never weighted, never called; set to 0 at L243 |
 | 7 | `Act07` | 408–426 | a002_3029 | 30 (L108), 20 (L128) | a002_3029, 30 s, soft (L251) | set to 0 at L145, L222, L238 |
 | 8 | `Act08` | 427–440 | a002_3024 (≤6 m, in front), a002_3034 | 30 (L196) | a002_3024, 15 s, hard (L252) |  |
-| 9 | `Act09` | 441–474 | a002_3027, a002_3025 (≤SuccessDist, in front), a002_6003, a002_6002 | 50 (L102), 50 (L121), 50 (L139) | a002_3027, 40 s, soft (L253) | set to 0 at L219 |
+| 9 | `Act09` | 441–474 | a002_3027, a002_3025 (≤? m, in front), a002_6003, a002_6002 | 50 (L102), 50 (L121), 50 (L139) | a002_3027, 40 s, soft (L253) | set to 0 at L219 |
 | 10 | `Act10` | 475–493 | a002_3017 |  | a002_3018, 40 s, hard (L254) | never weighted, never called; also cools down after a002_3018 (`Interrupt`); set to 0 at L241 |
 | 11 | `Act11` | 494–512 | a002_3019 |  | a002_3020, 40 s, hard (L255) | never weighted, never called; also cools down after a002_3020 (`Interrupt`); set to 0 at L242 |
 | 12 | `Act12` | 513–531 | a002_3021 | 65 (L96), 50 (L115), 30 (L129), 40 (L154), 40 (L161), 40 (L176) | a002_3021, 40 s, hard (L256) |  |
@@ -76,7 +91,7 @@ Plays animation group `a002_`.
 | 18 | `Act18` | 618–646 | a002_3023 |  | a002_3023, 30 s, hard (L264) | never weighted, never called |
 | 19 | `Act19` | 647–675 | a002_3034 |  | a002_3034, 30 s, hard (L265) | never weighted, never called |
 | 20 | `Act20` | 676–694 | a002_3017 | 95 (L93), 30 (L98), 50 (L110), 40 (L131) | a002_3017, 15 s, hard (L266) | set to 0 at L211, L237 |
-| 21 | `Act21` | 695–725 | a002_3026, a002_3025 (≤SuccessDist, in front), a002_6003, a002_6002 | 10000000 (L88) |  |  |
+| 21 | `Act21` | 695–725 | a002_3026, a002_3025 (≤? m, in front), a002_6003, a002_6002 | 10000000 (L88) |  |  |
 | 40 | `Act40` | 726–738 |  | 40 (L112) |  |  |
 | 41 | `Act41` | 739–748 |  |  |  | never weighted, never called; set to 0 at L109 |
 | 42 | `Act42` | 749–754 |  | 100 (L208) |  |  |
@@ -93,33 +108,33 @@ Plays animation group `a002_`.
 | SpEffect | Sent by (animation @ s) | Read at | Meaning |
 |---|---|---|---|
 | 30 | a000_8500 @0.00 | has L902 | you can't be thrown: you are in a knockdown or a grab |
-| 5025 | a002_3000 @1.63 | has L937 |  |
-| 5026 | a002_3001 @2.17 | has L952 |  |
-| 5027 | a002_3003 @0.87 | has L974 |  |
-| 5028 | a002_3006 @1.73 | has L989 |  |
-| 5029 | a002_3005 @1.70, a002_3007 @1.97 | has L1000 |  |
-| 5030 | a002_3011 @1.13 | has L1015 |  |
-| 5031 | a002_3014 @1.47 | has L1021 |  |
-| 5032 | a002_3002† @0.27 | has L1110 |  |
-| 5033 | a002_3004 @1.37 | has L1116 |  |
-| 5034 | a002_3021 @2.03 | has L1122 |  |
+| 5025 | a002_3000 @1.63 | has L937 | follow-up point of a3000 |
+| 5026 | a002_3001 @2.17 | has L952 | follow-up point of a3001 |
+| 5027 | a002_3003 @0.87 | has L974 | follow-up point of the dagger slash a3003 |
+| 5028 | a002_3006 @1.73 | has L989 | follow-up point of a3006 |
+| 5029 | a002_3005 @1.70, a002_3007 @1.97 | has L1000 | follow-up point of a3005 and a3007 |
+| 5030 | a002_3011 @1.13 | has L1015 | follow-up point of a3011 |
+| 5031 | a002_3014 @1.47 | has L1021 | follow-up point of the daggers a3014 |
+| 5032 | a002_3002† @0.27 | has L1110 | follow-up point of the dash a3002, which his script never plays |
+| 5033 | a002_3004 @1.37 | has L1116 | follow-up point of the dash a3004, sent over and over while he runs |
+| 5034 | a002_3021 @2.03 | has L1122 | follow-up point of the delayed slash a3021 |
 | 16200 | a002_3026 @0.43 | has L87, has L213, has L221, has L434, has L946, has L962, has L1009, has L1026, +10 more | phase 2 is on |
 | 16202 | a002_3009 @3.43, a002_3025 @2.60 | has L89, has L232 | he stepped or jumped less than 1 s ago |
 | 16203 | a002_3035 @4.53 | has L16 |  |
-| 16211 | a002_3030 @0.73, a002_3032 @0.97 | has L1054 | the point where the bleed blade plunge (a3008) can turn into two swings (a3009) |
-| 16212 | a002_3008 @2.03, a002_3021 @3.23, a002_3023 @2.03, a002_3033 @1.40 | has L1067 |  |
-| 16213 | a002_3000 @1.87, a002_3001 @2.27, a002_3005 @1.80, a002_3006 @1.83, a002_3007 @2.07, a002_3011 @1.23, a002_3016 @1.53, a002_3032 @1.23 | has L1075 |  |
-| 16214 | a002_3008 @2.07, a002_3023 @2.13, a002_3033 @1.50 | has L1084 |  |
-| 16215 | a002_3012 @2.23, a002_3015 @2.23 | has L1097 |  |
-| 16216 | a002_3017 @0.87 | has L1130 |  |
-| 16217 | a002_3017 @1.93 | has L1150 |  |
-| 16218 | a002_3010 @3.10 | has L1162 |  |
-| 16219 | a002_3038 @1.10, a002_3039 @1.60 | has L1200 |  |
-| 16220 | a002_3038 @0.63, a002_3039 @1.30 | has L1207 |  |
-| 16221 | a002_3016 @1.33 | has L1213 |  |
-| 16222 | a002_3008 @2.20, a002_3012 @2.37, a002_3015 @2.37, a002_3020 @2.13, a002_3021 @3.20, a002_3022 @3.27, a002_3023 @2.20, a002_3031 @1.63 | has L1060 |  |
-| 16223 | a002_20015 @1.53 | has L1221 |  |
-| 16233 | a000_2000 @0.00, a000_2002 @0.00, a000_2003 @0.00, a000_20000 @0.00 | has L915, has L924 | he is walking or strafing: he can react to projectiles |
+| 16211 | a002_3030 @0.73, a002_3032 @0.97 | has L1054 | follow-up point of the golden sword slashes a3030 and a3032 |
+| 16212 | a002_3008 @2.03, a002_3021 @3.23, a002_3023 @2.03, a002_3033 @1.40 | has L1067 | follow-up point of a3008, a3021 and a3033, if you are down |
+| 16213 | a002_3000 @1.87, a002_3001 @2.27, a002_3005 @1.80, a002_3006 @1.83, a002_3007 @2.07, a002_3011 @1.23, a002_3016 @1.53, a002_3032 @1.23 | has L1075 | second follow-up point of most cane slashes, for the dagger and leap back a3009 |
+| 16214 | a002_3008 @2.07, a002_3023 @2.13, a002_3033 @1.50 | has L1084 | follow-up point of a3008 and a3033, sent over and over for 1.2 s |
+| 16215 | a002_3012 @2.23, a002_3015 @2.23 | has L1097 | follow-up point of the heavy slashes a3012 and a3015, sent over and over for 0.8 s |
+| 16216 | a002_3017 @0.87 | has L1130 | follow-up point of the first dagger throw of a3017 |
+| 16217 | a002_3017 @1.93 | has L1150 | follow-up point of the second dagger throw of a3017 |
+| 16218 | a002_3010 @3.10 | has L1162 | follow-up point of the holy hammer a3010 |
+| 16219 | a002_3038 @1.10, a002_3039 @1.60 | has L1200 | second follow-up point of the quick daggers a3038 and a3039 |
+| 16220 | a002_3038 @0.63, a002_3039 @1.30 | has L1207 | follow-up point of the quick daggers a3038 and a3039, if you are down |
+| 16221 | a002_3016 @1.33 | has L1213 | follow-up point of the dash slash a3016 |
+| 16222 | a002_3008 @2.20, a002_3012 @2.37, a002_3015 @2.37, a002_3020 @2.13, a002_3021 @3.20, a002_3022 @3.27, a002_3023 @2.20, a002_3031 @1.63 | has L1060 | in phase 2, the point of his heavy attacks where the leaping hammer can follow while you get up |
+| 16223 | a002_20015 @1.53 | has L1221 | follow-up point of a20015, which his script never plays |
+| 16233 | a000_2000 @0.00, a000_2002 @0.00, a000_2003 @0.00, a000_20000 @0.00 | has L915, has L924 | Morgott's walking marker: Margit's own walks never send it, so his reaction to projectiles never fires |
 
 #### ✨ SpEffect checks
 
@@ -127,36 +142,36 @@ Plays animation group `a002_`.
 |---|---|---|---|---|
 | 30 | you | HKS - Unk Throw Def Invalid | you can't be thrown: you are in a knockdown or a grab | has Interrupt L902 |
 | 90 | you |  | you are getting up, or in a knockdown or a throw | has Interrupt L905 |
-| 5025 | him |  |  | has Interrupt L937 |
-| 5026 | him |  |  | has Interrupt L952 |
-| 5027 | him |  |  | has Interrupt L974 |
-| 5028 | him |  |  | has Interrupt L989 |
-| 5029 | him |  |  | has Interrupt L1000 |
-| 5030 | him |  |  | has Interrupt L1015 |
-| 5031 | him |  |  | has Interrupt L1021 |
-| 5032 | him |  |  | has Interrupt L1110 |
-| 5033 | him |  |  | has Interrupt L1116 |
-| 5034 | him |  |  | has Interrupt L1122 |
+| 5025 | him |  | follow-up point of a3000 | has Interrupt L937 |
+| 5026 | him |  | follow-up point of a3001 | has Interrupt L952 |
+| 5027 | him |  | follow-up point of the dagger slash a3003 | has Interrupt L974 |
+| 5028 | him |  | follow-up point of a3006 | has Interrupt L989 |
+| 5029 | him |  | follow-up point of a3005 and a3007 | has Interrupt L1000 |
+| 5030 | him |  | follow-up point of a3011 | has Interrupt L1015 |
+| 5031 | him |  | follow-up point of the daggers a3014 | has Interrupt L1021 |
+| 5032 | him |  | follow-up point of the dash a3002, which his script never plays | has Interrupt L1110 |
+| 5033 | him |  | follow-up point of the dash a3004, sent over and over while he runs | has Interrupt L1116 |
+| 5034 | him |  | follow-up point of the delayed slash a3021 | has Interrupt L1122 |
 | 6992 | you | PLAN_SP_EFFECT_TRUNK_COLLAPSE |  | has Interrupt L902 |
 | 16200 | him |  | phase 2 is on | has Activate L87, has Activate L213, has Activate L221, has Act08 L434, has Interrupt L946, has Interrupt L962, has Interrupt L1009, has Interrupt L1026, +10 more |
 | 16201 | him |  | would make him run instead of walk, but nothing gives it | has Activate L16 |
 | 16202 | him |  | he stepped or jumped less than 1 s ago | has Activate L89, has Activate L232 |
 | 16203 | him |  |  | has Activate L16 |
 | 16210 | him |  |  | has Interrupt L1043 |
-| 16211 | him |  | the point where the bleed blade plunge (a3008) can turn into two swings (a3009) | has Interrupt L1054 |
-| 16212 | him |  |  | has Interrupt L1067 |
-| 16213 | him |  |  | has Interrupt L1075 |
-| 16214 | him |  |  | has Interrupt L1084 |
-| 16215 | him |  |  | has Interrupt L1097 |
-| 16216 | him |  |  | has Interrupt L1130 |
-| 16217 | him |  |  | has Interrupt L1150 |
-| 16218 | him |  |  | has Interrupt L1162 |
-| 16219 | him |  |  | has Interrupt L1200 |
-| 16220 | him |  |  | has Interrupt L1207 |
-| 16221 | him |  |  | has Interrupt L1213 |
-| 16222 | him |  |  | has Interrupt L1060 |
-| 16223 | him |  |  | has Interrupt L1221 |
-| 16233 | him |  | he is walking or strafing: he can react to projectiles | has Interrupt L915, has Interrupt L924 |
+| 16211 | him |  | follow-up point of the golden sword slashes a3030 and a3032 | has Interrupt L1054 |
+| 16212 | him |  | follow-up point of a3008, a3021 and a3033, if you are down | has Interrupt L1067 |
+| 16213 | him |  | second follow-up point of most cane slashes, for the dagger and leap back a3009 | has Interrupt L1075 |
+| 16214 | him |  | follow-up point of a3008 and a3033, sent over and over for 1.2 s | has Interrupt L1084 |
+| 16215 | him |  | follow-up point of the heavy slashes a3012 and a3015, sent over and over for 0.8 s | has Interrupt L1097 |
+| 16216 | him |  | follow-up point of the first dagger throw of a3017 | has Interrupt L1130 |
+| 16217 | him |  | follow-up point of the second dagger throw of a3017 | has Interrupt L1150 |
+| 16218 | him |  | follow-up point of the holy hammer a3010 | has Interrupt L1162 |
+| 16219 | him |  | second follow-up point of the quick daggers a3038 and a3039 | has Interrupt L1200 |
+| 16220 | him |  | follow-up point of the quick daggers a3038 and a3039, if you are down | has Interrupt L1207 |
+| 16221 | him |  | follow-up point of the dash slash a3016 | has Interrupt L1213 |
+| 16222 | him |  | in phase 2, the point of his heavy attacks where the leaping hammer can follow while you get up | has Interrupt L1060 |
+| 16223 | him |  | follow-up point of a20015, which his script never plays | has Interrupt L1221 |
+| 16233 | him |  | Morgott's walking marker: Margit's own walks never send it, so his reaction to projectiles never fires | has Interrupt L915, has Interrupt L924 |
 
 ### 📜 `213005_battle.lua`
 
