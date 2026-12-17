@@ -13,43 +13,43 @@
    "n": "Two axe swings",
    "m": "a3000 → follow-up",
    "cd": "10 s",
-   "d": "Swings where he stands: 1019 (748) at 1.1 s, then 874 (642) at 2.1 s, stepping 2.4 m in."
+   "d": "Swings where he stands, then a second swing, stepping 2.4 m in."
   },
   "A2": {
    "n": "Swing and stomp",
    "m": "a3001 → follow-up",
    "cd": "10 s",
-   "d": "Approaches to 4.9 m for at most 3 s, running from 14.9 m away. A swing (910 (668), 1.3 s), then a stomp (910 (668)) with a shockwave (728 (535)) at 2.3 s, 8.6 m forward in all. In phase 2 (a001_3001) its shockwave is a bigger one that can't be blocked: 510."
+   "d": "Approaches to 4.9 m for at most 3 s, running from 14.9 m away. A swing, then a stomp with a shockwave, 8.6 m forward in all. In phase 2 (a001_3001) its shockwave is a bigger one."
   },
   "A3": {
    "n": "Stomp and swing",
    "m": "a3009 → follow-up",
    "cd": "10 s",
-   "d": "Approaches to 6.4 m for at most 3 s, running from 16.4 m away. A stomp where he stands (910 (668)) with a shockwave (728 (535)) at 1.2 s, then a swing at 2.8 s (874 (642)). In phase 2 (a001_3009) its shockwave is a bigger one that can't be blocked: 510."
+   "d": "Approaches to 6.4 m for at most 3 s, running from 16.4 m away. A stomp where he stands with a shockwave, then a swing. In phase 2 (a001_3009) its shockwave is a bigger one."
   },
   "A4": {
    "n": "Lunging swing",
    "m": "a3015 → follow-up",
    "cd": "15 s",
-   "d": "Approaches to 9.9 m for at most 3 s, running from 19.9 m away. Lunges 4.6 m into a swing at 1.3 s: 874 (642)."
+   "d": "Approaches to 9.9 m for at most 3 s, running from 19.9 m away. Lunges 4.6 m into a swing."
   },
   "A5": {
    "n": "Leaping slam",
    "m": "a3016 → follow-up",
    "cd": "10 s",
-   "d": "Walks to 15.9 m for at most 3 s. Leaps 22.6 m: 874 (642) as he lands, 1.4 s in."
+   "d": "Walks to 15.9 m for at most 3 s. Leaps 22.6 m and hits as he lands."
   },
   "A6": {
    "n": "Quick strike",
    "m": "a3017 → follow-up",
    "cd": "10 s",
-   "d": "Approaches to 4.9 m for at most 3 s, running from 14.9 m away. A quick strike, 0.8 s in: 655 (481)."
+   "d": "Approaches to 4.9 m for at most 3 s, running from 14.9 m away. A quick strike."
   },
   "A7": {
    "n": "Two stepping swings",
    "m": "a3018 → follow-up",
    "cd": "10 s",
-   "d": "Approaches to 3.9 m for at most 3 s, running from 13.9 m away. 692 (508) at 0.9 s, 728 (535) at 1.6 s, 5 m forward in all. It sends two follow-up signals, 0.33 s apart, and each is checked on its own."
+   "d": "Approaches to 3.9 m for at most 3 s, running from 13.9 m away. Two stepping swings, 5 m forward in all. It sends two follow-up signals, 0.33 s apart, and each is checked on its own."
   },
   "A8": {
    "n": "Great stomp",
@@ -58,19 +58,19 @@
    "t": [
     "p2"
    ],
-   "d": "Godfrey only, below 50% HP: phase 2 starts at 3.9 s (SpEffects 12290 and 5401). At 3.8 s an axe blow (1019), a blast (1019) and a shockwave that can't be blocked (510). From then on his stomps and leaps play their phase 2 animations (group a001_), with that bigger shockwave."
+   "d": "Godfrey only, below 50% HP: an axe blow, a blast and the bigger shockwave, and phase 2 starts right after (SpEffects 12290 and 5401). From then on his stomps and leaps play their phase 2 animations (group a001_), with that bigger shockwave."
   },
   "A9": {
    "n": "Heavy swing",
    "m": "a3031 → follow-up",
    "cd": "15 s",
-   "d": "Approaches to 3.9 m for at most 3 s, running from 13.9 m away. 1019 (748), 1.2 s in."
+   "d": "Approaches to 3.9 m for at most 3 s, running from 13.9 m away. A heavy swing."
   },
   "A12": {
    "n": "Stomp",
    "m": "a3034 → follow-up",
    "cd": "10 s",
-   "d": "Stomps where he stands at 1 s: 874 (642) and a shockwave, 728 (535). In phase 2 (a001_3034) its shockwave is a bigger one that can't be blocked: 510."
+   "d": "Stomps where he stands, with a shockwave. In phase 2 (a001_3034) its shockwave is a bigger one."
   },
   "A20": {
    "n": "Walk in",
@@ -92,54 +92,54 @@
     "hp"
    ],
    "cd": "10 s, and 10 s after a3009",
-   "d": "Leaps 14 to 17.6 m forward, stomping as he lands (1.7 s): 910 (668) and a shockwave, 728 (535). Without 2 m of floor in front of him he leaps to a side (a6002, a6003) or steps away instead. In phase 2 (a001_6000) its shockwave is a bigger one that can't be blocked: 510."
+   "d": "Leaps 14 to 17.6 m forward, stomping as he lands, with a shockwave. Without 2 m of floor in front of him he leaps to a side (a6002, a6003) or steps away instead. In phase 2 (a001_6000) its shockwave is a bigger one."
   },
   "A24": {
    "n": "Leap to the side",
    "m": "a6002 / a6003 → follow-up",
    "mv": 1,
    "cd": "10 s after either side leap, a3009 or a3034",
-   "d": "Leaps 10 m to his left when you are on his right side, to his right otherwise, stomping as he lands (1.6 s): 910 (668) and a shockwave, 728 (535). In phase 2 (a001_6002) its shockwave is a bigger one that can't be blocked: 510."
+   "d": "Leaps 10 m to his left when you are on his right side, to his right otherwise, stomping as he lands, with a shockwave. In phase 2 (a001_6002) its shockwave is a bigger one."
   },
   "a3000": {
    "n": "Two axe swings",
    "m": "a3000",
-   "d": "1019 (748) at 1.1 s, 874 (642) at 2.1 s."
+   "d": "Two axe swings."
   },
   "a3001": {
    "n": "Swing and stomp",
    "m": "a3001",
-   "d": "910 (668), then 910 (668) and a shockwave (728 (535)). In phase 2 (a001_3001) its shockwave is a bigger one that can't be blocked: 510."
+   "d": "A swing, then a stomp with a shockwave. In phase 2 (a001_3001) its shockwave is a bigger one."
   },
   "a3002": {
    "n": "Swing",
    "m": "a3002",
-   "d": "Steps in: 946 (695), 0.9 s in."
+   "d": "Steps in with a swing."
   },
   "a3003": {
    "n": "Swing",
    "m": "a3003",
-   "d": "837 (615), 1.4 s in."
+   "d": "A swing."
   },
   "a3004": {
    "n": "Swing",
    "m": "a3004",
-   "d": "837 (615), 1.1 s in."
+   "d": "A swing."
   },
   "a3005": {
    "n": "Stepping swing",
    "m": "a3005",
-   "d": "Steps 3.2 m in: 946 (695), 0.9 s in."
+   "d": "Steps 3.2 m in with a swing."
   },
   "a3007": {
    "n": "Heavy swing",
    "m": "a3007",
-   "d": "Steps 5 m in: 983 (722), 1.6 s in."
+   "d": "Steps 5 m in with a heavy swing."
   },
   "a3010": {
    "n": "Rushing flurry",
    "m": "a3010",
-   "d": "Rushes 12.5 m: 1019 (748), four quick hits of 328 (241), then 1019 (748) at 2.1 s."
+   "d": "Rushes 12.5 m: a blow, four quick light hits, then a final blow."
   },
   "a3011": {
    "n": "Whirlwind",
@@ -147,12 +147,12 @@
    "t": [
     "hp"
    ],
-   "d": "Godfrey only, below 80% HP. About 7 s: a swing (1165) and a blast (437) at 1.9 s, two blasts (437, 1165) at 4.1 s, a swing (1165) and a blast (1165) at 6.1 s. Afterwards no whirlwind for 25 s (SpEffect 12294). In phase 2 the blast at 4.1 s is the bigger shockwave that can't be blocked: 510."
+   "d": "Godfrey only, below 80% HP. About 7 s of whirlwind: a swing and a blast, two blasts, then a swing and a blast. Afterwards no whirlwind for 25 s (SpEffect 12294). In phase 2 one of the middle blasts is the bigger shockwave."
   },
   "a3012": {
    "n": "Swing",
    "m": "a3012",
-   "d": "874 (642), 0.8 s in."
+   "d": "A swing."
   },
   "a3014": {
    "n": "Whirlwind",
@@ -160,53 +160,53 @@
    "t": [
     "hp"
    ],
-   "d": "Godfrey only, below 80% HP. The whirlwind of a3011 with other follow-ups: 1165 and 437 at 1.9 s, 437 and 1165 at 4 s, 1165 and 1165 at 5.9 s. Afterwards no whirlwind for 25 s (SpEffect 12294)."
+   "d": "Godfrey only, below 80% HP. The whirlwind of a3011 with other follow-ups: a swing and a blast, two blasts, then a swing and a blast. Afterwards no whirlwind for 25 s (SpEffect 12294)."
   },
   "a3015": {
    "n": "Lunging swing",
    "m": "a3015",
-   "d": "Lunges 4.6 m: 874 (642), 1.3 s in."
+   "d": "Lunges 4.6 m into a swing."
   },
   "a3016": {
    "n": "Leaping slam",
    "m": "a3016",
-   "d": "Leaps 22.6 m: 874 (642), 1.4 s in."
+   "d": "Leaps 22.6 m and hits as he lands."
   },
   "a3017": {
    "n": "Quick strike",
    "m": "a3017",
-   "d": "655 (481), 0.8 s in."
+   "d": "A quick strike."
   },
   "a3020": {
    "n": "Swing",
    "m": "a3020",
-   "d": "837 (615), 1.4 s in."
+   "d": "A swing."
   },
   "a3021": {
    "n": "Swing",
    "m": "a3021",
-   "d": "837 (615), 1 s in."
+   "d": "A swing."
   },
   "a3030": {
    "n": "Quick swing",
    "m": "a3030",
-   "d": "655 (481), 0.8 s in."
+   "d": "A quick swing."
   },
   "a3031": {
    "n": "Heavy swing",
    "m": "a3031",
-   "d": "1019 (748), 1.2 s in."
+   "d": "A heavy swing."
   },
   "a3034": {
    "n": "Stomp",
    "m": "a3034",
-   "d": "874 (642) and a shockwave, 728 (535). In phase 2 (a001_3034) its shockwave is a bigger one that can't be blocked: 510."
+   "d": "A stomp with a shockwave. In phase 2 (a001_3034) its shockwave is a bigger one."
   },
   "a6000": {
    "n": "Leap forward",
    "m": "a6000",
    "mv": 1,
-   "d": "Leaps about 15 m forward, stomping as he lands: 910 (668) and a shockwave, 728 (535). Only with floor in front of him. In phase 2 (a001_6000) its shockwave is a bigger one that can't be blocked: 510."
+   "d": "Leaps about 15 m forward, stomping as he lands, with a shockwave. Only with floor in front of him. In phase 2 (a001_6000) its shockwave is a bigger one."
   }
  },
  "charts": {

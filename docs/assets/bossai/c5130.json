@@ -14,25 +14,25 @@
    "n": "Two thrusts",
    "m": "a3000 → follow-up",
    "cd": "8 s, hard",
-   "d": "1030 damage each, over 5 m."
+   "d": "Two thrusts, over 5 m."
   },
   "A2": {
    "n": "Two fast strikes",
    "m": "a3005 → follow-up",
    "cd": "8 s, hard",
-   "d": "1030 damage each."
+   "d": "Two fast strikes."
   },
   "A3": {
    "n": "Two burning strikes",
    "m": "a3009 → a3007 → follow-up",
    "cd": "8 s, hard",
-   "d": "2059 damage each, and each throws a fireball (1373). The second comes if you are within 15 m."
+   "d": "Two heavy burning strikes, each throwing a fireball. The second comes if you are within 15 m."
   },
   "A4": {
    "n": "Fan of fire and leap back",
    "m": "a3010 → follow-up",
    "cd": "8 s, hard",
-   "d": "A fan of six fireballs (1373 each) with a sweep of the blade, then a strike (2059), with a fireball (1373), while he backs off 6 m."
+   "d": "A fan of six fireballs with a sweep of the blade, then a heavy strike with a fireball, while he backs off 6 m."
   },
   "A5": {
    "n": "Burning charge",
@@ -41,37 +41,37 @@
    "t": [
     "hp"
    ],
-   "d": "Crosses 14 m. 1716 and 2059 damage."
+   "d": "Crosses 14 m with two strikes, the second heavier."
   },
   "A6": {
    "n": "Side step and strike",
    "m": "a3012 → a3004 → follow-up",
    "cd": "8 s, hard",
-   "d": "Steps 8 m to his left and strikes (1373). Then, within 10 m: a fan of fire and a strike (a3004)."
+   "d": "Steps 8 m to his left and strikes. Then, within 10 m: a fan of fire and a strike (a3004)."
   },
   "A7": {
    "n": "Fireball",
    "m": "a3013",
    "cd": "8 s, hard",
-   "d": "1373 fire damage."
+   "d": "A fireball."
   },
   "A8": {
    "n": "Dash strike",
    "m": "a3014 → a3004 → follow-up",
    "cd": "8 s, hard",
-   "d": "Dashes 13 m. 1373 damage. Then, within 10 m: a fan of fire and a strike (a3004)."
+   "d": "Dashes 13 m into a strike. Then, within 10 m: a fan of fire and a strike (a3004)."
   },
   "A9": {
    "n": "Fan of fire and strike",
    "m": "a3016 → follow-up",
    "cd": "8 s, hard",
-   "d": "A fan of six fireballs (1373 each) with a sweep of the blade, then a strike (2059)."
+   "d": "A fan of six fireballs with a sweep of the blade, then a heavy strike."
   },
   "A10": {
    "n": "Fan of fire behind him",
    "m": "a3017 → follow-up",
    "cd": "8 s, hard",
-   "d": "Eight fireballs (1373 each) with a sweep of the blade, then a strike (2059), while he backs off 6 m."
+   "d": "Eight fireballs with a sweep of the blade, then a heavy strike, while he backs off 6 m."
   },
   "A11": {
    "n": "Long burning combo",
@@ -80,13 +80,13 @@
    "t": [
     "hp"
    ],
-   "d": "Nine hits over 43 m in 6.6 s: 2059 with a fireball (1373), five fast ones (892 each), two of 1373, and a last one of 2059 that a guard doesn't stop."
+   "d": "Nine hits over 43 m in 6.6 s: a heavy strike with a fireball, five fast ones, two more, and a heavy last one."
   },
   "A12": {
    "n": "Leap and fire blast",
    "m": "a3021",
    "cd": "30 s, hard",
-   "d": "Leaps 15 m. 2059 damage, a third of it fire."
+   "d": "Leaps 15 m into a heavy strike, a third of it fire."
   },
   "A13": {
    "n": "Grab",
@@ -95,30 +95,30 @@
    "t": [
     "grab"
    ],
-   "d": "Lunges 12 m. If it catches you: 7071 damage in all, over 14 hits."
+   "d": "Lunges 12 m. If it catches you, a long grab of 14 hits."
   },
   "A14": {
    "n": "Meteor",
    "m": "a3036",
    "cd": "60 s, hard",
-   "d": "He rises and comes down 30 m away: 1373 damage, and 0.9 s later a blast of 2059 fire."
+   "d": "He rises and comes down 30 m away, then a heavier fire blast a moment later."
   },
   "A16": {
    "n": "Jab and leap",
    "m": "a3032 → a3033",
    "cd": "8 s",
-   "d": "686, then 1716 damage as he leaps 11 m."
+   "d": "A jab, then a heavier strike as he leaps 11 m."
   },
   "A17": {
    "n": "Two lunges",
    "m": "a3030 → a3031",
    "cd": "8 s, hard",
-   "d": "2059 damage each, over 14 m."
+   "d": "Two heavy lunges, over 14 m."
   },
   "A18": {
    "n": "Lunging strike",
    "m": "a3025",
-   "d": "2059 damage, over 7 m."
+   "d": "A heavy lunging strike, over 7 m."
   },
   "A19": {
    "n": "Quick strike",
@@ -126,7 +126,7 @@
    "t": [
     "p2"
    ],
-   "d": "2059 damage."
+   "d": "A heavy quick strike."
   },
   "A20": {
    "n": "Serpent: three bites",
@@ -135,7 +135,7 @@
    "t": [
     "p2"
    ],
-   "d": "He turns into the Base Serpent: 1373, 1716 and 2403 damage, the last one 26 m on. He comes back 6.5 s later."
+   "d": "He turns into the Base Serpent: three bites, each heavier, the last one 26 m on. He comes back 6.5 s later."
   },
   "A21": {
    "n": "Serpent: one sweep",
@@ -144,7 +144,7 @@
    "t": [
     "p2"
    ],
-   "d": "He turns into the Base Serpent for one hit (1373), and attacks as he comes back."
+   "d": "He turns into the Base Serpent for one hit, and attacks as he comes back."
   },
   "A22": {
    "n": "Serpent: up from below you",
@@ -153,7 +153,7 @@
    "t": [
     "p2"
    ],
-   "d": "He turns into the Base Serpent, who comes up where you stand: three hits of 2059. A guard doesn't stop the first."
+   "d": "He turns into the Base Serpent, who comes up where you stand: three heavy hits."
   },
   "A23": {
    "n": "Serpent: burning dive",
@@ -162,7 +162,7 @@
    "t": [
     "p2"
    ],
-   "d": "He turns into the Base Serpent: after 3 s he dives 19 m (1373) and bursts (3432, more than half of it fire)."
+   "d": "He turns into the Base Serpent: after a pause he dives 19 m and bursts, a very heavy hit, more than half of it fire."
   },
   "A24": {
    "n": "Serpent: four hits",
@@ -171,7 +171,7 @@
    "t": [
     "p2"
    ],
-   "d": "He turns into the Base Serpent: 1373 twice, then 2403 and 1716 almost at once."
+   "d": "He turns into the Base Serpent: two hits, then two more almost at once, the third the heaviest."
   },
   "A32": {
    "n": "One snake",
@@ -180,7 +180,7 @@
    "t": [
     "p2"
    ],
-   "d": "Sends out a snake: 1373 damage."
+   "d": "Sends out a snake."
   },
   "A33": {
    "n": "Five snakes",
@@ -190,7 +190,7 @@
     "p2",
     "low"
    ],
-   "d": "Slams the ground (2746), and five snakes strike from around him, 1373 a bite."
+   "d": "Slams the ground, and five snakes strike from around him."
   },
   "A34": {
    "n": "Backing strike and lunge",
@@ -199,7 +199,7 @@
    "t": [
     "p2"
    ],
-   "d": "Draws back for 1.8 s, then 2059 damage over 15 m."
+   "d": "Draws back for a moment, then a heavy strike over 15 m."
   },
   "A35": {
    "n": "Strike and retreat, then the serpent",
@@ -208,7 +208,7 @@
    "t": [
     "p2"
    ],
-   "d": "Lunges 5 m (2059), slides 15 m back, and follows with the serpent's burning dive."
+   "d": "A heavy lunge of 5 m, slides 15 m back, and follows with the serpent's burning dive."
   },
   "A36": {
    "n": "Strike and retreat",
@@ -216,7 +216,7 @@
    "t": [
     "p2"
    ],
-   "d": "Lunges 5 m (2059), then slides back."
+   "d": "A heavy lunge of 5 m, then slides back."
   },
   "A37": {
    "n": "Five snakes, on the spot",
@@ -261,42 +261,42 @@
   "a3001": {
    "n": "Two burning thrusts",
    "m": "a3001 → a3023",
-   "d": "1373 damage each. Within 10 m a3023 follows."
+   "d": "Two burning thrusts. Within 10 m a3023 follows."
   },
   "a3002": {
    "n": "Lunging strike",
    "m": "a3002",
-   "d": "2059 damage, over 7 m."
+   "d": "A heavy lunging strike, over 7 m."
   },
   "a3003": {
    "n": "Quick strike",
    "m": "a3003",
-   "d": "2059 damage."
+   "d": "A heavy quick strike."
   },
   "a3004": {
    "n": "Fan of fire and strike",
    "m": "a3004 → follow-up",
-   "d": "A fan of six fireballs (1373 each) with a sweep of the blade, then a strike (2059)."
+   "d": "A fan of six fireballs with a sweep of the blade, then a heavy strike."
   },
   "a3006": {
    "n": "Burning lunge and blast",
    "m": "a3006",
-   "d": "1030, then he crosses 16 m: 2403 and a blast of 2059 fire."
+   "d": "A strike, then he crosses 16 m: a very heavy strike and a fire blast."
   },
   "a3007": {
    "n": "Burning strike",
    "m": "a3007 → follow-up",
-   "d": "2059 damage, and a fireball (1373)."
+   "d": "A heavy burning strike and a fireball."
   },
   "a3008": {
    "n": "Burning strike",
    "m": "a3008 → a3007",
-   "d": "2059 damage, and a fireball (1373)."
+   "d": "A heavy burning strike and a fireball."
   },
   "a3011": {
    "n": "Burning charge",
    "m": "a3011 → a3006 / a3020",
-   "d": "Crosses 14 m. 1716 and 2059 damage."
+   "d": "Crosses 14 m with two strikes, the second heavier."
   },
   "a3013": {
    "n": "Fireball",
@@ -304,7 +304,7 @@
    "t": [
     "p1"
    ],
-   "d": "1373 fire damage."
+   "d": "A fireball."
   },
   "a3014": {
    "n": "Dash strike",
@@ -312,7 +312,7 @@
    "t": [
     "p2"
    ],
-   "d": "Dashes 13 m. 1373 damage, then a3004 within 10 m."
+   "d": "Dashes 13 m into a strike, then a3004 within 10 m."
   },
   "a3015": {
    "n": "Side step and strike",
@@ -320,17 +320,17 @@
    "t": [
     "p1"
    ],
-   "d": "Steps 8 m to his left and strikes (1373)."
+   "d": "Steps 8 m to his left and strikes."
   },
   "a3019": {
    "n": "Burning strike, backing off",
    "m": "a3019 → a3006 / a3020",
-   "d": "2059 damage and a fireball (1373), while he slides 5 m back."
+   "d": "A heavy burning strike and a fireball, while he slides 5 m back."
   },
   "a3020": {
    "n": "Burning strike and blast",
    "m": "a3020",
-   "d": "1030, then on the spot 2403 and a blast of 2059 fire."
+   "d": "A strike, then on the spot a very heavy strike and a fire blast."
   },
   "a3021": {
    "n": "Leap and fire blast",
@@ -338,17 +338,17 @@
    "t": [
     "p1"
    ],
-   "d": "Leaps 15 m. 2059 damage."
+   "d": "Leaps 15 m into a heavy strike."
   },
   "a3023": {
    "n": "Burning lunge",
    "m": "a3023 → follow-up in phase 2",
-   "d": "2403 damage, over 7 m."
+   "d": "A very heavy burning lunge, over 7 m."
   },
   "a3024": {
    "n": "Quick burning strike",
    "m": "a3024 → follow-up in phase 2",
-   "d": "2059 damage, and a fireball (1373)."
+   "d": "A quick heavy burning strike and a fireball."
   },
   "a3029": {
    "n": "Two fast strikes",
@@ -356,7 +356,7 @@
    "t": [
     "p2"
    ],
-   "d": "1030 damage each."
+   "d": "Two fast strikes."
   },
   "a3036": {
    "n": "Meteor",
@@ -364,7 +364,7 @@
    "t": [
     "p1"
    ],
-   "d": "Comes down 30 m away: 1373 damage, and a blast of 2059 fire."
+   "d": "Comes down 30 m away, then a heavier fire blast."
   },
   "a3037": {
    "n": "Two thrusts and a finisher",
@@ -372,7 +372,7 @@
    "t": [
     "p2"
    ],
-   "d": "Crosses 15 m. 1373 twice, then 2059 that a guard doesn't stop."
+   "d": "Crosses 15 m. Two thrusts, then a heavy finisher."
   },
   "a3038": {
    "n": "Into the burning dive",
@@ -380,7 +380,7 @@
    "t": [
     "p2"
    ],
-   "d": "He turns into the Base Serpent for the burning dive: 1373 and 3432 damage."
+   "d": "He turns into the Base Serpent for the burning dive: a hit, then a very heavy burst."
   },
   "a3039": {
    "n": "Slide back",
@@ -397,7 +397,7 @@
    "t": [
     "p2"
    ],
-   "d": "He turns into the Base Serpent for the burning dive: 1373 and 3432 damage."
+   "d": "He turns into the Base Serpent for the burning dive: a hit, then a very heavy burst."
   },
   "a20022": {
    "n": "One snake",
@@ -405,7 +405,7 @@
    "t": [
     "p2"
    ],
-   "d": "1373 damage."
+   "d": "Sends out a snake."
   },
   "a20036": {
    "n": "Backing strike and lunge",
@@ -413,7 +413,7 @@
    "t": [
     "p2"
    ],
-   "d": "Draws back for 1.8 s, then 2059 damage over 15 m."
+   "d": "Draws back for a moment, then a heavy strike over 15 m."
   },
   "a20037": {
    "n": "Strike and retreat",
@@ -421,7 +421,7 @@
    "t": [
     "p2"
    ],
-   "d": "Lunges 5 m (2059), then slides back."
+   "d": "A heavy lunge of 5 m, then slides back."
   },
   "a20040": {
    "n": "Two sweeping strikes",
@@ -429,7 +429,7 @@
    "t": [
     "p1"
    ],
-   "d": "2059 with a fireball (1373), then 2403."
+   "d": "A heavy strike with a fireball, then a very heavy one."
   },
   "a20042": {
    "n": "Serpent: one sweep",
@@ -437,12 +437,12 @@
    "t": [
     "p2"
    ],
-   "d": "He turns into the Base Serpent for one hit (1373), and attacks as he comes back."
+   "d": "He turns into the Base Serpent for one hit, and attacks as he comes back."
   },
   "a20043": {
    "n": "Two burning thrusts",
    "m": "a20043 → a3006 / a3020",
-   "d": "1373 damage each, over 15 m."
+   "d": "Two burning thrusts, over 15 m."
   }
  },
  "charts": {

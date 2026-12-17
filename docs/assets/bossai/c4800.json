@@ -13,31 +13,31 @@
    "n": "Blood bullet",
    "m": "a3001",
    "cd": "1 for 8 s after a3017; otherwise A6's weight",
-   "d": "Approaches to 18.7 m for at most 1 s, running from 21.7 m away (runs in phase 2 at any distance). Throws a ball of blood 2.2 s in: 759 (649) fire, leaving a small burning pool (114 (97) fire). Its weight is always the weight of A6 (the leaping slash), cooldown included: the script's cooldown lines overwrite it, so its own weights and its 15 s cooldown never count, and it stays in phase 2, where the script meant to take it out."
+   "d": "Approaches to 18.7 m for at most 1 s, running from 21.7 m away (runs in phase 2 at any distance). Throws a ball of blood (fire), leaving a small burning pool. Its weight is always the weight of A6 (the leaping slash), cooldown included: the script's cooldown lines overwrite it, so its own weights and its 15 s cooldown never count, and it stays in phase 2, where the script meant to take it out."
   },
   "A4": {
    "n": "Quick slash",
    "m": "a3006 → follow-up",
    "cd": "8 s",
-   "d": "Approaches to 5.7 m for at most 0.5 s, running from 15.7 m away (runs in phase 2 at any distance). 759 (649) damage, 0.9 s in. In phase 2 (a001_3006): 911 and a burst of fire, 418."
+   "d": "Approaches to 5.7 m for at most 0.5 s, running from 15.7 m away (runs in phase 2 at any distance). A quick slash. In phase 2 (a001_3006) harder, with a burst of fire."
   },
   "A5": {
    "n": "Stepping slash",
    "m": "a3007 → follow-up",
    "cd": "8 s",
-   "d": "Approaches to 7.2 m for at most 0.5 s, running from 17.2 m away (runs in phase 2 at any distance). 873 (746) damage, 1.1 s in, stepping 5 m forward. In phase 2 (a001_3007): 1048 and a burst of fire, 418. Never within 3 m."
+   "d": "Approaches to 7.2 m for at most 0.5 s, running from 17.2 m away (runs in phase 2 at any distance). A slash, stepping 5 m forward. In phase 2 (a001_3007) harder, with a burst of fire. Never within 3 m."
   },
   "A6": {
    "n": "Leaping slash",
    "m": "a3008 → follow-up",
    "cd": "4 s",
-   "d": "Approaches to 16.7 m for at most 1 s, running from 26.7 m away (runs in phase 2 at any distance). Leaps 10 m: 949 (811) damage, 1.5 s in. In phase 2 (a001_3008): 1139 and a burst of fire, 418."
+   "d": "Approaches to 16.7 m for at most 1 s, running from 26.7 m away (runs in phase 2 at any distance). Leaps 10 m into a slash. In phase 2 (a001_3008) harder, with a burst of fire."
   },
   "A7": {
    "n": "Body slam and thrust",
    "m": "a3009 → a3025",
    "cd": "15 s",
-   "d": "Approaches to 7.2 m for at most 1 s, running from 17.2 m away (runs in phase 2 at any distance). A body slam (683 (584) strike) and a thrust (683 (584)), covering 7 m. Phase 1 ends there. In phase 2 (a001_3009) the thrust deals 820 with a burst of fire (418), and a slash (a001_3025, 1048 and a burst of 418) follows if the thrust hit or you are within 13.2 m in front of him; the 7.2 m check is phase 1's, where nothing follows."
+   "d": "Approaches to 7.2 m for at most 1 s, running from 17.2 m away (runs in phase 2 at any distance). A body slam (strike) and a thrust, covering 7 m. Phase 1 ends there. In phase 2 (a001_3009) the thrust is harder, with a burst of fire, and a slash (a001_3025, with a burst of fire) follows if the thrust hit or you are within 13.2 m in front of him; the 7.2 m check is phase 1's, where nothing follows."
   },
   "A8": {
    "n": "Leaping slam",
@@ -46,7 +46,7 @@
    "t": [
     "p2"
    ],
-   "d": "From where he stands, leaps up to 19.7 m at you: 1230 damage (a001_3027) and a burst of fire (418). It breaks any guard (999 stamina damage)."
+   "d": "From where he stands, leaps up to 19.7 m at you: a heavy slam (a001_3027) and a burst of fire. It breaks any guard (999 stamina damage)."
   },
   "A9": {
    "n": "Leap back, blood bullet",
@@ -55,19 +55,19 @@
    "t": [
     "p2"
    ],
-   "d": "Leaps 13.6 m back and throws a ball of blood 1.3 s in: 759 fire, leaving a burning pool. Within 30 m the long rush (a3034) comes after it."
+   "d": "Leaps 13.6 m back and throws a ball of blood (fire), leaving a burning pool. Within 30 m the long rush (a3034) comes after it."
   },
   "A10": {
    "n": "Hand explosion",
    "m": "a3011 → follow-up",
    "cd": "15 s",
-   "d": "Approaches to 2.7 m for at most 1 s, running from 12.7 m away (runs in phase 2 at any distance). Stepping 2.5 m back, sets off a blast from his hand, 0.8 s in: 759 (649) fire, 3 m around it."
+   "d": "Approaches to 2.7 m for at most 1 s, running from 12.7 m away (runs in phase 2 at any distance). Stepping 2.5 m back, sets off a fire blast from his hand, 3 m around it."
   },
   "A11": {
    "n": "Two lunging slashes",
    "m": "a3010 → follow-up",
    "cd": "5 s",
-   "d": "Approaches to 14.7 m for at most 0.5 s, running from 24.7 m away (runs in phase 2 at any distance). Two slashes, 759 (649) and 873 (746), covering 12.8 m. In phase 2 (a001_3010): 911 and 1048, each with a burst of fire (418). Never within 3 m."
+   "d": "Approaches to 14.7 m for at most 0.5 s, running from 24.7 m away (runs in phase 2 at any distance). Two slashes, covering 12.8 m. In phase 2 (a001_3010) harder, each with a burst of fire. Never within 3 m."
   },
   "A12": {
    "n": "Slash and thrust",
@@ -76,13 +76,13 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to 6.5 m for at most 4 s, or runs for at most 8 s. A slash (1048 and a burst of fire, 418), then, 2.5 s in, a thrust (1230) 7.5 m ahead and a blast of fire (759, 5 m around it) 3.7 s in. At 1.7 s, with you farther than 7 m, he cuts into the lunging thrust (a3030) instead of the thrust."
+   "d": "Walks to 6.5 m for at most 4 s, or runs for at most 8 s. A slash with a burst of fire, then a heavy thrust 7.5 m ahead and a blast of fire 5 m around it. With you farther than 7 m partway in, he cuts into the lunging thrust (a3030) instead of the thrust."
   },
   "A15": {
    "n": "Blood pool",
    "m": "a3016",
    "cd": "hard 15 s, also after a3017",
-   "d": "Where he stands, spills blood 1.7 s in: 456 (389) fire, 3.5 m around him, then a burning pool for 2.5 s (114 (97) fire)."
+   "d": "Where he stands, spills blood (fire), 3.5 m around him, then a burning pool for 2.5 s."
   },
   "A16": {
    "n": "Charging thrust",
@@ -91,13 +91,13 @@
    "t": [
     "p2"
    ],
-   "d": "From where he stands, charges 17.6 m: six quick hits of 151 each (30 physical, 121 fire), then 759, leaving fire (418) along the way."
+   "d": "From where he stands, charges 17.6 m: six quick light hits, mostly fire, then a heavier one, leaving fire along the way."
   },
   "A17": {
    "n": "Hand explosion and lunge",
    "m": "a3033",
    "cd": "hard 40 s",
-   "d": "A blast from his hand 6 m ahead, 2.4 s in (759 (649) fire, 3 m around it), then a lunging hit at 3.8 s: 873 (746), 9.6 m from where he started. In phase 2 (a001_3033): 1048, leaving fire (418)."
+   "d": "A fire blast from his hand 6 m ahead, 3 m around it, then a lunging hit 9.6 m from where he started. In phase 2 (a001_3033) harder, leaving fire."
   },
   "A21": {
    "n": "Turn",
@@ -129,7 +129,7 @@
    "t": [
     "hp"
    ],
-   "d": "Lord of Blood only, once his HP is below 90%, 70%, then 50%. Where he stands, a hit 2.2 s in: 759. At 2.5 s he takes the mark (SpEffect 10641, 10642, 10643), and the arena's event script puts a matching mark on you (10650, 10651, 10652), a visual effect only. After the third, his next action is the phase change."
+   "d": "Lord of Blood only, once his HP is below 90%, 70%, then 50%. Where he stands, a hit. As it ends he takes the mark (SpEffect 10641, 10642, 10643), and the arena's event script puts a matching mark on you (10650, 10651, 10652), a visual effect only. After the third, his next action is the phase change."
   },
   "A35": {
    "n": "Phase change",
@@ -137,97 +137,97 @@
    "t": [
     "hp"
    ],
-   "d": "Lord of Blood only, his next action after the third mark. Phase 2 starts at once (SpEffect 10630). From 1.3 s to 11.2 s he takes half damage. Three times (3.5 s, 5.3 s, 7.9 s in) the event script puts SpEffects on you that take 40%, 40% and 50% of your HP and build up blood loss by 999, while he heals 8%, 8% and 12% of his HP. At 8.1 s his weapon catches fire for good (SpEffect 10631, animation group a001_). At 10.7 s a burst around him: 873, and three fire bullets, 418 each."
+   "d": "Lord of Blood only, his next action after the third mark. Phase 2 starts at once (SpEffect 10630). For about 10 s he takes half damage. Three times the event script puts SpEffects on you that take 40%, 40% and 50% of your HP and build up blood loss by 999, while he heals 8%, 8% and 12% of his HP. Then his weapon catches fire for good (SpEffect 10631, animation group a001_). At the end a burst around him, and three fire bullets."
   },
   "a3001": {
    "n": "Blood bullet",
    "m": "a3001",
-   "d": "A ball of blood 2.2 s in: 759 (649) fire, leaving a small burning pool."
+   "d": "A ball of blood (fire), leaving a small burning pool."
   },
   "a3008": {
    "n": "Leaping slash",
    "m": "a3008 → follow-up",
-   "d": "Leaps 10 m: 949 (811) damage. In phase 2 (a001_3008): 1139 and a burst of fire, 418."
+   "d": "Leaps 10 m into a slash. In phase 2 (a001_3008) harder, with a burst of fire."
   },
   "a3009": {
    "n": "Body slam and thrust",
    "m": "a3009",
-   "d": "A body slam (683 (584) strike) and a thrust (683 (584)), covering 7 m. It plays once the hand explosion ends."
+   "d": "A body slam (strike) and a thrust, covering 7 m. It plays once the hand explosion ends."
   },
   "a3011": {
    "n": "Hand explosion",
    "m": "a3011 → follow-up",
-   "d": "Stepping 2.5 m back, a blast from his hand: 759 (649) fire, 3 m around it."
+   "d": "Stepping 2.5 m back, a fire blast from his hand, 3 m around it."
   },
   "a3012": {
    "n": "Slash",
    "m": "a3012 → follow-up",
-   "d": "873 (746) damage, 1.1 s in. In phase 2 (a001_3012): 1048 and a burst of fire, 418."
+   "d": "A slash. In phase 2 (a001_3012) harder, with a burst of fire."
   },
   "a3013": {
    "n": "Slash, other side",
    "m": "a3013 → follow-up",
-   "d": "873 (746) damage, 1.1 s in. In phase 2 (a001_3013): 1048 and a burst of fire, 418. Sends two signals: 10600 at 1.4 s, then 10604 at 1.8 s."
+   "d": "A slash. In phase 2 (a001_3013) harder, with a burst of fire. Sends two signals: 10600, then 10604."
   },
   "a3014": {
    "n": "Blood launch",
    "m": "a3014",
-   "d": "Stepping 3.7 m in, flings blood forward 1.9 s in: 759 (649) fire, leaving a small burning pool."
+   "d": "Stepping 3.7 m in, flings blood forward (fire), leaving a small burning pool."
   },
   "a3015": {
    "n": "Blood launch, close",
    "m": "a3015",
-   "d": "Stepping 2.4 m in, flings blood forward 1.8 s in: 759 (649) fire, leaving a small burning pool."
+   "d": "Stepping 2.4 m in, flings blood forward (fire), leaving a small burning pool."
   },
   "a3017": {
    "n": "Blood pool, stepping in",
    "m": "a3017 → follow-up",
-   "d": "Steps 2 m in and spills blood 2.3 s in: 456 (389) fire, 3.5 m around him, then a burning pool for 2.5 s."
+   "d": "Steps 2 m in and spills blood (fire), 3.5 m around him, then a burning pool for 2.5 s."
   },
   "a3020": {
    "n": "Charging thrust",
    "m": "a3020 → follow-up",
-   "d": "Charges 17.6 m: six quick hits of 151 each, then 759, leaving fire (418) along the way."
+   "d": "Charges 17.6 m: six quick light hits, then a heavier one, leaving fire along the way."
   },
   "a3022": {
    "n": "Leap back, blood bullet",
    "m": "a3022 → a3034",
-   "d": "Leaps 12 m back and throws a ball of blood 1.6 s in: 759 fire, leaving a burning pool. Within 30 m the long rush (a3034) comes after it."
+   "d": "Leaps 12 m back and throws a ball of blood (fire), leaving a burning pool. Within 30 m the long rush (a3034) comes after it."
   },
   "a3024": {
    "n": "Two thrusts",
    "m": "a3024",
-   "d": "Two thrusts, 0.7 s and 2 s in: 873 (746) each (759 (649) from a second hitbox of the first). In phase 2 (a001_3024): 1048 each, with a blast of fire (759, 5 m around it) between them."
+   "d": "Two thrusts, the first with a second hitbox. In phase 2 (a001_3024) harder, with a blast of fire 5 m around between them."
   },
   "a3026": {
    "n": "Backstep slash",
    "m": "a3026 → follow-up",
-   "d": "Steps 2.7 m back while slashing, 1 s in: 873 (746). In phase 2 (a001_3026): 1048 and a burst of fire, 418."
+   "d": "Steps 2.7 m back while slashing. In phase 2 (a001_3026) harder, with a burst of fire."
   },
   "a3027": {
    "n": "Leaping slam",
    "m": "a3027",
-   "d": "Leaps up to 19.7 m at you: 1230 damage (a001_3027) and a burst of fire (418). It breaks any guard (999 stamina damage)."
+   "d": "Leaps up to 19.7 m at you: a heavy slam (a001_3027) and a burst of fire. It breaks any guard (999 stamina damage)."
   },
   "a3029": {
    "n": "Slash and thrust",
    "m": "a3029 → follow-up",
-   "d": "A slash (1048 and a burst of fire, 418), then a thrust (1230) 7.5 m ahead and a blast of fire (759, 5 m around it). With you farther than 7 m at 1.7 s, he cuts into the lunging thrust instead."
+   "d": "A slash with a burst of fire, then a heavy thrust 7.5 m ahead and a blast of fire 5 m around it. With you farther than 7 m partway in, he cuts into the lunging thrust instead."
   },
   "a3030": {
    "n": "Lunging thrust",
    "m": "a3030",
-   "d": "Lunges 9.4 m: 1230 damage (a001_3030), 1 s in, and a burst of fire (418)."
+   "d": "Lunges 9.4 m into a heavy thrust (a001_3030) and a burst of fire."
   },
   "a3031": {
    "n": "Body charge",
    "m": "a3031 → follow-up",
-   "d": "Charges 17.6 m: a body slam (683 strike), four quick hits of 151, then 759, leaving fire (418) along the way."
+   "d": "Charges 17.6 m: a body slam (strike), four quick light hits, then a heavier one, leaving fire along the way."
   },
   "a3034": {
    "n": "Long rush",
    "m": "a3034 → follow-up",
-   "d": "A hit 1.2 s in (1048 and two bursts of fire, 418 each), then he rushes 27 m forward."
+   "d": "A hit with two bursts of fire, then he rushes 27 m forward."
   }
  },
  "charts": {

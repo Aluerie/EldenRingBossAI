@@ -15,30 +15,30 @@
    "n": "First slash",
    "m": "a3000 → follow-up",
    "cd": "8 s, hard",
-   "d": "Comes to 3.5 m. 680 damage, 1133 in phase 2."
+   "d": "Comes to 3.5 m. A slash, harder in phase 2."
   },
   "A2": {
    "n": "Opening slash",
    "m": "a3006 → follow-up",
    "cd": "12 s, hard",
-   "d": "Comes to 4.6 m. 793 damage, 1246 in phase 2."
+   "d": "Comes to 4.6 m. A slash, harder in phase 2."
   },
   "A3": {
    "n": "Double cut",
    "m": "a3009 → follow-up",
    "cd": "10 s, hard",
-   "d": "Comes to 4 m. Two cuts, 567 each, 1020 in phase 2. In phase 2 fire bursts where it lands (680)."
+   "d": "Comes to 4 m. Two cuts, harder in phase 2, where fire bursts where it lands."
   },
   "A4": {
    "n": "Both swords",
    "m": "a3011 → follow-up",
    "cd": "12 s, hard, counted from an A5",
-   "d": "Comes to 5 m. 1246 damage, 2153 in phase 2. In phase 2 fire bursts where it lands (680)."
+   "d": "Comes to 5 m. A heavy blow of both swords, much harder in phase 2, where fire bursts where it lands."
   },
   "A5": {
    "n": "Leaping slash",
    "m": "a3013 → follow-up",
-   "d": "Comes to 12.4 m, then leaps 13 m. Both swords hit at once: 906 and 680, in phase 2 1360 and 1133."
+   "d": "Comes to 12.4 m, then leaps 13 m. Both swords hit at once, harder in phase 2."
   },
   "A6": {
    "n": "Spinning dash",
@@ -46,19 +46,19 @@
    "t": [
     "p2"
    ],
-   "d": "Both swords at once: 1246 and 1020 damage. In phase 2 fire bursts where it lands (680)."
+   "d": "A spinning dash: both swords at once. In phase 2 fire bursts where it lands."
   },
   "A7": {
    "n": "Circling slashes, left",
    "m": "a3019 → follow-up",
    "cd": "15 s, hard",
-   "d": "Steps 10 m around you and cuts twice: 850 and 793, in phase 2 1303 and 1246."
+   "d": "Steps 10 m around you and cuts twice, harder in phase 2."
   },
   "A8": {
    "n": "Circling slashes, right",
    "m": "a3020 → follow-up",
    "cd": "15 s, hard",
-   "d": "Steps 11 m around you and cuts twice: 906 and 793, in phase 2 1360 and 1246."
+   "d": "Steps 11 m around you and cuts twice, harder in phase 2."
   },
   "A9": {
    "n": "Five slashes",
@@ -66,7 +66,7 @@
    "t": [
     "p1"
    ],
-   "d": "Five slashes, 567–793 each; she waits 1.8 s before the last one."
+   "d": "Five slashes; she waits a moment before the last one."
   },
   "A10": {
    "n": "Swords alight",
@@ -74,7 +74,7 @@
    "t": [
     "hp55"
    ],
-   "d": "She strikes her swords and starts phase 2: one burns, the other glows with magic. The strike itself deals up to 1246."
+   "d": "She strikes her swords and starts phase 2: one burns, the other glows with magic. The strike itself hits too."
   },
   "A11": {
    "n": "Enchanted opening",
@@ -92,30 +92,30 @@
    "t": [
     "hp"
    ],
-   "d": "Two swings of pure magic: 1926 and 1813 magic damage, 2.6 and 3.9 s in."
+   "d": "Two heavy swings of pure magic."
   },
   "A21": {
    "n": "Magic missiles",
    "m": "a3031 → follow-up",
    "cd": "15 s, hard",
-   "d": "Small magic missiles, three in phase 1 and seven in phase 2, 340 each. They hang in the air for 3 s before they fly."
+   "d": "Small magic missiles, three in phase 1 and seven in phase 2. They hang in the air for 3 s before they fly."
   },
   "A22": {
    "n": "Magic missiles and dive",
    "m": "a3032 → a3018",
    "cd": "15 s, hard",
-   "d": "Small magic missiles, three in phase 1 and seven in phase 2, 340 each. Then she dives 14 m into two cuts (906 and 793, in phase 2 1360 and 1246)."
+   "d": "Small magic missiles, three in phase 1 and seven in phase 2. Then she dives 14 m into two cuts, harder in phase 2."
   },
   "A23": {
    "n": "Magic wave",
    "m": "a3033",
    "cd": "10 s, hard",
-   "d": "A wave that grows as it flies (1586 magic). The sword itself deals 567."
+   "d": "A magic wave that grows as it flies. The sword itself hits too, lightly."
   },
   "A25": {
    "n": "Quick magic wave",
    "m": "a3035",
-   "d": "A smaller wave, out in 0.7 s (1303 magic). The sword itself deals 567."
+   "d": "A smaller magic wave, out quickly. The sword itself hits too, lightly."
   },
   "A26": {
    "n": "Twin moons",
@@ -125,7 +125,7 @@
     "p2",
     "low"
    ],
-   "d": "Three shockwaves that spread up to 50 m: 850, 850 and 1700 magic damage."
+   "d": "Three magic shockwaves that spread up to 50 m, the last the heaviest."
   },
   "A30": {
    "n": "Run up",
@@ -154,17 +154,17 @@
   "a3000": {
    "n": "First slash",
    "m": "a3000 → follow-up",
-   "d": "680 damage, 1133 in phase 2."
+   "d": "A slash, harder in phase 2."
   },
   "a3001": {
    "n": "Second slash",
    "m": "a3001 → follow-up",
-   "d": "906 damage, 1360 in phase 2."
+   "d": "A second slash, harder in phase 2."
   },
   "a3002": {
    "n": "Crossing slash",
    "m": "a3002 → follow-up",
-   "d": "Both swords at once, 680 each, 1133 in phase 2."
+   "d": "Both swords at once, harder in phase 2."
   },
   "a3003": {
    "n": "Slash",
@@ -172,92 +172,92 @@
    "t": [
     "p2"
    ],
-   "d": "1246 damage."
+   "d": "A heavy slash."
   },
   "a3004": {
    "n": "Quick slash",
    "m": "a3004 → a3005",
-   "d": "906 damage, 1360 in phase 2."
+   "d": "A quick slash, harder in phase 2."
   },
   "a3005": {
    "n": "Wide slash",
    "m": "a3005 → follow-up",
-   "d": "Both swords at once, 906 each, 1360 in phase 2. In phase 2 the sword throws a wave of magic (1416)."
+   "d": "Both swords at once, harder in phase 2, where the sword throws a wave of magic."
   },
   "a3006": {
    "n": "Opening slash",
    "m": "a3006 → follow-up",
-   "d": "793 damage, 1246 in phase 2."
+   "d": "A slash, harder in phase 2."
   },
   "a3007": {
    "n": "Heavy slash",
    "m": "a3007 → a3008",
-   "d": "1020 damage, 1473 in phase 2."
+   "d": "A heavy slash, harder in phase 2."
   },
   "a3008": {
    "n": "Crossing finisher",
    "m": "a3008",
-   "d": "Both swords at once, 793 each, 1246 in phase 2. In phase 2 fire bursts where it lands (680)."
+   "d": "Both swords at once, harder in phase 2, where fire bursts where it lands."
   },
   "a3009": {
    "n": "Double cut",
    "m": "a3009 → follow-up",
-   "d": "Two cuts, 567 each, 1020 in phase 2. In phase 2 fire bursts where it lands (680)."
+   "d": "Two cuts, harder in phase 2, where fire bursts where it lands."
   },
   "a3010": {
    "n": "Low slash",
    "m": "a3010",
-   "d": "567 damage, 1133 in phase 2. In phase 2 fire bursts where it lands (680)."
+   "d": "A low slash, harder in phase 2, where fire bursts where it lands."
   },
   "a3011": {
    "n": "Both swords",
    "m": "a3011 → follow-up",
-   "d": "1246 damage, 2153 in phase 2. In phase 2 fire bursts where it lands (680)."
+   "d": "A heavy blow of both swords, much harder in phase 2, where fire bursts where it lands."
   },
   "a3012": {
    "n": "Both swords, second blow",
    "m": "a3012",
-   "d": "1360 damage, 2266 in phase 2. In phase 2 fire bursts where it lands (680)."
+   "d": "A second heavy blow of both swords, much harder in phase 2, where fire bursts where it lands."
   },
   "a3013": {
    "n": "Leaping slash",
    "m": "a3013 → follow-up",
-   "d": "Leaps 13 m. 906 and 680 damage at once, in phase 2 1360 and 1133."
+   "d": "Leaps 13 m. Both swords at once, harder in phase 2."
   },
   "a3015": {
    "n": "Two fast slashes",
    "m": "a3015 → follow-up",
-   "d": "906 and 680 damage, in phase 2 1360 and 1133."
+   "d": "Two fast slashes, harder in phase 2."
   },
   "a3016": {
    "n": "Slash, wait, slash",
    "m": "a3016 → follow-up",
-   "d": "1.3 s between the two: 906 and 793 damage, in phase 2 1360 and 1246."
+   "d": "A slash, a pause, then a second slash, harder in phase 2."
   },
   "a3017": {
    "n": "Slash and leap back",
    "m": "a3017 → magic",
-   "d": "793 damage, 1246 in phase 2. She jumps 9 m back. In phase 2 the sword throws a wave of magic (1416)."
+   "d": "A slash as she jumps 9 m back, harder in phase 2, where the sword throws a wave of magic."
   },
   "a3018": {
    "n": "Diving slashes",
    "m": "a3018 → follow-up",
-   "d": "Crosses 14 m, then two cuts: 906 and 793, in phase 2 1360 and 1246."
+   "d": "Crosses 14 m, then two cuts, harder in phase 2."
   },
   "a3019": {
    "n": "Circling slashes, left",
    "m": "a3019 → follow-up",
-   "d": "850 and 793 damage, in phase 2 1303 and 1246."
+   "d": "Two circling cuts, harder in phase 2."
   },
   "a3020": {
    "n": "Circling slashes, right",
    "m": "a3020 → follow-up",
-   "d": "906 and 793 damage, in phase 2 1360 and 1246."
+   "d": "Two circling cuts, harder in phase 2."
   },
   "a3021": {
    "n": "Five slashes",
    "m": "a3021",
-   "d": "567–793 each, 1020–1246 in phase 2, where the last throws a wave of magic (1586)."
+   "d": "Five slashes, harder in phase 2, where the last throws a wave of magic."
   },
   "a3022": {
    "n": "Long combo",
@@ -265,7 +265,7 @@
    "t": [
     "p2"
    ],
-   "d": "Seven cuts over 17 m in 3.9 s: the first 2040 with both swords, then 1020–1246 each, and a crossing cut to end."
+   "d": "Seven cuts over 17 m: a heavy first one with both swords, then lighter ones, and a crossing cut to end."
   },
   "a3026": {
    "n": "Five magic waves",
@@ -273,7 +273,7 @@
    "t": [
     "p2"
    ],
-   "d": "Four waves in 2 s, then a late fifth: 1416–1586 magic each. Only the waves hit: the swords are set to hit in phase 1 only."
+   "d": "Four magic waves in quick succession, then a late fifth. Only the waves hit: the swords are set to hit in phase 1 only."
   },
   "a3027": {
    "n": "Fire spin",
@@ -281,7 +281,7 @@
    "t": [
     "p2"
    ],
-   "d": "Three sweeps (1020, 1020, 1133) that leave a trail of fire: 906 a burst."
+   "d": "Three sweeps that leave a trail of fire that bursts."
   },
   "a3030": {
    "n": "Two great magic swings",
@@ -289,32 +289,32 @@
    "t": [
     "p2"
    ],
-   "d": "1926 and 1813 magic damage."
+   "d": "Two heavy swings of pure magic."
   },
   "a3031": {
    "n": "Magic missiles",
    "m": "a3031 → follow-up",
-   "d": "Small magic missiles, three in phase 1 and seven in phase 2, 340 each."
+   "d": "Small magic missiles, three in phase 1 and seven in phase 2."
   },
   "a3032": {
    "n": "Magic missiles, again",
    "m": "a3032 → follow-up",
-   "d": "Small magic missiles, three in phase 1 and seven in phase 2, 340 each."
+   "d": "Small magic missiles, three in phase 1 and seven in phase 2."
   },
   "a3033": {
    "n": "Magic wave",
    "m": "a3033",
-   "d": "1586 magic, and 567 from the sword."
+   "d": "A magic wave, and a light hit of the sword."
   },
   "a3034": {
    "n": "Magic wave after a combo",
    "m": "a3034",
-   "d": "1586 magic, and 567 from the sword."
+   "d": "A magic wave, and a light hit of the sword."
   },
   "a3035": {
    "n": "Quick magic wave",
    "m": "a3035",
-   "d": "1303 magic, and 567 from the sword."
+   "d": "A quick magic wave, and a light hit of the sword."
   },
   "a3036": {
    "n": "Twin moons",
@@ -322,7 +322,7 @@
    "t": [
     "p2"
    ],
-   "d": "Shockwaves of 850, 850 and 1700 magic damage."
+   "d": "Three magic shockwaves, the last the heaviest."
   },
   "a6000": {
    "n": "Step in",
@@ -354,7 +354,7 @@
    "t": [
     "p2"
    ],
-   "d": "Steps 7.3 m to her left and throws a wave as she lands (1303 magic; the sword 1133)."
+   "d": "Steps 7.3 m to her left and throws a magic wave as she lands, the sword hitting too."
   },
   "a20023": {
    "n": "Side step with a wave, right",
@@ -362,7 +362,7 @@
    "t": [
     "p2"
    ],
-   "d": "Steps 7.2 m to her right and throws a wave as she lands (1303 magic; the sword 1133)."
+   "d": "Steps 7.2 m to her right and throws a magic wave as she lands, the sword hitting too."
   }
  },
  "charts": {

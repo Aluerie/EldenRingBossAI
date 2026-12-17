@@ -15,43 +15,43 @@
    "n": "Slash",
    "m": "a3000 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Slash at 1.2 s: 683."
+   "d": "No approach. A slash."
   },
   "A2": {
    "n": "Charging slash",
    "m": "a3003 → follow-up",
    "cd": "10 s",
-   "d": "Gallops to 8.9 m for at most 3 s. Charges 12.9 m; the slash at 1.3 s, 10.7 m in: 949."
+   "d": "Gallops to 8.9 m for at most 3 s. Charges 12.9 m, slashing about 10.7 m in."
   },
   "A3": {
    "n": "Stepping heavy slash",
    "m": "a3004 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Steps 2.9 m; slash at 1.8 s: 949."
+   "d": "No approach. Steps 2.9 m into a heavy slash."
   },
   "A4": {
    "n": "Hoof stomp",
    "m": "a3005",
    "cd": "20 s",
-   "d": "No approach. Strike at 2.0 s: 759. No parry window."
+   "d": "No approach. A hoof stomp."
   },
   "A5": {
    "n": "Slash and homing swords",
    "m": "a3006 → follow-up",
    "cd": "10 s, hard; also after a3025 (10 s) and a3027 (15 s)",
-   "d": "No approach. Slash at 1.1 s: 873; then 5 homing swords at 2.2–2.4 s, 304 each. In phase 2 (a001_3006), 8 swords."
+   "d": "No approach. A slash, then 5 homing swords. In phase 2 (a001_3006), 8 swords."
   },
   "A6": {
    "n": "Quick slash",
    "m": "a3007 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Slash at 1.0 s: 759."
+   "d": "No approach. A quick slash."
   },
   "A7": {
    "n": "Veering slash",
    "m": "a3008 → follow-up",
    "cd": "10 s",
-   "d": "Gallops to 5.4 m for at most 3 s. Veers 4.2 m forward and 5.8 m to the side; slash at 0.9 s: 873."
+   "d": "Gallops to 5.4 m for at most 3 s. Veers 4.2 m forward and 5.8 m to the side into a slash."
   },
   "A8": {
    "n": "Phase change",
@@ -59,7 +59,7 @@
    "t": [
     "hp"
    ],
-   "d": "No damage. At 1.2 s phase 2 starts for good: SpEffect 13801 replaces 13800, and 5401 moves her onto the a001_ animations. At 2.2 s she casts the homing swords (a3025, as a001_3025) wherever you are. 13803 starts the arrow timer (20 s)."
+   "d": "No damage. Early on phase 2 starts for good: SpEffect 13801 replaces 13800, and 5401 moves her onto the a001_ animations. Then she casts the homing swords (a3025, as a001_3025) wherever you are. 13803 starts the arrow timer (20 s)."
   },
   "A9": {
    "n": "Magic halberd charge",
@@ -68,67 +68,67 @@
    "t": [
     "mhp"
    ],
-   "d": "No approach. Charges 17 m: 380 physical + 759 magic at 0.9 s, 380 physical + 1,139 magic at 1.6 s, 11.2 m in."
+   "d": "No approach. Charges 17 m: two hits, physical and magic, the second heavier, about 11.2 m in."
   },
   "A10": {
    "n": "Buck",
    "m": "a3012",
    "cd": "15 s",
-   "d": "No approach. A kick behind her at 0.6 s: 683, strike."
+   "d": "No approach. A kick behind her (strike)."
   },
   "A11": {
    "n": "Homing swords (opening)",
    "m": "a3013",
    "cd": "1 s; hard after a3006 and a3025 (10 s), a3027 (15 s)",
-   "d": "Gallops to 10.9 m for at most 3 s. 5 homing swords at 2.5–2.8 s, 304 each. Starts phase 1 (SpEffect 13800)."
+   "d": "Gallops to 10.9 m for at most 3 s. 5 homing swords. Starts phase 1 (SpEffect 13800)."
   },
   "A12": {
    "n": "Slash to her left",
    "m": "a3019 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Slash at 1.0 s: 759."
+   "d": "No approach. A slash to her left."
   },
   "A13": {
    "n": "Thrust to her left",
    "m": "a3020 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Thrust at 1.1 s: 683, pierce."
+   "d": "No approach. A thrust to her left (pierce)."
   },
   "A14": {
    "n": "Heavy slash",
    "m": "a3023 → follow-up",
    "cd": "15 s",
-   "d": "No approach. Moves 3 m; slash at 2.0 s: 1,139."
+   "d": "No approach. Moves 3 m into a heavy slash."
   },
   "A15": {
    "n": "Soul dart",
    "m": "a3024 → follow-up",
    "cd": "4 s; also 15 s after a3026",
-   "d": "No approach. A dart at 0.8 s: 569. In phase 2 (a001_3024), five darts."
+   "d": "No approach. A soul dart. In phase 2 (a001_3024), five darts."
   },
   "A16": {
    "n": "Homing swords",
    "m": "a3025 → follow-up",
    "cd": "10 s, hard; also after a3006 (10 s) and a3027 (15 s)",
-   "d": "No approach. 5 swords at 1.7–1.9 s, 304 each. In phase 2 (a001_3025), 8 swords."
+   "d": "No approach. 5 homing swords. In phase 2 (a001_3025), 8 swords."
   },
   "A17": {
    "n": "Leaping soul dart",
    "m": "a3026",
    "cd": "15 s; also after a3027",
-   "d": "No approach. Leaps 13 m back; a dart at 0.8 s: 569. In phase 2 (a001_3026), five darts."
+   "d": "No approach. Leaps 13 m back and fires a soul dart. In phase 2 (a001_3026), five darts."
   },
   "A18": {
    "n": "Leaping homing swords",
    "m": "a3027",
    "cd": "15 s; hard after a3006 and a3025 (10 s)",
-   "d": "No approach. Leaps 13 m back; 5 swords at 1.7–1.9 s, 304 each. In phase 2 (a001_3027), 8 swords."
+   "d": "No approach. Leaps 13 m back and casts 5 homing swords. In phase 2 (a001_3027), 8 swords."
   },
   "A19": {
    "n": "Greatbow arrow",
    "m": "a3028",
    "cd": "20 s; also after a3029",
-   "d": "No approach. An arrow at 2.4 s: 1,518, and 1,518 from its explosion. In phase 2 (a001_3028), four arrows, and the arrow timer starts again (SpEffect 13805).",
+   "d": "No approach. A greatbow arrow and its explosion. In phase 2 (a001_3028), four arrows, and the arrow timer starts again (SpEffect 13805).",
    "t": [
     "mhp"
    ]
@@ -137,7 +137,7 @@
    "n": "Leaping greatbow arrow",
    "m": "a3029",
    "cd": "20 s; also after a3028",
-   "d": "No approach. Leaps 14.5 m back; an arrow at 2.0 s: 1,518, and 1,518 from its explosion. In phase 2 (a001_3029), four arrows, and the arrow timer starts again (SpEffect 13805).",
+   "d": "No approach. Leaps 14.5 m back, then a greatbow arrow and its explosion. In phase 2 (a001_3029), four arrows, and the arrow timer starts again (SpEffect 13805).",
    "t": [
     "mhp"
    ]
@@ -153,7 +153,7 @@
    "n": "Long halberd charge",
    "m": "a3034",
    "cd": "20 s",
-   "d": "No approach. Charges 12.9 m: 380 physical + 759 magic at 2.1 s, 380 physical + 1,139 magic at 3.3 s and at 5.0 s.",
+   "d": "No approach. Charges 12.9 m: three hits, physical and magic, the last two heavier.",
    "t": [
     "p2"
    ]
@@ -174,117 +174,117 @@
   "a3000": {
    "n": "Slash",
    "m": "a3000",
-   "d": "Slash at 1.2 s: 683."
+   "d": "A slash."
   },
   "a3001": {
    "n": "Thrust",
    "m": "a3001",
-   "d": "Thrust at 0.7 s: 683, pierce."
+   "d": "A thrust (pierce)."
   },
   "a3002": {
    "n": "Slash",
    "m": "a3002",
-   "d": "Slash at 1.2 s: 759."
+   "d": "A slash."
   },
   "a3003": {
    "n": "Charging slash",
    "m": "a3003",
-   "d": "Charges 12.9 m; the slash at 1.3 s, 10.7 m in: 949."
+   "d": "Charges 12.9 m, slashing about 10.7 m in."
   },
   "a3004": {
    "n": "Stepping heavy slash",
    "m": "a3004",
-   "d": "Steps 2.9 m; slash at 1.8 s: 949."
+   "d": "Steps 2.9 m into a heavy slash."
   },
   "a3006": {
    "n": "Slash and homing swords",
    "m": "a3006",
-   "d": "Slash at 1.1 s: 873; 5 homing swords at 2.2–2.4 s, 304 each. In phase 2, 8."
+   "d": "A slash, then 5 homing swords. In phase 2, 8."
   },
   "a3007": {
    "n": "Quick slash",
    "m": "a3007",
-   "d": "Slash at 1.0 s: 759."
+   "d": "A quick slash."
   },
   "a3011": {
    "n": "Magic halberd charge",
    "m": "a3011",
-   "d": "Charges 17 m: 380 physical + 759 magic at 0.9 s, 380 physical + 1,139 magic at 1.6 s."
+   "d": "Charges 17 m: two hits, physical and magic, the second heavier."
   },
   "a3015": {
    "n": "Thrust",
    "m": "a3015",
-   "d": "Thrust at 1.1 s: 683, pierce."
+   "d": "A thrust (pierce)."
   },
   "a3016": {
    "n": "Quick slash",
    "m": "a3016",
-   "d": "Slash at 0.7 s: 759."
+   "d": "A quick slash."
   },
   "a3017": {
    "n": "Homing swords and slash",
    "m": "a3017",
-   "d": "5 homing swords at 1.0–1.2 s, 304 each; slash at 1.6 s: 873. In phase 2 (a001_3017), 8 swords."
+   "d": "5 homing swords, then a slash. In phase 2 (a001_3017), 8 swords."
   },
   "a3018": {
    "n": "Homing swords and slash",
    "m": "a3018",
-   "d": "5 homing swords at 0.7–0.9 s, 304 each; slash at 1.7 s: 873. In phase 2 (a001_3018), 8 swords."
+   "d": "5 homing swords, then a slash. In phase 2 (a001_3018), 8 swords."
   },
   "a3019": {
    "n": "Slash to her left",
    "m": "a3019",
-   "d": "Slash at 1.0 s: 759."
+   "d": "A slash to her left."
   },
   "a3020": {
    "n": "Thrust to her left",
    "m": "a3020",
-   "d": "Thrust at 1.1 s: 683, pierce."
+   "d": "A thrust to her left (pierce)."
   },
   "a3021": {
    "n": "Quick slash to her left",
    "m": "a3021",
-   "d": "Slash at 0.5 s: 759."
+   "d": "A quick slash to her left."
   },
   "a3022": {
    "n": "Slash to her left",
    "m": "a3022",
-   "d": "Slash at 0.8 s: 873."
+   "d": "A slash to her left."
   },
   "a3023": {
    "n": "Heavy slash",
    "m": "a3023",
-   "d": "Moves 3 m; slash at 2.0 s: 1,139."
+   "d": "Moves 3 m into a heavy slash."
   },
   "a3024": {
    "n": "Soul dart",
    "m": "a3024",
-   "d": "A dart at 0.8 s: 569. In phase 2, five darts."
+   "d": "A soul dart. In phase 2, five darts."
   },
   "a3025": {
    "n": "Homing swords",
    "m": "a3025",
-   "d": "5 swords at 1.7–1.9 s, 304 each. In phase 2 (a001_3025), 8 swords."
+   "d": "5 homing swords. In phase 2 (a001_3025), 8 swords."
   },
   "a3026": {
    "n": "Leaping soul dart",
    "m": "a3026",
-   "d": "Leaps 13 m back; a dart at 0.8 s: 569. In phase 2, five darts."
+   "d": "Leaps 13 m back and fires a soul dart. In phase 2, five darts."
   },
   "a3028": {
    "n": "Greatbow arrow",
    "m": "a3028",
-   "d": "An arrow at 2.4 s: 1,518, and 1,518 from its explosion. In phase 2 (a001_3028), four arrows; the arrow timer starts again."
+   "d": "A greatbow arrow and its explosion. In phase 2 (a001_3028), four arrows; the arrow timer starts again."
   },
   "a3029": {
    "n": "Leaping greatbow arrow",
    "m": "a3029",
-   "d": "Leaps 14.5 m back; an arrow at 2.0 s: 1,518, and 1,518 from its explosion. In phase 2 (a001_3029), four arrows; the arrow timer starts again."
+   "d": "Leaps 14.5 m back, then a greatbow arrow and its explosion. In phase 2 (a001_3029), four arrows; the arrow timer starts again."
   },
   "a3034": {
    "n": "Long halberd charge",
    "m": "a3034",
-   "d": "Charges 12.9 m: 380 physical + 759 magic at 2.1 s, 380 physical + 1,139 magic at 3.3 s and at 5.0 s."
+   "d": "Charges 12.9 m: three hits, physical and magic, the last two heavier."
   },
   "a6001": {
    "n": "Step back",
@@ -296,43 +296,43 @@
    "n": "Slash",
    "m": "a3000 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Slash at 1.2 s: 316."
+   "d": "No approach. A slash."
   },
   "SA2": {
    "n": "Charging slash",
    "m": "a3003 → follow-up",
    "cd": "10 s",
-   "d": "Gallops to 8.9 m for at most 3 s. Charges 12.9 m; the slash at 1.3 s, 10.7 m in: 440."
+   "d": "Gallops to 8.9 m for at most 3 s. Charges 12.9 m, slashing about 10.7 m in."
   },
   "SA3": {
    "n": "Stepping heavy slash",
    "m": "a3004 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Steps 2.9 m; slash at 1.8 s: 440."
+   "d": "No approach. Steps 2.9 m into a heavy slash."
   },
   "SA4": {
    "n": "Hoof stomp",
    "m": "a3005",
    "cd": "20 s",
-   "d": "No approach. Strike at 2.0 s: 352. No parry window."
+   "d": "No approach. A hoof stomp."
   },
   "SA5": {
    "n": "Slash and homing swords",
    "m": "a3006 → follow-up",
    "cd": "10 s, hard; also after a3025 (10 s) and a3027 (15 s)",
-   "d": "No approach. Slash at 1.1 s: 404; then 5 homing swords at 2.2–2.4 s, 141 each. In phase 2 (a001_3006), 8 swords."
+   "d": "No approach. A slash, then 5 homing swords. In phase 2 (a001_3006), 8 swords."
   },
   "SA6": {
    "n": "Quick slash",
    "m": "a3007 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Slash at 1.0 s: 352."
+   "d": "No approach. A quick slash."
   },
   "SA7": {
    "n": "Veering slash",
    "m": "a3008 → follow-up",
    "cd": "10 s",
-   "d": "Gallops to 5.4 m for at most 3 s. Veers 4.2 m forward and 5.8 m to the side; slash at 0.9 s: 404."
+   "d": "Gallops to 5.4 m for at most 3 s. Veers 4.2 m forward and 5.8 m to the side into a slash."
   },
   "SA8": {
    "n": "Phase change",
@@ -340,7 +340,7 @@
    "t": [
     "hp"
    ],
-   "d": "No damage. At 1.2 s phase 2 starts for good: SpEffect 13801 replaces 13800, and 5401 moves her onto the a001_ animations. At 2.2 s she casts the homing swords (a3025, as a001_3025) wherever you are."
+   "d": "No damage. Early on phase 2 starts for good: SpEffect 13801 replaces 13800, and 5401 moves her onto the a001_ animations. Then she casts the homing swords (a3025, as a001_3025) wherever you are."
   },
   "SA9": {
    "n": "Magic halberd charge",
@@ -349,67 +349,67 @@
    "t": [
     "mhp"
    ],
-   "d": "No approach. Charges 17 m: 176 physical + 352 magic at 0.9 s, 176 physical + 527 magic at 1.6 s, 11.2 m in."
+   "d": "No approach. Charges 17 m: two hits, physical and magic, the second heavier, about 11.2 m in."
   },
   "SA10": {
    "n": "Buck",
    "m": "a3012",
    "cd": "15 s",
-   "d": "No approach. A kick behind her at 0.6 s: 316, strike."
+   "d": "No approach. A kick behind her (strike)."
   },
   "SA11": {
    "n": "Homing swords (opening)",
    "m": "a3013",
    "cd": "1 s; hard after a3006 and a3025 (10 s), a3027 (15 s)",
-   "d": "Gallops to 10.9 m for at most 3 s. 5 homing swords at 2.5–2.8 s, 141 each. Starts phase 1 (SpEffect 13800)."
+   "d": "Gallops to 10.9 m for at most 3 s. 5 homing swords. Starts phase 1 (SpEffect 13800)."
   },
   "SA12": {
    "n": "Slash to her left",
    "m": "a3019 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Slash at 1.0 s: 352."
+   "d": "No approach. A slash to her left."
   },
   "SA13": {
    "n": "Thrust to her left",
    "m": "a3020 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Thrust at 1.1 s: 316, pierce."
+   "d": "No approach. A thrust to her left (pierce)."
   },
   "SA14": {
    "n": "Heavy slash",
    "m": "a3023 → follow-up",
    "cd": "15 s",
-   "d": "No approach. Moves 3 m; slash at 2.0 s: 527."
+   "d": "No approach. Moves 3 m into a heavy slash."
   },
   "SA15": {
    "n": "Soul dart",
    "m": "a3024 → follow-up",
    "cd": "4 s; also 15 s after a3026",
-   "d": "No approach. A dart at 0.8 s: 264. In phase 2 (a001_3024), five darts."
+   "d": "No approach. A soul dart. In phase 2 (a001_3024), five darts."
   },
   "SA16": {
    "n": "Homing swords",
    "m": "a3025 → follow-up",
    "cd": "10 s, hard; also after a3006 (10 s) and a3027 (15 s)",
-   "d": "No approach. 5 swords at 1.7–1.9 s, 141 each. In phase 2 (a001_3025), 8 swords."
+   "d": "No approach. 5 homing swords. In phase 2 (a001_3025), 8 swords."
   },
   "SA17": {
    "n": "Leaping soul dart",
    "m": "a3026",
    "cd": "15 s; also after a3027",
-   "d": "No approach. Leaps 13 m back; a dart at 0.8 s: 264. In phase 2 (a001_3026), five darts."
+   "d": "No approach. Leaps 13 m back and fires a soul dart. In phase 2 (a001_3026), five darts."
   },
   "SA18": {
    "n": "Leaping homing swords",
    "m": "a3027",
    "cd": "15 s; hard after a3006 and a3025 (10 s)",
-   "d": "No approach. Leaps 13 m back; 5 swords at 1.7–1.9 s, 141 each. In phase 2 (a001_3027), 8 swords."
+   "d": "No approach. Leaps 13 m back and casts 5 homing swords. In phase 2 (a001_3027), 8 swords."
   },
   "SA19": {
    "n": "Greatbow arrow",
    "m": "a3035",
    "cd": "20 s; also after a3036",
-   "d": "No approach. An arrow at 2.4 s: 703, and 703 from its explosion. a3035 has a3028's events; she has no a001_ version, so it stays one arrow in phase 2.",
+   "d": "No approach. A greatbow arrow and its explosion. a3035 has a3028's events; she has no a001_ version, so it stays one arrow in phase 2.",
    "t": [
     "p2"
    ]
@@ -418,7 +418,7 @@
    "n": "Leaping greatbow arrow",
    "m": "a3036",
    "cd": "20 s; also after a3035",
-   "d": "No approach. Leaps 14.5 m back; an arrow at 2.0 s: 703, and 703 from its explosion. a3036 has a3029's events; one arrow in phase 2 too.",
+   "d": "No approach. Leaps 14.5 m back, then a greatbow arrow and its explosion. a3036 has a3029's events; one arrow in phase 2 too.",
    "t": [
     "p2"
    ]
@@ -446,12 +446,12 @@
   "a3035": {
    "n": "Greatbow arrow",
    "m": "a3035",
-   "d": "An arrow at 2.4 s: 1,518, and 1,518 from its explosion (a3028's events). One arrow in phase 2 too."
+   "d": "A greatbow arrow and its explosion (a3028's events). One arrow in phase 2 too."
   },
   "a3036": {
    "n": "Leaping greatbow arrow",
    "m": "a3036",
-   "d": "Leaps 14.5 m back; an arrow at 2.0 s: 1,518, and 1,518 from its explosion (a3029's events). One arrow in phase 2 too."
+   "d": "Leaps 14.5 m back, then a greatbow arrow and its explosion (a3029's events). One arrow in phase 2 too."
   }
  },
  "charts": {

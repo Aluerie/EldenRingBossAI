@@ -10,31 +10,31 @@
    "n": "First swing",
    "m": "a3000 → follow-up",
    "cd": "8 s",
-   "d": "Runs to 2.7 m. 1163 damage."
+   "d": "Runs to 2.7 m. A swing."
   },
   "SA2": {
    "n": "Two swings",
    "m": "a3002 → follow-up",
    "cd": "8 s",
-   "d": "Runs to 2.5 m. 1308 damage each."
+   "d": "Runs to 2.5 m. Two heavy swings."
   },
   "SA3": {
    "n": "Three swings",
    "m": "a3004 → follow-up",
    "cd": "8 s",
-   "d": "Runs to 5 m. 872 damage each."
+   "d": "Runs to 5 m. Three swings."
   },
   "SA4": {
    "n": "Swing around",
    "m": "a3007",
    "cd": "8 s",
-   "d": "1308 damage."
+   "d": "A heavy swing around."
   },
   "SA5": {
    "n": "Scream",
    "m": "a3008",
    "cd": "15 s",
-   "d": "Runs to 5 m. 2.2 s in, a burst around him for 1.5 s: 582 magic damage. Builds up 40 madness."
+   "d": "Runs to 5 m. A burst of magic around him for 1.5 s. Builds up 40 madness."
   },
   "SA6": {
    "n": "Grab",
@@ -43,13 +43,13 @@
    "t": [
     "grab"
    ],
-   "d": "Runs to 5 m and lunges. 73 damage and, if it catches you, 1018 twice. Builds up 70 madness."
+   "d": "Runs to 5 m and lunges. A light hit and, if it catches you, two heavy hits. Builds up 70 madness."
   },
   "SA7": {
    "n": "Shove",
    "m": "a3011",
    "cd": "15 s",
-   "d": "727 damage."
+   "d": "A shove."
   },
   "SA8": {
    "n": "Grab first",
@@ -57,7 +57,7 @@
    "t": [
     "grab"
    ],
-   "d": "Runs to 7 m and lunges. 73 damage and, if it catches you, 1018 twice. Builds up 70 madness."
+   "d": "Runs to 7 m and lunges. A light hit and, if it catches you, two heavy hits. Builds up 70 madness."
   },
   "SA43": {
    "n": "Turn around",
@@ -68,27 +68,27 @@
   "a000_3001": {
    "n": "Frenzied swings",
    "m": "a3001",
-   "d": "Four swings, 872 damage each."
+   "d": "Four frenzied swings."
   },
   "a000_3003": {
    "n": "Two more swings",
    "m": "a3003",
-   "d": "872 damage each."
+   "d": "Two more swings."
   },
   "a000_3005": {
    "n": "Two more swings",
    "m": "a3005",
-   "d": "872 damage each."
+   "d": "Two more swings."
   },
   "a000_3007": {
    "n": "Swing around",
    "m": "a3007",
-   "d": "1308 damage."
+   "d": "A heavy swing around."
   },
   "a000_3010": {
    "n": "Second swing",
    "m": "a3010",
-   "d": "1308 damage."
+   "d": "A heavy second swing."
   }
  },
  "charts": {

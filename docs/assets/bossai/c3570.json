@@ -13,49 +13,49 @@
    "n": "Two thrusts",
    "m": "a3000 → follow-up",
    "cd": "10 s",
-   "d": "No approach. Thrusts at 0.8 s and 1.5 s: 561 each."
+   "d": "No approach. Two thrusts."
   },
   "A2": {
    "n": "Lunging thrust",
    "m": "a3001 → follow-up",
    "cd": "10 s",
-   "d": "Approaches to 7.2 m for at most 3 s, running from 32.2 m away (after the fire burst he runs at any distance). Lunges 2.9 m: 561, 0.9 s in."
+   "d": "Approaches to 7.2 m for at most 3 s, running from 32.2 m away (after the fire burst he runs at any distance). Lunges 2.9 m into a thrust."
   },
   "A3": {
    "n": "Two backstepping thrusts",
    "m": "a3002 → follow-up",
    "cd": "10 s",
-   "d": "Steps 4.2 m back while thrusting: 481 at 0.8 s, 561 at 1.7 s."
+   "d": "Steps 4.2 m back while thrusting twice."
   },
   "A4": {
    "n": "Quick thrust",
    "m": "a3033 → follow-up",
    "cd": "10 s",
-   "d": "561, 1 s in."
+   "d": "A quick thrust."
   },
   "A5": {
    "n": "Stepping thrust",
    "m": "a3034 → follow-up",
    "cd": "10 s",
-   "d": "Steps 2.5 m: 561, 1.2 s in."
+   "d": "Steps 2.5 m into a thrust."
   },
   "A6": {
    "n": "Two stepping thrusts",
    "m": "a3005 → follow-up",
    "cd": "10 s",
-   "d": "481 at 1.4 s, 561 at 2.5 s, carrying him 6.1 m forward."
+   "d": "Two thrusts, carrying him 6.1 m forward."
   },
   "A7": {
    "n": "Tail swipe",
    "m": "a3007 / a3008",
    "cd": "10 s",
-   "d": "a3007 if you are on his right half, a3008 on his left. A swipe behind him, 0.8–1.2 s in: 615 strike. It has no parry window."
+   "d": "a3007 if you are on his right half, a3008 on his left. A swipe of his tail behind him (strike)."
   },
   "A9": {
    "n": "Two slams",
    "m": "a3012",
    "cd": "10 s",
-   "d": "Slams his rapier down twice, at 0.9 s and 2.2 s: 668 each."
+   "d": "Slams his rapier down twice."
   },
   "A10": {
    "n": "Thrust flurry",
@@ -64,7 +64,7 @@
    "t": [
     "p2"
    ],
-   "d": "Seven thrusts from 0.9 s to 3 s, carrying him 9.8 m forward: 347 each, the last 481."
+   "d": "Seven light thrusts, the last heavier, carrying him 9.8 m forward."
   },
   "A11": {
    "n": "Floating slam",
@@ -73,7 +73,7 @@
    "t": [
     "p2"
    ],
-   "d": "Rises; at 1.5 s a push out to 4 m that deals no damage. Lands at 4 s: 1,203 strike that can't be blocked, and a shockwave out to 9.5 m (615)."
+   "d": "Rises; a push out to 4 m that deals no damage. Then he lands: a heavy strike and a shockwave out to 9.5 m."
   },
   "A12": {
    "n": "Roll",
@@ -82,19 +82,19 @@
    "t": [
     "p2"
    ],
-   "d": "A slam at 2.9 s (668 strike), then he rolls 16 m: three hits of 615 strike. At 3.6 s SpEffect 15517 starts the roll proper: for 9 s his next actions roll on (A23), then he ends it (A24)."
+   "d": "A slam (strike), then he rolls 16 m: three hits (strike). As the roll begins SpEffect 15517 starts the roll proper: for 9 s his next actions roll on (A23), then he ends it (A24)."
   },
   "A13": {
    "n": "Fire pillars",
    "m": "a3026 → follow-up",
    "cd": "30 s",
-   "d": "Steps 2.7 m back and, at 1.1 s, sends nine flames out in a ring, 40° apart. Each becomes a pillar of fire for 6 s that burns every 0.5 s: 347 fire."
+   "d": "Steps 2.7 m back and sends nine flames out in a ring, 40° apart. Each becomes a pillar of fire for 6 s that burns every 0.5 s."
   },
   "A14": {
    "n": "Fireball",
    "m": "a3027",
    "cd": "3.5 s",
-   "d": "Approaches to 28.2 m for at most 3 s (running, after the fire burst). Behind his partner, he first steps aside. At 1.7 s a fireball that turns a little toward you: 508 fire, bursting for 214 fire."
+   "d": "Approaches to 28.2 m for at most 3 s (running, after the fire burst). Behind his partner, he first steps aside. A fireball that turns a little toward you and bursts."
   },
   "A15": {
    "n": "Fire burst",
@@ -103,43 +103,43 @@
    "t": [
     "hp"
    ],
-   "d": "A burst of fire around him at 2.3 s, out to 5.5 m: 347 fire. It puts SpEffect 15501 on him for good, in place of 15500: his second table, running approaches, and the roll and floating slam."
+   "d": "A burst of fire around him, out to 5.5 m. It puts SpEffect 15501 on him for good, in place of 15500: his second table, running approaches, and the roll and floating slam."
   },
   "A16": {
    "n": "Slam",
    "m": "a3031",
    "cd": "30 s",
-   "d": "855, 1.7 s in, 3 m ahead."
+   "d": "A heavy slam 3 m ahead."
   },
   "A17": {
    "n": "Long lunging thrust",
    "m": "a3032",
    "cd": "30 s",
-   "d": "Lunges 7.9 m: 855, 1.9 s in."
+   "d": "Lunges 7.9 m into a heavy thrust."
   },
   "A18": {
    "n": "Slap",
    "m": "a3035",
    "cd": "10 s; also after a3037",
-   "d": "615 strike, 1.4 s in. It has no parry window."
+   "d": "A slap (strike)."
   },
   "A19": {
    "n": "Belly bump",
    "m": "a3037",
    "cd": "10 s; also after a3035",
-   "d": "A bump with his belly, 0.4 s in. It deals no damage, but its stagger level is 5."
+   "d": "A bump with his belly. It deals no damage, but its stagger level is 5."
   },
   "A20": {
    "n": "Bring his partner back",
    "m": "a3038",
    "cd": "5 s",
-   "d": "Only in the Godskin Duo, while the event script asks for it (SpEffect 15504). At 3.2 s SpEffect 15506 tells the event script to bring his partner back. See the Duo page."
+   "d": "Only in the Godskin Duo, while the event script asks for it (SpEffect 15504). Partway in, SpEffect 15506 tells the event script to bring his partner back. See the Duo page."
   },
   "A21": {
    "n": "Roar",
    "m": "a3039",
    "cd": "5 s",
-   "d": "Only while his partner is asleep (SpEffect 5110). A roar at 1.4 s, out to 30 m, with no damage: it wakes his partner (SpEffect 15502), who gets up (a12002)."
+   "d": "Only while his partner is asleep (SpEffect 5110). A roar out to 30 m, with no damage: it wakes his partner (SpEffect 15502), who gets up (a12002)."
   },
   "A22": {
    "n": "Belly fire",
@@ -148,7 +148,7 @@
    "t": [
     "p2"
    ],
-   "d": "Fire bursts from his belly 0.4 s in, 2 m around him: 454 fire. Follow-up: if you are getting up, knocked down or thrown (SpEffect 90) within 5 m in front of him (120°) at 1.2 s, the slam (a3031)."
+   "d": "Fire bursts from his belly, 2 m around him. Follow-up: if you are getting up, knocked down or thrown (SpEffect 90) within 5 m in front of him (120°) at 1.2 s, the slam (a3031)."
   },
   "A23": {
    "n": "Roll on",
@@ -156,7 +156,7 @@
    "t": [
     "p2"
    ],
-   "d": "Picked while SpEffects 15517 and 15518 are on him, 9 s from the roll's start. Rolls 20.7 m in 1.5 s: four hits of 615 strike."
+   "d": "Picked while SpEffects 15517 and 15518 are on him, 9 s from the roll's start. Rolls 20.7 m in 1.5 s: four hits (strike)."
   },
   "A24": {
    "n": "End of the roll",
@@ -164,7 +164,7 @@
    "t": [
     "p2"
    ],
-   "d": "Picked in the last 1.5 s of SpEffect 15517. Rolls on 12.6 m and stops: two hits of 615 strike. It also cuts into the roll at once when you are getting up, knocked down or thrown (SpEffect 90) within 5 m in front of him (150°)."
+   "d": "Picked in the last 1.5 s of SpEffect 15517. Rolls on 12.6 m and stops: two hits (strike). It also cuts into the roll at once when you are getting up, knocked down or thrown (SpEffect 90) within 5 m in front of him (150°)."
   },
   "A30": {
    "n": "Strafe",
@@ -195,107 +195,107 @@
   "a3000": {
    "n": "Two thrusts",
    "m": "a3000",
-   "d": "561 at 0.8 s and 1.5 s."
+   "d": "Two thrusts."
   },
   "a3001": {
    "n": "Lunging thrust",
    "m": "a3001",
-   "d": "Lunges 2.9 m: 561, 0.9 s in."
+   "d": "Lunges 2.9 m into a thrust."
   },
   "a3003": {
    "n": "Quick thrust",
    "m": "a3003",
-   "d": "561, 0.4 s in."
+   "d": "A very quick thrust."
   },
   "a3004": {
    "n": "Stepping thrust",
    "m": "a3004",
-   "d": "Steps 2.5 m: 561, 1.2 s in."
+   "d": "Steps 2.5 m into a thrust."
   },
   "a3006": {
    "n": "Backhand thrust",
    "m": "a3006",
-   "d": "Steps 2.7 m: 615, 0.6 s in."
+   "d": "Steps 2.7 m into a backhand thrust."
   },
   "a3009": {
    "n": "Slam",
    "m": "a3009",
-   "d": "855, 1.7 s in, 3.2 m ahead."
+   "d": "A heavy slam 3.2 m ahead."
   },
   "a3010": {
    "n": "Long lunging thrust",
    "m": "a3010",
-   "d": "Lunges 7.4 m: 855, 1.9 s in."
+   "d": "Lunges 7.4 m into a heavy thrust."
   },
   "a3011": {
    "n": "Triple thrust",
    "m": "a3011",
-   "d": "374 at 0.4 s, 374 at 0.7 s, 481 at 1.3 s."
+   "d": "Three thrusts, the last heavier."
   },
   "a3012": {
    "n": "Two slams",
    "m": "a3012",
-   "d": "668 at 0.9 s and 2.2 s."
+   "d": "Two slams."
   },
   "a3013": {
    "n": "Veering slam",
    "m": "a3013",
-   "d": "855, 1.7 s in, 3.4 m ahead and 2.3 m to his left."
+   "d": "A heavy slam 3.4 m ahead and 2.3 m to his left."
   },
   "a3014": {
    "n": "Long lunging thrust",
    "m": "a3014",
-   "d": "Lunges 7.9 m, veering a little to his left: 855, 1.9 s in."
+   "d": "Lunges 7.9 m, veering a little to his left, into a heavy thrust."
   },
   "a3015": {
    "n": "Thrust flurry",
    "m": "a3015",
-   "d": "Seven thrusts from 0.9 s to 3 s, 9.8 m forward: 347 each, the last 481."
+   "d": "Seven light thrusts, the last heavier, 9.8 m forward."
   },
   "a3016": {
    "n": "Floating slam",
    "m": "a3016",
-   "d": "A push out to 4 m at 1.5 s (no damage); lands at 4 s: 1,203 strike that can't be blocked, and a shockwave out to 9.5 m (615)."
+   "d": "A push out to 4 m (no damage); then he lands: a heavy strike and a shockwave out to 9.5 m."
   },
   "a3020": {
    "n": "Roll",
    "m": "a3020",
-   "d": "A slam at 2.9 s (668 strike), then a 16 m roll: three hits of 615 strike. It starts the roll proper (SpEffect 15517), as A12 does."
+   "d": "A slam (strike), then a 16 m roll: three hits (strike). It starts the roll proper (SpEffect 15517), as A12 does."
   },
   "a3027": {
    "n": "Fireball",
    "m": "a3027",
-   "d": "At 1.7 s: 508 fire, bursting for 214 fire."
+   "d": "A fireball that bursts."
   },
   "a3030": {
    "n": "Backstep thrust",
    "m": "a3030",
-   "d": "Steps 3.9 m back: 561, 1.2 s in."
+   "d": "Steps 3.9 m back into a thrust."
   },
   "a3031": {
    "n": "Slam",
    "m": "a3031",
-   "d": "855, 1.7 s in, 3 m ahead."
+   "d": "A heavy slam 3 m ahead."
   },
   "a3032": {
    "n": "Long lunging thrust",
    "m": "a3032",
-   "d": "Lunges 7.9 m: 855, 1.9 s in."
+   "d": "Lunges 7.9 m into a heavy thrust."
   },
   "a3035": {
    "n": "Slap",
    "m": "a3035",
-   "d": "615 strike, 1.4 s in. No parry window."
+   "d": "A slap (strike)."
   },
   "a3036": {
    "n": "Two backstepping thrusts",
    "m": "a3036",
-   "d": "Steps 4.9 m back: 561 at 0.5 s, 508 at 1.6 s."
+   "d": "Steps 4.9 m back while thrusting twice."
   },
   "a3037": {
    "n": "Belly bump",
    "m": "a3037",
-   "d": "No damage; stagger level 5."
+   "d": "A belly bump. No damage; stagger level 5."
   },
   "a6001": {
    "n": "Step back",

@@ -15,43 +15,43 @@
    "n": "Slash",
    "m": "a3000 → follow-up",
    "cd": "20 s",
-   "d": "Walks to 6 m. 615 damage. Opens the sword combo."
+   "d": "Walks to 6 m. A slash. Opens the sword combo."
   },
   "A2": {
    "n": "Quick slash",
    "m": "a3010 → follow-up",
    "cd": "20 s",
-   "d": "Walks to 7 m. 588 damage."
+   "d": "Walks to 7 m. A quick slash."
   },
   "A3": {
    "n": "Spear thrust",
    "m": "a3015 → follow-up",
    "cd": "10 s",
-   "d": "Walks to 9 m. A holy spear, 668 damage."
+   "d": "Walks to 9 m. A thrust of a holy spear."
   },
   "A4": {
    "n": "Turning slash → hammer",
    "m": "a3004 → follow-up",
    "cd": "hard 20 s; hard 10 s after a3004 as a follow-up",
-   "d": "Walks to 7.5 m. A slash (267), then the holy hammer (615). In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "Walks to 7.5 m. A light slash, then the holy hammer. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "A5": {
    "n": "Slash and leap back",
    "m": "a3039",
    "cd": "30 s",
-   "d": "Walks to 5 m. 535 damage as he jumps away. Adds 3 to his tempo counter."
+   "d": "Walks to 5 m. A slash as he jumps away. Adds 3 to his tempo counter."
   },
   "A6": {
    "n": "Two dagger cuts",
    "m": "a3014 → follow-up",
    "cd": "20 s",
-   "d": "Walks to 4 m. Holy daggers, 294 damage each."
+   "d": "Walks to 4 m. Two cuts of holy daggers."
   },
   "A8": {
    "n": "Tail swipe",
    "m": "a3038",
    "cd": "hard 20 s",
-   "d": "Hits behind him, 454 damage."
+   "d": "Hits behind him."
   },
   "A10": {
    "n": "Dash → slash and hammer",
@@ -63,7 +63,7 @@
    "n": "Two dagger throws",
    "m": "a3037 → follow-up",
    "cd": "10 s",
-   "d": "Daggers that split in flight, 294 damage each."
+   "d": "Daggers that split in flight."
   },
   "A14": {
    "n": "Bleed blade plunge",
@@ -72,7 +72,7 @@
    "t": [
     "p2"
    ],
-   "d": "Runs to 12 m; from his blood sword 1096 damage and 70 bleed, then a blast (668 fire). In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "Runs to 12 m; a plunge of his blood sword (70 bleed), then a fire blast. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "A15": {
    "n": "Rain of spears",
@@ -81,13 +81,13 @@
    "t": [
     "hp"
    ],
-   "d": "Holy weapons rise around him and fall: 535 and 748 damage, plus a close burst (481). For 7 s after it he runs instead of walking and favours his dashes."
+   "d": "Holy weapons rise around him and fall, plus a close burst. For 7 s after it he runs instead of walking and favours his dashes."
   },
   "A18": {
    "n": "Spear toss",
    "m": "a3006 → follow-up",
    "cd": "10 s",
-   "d": "695 damage. In phase 2 the spot it hits bursts (748)."
+   "d": "A thrown spear. In phase 2 the spot it hits bursts."
   },
   "A19": {
    "n": "Ten-hit flurry",
@@ -96,13 +96,13 @@
    "t": [
     "low"
    ],
-   "d": "Daggers, sword and hammer; the last hammer deals 802 and sends out a shockwave (668 physical). In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "Daggers, sword and hammer; the last hammer is the heaviest and sends out a shockwave. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "A20": {
    "n": "Dash slash",
    "m": "a3028 → follow-up",
    "cd": "20 s",
-   "d": "Covers ground from up to 14 m, 722 damage."
+   "d": "Covers ground from up to 14 m into a slash."
   },
   "A21": {
    "n": "Spear flurry",
@@ -111,13 +111,13 @@
    "t": [
     "hp"
    ],
-   "d": "Four quick stabs (214 each), then a big thrust (668) with a slash."
+   "d": "Four quick stabs, then a big thrust with a slash."
   },
   "A23": {
    "n": "Lunging slash",
    "m": "a3033 → follow-up",
    "cd": "20 s; hard 12 s after a3033 in the combo",
-   "d": "Dashes twice, then 722 damage."
+   "d": "Dashes twice, then a slash."
   },
   "A24": {
    "n": "Blood grab",
@@ -127,13 +127,13 @@
     "p2",
     "grab"
    ],
-   "d": "Walks to 13 m and reaches out. The throw deals 1203 damage and 70 bleed."
+   "d": "Walks to 13 m and reaches out. The throw deals heavy damage and 70 bleed."
   },
   "A25": {
    "n": "Step away → dagger → heavy slash",
    "m": "a20005 → a20007 → a20006",
    "cd": "hard 20 s",
-   "d": "Steps off, then cuts back in: 535 holy, then 802. In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "Steps off, then cuts back in: a holy dagger, then a heavy slash. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "A26": {
    "n": "Spear thrust or spear flurry",
@@ -174,38 +174,38 @@
   "a3001": {
    "n": "Second slash",
    "m": "a3001",
-   "d": "668 damage."
+   "d": "A second slash."
   },
   "a3002": {
    "n": "Slash and step away",
    "m": "a3002",
-   "d": "508 damage; adds 3 to his tempo counter."
+   "d": "A slash as he steps away; adds 3 to his tempo counter."
   },
   "a3003": {
    "n": "Two slashes",
    "m": "a3003",
-   "d": "428 and 535 damage."
+   "d": "Two slashes."
   },
   "a3004": {
    "n": "Turning slash → hammer",
    "m": "a3004",
    "cd": "hard 10 s, shared with A4",
-   "d": "267 and 615 damage. In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "A light slash, then the holy hammer. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "a3005": {
    "n": "Heavy slash",
    "m": "a3005",
-   "d": "695 damage."
+   "d": "A heavy slash."
   },
   "a3006": {
    "n": "Spear toss",
    "m": "a3006",
-   "d": "695 damage."
+   "d": "A thrown spear."
   },
   "a3007": {
    "n": "Holy hammer",
    "m": "a3007",
-   "d": "802 damage and a shockwave (668 physical). In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "The holy hammer and a shockwave. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "a3009": {
    "n": "Bleed blade, two swings",
@@ -213,32 +213,32 @@
    "t": [
     "p2"
    ],
-   "d": "Replaces the plunge: 588 and 828 damage, 40 bleed each, with a blast after each (668 fire)."
+   "d": "Replaces the plunge: two swings of the blood sword, 40 bleed each, with a fire blast after each."
   },
   "a3010": {
    "n": "Quick slash",
    "m": "a3010",
-   "d": "588 damage."
+   "d": "A quick slash."
   },
   "a3011": {
    "n": "Follow-up slash",
    "m": "a3011",
-   "d": "641 damage."
+   "d": "A follow-up slash."
   },
   "a3012": {
    "n": "Chasing slash",
    "m": "a3012",
-   "d": "615 damage."
+   "d": "A chasing slash."
   },
   "a3013": {
    "n": "Two-slash finisher",
    "m": "a3013",
-   "d": "401 and 668 damage. In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "Two slashes, the second heavier. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "a3016": {
    "n": "Slash after the spear",
    "m": "a3016",
-   "d": "615 damage."
+   "d": "A slash after the spear."
   },
   "a3018": {
    "n": "Dash",
@@ -249,12 +249,12 @@
   "a3019": {
    "n": "Slash → hammer",
    "m": "a3019",
-   "d": "481, then 802 and a shockwave (668 physical)."
+   "d": "A slash, then the hammer and a shockwave."
   },
   "a3020": {
    "n": "Four hits → hammer",
    "m": "a3020",
-   "d": "267 and 321 twice, then 802 and a shockwave (668 physical). In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "Four light hits, then the hammer and a shockwave. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "a3021": {
    "n": "Keep dashing",
@@ -265,17 +265,17 @@
   "a3025": {
    "n": "Dashing spear and cane",
    "m": "a3025",
-   "d": "855 damage. In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "A dashing strike of spear and cane. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "a3026": {
    "n": "Ten-hit flurry",
    "m": "a3026",
-   "d": "The same flurry as A19, at any HP. The last hammer deals 802."
+   "d": "The same flurry as A19, at any HP."
   },
   "a3028": {
    "n": "Dash slash",
    "m": "a3028",
-   "d": "722 damage."
+   "d": "A dash slash."
   },
   "a3029": {
    "n": "Spear flurry",
@@ -283,22 +283,22 @@
    "t": [
     "hp"
    ],
-   "d": "Four stabs (214 each), then 668."
+   "d": "Four stabs, then a big thrust."
   },
   "a3031": {
    "n": "Leaping hammer",
    "m": "a3031",
-   "d": "802 holy and a ground blast of 802 physical. In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "A leaping holy hammer and a physical ground blast. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "a3033": {
    "n": "Lunging slash",
    "m": "a3033",
-   "d": "722 damage."
+   "d": "A lunging slash."
   },
   "a3035": {
    "n": "Seven-hit combo",
    "m": "a3035",
-   "d": "Seven quick hits; the last deals 668. In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "Seven quick hits, the last the heaviest. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "a3036": {
    "n": "Quick blood grab",
@@ -308,69 +308,69 @@
     "p2",
     "grab"
    ],
-   "d": "The throw deals 1203 damage and 70 bleed."
+   "d": "The throw deals heavy damage and 70 bleed."
   },
   "a3037": {
    "n": "Two dagger throws",
    "m": "a3037",
-   "d": "294 damage each, splitting in flight."
+   "d": "Two daggers, splitting in flight."
   },
   "a20008": {
    "n": "Dagger cut, leap back, throw",
    "m": "a20008",
-   "d": "294 damage, then a thrown dagger (294). Adds 3 to his tempo counter."
+   "d": "A dagger cut, a leap back, then a thrown dagger. Adds 3 to his tempo counter."
   },
   "a20009": {
    "n": "Two dagger slashes",
    "m": "a20009",
-   "d": "347 damage each."
+   "d": "Two dagger slashes."
   },
   "a20007": {
    "n": "Dagger → heavy slash",
    "m": "a20007 → a20006",
-   "d": "535 holy, then 802 if you are still within 6.5 m. In phase 2 it leaves a puddle of holy light that bursts (748)."
+   "d": "A holy dagger, then a heavy slash if you are still within 6.5 m. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "SA1": {
    "n": "Slash",
    "m": "a002_3000 → follow-up",
    "cd": "30 s",
-   "d": "Walks to 5.6 m. 284 damage."
+   "d": "Walks to 5.6 m. A slash."
   },
   "SA2": {
    "n": "Slow slash",
    "m": "a002_3006 → follow-up",
    "cd": "30 s",
-   "d": "Walks to 6.3 m. 284 damage, 1.4 s in."
+   "d": "Walks to 6.3 m. A slow slash."
   },
   "SA3": {
    "n": "Quick slash",
    "m": "a002_3011 → follow-up",
    "cd": "30 s",
-   "d": "Walks to 5.2 m. 224 damage, 0.7 s in, stepping 2 m forward."
+   "d": "Walks to 5.2 m. A quick slash, stepping 2 m forward."
   },
   "SA4": {
    "n": "Two dagger slashes",
    "m": "a002_3014 → follow-up",
    "cd": "30 s",
-   "d": "Walks to 4.2 m. Two slashes of a holy dagger, 164 each (135 from a second, wider hitbox)."
+   "d": "Walks to 4.2 m. Two slashes of a holy dagger, each with a second, wider hitbox."
   },
   "SA5": {
    "n": "Slash and leap back",
    "m": "a002_3025",
    "cd": "30 s",
-   "d": "254 damage, then he leaps 12 m back. Adds 3 to his tempo counter."
+   "d": "A slash, then he leaps 12 m back. Adds 3 to his tempo counter."
   },
   "SA7": {
    "n": "Leaping thrust slam",
    "m": "a002_3029",
    "cd": "30 s",
-   "d": "Runs to 10 m, then leaps 8 m at you: 314 damage. Phase 1 only, and only farther than 7.3 m."
+   "d": "Runs to 10 m, then leaps 8 m at you. Phase 1 only, and only farther than 7.3 m."
   },
   "SA8": {
    "n": "Tail swipe",
    "m": "a002_3024 → a002_3034",
    "cd": "hard 15 s",
-   "d": "You behind him, within 3 m: 254 damage. In phase 2 the spinning sword (a3034) follows."
+   "d": "You behind him, within 3 m: a tail swipe. In phase 2 the spinning sword (a3034) follows."
   },
   "SA9": {
    "n": "Leaping hammer",
@@ -379,13 +379,13 @@
    "t": [
     "mhp"
    ],
-   "d": "Farther than 6 m in his front half: the leap at once, 449 from the hammer and 449 from its shockwave, landing 10 m ahead. Closer: the slash and leap back (a3025) first, going on only if it hit or you are within a distance the script never sets. Behind him: a side step instead. Also on cooldown after the leaping hammer of a follow-up."
+   "d": "Farther than 6 m in his front half: the leap at once, the hammer and its shockwave, landing 10 m ahead. Closer: the slash and leap back (a3025) first, going on only if it hit or you are within a distance the script never sets. Behind him: a side step instead. Also on cooldown after the leaping hammer of a follow-up."
   },
   "SA12": {
    "n": "Delayed slash → long lunge",
    "m": "a002_3021 → follow-up",
    "cd": "hard 40 s",
-   "d": "Runs to 12 m. A slow slash (404, 2.7 s in); 2 s in, with you farther than 5.4 m in front of him, he lunges instead (a3022): two slashes, 239 and 314, covering 21 m."
+   "d": "Runs to 12 m. A slow, heavy slash; partway in, with you farther than 5.4 m in front of him, he lunges instead (a3022): two slashes covering 21 m."
   },
   "SA13": {
    "n": "Holy hammer",
@@ -394,7 +394,7 @@
    "t": [
     "p2"
    ],
-   "d": "Where he stands: the handle (105), then the hammer (344; 299 from a second, wider hitbox)."
+   "d": "Where he stands: the handle, then the hammer, with a second, wider hitbox."
   },
   "SA14": {
    "n": "Golden sword slash",
@@ -403,7 +403,7 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to 4 m. 224 damage (194 from a second, wider hitbox)."
+   "d": "Walks to 4 m. A slash of the golden sword, with a second, wider hitbox."
   },
   "SA15": {
    "n": "Sword slash",
@@ -412,13 +412,13 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to 6 m. A thrusting slash of the golden sword, 224 damage."
+   "d": "Walks to 6 m. A thrusting slash of the golden sword."
   },
   "SA20": {
    "n": "Two dagger throws",
    "m": "a002_3017 → follow-up",
    "cd": "hard 15 s",
-   "d": "Two holy daggers, 164 each, 0.8 s and 1.8 s in. Only farther than 7.5 m, and never his first action. Also on cooldown after the throws of a follow-up."
+   "d": "Two holy daggers. Only farther than 7.5 m, and never his first action. Also on cooldown after the throws of a follow-up."
   },
   "SA21": {
    "n": "Phase change",
@@ -426,7 +426,7 @@
    "t": [
     "mhp"
    ],
-   "d": "His next action once his HP is below 65%. Farther than 6 m in his front half: a002_3026 at once. Closer: the slash and leap back first, going on only if it hit or you are within a distance the script never sets. Behind him: a side step. When a3026 doesn't come, the next pick is this again and plays it at once. a3026 starts phase 2 for good 0.4 s in, then swings the hammer (344) and leaps 10 m at you (449, and 449 from the shockwave)."
+   "d": "His next action once his HP is below 65%. Farther than 6 m in his front half: a002_3026 at once. Closer: the slash and leap back first, going on only if it hit or you are within a distance the script never sets. Behind him: a side step. When a3026 doesn't come, the next pick is this again and plays it at once. a3026 starts phase 2 for good as it begins, then swings the hammer and leaps 10 m at you, with a shockwave."
   },
   "SA40": {
    "n": "Walk in",
@@ -455,38 +455,38 @@
   "a002_3001": {
    "n": "Second slash",
    "m": "a002_3001",
-   "d": "254 damage."
+   "d": "A second slash."
   },
   "a002_3003": {
    "n": "Dagger slash",
    "m": "a002_3003",
-   "d": "164 damage (135 from a second, wider hitbox)."
+   "d": "A dagger slash, with a second, wider hitbox."
   },
   "a002_3004": {
    "n": "Dash",
    "m": "a002_3004 → a002_3020",
    "mv": 1,
-   "d": "Runs up to 9 m. The moment you are in front of him (120°) he cuts into a heavy slash (a3020): 404 damage, lunging 5 m."
+   "d": "Runs up to 9 m. The moment you are in front of him (120°) he cuts into a heavy slash (a3020), lunging 5 m."
   },
   "a002_3005": {
    "n": "Follow-up slash",
    "m": "a002_3005",
-   "d": "284 damage."
+   "d": "A follow-up slash."
   },
   "a002_3007": {
    "n": "Stepping slash",
    "m": "a002_3007",
-   "d": "284 damage, stepping 3 m forward."
+   "d": "A slash, stepping 3 m forward."
   },
   "a002_3008": {
    "n": "Thrust slam",
    "m": "a002_3008",
-   "d": "Steps 5 m in and drives the cane down: 374 damage, and 329 from the burst around it."
+   "d": "Steps 5 m in and drives the cane down, with a burst around it."
   },
   "a002_3009": {
    "n": "Dagger, leap back, throw",
    "m": "a002_3009",
-   "d": "A dagger slash (164), a leap 10 m back, then a thrown dagger (164). Adds 3 to his tempo counter; once every 15 s."
+   "d": "A dagger slash, a leap 10 m back, then a thrown dagger. Adds 3 to his tempo counter; once every 15 s."
   },
   "a002_3010": {
    "n": "Holy hammer",
@@ -494,17 +494,17 @@
    "t": [
     "p2"
    ],
-   "d": "The handle (105), then the hammer (344)."
+   "d": "The handle, then the hammer."
   },
   "a002_3011": {
    "n": "Quick slash",
    "m": "a002_3011",
-   "d": "224 damage."
+   "d": "A quick slash."
   },
   "a002_3012": {
    "n": "Heavy slash",
    "m": "a002_3012",
-   "d": "374 damage, 1.9 s in."
+   "d": "A slow, heavy slash."
   },
   "a002_3013": {
    "n": "Hammer slam",
@@ -512,42 +512,42 @@
    "t": [
     "p2"
    ],
-   "d": "449 damage (419 from a second, wider hitbox), and 374 from the shockwave."
+   "d": "A hammer slam with a second, wider hitbox, and a shockwave."
   },
   "a002_3015": {
    "n": "Heavy slash",
    "m": "a002_3015",
-   "d": "374 damage, 1.9 s in."
+   "d": "A slow, heavy slash."
   },
   "a002_3016": {
    "n": "Dash slash",
    "m": "a002_3016",
-   "d": "Closes 8 m in 0.8 s: 284 damage."
+   "d": "Closes 8 m in under a second into a slash."
   },
   "a002_3017": {
    "n": "Two dagger throws",
    "m": "a002_3017",
-   "d": "Two holy daggers, 164 each."
+   "d": "Two holy daggers."
   },
   "a002_3018": {
    "n": "Two lunging slashes",
    "m": "a002_3018",
-   "d": "239, then 314, covering 9 m."
+   "d": "Two lunging slashes, covering 9 m."
   },
   "a002_3020": {
    "n": "Heavy slash",
    "m": "a002_3020",
-   "d": "404 damage, lunging 5 m."
+   "d": "A heavy slash, lunging 5 m."
   },
   "a002_3021": {
    "n": "Delayed slash → long lunge",
    "m": "a002_3021",
-   "d": "A slow slash (404, 2.7 s in), or the long lunge (a3022) if you are farther than 5.4 m in front of him 2 s in."
+   "d": "A slow, heavy slash, or the long lunge (a3022) if you are farther than 5.4 m in front of him partway in."
   },
   "a002_3022": {
    "n": "Long lunge",
    "m": "a002_3022",
-   "d": "Two slashes, 239 and 314, covering 21 m."
+   "d": "Two slashes covering 21 m."
   },
   "a002_3027": {
    "n": "Leaping hammer",
@@ -555,12 +555,12 @@
    "t": [
     "p2"
    ],
-   "d": "449 from the hammer, 449 from its shockwave, landing 10 m ahead."
+   "d": "The hammer and its shockwave, landing 10 m ahead."
   },
   "a002_3029": {
    "n": "Leaping thrust slam",
    "m": "a002_3029",
-   "d": "Leaps 8 m: 314 damage. Phase 1 only."
+   "d": "Leaps 8 m into a thrust slam. Phase 1 only."
   },
   "a002_3030": {
    "n": "Golden sword slash",
@@ -568,12 +568,12 @@
    "t": [
     "p2"
    ],
-   "d": "224 damage."
+   "d": "A golden sword slash."
   },
   "a002_3031": {
    "n": "Ground strike",
    "m": "a002_3031",
-   "d": "478 damage, and 224 from the golden sword."
+   "d": "A heavy ground strike, and the golden sword."
   },
   "a002_3033": {
    "n": "Sword slash and thrust",
@@ -581,7 +581,7 @@
    "t": [
     "p2"
    ],
-   "d": "A sword slash (194), then a thrust (329) with a burst around it (329)."
+   "d": "A sword slash, then a thrust with a burst around it."
   },
   "a002_3034": {
    "n": "Spinning sword",
@@ -589,22 +589,22 @@
    "t": [
     "p2"
    ],
-   "d": "Two spins: 179 and 179 from the sword, 179 and 344 from the cane, travelling 7 m."
+   "d": "Two spins of sword and cane, travelling 7 m."
   },
   "a002_3038": {
    "n": "Quick dagger slash",
    "m": "a002_3038",
-   "d": "224 damage, 0.3 s in."
+   "d": "A very quick dagger slash."
   },
   "a002_3039": {
    "n": "Two quick dagger slashes",
    "m": "a002_3039",
-   "d": "194 each."
+   "d": "Two quick dagger slashes."
   },
   "a002_3014": {
    "n": "Two dagger slashes",
    "m": "a002_3014",
-   "d": "164 each (135 from a second, wider hitbox)."
+   "d": "Two dagger slashes, each with a second, wider hitbox."
   }
  },
  "charts": {

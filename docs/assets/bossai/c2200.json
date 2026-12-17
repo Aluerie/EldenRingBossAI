@@ -16,43 +16,43 @@
    "n": "Burst of light",
    "m": "a3000",
    "cd": "7 s, hard",
-   "d": "Swims to 13 m first. A burst of holy light, 4 m wide: 974."
+   "d": "Swims to 13 m first. A burst of holy light, 4 m wide."
   },
   "SA3": {
    "n": "Sword sweep",
    "m": "a3006 → follow-up",
    "cd": "7 s, hard",
-   "d": "Swims to 10 m first, fast. A sweep of the sword that carries him about 20 m: 1049."
+   "d": "Swims to 10 m first, fast. A sweep of the sword that carries him about 20 m."
   },
   "SA4": {
    "n": "Light bolt",
    "m": "a3008 → follow-up",
    "cd": "10 s",
-   "d": "A bolt that bursts 5 m wide: 899 holy."
+   "d": "A bolt of holy light that bursts 5 m wide."
   },
   "SA5": {
    "n": "Sword strike",
    "m": "a3010",
    "cd": "10 s, hard",
-   "d": "Swims to 20 m first, fast. One strike: 974."
+   "d": "Swims to 20 m first, fast. One sword strike."
   },
   "SA6": {
    "n": "Sword dance",
    "m": "a3011",
    "cd": "30 s, hard",
-   "d": "Swims to 20 m first, fast. Six swings over 30 m, 1086 each and 1311 for the last, half of it physical, then a slam of light (1161)."
+   "d": "Swims to 20 m first, fast. Six swings over 30 m, the last the heaviest, half of it physical, then a slam of light."
   },
   "SA7": {
    "n": "Wave swipe",
    "m": "a3012",
    "cd": "30 s, hard",
-   "d": "A swing (1423) that throws two pairs of waves: 393, then 974."
+   "d": "A heavy swing that throws two pairs of waves, the second pair stronger."
   },
   "SA8": {
    "n": "Light from above",
    "m": "a3013",
    "cd": "40 s, hard",
-   "d": "Two streams of light fall for 2 s: 974 each."
+   "d": "Two streams of light fall for 2 s."
   },
   "SA10": {
    "n": "Grab",
@@ -61,37 +61,37 @@
    "t": [
     "grab"
    ],
-   "d": "1423 if it catches you, then he holds you (a4100). Only when you are under him."
+   "d": "A grab; if it catches you, he holds you (a4100). Only when you are under him."
   },
   "SA11": {
    "n": "Lunging sweep",
    "m": "a3016 → follow-up",
    "cd": "10 s, hard",
-   "d": "A sweep that carries him nearly 40 m: 936."
+   "d": "A sweep that carries him nearly 40 m."
   },
   "SA12": {
    "n": "Lunging slash",
    "m": "a3017 → follow-up",
    "cd": "10 s, hard",
-   "d": "A slash that carries him about 25 m: 936."
+   "d": "A slash that carries him about 25 m."
   },
   "SA13": {
    "n": "Four sword beams",
    "m": "a3019",
    "cd": "25 s, hard",
-   "d": "Four swings in place, 1124 to 1386 each, each throwing a beam: 899, the last 1049."
+   "d": "Four swings in place, each throwing a beam, the last the strongest."
   },
   "SA14": {
    "n": "Rain of light",
    "m": "a3020",
    "cd": "30 s, hard; and 25 s after any of SA14, SA30, SA31",
-   "d": "32 bolts of light come down around him: 262 each."
+   "d": "32 bolts of light come down around him, each a light hit."
   },
   "SA15": {
    "n": "Sword stabs",
    "m": "a3021",
    "cd": "10 s, hard",
-   "d": "Eight stabs of light, 356 each, then a burst 8–10 m wide: 974."
+   "d": "Eight stabs of light, then a burst 8–10 m wide."
   },
   "SA18": {
    "n": "Swim away",
@@ -107,19 +107,19 @@
    "t": [
     "p2"
    ],
-   "d": "A charge of nearly 70 m: the sword (1423), a burst 15 m wide (1273) and his body (824)."
+   "d": "A charge of nearly 70 m: the sword, a burst 15 m wide and his body."
   },
   "SA20": {
    "n": "Three light bolts",
    "m": "a3025",
    "cd": "20 s, hard",
-   "d": "Three bolts that burst 5 m wide: 674 each."
+   "d": "Three bolts that burst 5 m wide."
   },
   "SA21": {
    "n": "Pillar of light",
    "m": "a3026",
    "cd": "30 s, hard",
-   "d": "A pillar that bursts 10–14 m wide: 1423."
+   "d": "A pillar of light that bursts 10–14 m wide."
   },
   "SA22": {
    "n": "Elden Stars",
@@ -127,7 +127,7 @@
    "t": [
     "hp50"
    ],
-   "d": "Stars that chase you for about 20 s: 187 a hit, 899 for their last bursts. The first one starts the stage after Elden Stars; again only 200 s later."
+   "d": "Stars that chase you for about 20 s, with light hits and a heavier burst at their end. The first one starts the stage after Elden Stars; again only 200 s later."
   },
   "SA24": {
    "n": "Turn around",
@@ -142,7 +142,7 @@
    "t": [
     "p2"
    ],
-   "d": "Flies over you, dropping 32 bolts of light: 262 each."
+   "d": "Flies over you, dropping 32 bolts of light."
   },
   "SA31": {
    "n": "Flying rain of light, second pass",
@@ -151,7 +151,7 @@
    "t": [
     "p2"
    ],
-   "d": "The same with another flight path, and a blow of 262 at the end."
+   "d": "The same with another flight path, and a light blow at the end."
   },
   "SA32": {
    "n": "Ring of light",
@@ -159,7 +159,7 @@
    "t": [
     "hp"
    ],
-   "d": "Within 10 m he steps away first. Pulls in everything within 8 m (262), then a ring of light that can't be blocked: 1348, with a push of 75. The first one starts the stage after the ring; again only 340 s later."
+   "d": "Within 10 m he steps away first. Pulls in everything within 8 m with a light hit, then a heavy ring of light with a push of 75. The first one starts the stage after the ring; again only 340 s later."
   },
   "SA33": {
    "n": "Three rings",
@@ -167,12 +167,12 @@
    "t": [
     "hp30"
    ],
-   "d": "Within 10 m he steps away first. The pull (262), then three rings: the first two only push (75), the third hits for 1348 and can't be blocked. The first one starts the last stage; again only 240 s later."
+   "d": "Within 10 m he steps away first. The pull, then three rings: the first two only push (75), the third is a heavy hit. The first one starts the last stage; again only 240 s later."
   },
   "SA34": {
    "n": "Light from above, opening",
    "m": "a3013",
-   "d": "The same as SA8: two streams of light, 974 each. His first action, which starts stage 2."
+   "d": "The same as SA8: two streams of light. His first action, which starts stage 2."
   },
   "SA35": {
    "n": "Swim closer",
@@ -183,27 +183,27 @@
   "a000_3003": {
    "n": "Two sweeps",
    "m": "a3003",
-   "d": "Two sweeps that carry him about 8 m: 1049 each."
+   "d": "Two sweeps that carry him about 8 m."
   },
   "a000_3010": {
    "n": "Sword strike",
    "m": "a3010",
-   "d": "One strike: 974."
+   "d": "One sword strike."
   },
   "a000_3018": {
    "n": "Second lunging slash",
    "m": "a3018 → follow-up",
-   "d": "A slash that carries him about 15 m: 936."
+   "d": "A slash that carries him about 15 m."
   },
   "a000_3031": {
    "n": "Turning sweep",
    "m": "a3031",
-   "d": "A sweep that carries him about 20 m: 899."
+   "d": "A turning sweep that carries him about 20 m."
   },
   "a000_3034": {
    "n": "Third slash",
    "m": "a3034",
-   "d": "A slash that carries him about 10 m: 936."
+   "d": "A slash that carries him about 10 m."
   }
  },
  "charts": {

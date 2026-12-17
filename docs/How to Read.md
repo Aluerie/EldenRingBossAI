@@ -38,7 +38,6 @@ Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how 
 - **Range checks** after an animation, like `a20005 ≤6.5 m · front`: the move only goes on past that animation if it hit you, or if you are that close (and in front of him) as it ends.
 - **Marks:** a red border and <span class="c-red">Grab</span> for a grab; <span class="c-blue">Phase 2</span> for moves only in that phase; a gold mark for moves that need his HP below a threshold; a teal card for movement with no attack.
 - **A funnel icon** at the bottom of a card comes before a condition for the card to be in that roll at all, like "phase 2".
-- **Damage** is what the attack deals on a first playthrough before your defence and damage negation, the area's multiplier included.
 - **Hit strips** under the animations, one line per animation that hits, with a tick every second: each bar is a hitbox while it is out, with the time it comes out under it. A <span class="c-gold">gold</span> bar with a **P** above it can be parried, a <span class="c-red">red</span> bar is a grab or can't be blocked, and a white bar can be blocked but not parried. Icons above a bar: a <span class="c-red">crossed-out shield</span> when it can't be blocked, a hand for a grab, an arrow for a projectile or an explosion. A projectile's bar is the moment it is fired, not when it lands. Hover a mark for the details.
 - **▶ clip** plays a short recording of the move, where one has been cut.
 - **Links:** click a card's id to link to that card; the page then opens scrolled to it.

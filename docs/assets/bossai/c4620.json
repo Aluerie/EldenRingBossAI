@@ -12,47 +12,47 @@
    "n": "Two pincer bites",
    "m": "a3000 → follow-up",
    "cd": "hard 5–15 s",
-   "d": "Walks to 2.5 m. 481 (655) damage each."
+   "d": "Walks to 2.5 m. Two pincer bites."
   },
   "A2": {
    "n": "Hand slam",
    "m": "a3001",
    "cd": "hard 15–25 s",
-   "d": "Walks to 2.5 m. 802 (1092) damage, half of it magic, then three pulses of gravity, 695 (946) magic each."
+   "d": "Walks to 2.5 m. A hand slam, half of it magic, then three pulses of gravity (magic)."
   },
   "A3": {
    "n": "Hand slam, other hand",
    "m": "a3002",
    "cd": "hard 15–25 s",
-   "d": "802 (1092) damage, half of it magic, then three pulses of gravity, 695 (946) magic each."
+   "d": "A slam of the other hand, half of it magic, then three pulses of gravity (magic)."
   },
   "A4": {
    "n": "Two-hand slam",
    "m": "a3024",
    "cd": "hard 20–30 s",
-   "d": "Walks to 6 m. 802 (1092) damage, half of it magic, then four pulses of gravity, 695 (946) magic each."
+   "d": "Walks to 6 m. A slam of both hands, half of it magic, then four pulses of gravity (magic)."
   },
   "A5": {
    "n": "Hand swipe → follow-up",
    "m": "a3004 → a3009 / a3006",
-   "d": "802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "A hand swipe, half of it magic, that leaves stars that burst (magic)."
   },
   "A6": {
    "n": "Swipes with both hands",
    "m": "a3005 → a3006",
-   "d": "Two swipes, 802 (1092) damage each, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "Two swipes, half of each magic, that leave stars that burst (magic)."
   },
   "A9": {
    "n": "Swipe → slam",
    "m": "a3014 → a3023",
    "cd": "hard 10–20 s",
-   "d": "802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "A swipe, half of it magic, that leaves stars that burst (magic)."
   },
   "A10": {
    "n": "Hand swipe",
    "m": "a3019",
    "cd": "hard 10–20 s",
-   "d": "802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "A hand swipe, half of it magic, that leaves stars that burst (magic)."
   },
   "A11": {
    "n": "Meteors",
@@ -61,35 +61,35 @@
    "t": [
     "p2"
    ],
-   "d": "Meteors fall for about 3 s: 802 (1092) damage each, 668 (910) for the smaller ones."
+   "d": "Meteors fall for about 3 s, big ones and smaller ones."
   },
   "A12": {
    "n": "Laser",
    "m": "a3012",
    "cd": "10–20 s",
-   "d": "668 (910) magic damage."
+   "d": "A magic laser."
   },
   "A14": {
    "n": "Far swipe",
    "m": "a3026",
    "cd": "hard 15–20 s",
-   "d": "Walks to 30 m. 802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "Walks to 30 m. A swipe, half of it magic, that leaves stars that burst (magic)."
   },
   "A15": {
    "n": "Pincer bite",
    "m": "a3008 → follow-up",
-   "d": "Walks to 8 m. 481 (655) damage."
+   "d": "Walks to 8 m. A pincer bite."
   },
   "A20": {
    "n": "Three stinger stabs",
    "m": "a3010",
    "cd": "hard 15–25 s",
-   "d": "Walks to 10 m. 802 (1092) damage each."
+   "d": "Walks to 10 m. Three stinger stabs."
   },
   "A21": {
    "n": "Tail slam",
    "m": "a3011 → a3028 / a3027",
-   "d": "802 (1092) damage, the tail and the stinger. A second tail attack always follows."
+   "d": "A slam of the tail and the stinger. A second tail attack always follows."
   },
   "A23": {
    "n": "Pincer grab",
@@ -98,7 +98,7 @@
    "t": [
     "grab"
    ],
-   "d": "Walks to 2.5 m. 802 (1092) damage as he catches you, then 2005 (2730) in his pincers. 30% of the time it is queued twice; the second one only comes if you are within 3.5 m."
+   "d": "Walks to 2.5 m. A hit as he catches you, then a heavy squeeze in his pincers. 30% of the time it is queued twice; the second one only comes if you are within 3.5 m."
   },
   "A24": {
    "n": "Gravity grab",
@@ -107,13 +107,13 @@
    "t": [
     "grab"
    ],
-   "d": "The pull deals 588 (801) magic, and the throw 1203 (1638) if he caught you. A blast that can't be blocked deals 588 (801) magic, and a later burst from the ground 962 (1310)."
+   "d": "A magic pull, and the throw if he caught you. Then a magic blast and a later burst from the ground."
   },
   "A30": {
    "n": "Teleport",
    "m": "a3003 / a20015 / a20005",
    "cd": "40–50 s",
-   "d": "Vanishes with an explosion, 802 (1092) magic damage, and comes back somewhere else: see the next chart."
+   "d": "Vanishes with a magic explosion and comes back somewhere else: see the next chart."
   },
   "A41": {
    "n": "Walk in",
@@ -129,17 +129,17 @@
   "a3000": {
    "n": "Two pincer bites",
    "m": "a3000",
-   "d": "481 (655) damage each."
+   "d": "Two pincer bites."
   },
   "a3003": {
    "n": "Teleport",
    "m": "a3003",
-   "d": "The explosion deals 802 (1092) magic damage."
+   "d": "Vanishes with a magic explosion."
   },
   "a20015": {
    "n": "Teleport into phase 2",
    "m": "a20015",
-   "d": "The same explosion, 802 (1092) magic damage. Phase 2 starts as it begins."
+   "d": "The same explosion. Phase 2 starts as it begins."
   },
   "a20005": {
    "n": "Teleport and call the copies",
@@ -147,7 +147,7 @@
    "t": [
     "p3"
    ],
-   "d": "The same explosion, 802 (1092) magic damage. While he is gone, his copies wake up and each grabs for you once."
+   "d": "The same explosion. While he is gone, his copies wake up and each grabs for you once."
   },
   "a20016": {
    "n": "Come back far away",
@@ -158,37 +158,37 @@
   "a3004": {
    "n": "Hand swipe",
    "m": "a3004",
-   "d": "802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "A hand swipe, half of it magic, that leaves stars that burst (magic)."
   },
   "a3005": {
    "n": "Swipes with both hands",
    "m": "a3005",
-   "d": "Two swipes, 802 (1092) damage each, half of it magic."
+   "d": "Two swipes, half of each magic."
   },
   "a3006": {
    "n": "Double swipe",
    "m": "a3006",
-   "d": "Both hands at once, 802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "Both hands at once, half of it magic, leaving stars that burst (magic)."
   },
   "a3008": {
    "n": "Pincer bite",
    "m": "a3008",
-   "d": "481 (655) damage."
+   "d": "A pincer bite."
   },
   "a3009": {
    "n": "Quick double swipe",
    "m": "a3009",
-   "d": "Replaces the end of the swipe. Both hands at once, 802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "Replaces the end of the swipe. Both hands at once, half of it magic, leaving stars that burst (magic)."
   },
   "a3010": {
    "n": "Three stinger stabs",
    "m": "a3010",
-   "d": "802 (1092) damage each."
+   "d": "Three stinger stabs."
   },
   "a3012": {
    "n": "Laser",
    "m": "a3012",
-   "d": "668 (910) magic damage."
+   "d": "A magic laser."
   },
   "a3013": {
    "n": "Meteors",
@@ -196,7 +196,7 @@
    "t": [
     "p2"
    ],
-   "d": "Meteors fall for about 3 s: 802 (1092) damage each, 668 (910) for the smaller ones."
+   "d": "Meteors fall for about 3 s, big ones and smaller ones."
   },
   "a3015": {
    "n": "Pincer grab",
@@ -204,7 +204,7 @@
    "t": [
     "grab"
    ],
-   "d": "802 (1092) damage as he catches you, then 2005 (2730) in his pincers."
+   "d": "A hit as he catches you, then a heavy squeeze in his pincers."
   },
   "a3016": {
    "n": "Gravity grab",
@@ -212,7 +212,7 @@
    "t": [
     "grab"
    ],
-   "d": "The pull deals 588 (801) magic, and the throw 1203 (1638) if he caught you. A blast that can't be blocked deals 588 (801) magic, and a later burst from the ground 962 (1310)."
+   "d": "A magic pull, and the throw if he caught you. Then a magic blast and a later burst from the ground."
   },
   "a3017": {
    "n": "Hand grab",
@@ -220,37 +220,37 @@
    "t": [
     "grab"
    ],
-   "d": "802 (1092) damage, half of it magic, as the hand closes, then 2219 (3021) in the throw. Afterwards he teleports far away."
+   "d": "A hit as the hand closes, half of it magic, then a heavy throw. Afterwards he teleports far away."
   },
   "a3023": {
    "n": "Slam after the swipe",
    "m": "a3023",
-   "d": "802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "A slam after the swipe, half of it magic, leaving stars that burst (magic)."
   },
   "a3024": {
    "n": "Two-hand slam",
    "m": "a3024",
-   "d": "802 (1092) damage, half of it magic, then four pulses of gravity, 695 (946) magic each."
+   "d": "A slam of both hands, half of it magic, then four pulses of gravity (magic)."
   },
   "a3025": {
    "n": "Very far swipe",
    "m": "a3025",
-   "d": "802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "A very far swipe, half of it magic, leaving stars that burst (magic)."
   },
   "a3026": {
    "n": "Far swipe",
    "m": "a3026",
-   "d": "802 (1092) damage, half of it magic, and leaves stars that burst for 401 (546) magic."
+   "d": "A far swipe, half of it magic, leaving stars that burst (magic)."
   },
   "a3027": {
    "n": "Second tail slam",
    "m": "a3027",
-   "d": "802 (1092) damage, the tail and the stinger."
+   "d": "A slam of the tail and the stinger."
   },
   "a3028": {
    "n": "Second tail slam, other version",
    "m": "a3028",
-   "d": "802 (1092) damage from the tail, 882 (1201) from the stinger."
+   "d": "A slam of the tail, then a slightly heavier hit of the stinger."
   }
  },
  "charts": {

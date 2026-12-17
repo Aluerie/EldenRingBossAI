@@ -14,37 +14,37 @@
    "n": "Quick blow",
    "m": "a3000 → follow-up",
    "cd": "10 s",
-   "d": "Approaches to 3.4 m for at most 3 s, running from 8.4 m away. 837, 0.8 s in."
+   "d": "Approaches to 3.4 m for at most 3 s, running from 8.4 m away. A quick blow."
   },
   "SA2": {
    "n": "Two stepping blows",
    "m": "a3002 → follow-up",
    "cd": "10 s",
-   "d": "Approaches to 4.9 m for at most 3 s, running from 9.9 m away. 728 at 1.1 s and 1.5 s, 7.7 m forward in all."
+   "d": "Approaches to 4.9 m for at most 3 s, running from 9.9 m away. Two stepping blows, 7.7 m forward in all."
   },
   "SA3": {
    "n": "Lunging blow with a burst",
    "m": "a3005 → follow-up",
    "cd": "15 s",
-   "d": "Approaches to 5.4 m for at most 3 s, running from 10.4 m away. Lunges 5 m: 1128 and a burst, 728, 1.5 s in. In phase 2 (a001_3005) its burst is a bigger shockwave that can't be blocked: 510."
+   "d": "Approaches to 5.4 m for at most 3 s, running from 10.4 m away. Lunges 5 m into a heavy blow with a burst. In phase 2 (a001_3005) its burst is a bigger shockwave."
   },
   "SA4": {
    "n": "Lunging blow",
    "m": "a3007 → follow-up",
    "cd": "15 s",
-   "d": "Approaches to 5.9 m for at most 3 s, running from 10.9 m away. Lunges 4.8 m: 1128, 1.4 s in."
+   "d": "Approaches to 5.9 m for at most 3 s, running from 10.9 m away. Lunges 4.8 m into a heavy blow."
   },
   "SA5": {
    "n": "Leaping blow",
    "m": "a3012 → follow-up",
    "cd": "15 s",
-   "d": "Approaches to 8.9 m for at most 3 s, running from 13.9 m away. Leaps 11 m: 1019 and a burst, 692, 1.6 s in."
+   "d": "Approaches to 8.9 m for at most 3 s, running from 13.9 m away. Leaps 11 m into a blow with a burst."
   },
   "SA6": {
    "n": "Long lunging blow",
    "m": "a3013 → follow-up",
    "cd": "15 s",
-   "d": "Approaches to 7.9 m for at most 3 s, running from 12.9 m away. Lunges 7.5 m: 1019, 1.3 s in."
+   "d": "Approaches to 7.9 m for at most 3 s, running from 12.9 m away. Lunges 7.5 m into a blow."
   },
   "SA7": {
    "n": "Grab",
@@ -53,7 +53,7 @@
    "t": [
     "grab"
    ],
-   "d": "Approaches to 4.4 m for at most 3 s, running from 9.4 m away. Grabs 1.4 s in, 3.6 m ahead (473)."
+   "d": "Approaches to 4.4 m for at most 3 s, running from 9.4 m away. A grab 3.6 m ahead."
   },
   "SA8": {
    "n": "Lunging grab",
@@ -62,7 +62,7 @@
    "t": [
     "grab"
    ],
-   "d": "Approaches to 9.4 m for at most 3 s, running from 14.4 m away. Lunges 9 m and grabs 2.1 s in (473)."
+   "d": "Approaches to 9.4 m for at most 3 s, running from 14.4 m away. Lunges 9 m into a grab."
   },
   "SA9": {
    "n": "Close grab",
@@ -71,7 +71,7 @@
    "t": [
     "grab"
    ],
-   "d": "Approaches to 4.9 m for at most 3 s, running from 9.9 m away. Grabs 1.6 s in, 3.9 m ahead (473)."
+   "d": "Approaches to 4.9 m for at most 3 s, running from 9.9 m away. A grab 3.9 m ahead."
   },
   "SA10": {
    "n": "Charging grab",
@@ -80,7 +80,7 @@
    "t": [
     "grab"
    ],
-   "d": "Approaches to 10.9 m for at most 3 s, running from 15.9 m away. Charges 21 m, grabbing 1.3 s in, 9.5 m ahead (473)."
+   "d": "Approaches to 10.9 m for at most 3 s, running from 15.9 m away. Charges 21 m, grabbing about 9.5 m ahead."
   },
   "SA11": {
    "n": "Great stomp",
@@ -89,31 +89,31 @@
    "t": [
     "low"
    ],
-   "d": "Below 30% HP: phase 2 starts at 4 s (SpEffects 12290 and 5401). At 3.9 s a blow (1165), a blast (473) and a shockwave that can't be blocked (510); at 6 s a second blow (1165) and shockwave (510). From then on his bursts are that bigger shockwave (group a001_)."
+   "d": "Below 30% HP: a heavy blow, a blast and the bigger shockwave, and phase 2 starts right after (SpEffects 12290 and 5401); then a second blow and shockwave. From then on his bursts are that bigger shockwave (group a001_)."
   },
   "SA12": {
    "n": "Kick",
    "m": "a3026 → follow-up",
    "cd": "10 s",
-   "d": "Approaches to 3.4 m for at most 3 s, running from 8.4 m away. 983, 1 s in."
+   "d": "Approaches to 3.4 m for at most 3 s, running from 8.4 m away. A kick."
   },
   "SA13": {
    "n": "Roar",
    "m": "a3030 → follow-up",
    "cd": "15 s",
-   "d": "A roar where he stands, with no damage (1.2 s). Its follow-up is the whirlwind (a3038), unless one ended within the last 25 s."
+   "d": "A roar where he stands, with no damage. Its follow-up is the whirlwind (a3038), unless one ended within the last 25 s."
   },
   "SA14": {
    "n": "Blow with a burst",
    "m": "a3031 → follow-up",
    "cd": "15 s",
-   "d": "Approaches to 5.9 m for at most 3 s, running from 10.9 m away. Steps 5.4 m: 1128 and a burst, 692, 1.5 s in."
+   "d": "Approaches to 5.9 m for at most 3 s, running from 10.9 m away. Steps 5.4 m into a heavy blow with a burst."
   },
   "SA15": {
    "n": "Turning blows",
    "m": "a3032 → follow-up",
    "cd": "10 s",
-   "d": "Turns on you behind him, moving 6.7 m back: 728 at 1 s and 1.6 s, then 1128 and a burst (728) at 3.3 s. In phase 2 (a001_3032) its burst is a bigger shockwave that can't be blocked: 510."
+   "d": "Turns on you behind him, moving 6.7 m back: two blows, then a heavy blow with a burst. In phase 2 (a001_3032) its burst is a bigger shockwave."
   },
   "SA16": {
    "n": "Leaping grab",
@@ -123,19 +123,19 @@
     "grab",
     "p2"
    ],
-   "d": "Approaches to 18.9 m for at most 3 s, running from 23.9 m away. Leaps 20 m and grabs as he lands, 2.2 s in (473)."
+   "d": "Approaches to 18.9 m for at most 3 s, running from 23.9 m away. Leaps 20 m and grabs as he lands."
   },
   "SA17": {
    "n": "Blow with a burst, close",
    "m": "a3034 → follow-up",
    "cd": "10 s",
-   "d": "910 and a burst (728), 1 s in, 1.6 m ahead. In phase 2 (a001_3034) its burst is a bigger shockwave that can't be blocked: 510."
+   "d": "A blow with a burst, 1.6 m ahead. In phase 2 (a001_3034) its burst is a bigger shockwave."
   },
   "SA18": {
    "n": "Burst, then blow",
    "m": "a3035 → follow-up",
    "cd": "10 s",
-   "d": "910 and a burst (728) at 1.6 s, then 1019 at 2.5 s, 6.5 m forward. It sends two follow-up signals, 0.9 s apart. In phase 2 (a001_3035) its burst is a bigger shockwave that can't be blocked: 510."
+   "d": "A blow with a burst, then a second blow, 6.5 m forward. It sends two follow-up signals, 0.9 s apart. In phase 2 (a001_3035) its burst is a bigger shockwave."
   },
   "SA30": {
    "n": "Walk in",
@@ -166,57 +166,57 @@
   "a000_3000": {
    "n": "Quick blow",
    "m": "a3000",
-   "d": "837, 0.8 s in."
+   "d": "A quick blow."
   },
   "a000_3004": {
    "n": "Heavy blow",
    "m": "a3004",
-   "d": "910, 1.2 s in, 3 m ahead."
+   "d": "A heavy blow 3 m ahead."
   },
   "a000_3005": {
    "n": "Lunging blow with a burst",
    "m": "a3005",
-   "d": "1128 and a burst (728), 1.5 s in, 5 m ahead. In phase 2 (a001_3005) its burst is a bigger shockwave that can't be blocked: 510."
+   "d": "A heavy blow with a burst, 5 m ahead. In phase 2 (a001_3005) its burst is a bigger shockwave."
   },
   "a000_3006": {
    "n": "Slam",
    "m": "a3006",
-   "d": "1274 and a burst (764), 1.4 s in, 4.5 m ahead."
+   "d": "A heavy slam with a burst, 4.5 m ahead."
   },
   "a000_3007": {
    "n": "Lunging blow",
    "m": "a3007",
-   "d": "1128, 1.4 s in, 4.8 m ahead."
+   "d": "A heavy blow 4.8 m ahead."
   },
   "a000_3008": {
    "n": "Blow",
    "m": "a3008",
-   "d": "764, 0.9 s in, 2.8 m ahead."
+   "d": "A blow 2.8 m ahead."
   },
   "a000_3010": {
    "n": "Rushing flurry",
    "m": "a3010",
-   "d": "Rushes 21 m: six blows of 582 from 2.2 s to 4.2 s, then 910 at 4.8 s."
+   "d": "Rushes 21 m: six blows, then a heavier one."
   },
   "a000_3011": {
    "n": "Lunging blow",
    "m": "a3011",
-   "d": "946, 0.9 s in, 4.3 m ahead."
+   "d": "A lunging blow 4.3 m ahead."
   },
   "a000_3012": {
    "n": "Leaping blow",
    "m": "a3012",
-   "d": "Leaps 11 m: 1019 and a burst (692), 1.6 s in."
+   "d": "Leaps 11 m into a blow with a burst."
   },
   "a000_3013": {
    "n": "Long lunging blow",
    "m": "a3013",
-   "d": "Lunges 7.5 m: 1019, 1.3 s in."
+   "d": "Lunges 7.5 m into a blow."
   },
   "a000_3017": {
    "n": "Lunging grab",
    "m": "a3017",
-   "d": "Lunges 9 m and grabs 2.1 s in (473).",
+   "d": "Lunges 9 m into a grab.",
    "t": [
     "grab"
    ]
@@ -224,12 +224,12 @@
   "a000_3018": {
    "n": "Quick blow with a burst",
    "m": "a3018",
-   "d": "1128 and a burst (728), 0.7 s in. In phase 2 (a001_3018) its burst is a bigger shockwave that can't be blocked: 510."
+   "d": "A quick heavy blow with a burst. In phase 2 (a001_3018) its burst is a bigger shockwave."
   },
   "a000_3019": {
    "n": "Close grab",
    "m": "a3019",
-   "d": "Grabs 1.6 s in, 3.9 m ahead (473).",
+   "d": "A grab 3.9 m ahead.",
    "t": [
     "grab"
    ]
@@ -237,7 +237,7 @@
   "a000_3020": {
    "n": "Charging grab",
    "m": "a3020",
-   "d": "Charges 21 m, grabbing 1.3 s in (473).",
+   "d": "Charges 21 m into a grab.",
    "t": [
     "grab"
    ]
@@ -245,22 +245,22 @@
   "a000_3024": {
    "n": "Two blows",
    "m": "a3024",
-   "d": "728 at 1.2 s and 1.6 s."
+   "d": "Two blows."
   },
   "a000_3026": {
    "n": "Kick",
    "m": "a3026",
-   "d": "983, 1 s in."
+   "d": "A kick."
   },
   "a000_3031": {
    "n": "Blow with a burst",
    "m": "a3031",
-   "d": "1128 and a burst (692), 1.5 s in, 5.4 m ahead."
+   "d": "A heavy blow with a burst, 5.4 m ahead."
   },
   "a000_3033": {
    "n": "Leaping grab",
    "m": "a3033",
-   "d": "Leaps 20 m and grabs as he lands, 2.2 s in (473).",
+   "d": "Leaps 20 m and grabs as he lands.",
    "t": [
     "grab"
    ]
@@ -268,27 +268,27 @@
   "a000_3034": {
    "n": "Blow with a burst, close",
    "m": "a3034",
-   "d": "910 and a burst (728), 1 s in. In phase 2 (a001_3034) its burst is a bigger shockwave that can't be blocked: 510."
+   "d": "A blow with a burst. In phase 2 (a001_3034) its burst is a bigger shockwave."
   },
   "a000_3035": {
    "n": "Burst, then blow",
    "m": "a3035",
-   "d": "910 and a burst (728) at 1.6 s, then 1019 at 2.5 s. In phase 2 (a001_3035) its burst is a bigger shockwave that can't be blocked: 510."
+   "d": "A blow with a burst, then a second blow. In phase 2 (a001_3035) its burst is a bigger shockwave."
   },
   "a000_3036": {
    "n": "Lunging blow with a burst",
    "m": "a3036",
-   "d": "Lunges 7.6 m: 1019 and a burst (692), 1.5 s in."
+   "d": "Lunges 7.6 m into a blow with a burst."
   },
   "a000_3037": {
    "n": "Blow with a burst",
    "m": "a3037",
-   "d": "910 and a burst (728), 1.2 s in, 2.4 m ahead. In phase 2 (a001_3037) its burst is a bigger shockwave that can't be blocked: 510."
+   "d": "A blow with a burst, 2.4 m ahead. In phase 2 (a001_3037) its burst is a bigger shockwave."
   },
   "a000_3038": {
    "n": "Whirlwind",
    "m": "a3038",
-   "d": "Leaps about 15 m, then about 5 s: a blow (1165) and a blast (437) at 1.6 s, a blow (1165) and two blasts (437, 1165) at 2.8 s, a blow (1165) and a blast (1165) at 5.3 s. Afterwards no whirlwind for 25 s (SpEffect 12294). In phase 2 a shockwave that can't be blocked (510) joins the first two."
+   "d": "Leaps about 15 m, then about 5 s of whirlwind: a blow and a blast, a blow and two blasts, then a blow and a blast. Afterwards no whirlwind for 25 s (SpEffect 12294). In phase 2 the bigger shockwave joins the first two."
   },
   "a000_6001": {
    "n": "Dash forward",
@@ -314,7 +314,7 @@
    "t": [
     "grab"
    ],
-   "d": "Grabs 1.4 s in, 3.6 m ahead (473)."
+   "d": "A grab 3.6 m ahead."
   }
  },
  "charts": {

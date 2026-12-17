@@ -11,42 +11,42 @@
   "A1": {
    "n": "Slash",
    "m": "a3000 → follow-up",
-   "d": "Comes to 4.5 m. 911 damage."
+   "d": "Comes to 4.5 m. A slash."
   },
   "A2": {
    "n": "Quick slash",
    "m": "a3024 → follow-up",
-   "d": "Comes to 3 m. 759 damage."
+   "d": "Comes to 3 m. A quick slash."
   },
   "A3": {
    "n": "Heavy double slash",
    "m": "a3011 → a3012",
    "cd": "12 s, hard",
-   "d": "Comes to 3 m. She waits 2.4 s, then 1215 and 1366 damage. The second slash comes if you are within 24 m. Heals her 3.2% per hit."
+   "d": "Comes to 3 m. She waits a long moment, then two heavy slashes. The second comes if you are within 24 m. Heals her 3.2% per hit."
   },
   "A4": {
    "n": "Dashing slash",
    "m": "a3008 → follow-up",
    "cd": "8 s, hard",
-   "d": "Goes to 7 m, then dashes 12 m. 759 damage."
+   "d": "Goes to 7 m, then dashes 12 m into a slash."
   },
   "A7": {
    "n": "Circle step, left",
    "m": "a3025 → a3028",
    "cd": "6 s, hard",
-   "d": "Comes to 3 m, then steps 7 m around you to her left, and slashes if you are within 6.3 m. 759 damage."
+   "d": "Comes to 3 m, then steps 7 m around you to her left, and slashes if you are within 6.3 m."
   },
   "A8": {
    "n": "Circle step, right",
    "m": "a3026 → a3029",
    "cd": "6 s, hard",
-   "d": "Comes to 3 m, then steps 9 m around you to her right, and slashes if you are within 6.3 m. 759 damage."
+   "d": "Comes to 3 m, then steps 9 m around you to her right, and slashes if you are within 6.3 m."
   },
   "A9": {
    "n": "Four-slash dash",
    "m": "a3030",
    "cd": "6 s, hard",
-   "d": "Comes to 5.3 m, then four slashes over 13 m, 531 damage each."
+   "d": "Comes to 5.3 m, then four slashes over 13 m."
   },
   "A10": {
    "n": "Thrust",
@@ -55,7 +55,7 @@
    "t": [
     "p2"
    ],
-   "d": "Runs to 2.4 m. 1215 damage. In phase 2 rot butterflies burst with it (683 holy). 49% of the time she breaks off before the hit and dashes in with a3031 instead, if you are 3.4–8.3 m away."
+   "d": "Runs to 2.4 m. A thrust. In phase 2 rot butterflies burst with it (holy). 49% of the time she breaks off before the hit and dashes in with a3031 instead, if you are 3.4–8.3 m away."
   },
   "A11": {
    "n": "Broken-off thrust",
@@ -64,7 +64,7 @@
    "t": [
     "p2"
    ],
-   "d": "Comes to 5 m. Starts the thrust, but always cuts it short before it hits and dashes 7 m into a slash. 759 damage."
+   "d": "Comes to 5 m. Starts the thrust, but always cuts it short before it hits and dashes 7 m into a slash."
   },
   "A12": {
    "n": "Flying thrusts",
@@ -73,7 +73,7 @@
    "t": [
     "p2"
    ],
-   "d": "Runs to 18.5 m. A leap of 16 m (987), then a thrust (1594). 5 m or farther after the first hit, the thrust becomes a 16 m dash."
+   "d": "Runs to 18.5 m. A leap of 16 m, then a thrust. 5 m or farther after the first hit, the thrust becomes a 16 m dash."
   },
   "A13": {
    "n": "Clones",
@@ -82,7 +82,7 @@
    "t": [
     "p2"
    ],
-   "d": "Four clones attack one after another (987 and 1594 damage each), then she charges herself (1594). The big hits heal her 10.6% each."
+   "d": "Four clones attack one after another, each a leap and a thrust, then she charges herself. The big hits heal her 10.6% each."
   },
   "A14": {
    "n": "Scarlet Aeonia",
@@ -91,7 +91,7 @@
    "t": [
     "p2"
    ],
-   "d": "She rises, dives 18 m (1518 damage), and 1.5 s later the flower blooms (1822) and rots the ground. Inside the flower she takes 30% less damage."
+   "d": "She rises, dives 18 m, and a moment later the flower blooms and rots the ground. Inside the flower she takes 30% less damage."
   },
   "A15": {
    "n": "Grab",
@@ -100,7 +100,7 @@
    "t": [
     "grab"
    ],
-   "d": "Comes to 3 m, then lunges 9 m. 190 damage and, if it catches you, 2315 and 10.6% of her HP back."
+   "d": "Comes to 3 m, then lunges 9 m. If it catches you, a long grab that gives her 10.6% of her HP back."
   },
   "A16": {
    "n": "Flurry of slashes",
@@ -109,7 +109,7 @@
    "t": [
     "hp"
    ],
-   "d": "Comes to 9.6 m. She hangs in the air for 2 s, then four rushes over about 50 m: ten slashes, 531 each, most with a second hit in a wider area (380 each)."
+   "d": "Comes to 9.6 m. She hangs in the air for 2 s, then four rushes over about 50 m: ten slashes, most with a second hit in a wider area."
   },
   "A22": {
    "n": "Strafe",
@@ -127,52 +127,52 @@
   "a3001": {
    "n": "Second slash",
    "m": "a3001 → follow-up",
-   "d": "873 damage."
+   "d": "A second slash."
   },
   "a3002": {
    "n": "Turning slash",
    "m": "a3002 → follow-up",
-   "d": "835 damage."
+   "d": "A turning slash."
   },
   "a3003": {
    "n": "Third slash",
    "m": "a3003 → follow-up",
-   "d": "835 damage."
+   "d": "A third slash."
   },
   "a3004": {
    "n": "Slash and thrust",
    "m": "a3004",
-   "d": "759 and 1215 damage. In phase 2 rot butterflies burst with it (683 holy)."
+   "d": "A slash, then a thrust. In phase 2 rot butterflies burst with it (holy)."
   },
   "a3005": {
    "n": "Delayed slash",
    "m": "a3005 → follow-up",
-   "d": "Comes a full second later than a3001. 911 damage."
+   "d": "Like a3001, but a full second later."
   },
   "a3006": {
    "n": "Long leap",
    "m": "a3006",
-   "d": "She crouches for 2 s, then crosses 24 m: 1101 and 1366 damage. In phase 2 rot butterflies burst with it (683 holy)."
+   "d": "She crouches for 2 s, then crosses 24 m in two hits. In phase 2 rot butterflies burst with it (holy)."
   },
   "a3008": {
    "n": "Dashing slash",
    "m": "a3008 → follow-up",
-   "d": "Dashes 12 m. 759 damage."
+   "d": "Dashes 12 m into a slash."
   },
   "a3009": {
    "n": "Late slash",
    "m": "a3009 → follow-up",
-   "d": "911 damage. Goes on like the first slash (a3000)."
+   "d": "A late slash. Goes on like the first slash (a3000)."
   },
   "a3013": {
    "n": "Lunge",
    "m": "a3013",
-   "d": "A charged thrust, 11 m. 1518 damage, heals her 6.4%."
+   "d": "A charged thrust, 11 m. Heals her 6.4%."
   },
   "a3014": {
    "n": "Lunge",
    "m": "a3014 → follow-up",
-   "d": "A charged thrust, 11 m. 1518 damage, heals her 6.4%."
+   "d": "A charged thrust, 11 m. Heals her 6.4%."
   },
   "a3015": {
    "n": "Leap back",
@@ -186,7 +186,7 @@
    "t": [
     "p2"
    ],
-   "d": "1215 damage. In phase 2 rot butterflies burst with it (683 holy)."
+   "d": "A thrust. In phase 2 rot butterflies burst with it (holy)."
   },
   "a3017": {
    "n": "Flying thrusts",
@@ -194,7 +194,7 @@
    "t": [
     "p2"
    ],
-   "d": "A leap of 16 m (987), then a thrust (1594)."
+   "d": "A leap of 16 m, then a thrust."
   },
   "a3019": {
    "n": "Scarlet Aeonia",
@@ -202,12 +202,12 @@
    "t": [
     "p2"
    ],
-   "d": "The dive deals 1518, the bloom 1822."
+   "d": "The dive, then the bloom."
   },
   "a3020": {
    "n": "Kick",
    "m": "a3020 → follow-up",
-   "d": "531 damage, but more than ten times the stamina damage of a slash to a guard."
+   "d": "A kick with more than ten times the stamina damage of a slash to a guard."
   },
   "a3021": {
    "n": "Kick out of a stagger",
@@ -215,7 +215,7 @@
    "t": [
     "p2"
    ],
-   "d": "531 damage. Covers 7 m."
+   "d": "A kick out of a stagger. Covers 7 m."
   },
   "a3022": {
    "n": "Grab",
@@ -223,32 +223,32 @@
    "t": [
     "grab"
    ],
-   "d": "Lunges 9 m. 190 damage and, if it catches you, 2315."
+   "d": "Lunges 9 m. If it catches you, a long grab."
   },
   "a3024": {
    "n": "Quick slash",
    "m": "a3024 → follow-up",
-   "d": "759 damage."
+   "d": "A quick slash."
   },
   "a3025": {
    "n": "Circle step, left",
    "m": "a3025 → a3028",
-   "d": "Steps around you, then 759 damage."
+   "d": "Steps around you, then slashes."
   },
   "a3026": {
    "n": "Circle step, right",
    "m": "a3026 → a3029",
-   "d": "Steps around you, then 759 damage."
+   "d": "Steps around you, then slashes."
   },
   "a3027": {
    "n": "Slash and leap back",
    "m": "a3027",
-   "d": "759 damage while she jumps 6 m back."
+   "d": "A slash while she jumps 6 m back."
   },
   "a3030": {
    "n": "Four-slash dash",
    "m": "a3030 → follow-up",
-   "d": "Four slashes over 13 m, 531 damage each."
+   "d": "Four slashes over 13 m."
   },
   "a3031": {
    "n": "Dash out of the thrust",
@@ -256,7 +256,7 @@
    "t": [
     "p2"
    ],
-   "d": "759 damage."
+   "d": "A slash out of the broken-off thrust."
   },
   "a3032": {
    "n": "Dashing thrust",
@@ -264,12 +264,12 @@
    "t": [
     "p2"
    ],
-   "d": "16 m in half a second. 1594 damage, heals her 10.6%."
+   "d": "A thrust, 16 m in half a second. Heals her 10.6%."
   },
   "a3033": {
    "n": "Delayed four-slash dash",
    "m": "a3033",
-   "d": "Three slashes like a3030, then a late fourth. 531 each, the last 1063."
+   "d": "Three slashes like a3030, then a late, heavier fourth."
   },
   "a3034": {
    "n": "Four slashes",
@@ -277,12 +277,12 @@
    "t": [
     "p2"
    ],
-   "d": "Over 8 m, 531 damage each."
+   "d": "Four slashes over 8 m."
   },
   "a3036": {
    "n": "Slash and step back",
    "m": "a3036 → follow-up",
-   "d": "873 damage, and she ends 1.5 m farther back."
+   "d": "A slash, and she ends 1.5 m farther back."
   },
   "a3037": {
    "n": "Clones",
@@ -290,12 +290,12 @@
    "t": [
     "p2"
    ],
-   "d": "Four clones (987 and 1594 damage each), then her own charge (1594)."
+   "d": "Four clones, each a leap and a thrust, then her own charge."
   },
   "a3038": {
    "n": "Flurry of slashes",
    "m": "a3038",
-   "d": "Ten slashes, 531 each, most with a second hit in a wider area (380 each)."
+   "d": "Ten slashes, most with a second hit in a wider area."
   },
   "a3039": {
    "n": "Short hop back",

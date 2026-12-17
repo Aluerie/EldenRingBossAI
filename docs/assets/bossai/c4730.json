@@ -15,49 +15,49 @@
    "n": "Leaping slash",
    "m": "a3000 → follow-up",
    "cd": "15 s; 5 s after a3005",
-   "d": "Runs to 24 m first. A leap of about 20 m onto both swords: 841 each, 890 from phase 2."
+   "d": "Runs to 24 m first. A leap of about 20 m onto both swords."
   },
   "A2": {
    "n": "Lunging slash",
    "m": "a3001 / a3003 → follow-up",
    "cd": "10 s",
-   "d": "Runs to 9 m first. A lunge of 10 m with the sword on your side (a3001 when you are to his right): 668, 717 from phase 2."
+   "d": "Runs to 9 m first. A lunge of 10 m with the sword on your side (a3001 when you are to his right)."
   },
   "A3": {
    "n": "Two-sword slash",
    "m": "a3005 → follow-up",
    "cd": "15 s; 5 s after a3000",
-   "d": "Runs to 12 m first. Both swords: 791 each, 841 from phase 2."
+   "d": "Runs to 12 m first. A slash of both swords."
   },
   "A4": {
    "n": "Stepping slash",
    "m": "a3008 / a3010 → follow-up",
    "cd": "10 s",
-   "d": "Runs to 8 m first. A step and a slash on your side: 643, 692 from phase 2."
+   "d": "Runs to 8 m first. A step and a slash on your side."
   },
   "A5": {
    "n": "Dashing slash",
    "m": "a3014 / a3015 → follow-up",
    "cd": "10 s",
-   "d": "Runs to 10 m first. A dash of nearly 40 m with the sword on your side: 692, 742 from phase 2."
+   "d": "Runs to 10 m first. A dash of nearly 40 m with the sword on your side."
   },
   "A6": {
    "n": "Two-sword slam",
    "m": "a3020",
    "cd": "15 s",
-   "d": "Both swords at once, right in front of him: 717, 767 from phase 2."
+   "d": "Both swords at once, right in front of him."
   },
   "A7": {
    "n": "Two slashes in place",
    "m": "a3021",
    "cd": "20 s",
-   "d": "618 each. From phase 2 they turn half magic (915 each) and add a lightning shockwave (940)."
+   "d": "Two slashes in place. From phase 2 they turn half magic, heavier, and add a lightning shockwave."
   },
   "A8": {
    "n": "Two slashes",
    "m": "a3022 → follow-up",
    "cd": "15 s",
-   "d": "618 each, 668 from phase 2."
+   "d": "Two slashes."
   },
   "A9": {
    "n": "Slam with orbs",
@@ -66,7 +66,7 @@
    "t": [
     "p2"
    ],
-   "d": "A slam (841, half of it magic) and five orbs (one of 544, four of 198). Picked on its own, nothing follows it."
+   "d": "A slam, half of it magic, and five orbs, one big and four small. Picked on its own, nothing follows it."
   },
   "A10": {
    "n": "Gravity stomp",
@@ -74,13 +74,13 @@
    "t": [
     "hp"
    ],
-   "d": "A stomp (890, half of it magic) and two magic shockwaves (742 each). Starts phase 2: every sword attack after it uses its phase 2 version."
+   "d": "A stomp, half of it magic, and two magic shockwaves. Starts phase 2: every sword attack after it uses its phase 2 version."
   },
   "A11": {
    "n": "Sword dance",
    "m": "a3030",
    "cd": "25 s; 10 s after a20015",
-   "d": "Runs to 27 m first. Seven slashes over 33 m: 495 to 594. From phase 2: 544 to 643, the last two half magic (915, 940) with a lightning shockwave."
+   "d": "Runs to 27 m first. Seven slashes over 33 m. From phase 2 the last two are half magic and heavier, with a lightning shockwave."
   },
   "A12": {
    "n": "Gathering meteors",
@@ -88,7 +88,7 @@
    "t": [
     "p3"
    ],
-   "d": "Both swords (767 each) and a shockwave (519), then a magic burst (742) as four meteors rise around him. They stay until A14 launches them."
+   "d": "Both swords and a shockwave, then a magic burst as four meteors rise around him. They stay until A14 launches them."
   },
   "A13": {
    "n": "Falling star",
@@ -96,7 +96,7 @@
    "t": [
     "hp50"
    ],
-   "d": "He leaps into the sky (a3035) and the event script hides him. 5 s later it brings him down on you (a3037): 1558, most of it fire. The first one starts phase 3; below 20% HP he does it again every 180 s."
+   "d": "He leaps into the sky (a3035) and the event script hides him. 5 s later it brings him down on you (a3037): a heavy hit, most of it fire. The first one starts phase 3; below 20% HP he does it again every 180 s."
   },
   "A14": {
    "n": "Gravity hold",
@@ -114,7 +114,7 @@
    "t": [
     "p2"
    ],
-   "d": "Pulls you in from every side (371 magic), then a slam if you are within 20 m in front."
+   "d": "Pulls you in from every side (magic), then a slam if you are within 20 m in front."
   },
   "A16": {
    "n": "Whirling charge",
@@ -123,31 +123,31 @@
    "t": [
     "p3"
    ],
-   "d": "Runs to 12 m first. Twelve passes of both swords, 396 each, then a last blow of 1113. Only while no meteors are gathered."
+   "d": "Runs to 12 m first. Twelve light passes of both swords, then a heavy last blow. Only while no meteors are gathered."
   },
   "A17": {
    "n": "Six slashes",
    "m": "a20015",
    "cd": "25 s; 10 s after a3030",
-   "d": "Runs to 12 m first. Seven hits over about 40 m: 420 to 519."
+   "d": "Runs to 12 m first. Seven hits over about 40 m."
   },
   "A20": {
    "n": "Scattershot",
    "m": "a3100",
    "cd": "5 s",
-   "d": "Two arrows: 396 each."
+   "d": "Two arrows."
   },
   "A21": {
    "n": "Arrow rain",
    "m": "a3101",
    "cd": "15 s",
-   "d": "Arrows fall around you: 223 each. For 7 s after it, his only shot between 40 and 120 m is the scattershot."
+   "d": "Arrows fall around you, each a light hit. For 7 s after it, his only shot between 40 and 120 m is the scattershot."
   },
   "A22": {
    "n": "Fast bolt",
    "m": "a3102",
    "cd": "5 s",
-   "d": "One bolt: 841, half of it magic."
+   "d": "One bolt, half of it magic."
   },
   "A30": {
    "n": "Walk up",
@@ -165,7 +165,7 @@
    "n": "Side step",
    "m": "a6002 / a6003 → follow-up",
    "cd": "10 s",
-   "d": "Steps to the side, slashing: 594, 643 from phase 2."
+   "d": "Steps to the side, slashing."
   },
   "A33": {
    "n": "Draw the swords",
@@ -188,62 +188,62 @@
   "a3000": {
    "n": "Leaping slash",
    "m": "a3000 → follow-up",
-   "d": "A leap of about 20 m onto both swords: 841 each, 890 from phase 2."
+   "d": "A leap of about 20 m onto both swords."
   },
   "a3001": {
    "n": "Lunging slash, right",
    "m": "a3001 → follow-up",
-   "d": "668, 717 from phase 2."
+   "d": "A lunging slash on his right."
   },
   "a3002": {
    "n": "Second lunge, right",
    "m": "a3002",
-   "d": "668, 717 from phase 2."
+   "d": "A second lunge on his right."
   },
   "a3003": {
    "n": "Lunging slash, left",
    "m": "a3003 → follow-up",
-   "d": "668, 717 from phase 2."
+   "d": "A lunging slash on his left."
   },
   "a3004": {
    "n": "Second lunge, left",
    "m": "a3004",
-   "d": "668, 717 from phase 2."
+   "d": "A second lunge on his left."
   },
   "a3006": {
    "n": "Turning slash, right",
    "m": "a3006",
-   "d": "569, 618 from phase 2."
+   "d": "A turning slash on his right."
   },
   "a3007": {
    "n": "Turning slash, left",
    "m": "a3007",
-   "d": "569, 618 from phase 2."
+   "d": "A turning slash on his left."
   },
   "a3008": {
    "n": "Stepping slash, right",
    "m": "a3008 → follow-up",
-   "d": "643, 692 from phase 2."
+   "d": "A step and a slash on his right."
   },
   "a3009": {
    "n": "Two slashes, leaping back",
    "m": "a3009 → follow-up",
-   "d": "544 each, 594 from phase 2. Ends about 12 m back."
+   "d": "Two slashes, leaping back. Ends about 12 m back."
   },
   "a3010": {
    "n": "Stepping slash, left",
    "m": "a3010 → follow-up",
-   "d": "643, 692 from phase 2."
+   "d": "A step and a slash on his left."
   },
   "a3011": {
    "n": "Two slashes, leaping back, left",
    "m": "a3011 → follow-up",
-   "d": "544 each, 594 from phase 2. Ends about 12 m back."
+   "d": "Two slashes, leaping back to the left. Ends about 12 m back."
   },
   "a3012": {
    "n": "Three slashes and a shockwave",
    "m": "a3012",
-   "d": "594 each and a shockwave of 594. From phase 2 half magic: 915, 915, 940 and two lightning bursts (742, 940)."
+   "d": "Three slashes and a shockwave. From phase 2 half magic and heavier, with two lightning bursts."
   },
   "a3013": {
    "n": "Three slashes and a shockwave, left",
@@ -253,22 +253,22 @@
   "a3016": {
    "n": "Side-stepping slash, right",
    "m": "a3016",
-   "d": "594, 643 from phase 2."
+   "d": "Side-steps to his right, slashing."
   },
   "a3017": {
    "n": "Side-stepping slash, left",
    "m": "a3017",
-   "d": "594, 643 from phase 2."
+   "d": "Side-steps to his left, slashing."
   },
   "a3018": {
    "n": "Lunging slash, far",
    "m": "a3018 → follow-up",
-   "d": "A lunge of about 15 m: 668, 717 from phase 2."
+   "d": "A lunge of about 15 m."
   },
   "a3019": {
    "n": "Lunging slash, far, left",
    "m": "a3019 → follow-up",
-   "d": "A lunge of about 15 m: 668, 717 from phase 2."
+   "d": "A lunge of about 15 m, on his left."
   },
   "a3023": {
    "n": "Glide",
@@ -279,12 +279,12 @@
   "a3024": {
    "n": "Landing slam",
    "m": "a3024",
-   "d": "1212, part of it magic, and a lightning shockwave of 940."
+   "d": "A heavy slam, part of it magic, and a lightning shockwave."
   },
   "a3025": {
    "n": "Slam with orbs",
    "m": "a3025 → follow-up",
-   "d": "A slam (841, half of it magic) and five orbs (one of 544, four of 198)."
+   "d": "A slam, half of it magic, and five orbs, one big and four small."
   },
   "a3026": {
    "n": "Lift-off",
@@ -295,7 +295,7 @@
   "a3027": {
    "n": "Meteor launch",
    "m": "a3027 → follow-up",
-   "d": "Two swings (791 each) that throw the gathered meteors: 742 each."
+   "d": "Two swings that throw the gathered meteors."
   },
   "a3038": {
    "n": "Glide",
@@ -306,27 +306,27 @@
   "a6002": {
    "n": "Side step, slashing",
    "m": "a6002",
-   "d": "594, 643 from phase 2."
+   "d": "Side-steps, slashing."
   },
   "a6003": {
    "n": "Side step, slashing, left",
    "m": "a6003 → follow-up",
-   "d": "594, 643 from phase 2."
+   "d": "Side-steps to the left, slashing."
   },
   "a20011": {
    "n": "Lunge after the step",
    "m": "a20011 → follow-up",
-   "d": "A lunge of about 10 m: 668, 717 from phase 2."
+   "d": "A lunge of about 10 m."
   },
   "a20012": {
    "n": "Gravity pull",
    "m": "a20012 → follow-up",
-   "d": "Pulls you in from every side: 371 magic."
+   "d": "Pulls you in from every side (magic)."
   },
   "a20013": {
    "n": "Gravity slam",
    "m": "a20013",
-   "d": "Both swords (1286 each) and a blast of magic (717)."
+   "d": "A heavy slam of both swords and a magic blast."
   }
  },
  "charts": {

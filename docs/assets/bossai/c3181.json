@@ -13,37 +13,37 @@
    "n": "Three-hit combo",
    "m": "a3000 → follow-up",
    "cd": "10–12 s, hard",
-   "d": "Runs to 6 m, for at most 3 s. 281 at 0.7 s, 316 at 1.3 s and 387 at 2.5 s. The follow-up comes at 1.9 s; when it starts an attack, the third hit doesn't come."
+   "d": "Runs to 6 m, for at most 3 s. Three hits, each heavier than the last. The follow-up check comes before the third; when it starts an attack, the third hit doesn't come."
   },
   "A2": {
    "n": "Heavy strike",
    "m": "a3001",
    "cd": "10–12 s, hard",
-   "d": "Runs to 7 m, for at most 3 s. 492, 1.3 s in."
+   "d": "Runs to 7 m, for at most 3 s. A heavy strike."
   },
   "A3": {
    "n": "Charge",
    "m": "a3002 → follow-up",
    "cd": "7–12 s",
-   "d": "Runs to 17 m, for at most 3 s. Dashes 32 m: 422 at 0.9 s, 12 m in."
+   "d": "Runs to 17 m, for at most 3 s. Dashes 32 m, hitting about 12 m in."
   },
   "A4": {
    "n": "Lunge and sword combo",
    "m": "a3005 → a3019 → a3023 → a3020",
    "cd": "7–12 s",
-   "d": "Runs to 12 m, for at most 3 s. a3005 lunges 8 m: 387 at 0.7 s. If you are within 10 m in front as it ends (or it hit you), a3019: 422 at 1.4 s; within 6 m, a3023: 387 at 0.8 s; within 2.5 m, a3020: 457 at 1.2 s. Where it stops after a3005 or a3023, a follow-up comes."
+   "d": "Runs to 12 m, for at most 3 s. a3005 lunges 8 m. If you are within 10 m in front as it ends (or it hit you), a3019; within 6 m, a3023; within 2.5 m, a3020. Where it stops after a3005 or a3023, a follow-up comes."
   },
   "A5": {
    "n": "Turning sword slash",
    "m": "a3007",
    "cd": "7–12 s",
-   "d": "No approach. 422, 1.7 s in, 5 m ahead."
+   "d": "No approach. A turning slash 5 m ahead."
   },
   "A6": {
    "n": "Glintblade dash",
    "m": "a3015 / a3016 → follow-up",
    "cd": "10–15 s",
-   "d": "No approach. a3015 if you are ahead to his left, a3016 ahead to his right, either one otherwise. Dashes 17 m sideways and fires three glintblades, at 1.4, 1.5 and 1.6 s: 246 magic each."
+   "d": "No approach. a3015 if you are ahead to his left, a3016 ahead to his right, either one otherwise. Dashes 17 m sideways and fires three glintblades (magic)."
   },
   "A7": {
    "n": "Comet",
@@ -52,7 +52,7 @@
    "t": [
     "hp"
    ],
-   "d": "Runs to 30 m, for at most 3 s. Moves 14 m forward and fires a comet at 2.2 s: 492 magic. Only from follow-ups, at 70% HP or less."
+   "d": "Runs to 30 m, for at most 3 s. Moves 14 m forward and fires a comet (magic). Only from follow-ups, at 70% HP or less."
   },
   "A9": {
    "n": "Two dashes and a high jump",
@@ -60,31 +60,31 @@
    "t": [
     "low"
    ],
-   "d": "Once, at 30% HP or less, from a follow-up. Two glintblade dashes (the script names a3016 for the second, but plays a3015 again), then the high jump slash: 563 at 2.4 s, 15 m ahead."
+   "d": "Once, at 30% HP or less, from a follow-up. Two glintblade dashes (the script names a3016 for the second, but plays a3015 again), then the high jump slash, 15 m ahead."
   },
   "A10": {
    "n": "Sword combo",
    "m": "a3019 → a3023 → a3020",
    "cd": "7–12 s, hard",
-   "d": "Runs to 6 m, for at most 3 s. a3019: 422 at 1.4 s. Within 7 m, a3023: 387 at 0.8 s. Within 2.5 m in front, a3020: 457 at 1.2 s, stepping 2.5 m back."
+   "d": "Runs to 6 m, for at most 3 s. a3019, then within 7 m a3023, then within 2.5 m in front a3020, stepping 2.5 m back."
   },
   "A11": {
    "n": "Two sword slashes",
    "m": "a3003 → follow-up",
    "cd": "10–15 s, hard",
-   "d": "No approach. 387 at 1.3 s and 422 at 2.5 s, then he leaps 8 m back. The follow-up comes at 3.7 s."
+   "d": "No approach. Two sword slashes, then he leaps 8 m back. The follow-up comes at 3.7 s."
   },
   "A13": {
    "n": "Heavy sword slash",
    "m": "a3021",
    "cd": "15–20 s, hard",
-   "d": "No approach. 492, 1.5 s in."
+   "d": "No approach. A heavy sword slash."
   },
   "A14": {
    "n": "High jump slash",
    "m": "a3022",
    "cd": "15–20 s, hard",
-   "d": "Runs to 20 m, for at most 3 s. Leaps 15 m: 563, 2.4 s in."
+   "d": "Runs to 20 m, for at most 3 s. Leaps 15 m into a slash."
   },
   "A22": {
    "n": "Back away",
@@ -110,7 +110,7 @@
    "m": "a6002 / a6003 → follow-up",
    "cd": "8–13 s",
    "mv": 1,
-   "d": "a6003 if you are on his left half, a6002 on his right. Leaps 8 m sideways and fires a glintblade at 0.3 s: 246 magic. The follow-up comes at 1.1 s."
+   "d": "a6003 if you are on his left half, a6002 on his right. Leaps 8 m sideways and fires a glintblade (magic). The follow-up comes at 1.1 s."
   },
   "A27": {
    "n": "Leap forward",
@@ -122,12 +122,12 @@
   "a3004": {
    "n": "Quick strike",
    "m": "a3004",
-   "d": "352, 0.8 s in."
+   "d": "A quick strike."
   },
   "a3008": {
    "n": "Slash and dash",
    "m": "a3008 → follow-up",
-   "d": "A sword slash, 387 at 1.2 s, then he dashes 21 m away. The follow-up comes at 2.6 s."
+   "d": "A sword slash, then he dashes 21 m away. The follow-up comes at 2.6 s."
   },
   "a3010": {
    "n": "a3010",
@@ -143,7 +143,7 @@
   "a3019": {
    "n": "Sword combo",
    "m": "a3019 → a3023 → a3020",
-   "d": "a3019: 422 at 1.4 s. Within 6 m in front, a3023: 387 at 0.8 s. Within 2.5 m in front, a3020: 457 at 1.2 s."
+   "d": "a3019, then within 6 m in front a3023, then within 2.5 m in front a3020."
   }
  },
  "charts": {

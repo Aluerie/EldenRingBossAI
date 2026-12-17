@@ -12,31 +12,31 @@
    "n": "Hammer swing",
    "m": "a3000 → follow-up",
    "cd": "10 s",
-   "d": "Walks to 4.5 m. 749 damage. Opens the hammer combo."
+   "d": "Walks to 4.5 m. A hammer swing. Opens the hammer combo."
   },
   "A2": {
    "n": "Quick swing",
    "m": "a3004 → follow-up",
    "cd": "10 s",
-   "d": "Walks to about 2 m. 637 damage."
+   "d": "Walks to about 2 m. A quick swing."
   },
   "A3": {
    "n": "Heavy swing",
    "m": "a3007 → follow-up",
    "cd": "10 s",
-   "d": "Walks to about 4.5 m. 861 damage."
+   "d": "Walks to about 4.5 m. A heavy swing."
   },
   "A4": {
    "n": "Holy slam",
    "m": "a3009 → follow-up",
    "cd": "10 s",
-   "d": "Walks to about 5 m. 1124 damage, half of it holy, and a shockwave of light (749)."
+   "d": "Walks to about 5 m. A slam, half of it holy, and a shockwave of light."
   },
   "A5": {
    "n": "Far swing",
    "m": "a3011 → follow-up",
    "cd": "10 s",
-   "d": "Walks to 7.5 m. 749 damage, then the follow-ups of A1."
+   "d": "Walks to 7.5 m. A swing, then the follow-ups of A1."
   },
   "A8": {
    "n": "Leaping grab",
@@ -45,61 +45,61 @@
    "t": [
     "grab"
    ],
-   "d": "Walks to 5 m. The burst of light in his hand deals 637, the throw 1910. 40% of the time a stomp (a3016) follows if you are within 5 m."
+   "d": "Walks to 5 m. A burst of light in his hand, then the throw if it catches you. 40% of the time a stomp (a3016) follows if you are within 5 m."
   },
   "A9": {
    "n": "Spear throw",
    "m": "a3015 → follow-up",
    "cd": "10 s",
-   "d": "A thrown spear of light: 1011 holy, a burst where it lands (899 physical), and the spot bursts again 1.5 s later (1011 holy)."
+   "d": "A thrown spear of light (holy), a physical burst where it lands, and the spot bursts again a moment later (holy)."
   },
   "A10": {
    "n": "Stomp",
    "m": "a3016 → follow-up",
    "cd": "30 s",
-   "d": "637 damage; from phase 2 on it reaches farther and deals 861."
+   "d": "A stomp; from phase 2 on it reaches farther and hits harder."
   },
   "A12": {
    "n": "Flying slam",
    "m": "a3031 → a3018",
    "cd": "30 s",
-   "d": "Closer than 4 m he first stamps a blast of light (637 holy), and the slam only follows if you are within 10 m. The slam deals 1348, its blast 974. In phase 1 it starts phase 2."
+   "d": "Closer than 4 m he first stamps a blast of holy light, and the slam only follows if you are within 10 m. The slam comes with a blast. In phase 1 it starts phase 2."
   },
   "A13": {
    "n": "Slam with waves",
    "m": "a3019",
    "cd": "10 s",
-   "d": "1124 damage, half of it holy, and two waves of light (749 each)."
+   "d": "A slam, half of it holy, and two waves of light."
   },
   "A14": {
    "n": "Leaping slam",
    "m": "a3021",
    "cd": "10 s",
-   "d": "1273 damage. If you are within 8 m one second in, it turns into the early slam (a3032)."
+   "d": "A leaping slam. If you are within 8 m one second in, it turns into the early slam (a3032)."
   },
   "A15": {
    "n": "Planted spear",
    "m": "a3022",
    "cd": "10 s",
-   "d": "Walks to 2 m. A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+   "d": "Walks to 2 m. A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
   },
   "A16": {
    "n": "Three shatters",
    "m": "a20006 → a3037",
    "cd": "80 s",
-   "d": "Within 5 m he warps away first (487 holy). Then three blasts, 2.3, 4.1 and 7.9 s in: 974 holy and 936 physical each. In phase 2 it starts phase 3."
+   "d": "Within 5 m he warps away first (holy). Then three blasts, spaced out, each holy and physical. In phase 2 it starts phase 3."
   },
   "A17": {
    "n": "Fast strike",
    "m": "a3026 → follow-up",
    "cd": "10 s",
-   "d": "Walks to 5 m. 749 damage."
+   "d": "Walks to 5 m. A fast strike."
   },
   "A18": {
    "n": "Small spears",
    "m": "a3020 → follow-up",
    "cd": "10 s, but only after a3024",
-   "d": "Small spears of light, one and then a spread of up to four, 449 holy each."
+   "d": "Small spears of light (holy), one and then a spread of up to four."
   },
   "A19": {
    "n": "Flying spears",
@@ -108,7 +108,7 @@
    "t": [
     "p2"
    ],
-   "d": "A cloud of small spears that fly at you and burst, 449 holy each. Only plays if you are to his left."
+   "d": "A cloud of small spears of holy light that fly at you and burst. Only plays if you are to his left."
   },
   "A20": {
    "n": "Ground of light, right",
@@ -117,7 +117,7 @@
    "t": [
     "p2"
    ],
-   "d": "1124 damage, half of it holy, then light spreads over the ground (749). Only plays if you are to his right."
+   "d": "A slam, half of it holy, then light spreads over the ground. Only plays if you are to his right."
   },
   "A21": {
    "n": "Ground of light, left",
@@ -126,7 +126,7 @@
    "t": [
     "p2"
    ],
-   "d": "1124 damage, half of it holy, then light spreads over the ground (749). Only plays if you are to his left."
+   "d": "A slam, half of it holy, then light spreads over the ground. Only plays if you are to his left."
   },
   "A22": {
    "n": "Spear throw, right",
@@ -135,7 +135,7 @@
    "t": [
     "p2"
    ],
-   "d": "A thrown spear of light: 1011 holy, a burst where it lands (899 physical), and the spot bursts again 1.5 s later (1011 holy). Only plays if you are to his right."
+   "d": "A thrown spear of light (holy), a physical burst where it lands, and the spot bursts again a moment later (holy). Only plays if you are to his right."
   },
   "A23": {
    "n": "Warp in",
@@ -143,7 +143,7 @@
    "t": [
     "p2"
    ],
-   "d": "The warp itself deals 487 holy. He attacks as he appears if you are within 5 m."
+   "d": "The warp itself hits (holy). He attacks as he appears if you are within 5 m."
   },
   "A24": {
    "n": "Warp away",
@@ -151,7 +151,7 @@
    "t": [
     "p2"
    ],
-   "d": "The warp deals 487 holy."
+   "d": "The warp itself hits (holy)."
   },
   "A30": {
    "n": "Walk up",
@@ -180,42 +180,42 @@
   "a3001": {
    "n": "Second swing",
    "m": "a3001",
-   "d": "749 damage."
+   "d": "A second swing."
   },
   "a3002": {
    "n": "Slam",
    "m": "a3002",
-   "d": "899 damage and a shockwave (562); from phase 2 on 1049, half of it holy, and 749."
+   "d": "A slam and a shockwave; from phase 2 on harder, half of it holy."
   },
   "a3003": {
    "n": "Delayed slam",
    "m": "a3003",
-   "d": "899 damage and a shockwave (562); from phase 2 on 1049, half of it holy, and 749."
+   "d": "A delayed slam and a shockwave; from phase 2 on harder, half of it holy."
   },
   "a3005": {
    "n": "Follow-up swing",
    "m": "a3005",
-   "d": "749 damage. In phase 3 he warps in after it 80% of the time."
+   "d": "A follow-up swing. In phase 3 he warps in after it 80% of the time."
   },
   "a3006": {
    "n": "Holy slam finisher",
    "m": "a3006",
-   "d": "1124 damage, half of it holy, and a blast (749)."
+   "d": "A slam, half of it holy, and a blast."
   },
   "a3008": {
    "n": "Slam after the heavy swing",
    "m": "a3008",
-   "d": "749 damage and a shockwave (562); from phase 2 on 899, half of it holy, and 749."
+   "d": "A slam and a shockwave; from phase 2 on harder, half of it holy."
   },
   "a3009": {
    "n": "Holy slam",
    "m": "a3009",
-   "d": "1124 damage, half of it holy, and a shockwave of light (749)."
+   "d": "A slam, half of it holy, and a shockwave of light."
   },
   "a3010": {
    "n": "Slam with a ground wave",
    "m": "a3010",
-   "d": "1124 damage, half of it holy, then light runs along the ground (749)."
+   "d": "A slam, half of it holy, then light runs along the ground."
   },
   "a3014": {
    "n": "Leaping grab",
@@ -223,17 +223,17 @@
    "t": [
     "grab"
    ],
-   "d": "The burst of light in his hand deals 637, the throw 1910."
+   "d": "A burst of light in his hand, then the throw if it catches you."
   },
   "a3015": {
    "n": "Spear throw",
    "m": "a3015",
-   "d": "A thrown spear of light: 1011 holy, a burst where it lands (899 physical), and the spot bursts again 1.5 s later (1011 holy)."
+   "d": "A thrown spear of light (holy), a physical burst where it lands, and the spot bursts again a moment later (holy)."
   },
   "a3016": {
    "n": "Stomp",
    "m": "a3016",
-   "d": "637 damage; from phase 2 on 861 over a larger area."
+   "d": "A stomp; from phase 2 on harder, over a larger area."
   },
   "a3017": {
    "n": "Grab out of his guard",
@@ -241,7 +241,7 @@
    "t": [
     "grab"
    ],
-   "d": "The burst of light in his hand deals 637, the throw 1910."
+   "d": "A burst of light in his hand, then the throw if it catches you."
   },
   "a3018": {
    "n": "Flying slam",
@@ -249,32 +249,32 @@
    "t": [
     "p2"
    ],
-   "d": "1348 damage and a blast (974)."
+   "d": "A flying slam and a blast."
   },
   "a3021": {
    "n": "Leaping slam",
    "m": "a3021",
-   "d": "1273 damage. If you are within 8 m one second in, it turns into the early slam (a3032)."
+   "d": "A leaping slam. If you are within 8 m one second in, it turns into the early slam (a3032)."
   },
   "a3022": {
    "n": "Planted spear",
    "m": "a3022",
-   "d": "A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+   "d": "A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
   },
   "a3024": {
    "n": "Small spears",
    "m": "a3024",
-   "d": "Small spears of light, one and then a spread of up to four, 449 holy each."
+   "d": "Small spears of light (holy), one and then a spread of up to four."
   },
   "a3025": {
    "n": "More small spears",
    "m": "a3025",
-   "d": "Small spears of light, one and then a spread of up to four, 449 holy each."
+   "d": "Small spears of light (holy), one and then a spread of up to four."
   },
   "a3026": {
    "n": "Fast strike",
    "m": "a3026",
-   "d": "749 damage."
+   "d": "A fast strike."
   },
   "a3027": {
    "n": "Flying spears",
@@ -282,7 +282,7 @@
    "t": [
     "p2"
    ],
-   "d": "A cloud of small spears, 449 holy each."
+   "d": "A cloud of small spears of holy light."
   },
   "a3028": {
    "n": "Ground of light, right",
@@ -290,7 +290,7 @@
    "t": [
     "p2"
    ],
-   "d": "1124 damage, half of it holy, then light spreads over the ground (749)."
+   "d": "A slam, half of it holy, then light spreads over the ground."
   },
   "a3029": {
    "n": "Ground of light, left",
@@ -298,7 +298,7 @@
    "t": [
     "p2"
    ],
-   "d": "1124 damage, half of it holy, then light spreads over the ground (749)."
+   "d": "A slam, half of it holy, then light spreads over the ground."
   },
   "a3030": {
    "n": "Spear throw, right",
@@ -306,12 +306,12 @@
    "t": [
     "p2"
    ],
-   "d": "A thrown spear of light: 1011 holy, a burst where it lands (899 physical), and the spot bursts again 1.5 s later (1011 holy)."
+   "d": "A thrown spear of light (holy), a physical burst where it lands, and the spot bursts again a moment later (holy)."
   },
   "a3032": {
    "n": "Early slam",
    "m": "a3032",
-   "d": "1273 damage, half a second after the switch."
+   "d": "The leaping slam, brought down early."
   },
   "a3033": {
    "n": "Grab after a parry",
@@ -319,12 +319,12 @@
    "t": [
     "grab"
    ],
-   "d": "The burst of light in his hand deals 637, the throw 1910."
+   "d": "A burst of light in his hand, then the throw if it catches you."
   },
   "a3034": {
    "n": "Planted spear after a parry",
    "m": "a3034",
-   "d": "A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+   "d": "A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
   },
   "a3035": {
    "n": "Second spear throw",
@@ -337,7 +337,7 @@
    "t": [
     "p3"
    ],
-   "d": "A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+   "d": "A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
   },
   "a20001": {
    "n": "Warp in",
@@ -345,7 +345,7 @@
    "t": [
     "p2"
    ],
-   "d": "The warp itself deals 487 holy."
+   "d": "The warp itself hits (holy)."
   },
   "a20006": {
    "n": "Warp away",
@@ -353,7 +353,7 @@
    "t": [
     "p2"
    ],
-   "d": "The warp deals 487 holy."
+   "d": "The warp itself hits (holy)."
   },
   "a20003": {
    "n": "Swing out of the warp",
@@ -361,7 +361,7 @@
    "t": [
     "p2"
    ],
-   "d": "749 damage. Goes on like the second swing (a3001)."
+   "d": "A swing out of the warp. Goes on like the second swing (a3001)."
   },
   "a20004": {
    "n": "Slam out of the warp",
@@ -369,7 +369,7 @@
    "t": [
     "p2"
    ],
-   "d": "1049 damage, half of it holy, and a shockwave (749). Goes on like the slam (a3002)."
+   "d": "A slam, half of it holy, and a shockwave. Goes on like the slam (a3002)."
   },
   "a20005": {
    "n": "Planted spear out of the warp",
@@ -377,7 +377,7 @@
    "t": [
     "p2"
    ],
-   "d": "A spear of light driven into the ground: 1011 holy, a burst (899), and the spot bursts again 1.6 s later (300)."
+   "d": "A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
   }
  },
  "charts": {
