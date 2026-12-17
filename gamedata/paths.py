@@ -36,7 +36,7 @@ EMEDF = Path(r"C:\_GAMES\Modding\Darkscript3_6_3\Resources\er-common.emedf.json"
 # OBS WebSocket password is read from OBS_PASSWORD_FILE, never from the repo.
 ANIMATION_LOGS = Path.home() / "AppData" / "Roaming" / "TarnishedTool" / "AnimationLogs"
 RECORDINGS = Path(r"D:\recordings")
-CLIPS = RECORDINGS / "clips"
+CLIPS = RECORDINGS / "eldenring-clips"
 OBS_PASSWORD_FILE = Path.home() / ".obs-websocket-password"
 # Local checkout of the EldenRingClips repo: the published clips, served by its GitHub Pages site.
 CLIPS_REPO = Path(r"D:\CODE\EldenRingClips")

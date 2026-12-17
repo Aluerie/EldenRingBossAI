@@ -10,7 +10,7 @@
 Without a boss, cut, pick and publish go over every boss that has a chart, so one recording of a whole playthrough
 fills every boss it met. It needs an animation log of the fight: clips/README.md says what it holds.
 
-Clips go to D:\\recordings\\clips\\<boss>\\<A14, card_a3012 or a3010>\\, one per take, with a still frame.
+Clips go to D:\\recordings\\eldenring-clips\\<boss>\\<A14, card_a3012 or a3010>\\, one per take, with a still frame.
 Each card's take is listed in picks.json there. A card keeps its take until you delete that take's .mp4 (the next
 best is picked) or name the card in `pick`, so a new recording only fills cards that had none.
 """

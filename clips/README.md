@@ -58,7 +58,7 @@ uv run python -m clips publish
 uv run python -m clips cut c2130
 ```
 
-This cuts every logged move that has a recording into `D:\recordings\clips\c2130-Margit-and-Morgott\`:
+This cuts every logged move that has a recording into `D:\recordings\eldenring-clips\c2130-Margit-and-Morgott\`:
 
 - `A14\`: one clip per take of an act's card, from its first animation to the end of its last one (`a20005 → a20007 → a20006`), plus its recovery. A second script's acts (`SA12`) and a partner's (`BA12`) need the chart's `prefixes` rules (see `bossai/README.md`); without them they'd be filed under the `A` card with the same number.
 - `card_a3012\`: one clip per take of a card that isn't an act: a follow-up named by its animation. It starts at the card's first animation (any of them, for `a3015 / a3029`) and goes on through its later ones. Its act number doesn't matter: follow-ups cut into whatever act he was in. Cards that show no animation (walking) get no clip.
@@ -92,7 +92,7 @@ uv run python -m clips cut c2130
 uv run python -m clips pick c2130 A14 A21
 ```
 
-To reject one take instead, delete its `.mp4` in `D:\recordings\clips\c2130-Margit-and-Morgott\A14\` and run `pick c2130`: the next best take is picked. `pick c2130 --all` re-picks every card.
+To reject one take instead, delete its `.mp4` in `D:\recordings\eldenring-clips\c2130-Margit-and-Morgott\A14\` and run `pick c2130`: the next best take is picked. `pick c2130 --all` re-picks every card.
 
 Then `publish` (below) encodes only the cards whose take changed.
 
