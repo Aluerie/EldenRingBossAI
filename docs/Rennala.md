@@ -73,7 +73,7 @@ Checked every time her previous action ends, top to bottom.
 
 ## 🌕 Phase 2: picking a new action
 
-Phase 2 starts with her entrance (a20005, played by the map event): she gathers for 4 s, then the same shots as the charged volley (SA16): 183 magic each from 4.2 s to 6.1 s, and 458 at 6.1 s. After that, checked every time her previous action ends, top to bottom.
+Phase 2 starts with her entrance (a20005, played by the map event): she gathers for 4 s, then the same shots as the charged volley (SA16). After that, checked every time her previous action ends, top to bottom.
 
 <div class="bossai" data-boss="c2031" data-chart="choice"></div>
 

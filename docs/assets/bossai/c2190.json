@@ -75,7 +75,7 @@
    "n": "Leaping slam",
    "m": "a3021",
    "cd": "10 s",
-   "d": "A leaping slam. If you are within 8 m one second in, it turns into the early slam (a3032)."
+   "d": "A leaping slam. If you are within 8 m early on, it turns into the early slam (a3032)."
   },
   "A15": {
    "n": "Planted spear",
@@ -254,7 +254,7 @@
   "a3021": {
    "n": "Leaping slam",
    "m": "a3021",
-   "d": "A leaping slam. If you are within 8 m one second in, it turns into the early slam (a3032)."
+   "d": "A leaping slam. If you are within 8 m early on, it turns into the early slam (a3032)."
   },
   "a3022": {
    "n": "Planted spear",
@@ -1306,7 +1306,7 @@
     [
      "",
      {
-      "if": "1 s into a leaping slam (a3021): you within 8 m?",
+      "if": "Early in a leaping slam (a3021): you within 8 m?",
       "kids": [
        [
         "yes",

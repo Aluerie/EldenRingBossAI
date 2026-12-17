@@ -135,7 +135,7 @@
    "n": "Burst, then blow",
    "m": "a3035 → follow-up",
    "cd": "10 s",
-   "d": "A blow with a burst, then a second blow, 6.5 m forward. It sends two follow-up signals, 0.9 s apart. In phase 2 (a001_3035) its burst is a bigger shockwave."
+   "d": "A blow with a burst, then a second blow, 6.5 m forward. It sends two follow-up signals. In phase 2 (a001_3035) its burst is a bigger shockwave."
   },
   "SA30": {
    "n": "Walk in",
@@ -1158,7 +1158,7 @@
     [
      "",
      {
-      "if": "After the quick blow (a3000), at 0.9 s",
+      "if": "After the quick blow (a3000)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1192,7 +1192,7 @@
     [
      "",
      {
-      "if": "After the two stepping blows (a3002), at 1.5 s",
+      "if": "After the two stepping blows (a3002)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1261,7 +1261,7 @@
     [
      "",
      {
-      "if": "After the heavy blow (a3004), at 1.4 s",
+      "if": "After the heavy blow (a3004)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1314,7 +1314,7 @@
     [
      "",
      {
-      "if": "After the lunging blow with a burst (a3005), at 1.9 s",
+      "if": "After the lunging blow with a burst (a3005)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1402,7 +1402,7 @@
     [
      "",
      {
-      "if": "After the lunging blow (a3007, 1.9 s) or the blow (a3011, 1.4 s)",
+      "if": "After the lunging blow (a3007) or the blow (a3011)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1459,7 +1459,7 @@
     [
      "",
      {
-      "if": "After the blow (a3008), at 1.2 s",
+      "if": "After the blow (a3008)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1535,7 +1535,7 @@
     [
      "",
      {
-      "if": "After the rushing flurry (a3010), at 5.7 s",
+      "if": "After the rushing flurry (a3010)",
       "kids": [
        [
         "≤ 6 m, in front (240°)",
@@ -1554,7 +1554,7 @@
     [
      "",
      {
-      "if": "After the leaping blow (a3012), at 2.1 s",
+      "if": "After the leaping blow (a3012)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1596,7 +1596,7 @@
     [
      "",
      {
-      "if": "After the long lunging blow (a3013), at 1.9 s",
+      "if": "After the long lunging blow (a3013)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1704,7 +1704,7 @@
     [
      "",
      {
-      "if": "After the quick blow with a burst (a3018), at 1.1 s",
+      "if": "After the quick blow with a burst (a3018)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1808,7 +1808,7 @@
     [
      "",
      {
-      "if": "After the great stomp (a3022), at 8.4 s",
+      "if": "After the great stomp (a3022)",
       "kids": [
        [
         "≤ 4.5 m",
@@ -1861,7 +1861,7 @@
     [
      "",
      {
-      "if": "After the two blows (a3024), at 1.9 s",
+      "if": "After the two blows (a3024)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1923,7 +1923,7 @@
     [
      "",
      {
-      "if": "After the kick (a3026), at 1.6 s",
+      "if": "After the kick (a3026)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2019,7 +2019,7 @@
     [
      "",
      {
-      "if": "After the roar (a3030), at 1.7 s",
+      "if": "After the roar (a3030)",
       "kids": [
        [
         "≤ 20 m, in front (240°), no whirlwind in the last 25 s",
@@ -2038,7 +2038,7 @@
     [
      "",
      {
-      "if": "After the blow with a burst (a3031, 2 s) or the lunging blow with a burst (a3036, 1.9 s)",
+      "if": "After the blow with a burst (a3031) or the lunging blow with a burst (a3036)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2090,7 +2090,7 @@
     [
      "",
      {
-      "if": "After the turning blows (a3032), at 3.7 s",
+      "if": "After the turning blows (a3032)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2186,7 +2186,7 @@
     [
      "",
      {
-      "if": "After the blow with a burst (a3037), at 1.6 s",
+      "if": "After the blow with a burst (a3037)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2294,7 +2294,7 @@
     [
      "",
      {
-      "if": "After the blow with a burst, close (a3034), at 1.2 s",
+      "if": "After the blow with a burst, close (a3034)",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2402,7 +2402,7 @@
     [
      "",
      {
-      "if": "After the burst, then blow (a3035), at 2.7 s",
+      "if": "After the burst, then blow (a3035), first check",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you) (70%: nothing)",
@@ -2478,7 +2478,7 @@
     [
      "",
      {
-      "if": "Again after a3035, at 3.6 s",
+      "if": "After a3035, second check",
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2497,7 +2497,7 @@
     [
      "",
      {
-      "if": "After the whirlwind (a3038), at 6.4 s",
+      "if": "After the whirlwind (a3038)",
       "kids": [
        [
         "≤ 4.5 m, in front (240°)",

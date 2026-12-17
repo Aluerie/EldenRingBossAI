@@ -128,7 +128,7 @@
    "d": "He flies 12 m and grabs. The grab itself barely hurts, but it leaves a mark on you. Grabbed again with the mark on, you are charmed and die."
   },
   "A18": {
-   "n": "Clones, then him, 2.5 s",
+   "n": "Four clones, then him",
    "m": "a3031 → follow-up",
    "cd": "12 s",
    "t": [
@@ -137,7 +137,7 @@
    "d": "Four clones rush through one after another (holy), then he crosses 50 m himself. In phase 2 a burst of holy light follows."
   },
   "A19": {
-   "n": "Clones, then him, 1.9 s",
+   "n": "Three clones, then him",
    "m": "a3032",
    "cd": "12 s",
    "t": [
@@ -322,7 +322,7 @@
    "d": "Four clones (holy), then he crosses 49 m into a very heavy stab with three magic bursts."
   },
   "a3031": {
-   "n": "Clones, then him, 2.5 s",
+   "n": "Four clones, then him",
    "m": "a3031 → follow-up",
    "t": [
     "p2"
@@ -330,7 +330,7 @@
    "d": "Four clones (holy), then he crosses 50 m himself."
   },
   "a3032": {
-   "n": "Clones, then him, 1.9 s",
+   "n": "Three clones, then him",
    "m": "a3032",
    "t": [
     "p2"

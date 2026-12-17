@@ -2012,7 +2012,7 @@
     [
      "",
      {
-      "if": "2 s into the bleed blade plunge (a3008), you 5.4–15 m away in front (120°)?",
+      "if": "Partway into the bleed blade plunge (a3008), you 5.4–15 m away in front (120°)?",
       "kids": [
        [
         "yes",
@@ -2935,7 +2935,7 @@
     [
      "",
      {
-      "if": "During the delayed slash (a3021), 2 s in",
+      "if": "During the delayed slash (a3021)",
       "kids": [
        [
         "over 5.4 m, front (120°)",

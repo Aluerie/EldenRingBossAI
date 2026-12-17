@@ -72,7 +72,7 @@
    "n": "Two sword slashes",
    "m": "a3003 → follow-up",
    "cd": "10–15 s, hard",
-   "d": "No approach. Two sword slashes, then he leaps 8 m back. The follow-up comes at 3.7 s."
+   "d": "No approach. Two sword slashes, then he leaps 8 m back."
   },
   "A13": {
    "n": "Heavy sword slash",
@@ -103,21 +103,21 @@
    "m": "a6001 → follow-up",
    "cd": "5–10 s, hard",
    "mv": 1,
-   "d": "Leaps 8 m back. No damage. The follow-up comes at 1 s."
+   "d": "Leaps 8 m back. No damage."
   },
   "A26": {
    "n": "Side leap",
    "m": "a6002 / a6003 → follow-up",
    "cd": "8–13 s",
    "mv": 1,
-   "d": "a6003 if you are on his left half, a6002 on his right. Leaps 8 m sideways and fires a glintblade (magic). The follow-up comes at 1.1 s."
+   "d": "a6003 if you are on his left half, a6002 on his right. Leaps 8 m sideways and fires a glintblade (magic)."
   },
   "A27": {
    "n": "Leap forward",
    "m": "a6000 → follow-up",
    "cd": "8–13 s",
    "mv": 1,
-   "d": "Leaps 14 m forward, away from you when you are behind him. No damage. The follow-up comes at 1.3 s."
+   "d": "Leaps 14 m forward, away from you when you are behind him. No damage."
   },
   "a3004": {
    "n": "Quick strike",
@@ -127,7 +127,7 @@
   "a3008": {
    "n": "Slash and dash",
    "m": "a3008 → follow-up",
-   "d": "A sword slash, then he dashes 21 m away. The follow-up comes at 2.6 s."
+   "d": "A sword slash, then he dashes 21 m away."
   },
   "a3010": {
    "n": "a3010",
@@ -138,7 +138,7 @@
    "n": "Side dash",
    "m": "a3013 / a3014 → follow-up",
    "mv": 1,
-   "d": "Dashes 17 m sideways, one animation for each side. No damage. The follow-up comes at 1.1 s."
+   "d": "Dashes 17 m sideways, one animation for each side. No damage."
   },
   "a3019": {
    "n": "Sword combo",
@@ -361,7 +361,7 @@
     [
      "",
      {
-      "if": "After the three-hit combo (a3000), at 1.9 s",
+      "if": "After the three-hit combo (a3000)",
       "kids": [
        [
         "behind him (back half), within 6 m",
@@ -416,7 +416,7 @@
     [
      "",
      {
-      "if": "After the charge (a3002), at 2 s",
+      "if": "After the charge (a3002)",
       "kids": [
        [
         "HP ≤ 30%, 7 m+, the first time",
@@ -476,7 +476,7 @@
     [
      "",
      {
-      "if": "After the two sword slashes (a3003, 3.7 s), the slash and dash (a3008, 2.6 s) or a leap (a6000, a6001)",
+      "if": "After the two sword slashes (a3003), the slash and dash (a3008) or a leap (a6000, a6001)",
       "kids": [
        [
         "HP ≤ 30%, the first time",
@@ -531,7 +531,7 @@
     [
      "",
      {
-      "if": "After the glintblade dash (a3015 at 1.9 s, a3016 at 2.1 s)",
+      "if": "After the glintblade dash (a3015, a3016)",
       "kids": [
        [
         "HP ≤ 70%, 15 m+",
@@ -605,7 +605,7 @@
     [
      "",
      {
-      "if": "After the lunge (a3005, 1.5 s) or a3023 (2.1 s), where the sword combo stops",
+      "if": "After the lunge (a3005) or a3023, where the sword combo stops",
       "kids": [
        [
         "within 5 m",
@@ -642,7 +642,7 @@
     [
      "",
      {
-      "if": "After the side leap (a6002, a6003), at 1.1 s",
+      "if": "After the side leap (a6002, a6003)",
       "kids": [
        [
         "within 7.5 m, in front (120°)",
@@ -674,7 +674,7 @@
     [
      "",
      {
-      "if": "After a side dash (a3013, a3014), at 1.1 s",
+      "if": "After a side dash (a3013, a3014)",
       "kids": [
        [
         "under 12 m",

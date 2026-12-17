@@ -850,7 +850,7 @@
     [
      "",
      {
-      "if": "1.4 s into the slash, other side (a3013)",
+      "if": "During the slash, other side (a3013): its first signal",
       "kids": [
        [
         "≤ 4 m",
@@ -901,7 +901,7 @@
     [
      "",
      {
-      "if": "After a slash (a3012; a3013 at 1.8 s) or the stepping blood pool (a3017)",
+      "if": "After a slash (a3012; a3013's second signal) or the stepping blood pool (a3017)",
       "kids": [
        [
         "≤ 3 m",
@@ -987,7 +987,7 @@
     [
      "",
      {
-      "if": "1.5 s into the hand explosion (a3011)",
+      "if": "During the hand explosion (a3011)",
       "kids": [
        [
         "≤ 8 m, phase 1",
@@ -1160,7 +1160,7 @@
     [
      "",
      {
-      "if": "1.7 s into the slash and thrust (a3029)",
+      "if": "Partway into the slash and thrust (a3029)",
       "kids": [
        [
         "7 m+",

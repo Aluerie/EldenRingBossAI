@@ -49,7 +49,7 @@
    "n": "Two stepping swings",
    "m": "a3018 → follow-up",
    "cd": "10 s",
-   "d": "Approaches to 3.9 m for at most 3 s, running from 13.9 m away. Two stepping swings, 5 m forward in all. It sends two follow-up signals, 0.33 s apart, and each is checked on its own."
+   "d": "Approaches to 3.9 m for at most 3 s, running from 13.9 m away. Two stepping swings, 5 m forward in all. It sends two follow-up signals close together, and each is checked on its own."
   },
   "A8": {
    "n": "Great stomp",
@@ -1253,7 +1253,7 @@
     [
      "",
      {
-      "if": "After the two swings (a3000), at 2.2 s",
+      "if": "After the two swings (a3000)",
       "kids": [
        [
         "≤ 5 m, in front (140°)",
@@ -1294,7 +1294,7 @@
     [
      "",
      {
-      "if": "After the swing and stomp (a3001, 2.4 s), the leaping slam (a3016, 3.9 s), the quick strike (a3017, 1.1 s), the stomp (a3034, 1.2 s), a side leap (a6002, 1.9 s)",
+      "if": "After the swing and stomp (a3001), the leaping slam (a3016), the quick strike (a3017), the stomp (a3034), a side leap (a6002)",
       "kids": [
        [
         "≤ 5 m, in front (140°; 4.5 m after a3001)",
@@ -1317,7 +1317,7 @@
     [
      "",
      {
-      "if": "After the swings a3002 (1.3 s), a3003 (1.6 s), a3020 (1.7 s), a3021 (1.6 s), the forward leap (a6000, 2.1 s)",
+      "if": "After the swings a3002, a3003, a3020, a3021, the forward leap (a6000)",
       "kids": [
        [
         "≤ 7.5 m, in front (140°)",
@@ -1387,7 +1387,7 @@
     [
      "",
      {
-      "if": "After a3004 (1.7 s), a3012 (1.2 s), the lunging swing (a3015, 1.9 s), the heavy swing (a3031, 2.1 s)",
+      "if": "After a3004, a3012, the lunging swing (a3015), the heavy swing (a3031)",
       "kids": [
        [
         "≤ 5 m, any side (40%: nothing)",
@@ -1406,7 +1406,7 @@
     [
      "",
      {
-      "if": "After the stepping swing (a3005), at 1.2 s",
+      "if": "After the stepping swing (a3005)",
       "kids": [
        [
         "≤ 7 m, in front (140°)",
@@ -1424,7 +1424,7 @@
     [
      "",
      {
-      "if": "After the quick swing (a3030, 1.2 s) or a right leap (a6003, 2.1 s)",
+      "if": "After the quick swing (a3030) or a right leap (a6003)",
       "kids": [
        [
         "≤ 5 m, in front (140°)",
@@ -1460,7 +1460,7 @@
     [
      "",
      {
-      "if": "After the stomp and swing (a3009, 3.1 s), the flurry (a3010, 2.4 s), the second of the two stepping swings (a3018, 2 s)",
+      "if": "After the stomp and swing (a3009), the flurry (a3010), the second of the two stepping swings (a3018)",
       "kids": [
        [
         "≤ 5 m, in front (140°)",
@@ -1498,7 +1498,7 @@
     [
      "",
      {
-      "if": "After the first of the two stepping swings (a3018), at 1.7 s",
+      "if": "After the first of the two stepping swings (a3018)",
       "kids": [
        [
         "≤ 5 m, in front (140°) (30%: nothing)",
@@ -1517,7 +1517,7 @@
     [
      "",
      {
-      "if": "After a whirlwind (a3011, a3014), at 6.7 s",
+      "if": "After a whirlwind (a3011, a3014)",
       "kids": [
        [
         "under 4 m",
@@ -1557,7 +1557,7 @@
     [
      "",
      {
-      "if": "After the great stomp (a3019), at 7.6 s",
+      "if": "After the great stomp (a3019)",
       "kids": [
        [
         "≤ 5 m, in front (140°)",

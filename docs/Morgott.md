@@ -54,12 +54,12 @@ Blood loss and frostbite deal 70% of their usual damage to him. His own slashes 
 | 60% or less | The next hit he takes starts **phase 2** (a3024): an explosion around him, then puddles of light |
 | Below 30% | The **ten-hit flurry** (A19) joins every roll while you are in front of him or to a side, within 8 m |
 
-**The change to phase 2.** At 60% HP he only becomes ready for it: the animation starts on the next hit that can make him flinch. The explosion (802 damage) comes 5.17 s in, the puddles (668 each) 4.53 s in. For the first 8 s he takes 30% of your damage.
+**The change to phase 2.** At 60% HP he only becomes ready for it: the animation starts on the next hit that can make him flinch. The puddles come first, then the explosion. For the first 8 s he takes 30% of your damage.
 
 **In phase 2:**
 
 - The **bleed blade** (A14) and the **blood grab** (A24) join his rolls, and the quick grab (a3036) his follow-ups.
-- His cane slashes trade 60 physical damage for 100 holy, before the multiplier: 615 damage becomes 722, for example.
+- His cane slashes trade 60 physical damage for 100 holy, before the multiplier.
 - His hammers, heavy finishers and spear toss leave a puddle of light that bursts for 748.
 
 The charts' hit strips show his phase 1 animations; where phase 2 swaps in its own version, the hits land at almost the same times.

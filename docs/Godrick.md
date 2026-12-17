@@ -63,7 +63,7 @@ Checked every time his previous action ends, top to bottom. Many attacks go on i
 
 ## 🐉 Phase 2: the dragon head
 
-When a hit leaves him below 60% HP, the shared behaviour script (`c9997.hks`) plays a20010, as long as he has SpEffect 14780 (only Godrick's row in Stormveil has it). a20010 puts SpEffect 14771 on him for good, which turns his wind shots (a3035, a3037) and the wind leap (a3036) into fire. 7.4 s in, SpEffect 14785 has the map event play a cutscene, put SpEffect 14750 on him (phase 2) and show the dragon head, then play a20011: fire breath from 3 s to 7.2 s (371 fire). Its follow-up comes at 7.2 s.
+When a hit leaves him below 60% HP, the shared behaviour script (`c9997.hks`) plays a20010, as long as he has SpEffect 14780 (only Godrick's row in Stormveil has it). a20010 puts SpEffect 14771 on him for good, which turns his wind shots (a3035, a3037) and the wind leap (a3036) into fire. 7.4 s in, SpEffect 14785 has the map event play a cutscene, put SpEffect 14750 on him (phase 2) and show the dragon head, then play a20011: fire breath, and its follow-up as the breath ends.
 
 From then on he reads the table below, and his combos change: the lunging swings end on the dragon arm, and many follow-ups become the **dragon grab** (a3034) when you are within 3.5 m.
 
@@ -79,7 +79,7 @@ Each attack has a point in its animation where the script checks where you are a
 
 "Nothing" means the check found no answer: the animation plays out and he picks a new action.
 
-**The whirlwind's chain.** Under 20 m, the whirlwind mostly goes on into a step (a3032 or a3033 by the side you are on; a3014 or a3038 in phase 2), whose own follow-up at 1.4 s is the wind leap or the wind shots.
+**The whirlwind's chain.** Under 20 m, the whirlwind mostly goes on into a step (a3032 or a3033 by the side you are on; a3014 or a3038 in phase 2), whose own follow-up is the wind leap or the wind shots.
 
 ## 🎯 Reactions
 

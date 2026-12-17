@@ -63,7 +63,7 @@ Each new move has its weight multiplied by 1000 until she has used it once, so i
 
 **In phase 2:**
 
-- One sword burns and the other glows with magic. Each hit deals 453 more, fire or magic, or both when the swords strike as one, and many slashes throw a wave or a burst of fire as well.
+- One sword burns and the other glows with magic. Each hit deals more, fire or magic, or both when the swords strike as one, and many slashes throw a wave or a burst of fire as well.
 - She opens with the **enchanted opening** (A11) as soon as you are closer than 20 m.
 - She runs up to you before an attack. In phase 1 she walks, unless you are 30 m away.
 - She stops strafing (A32).

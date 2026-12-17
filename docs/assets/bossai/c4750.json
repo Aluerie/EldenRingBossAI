@@ -798,7 +798,7 @@
     [
      "",
      {
-      "if": "After the axe swing (a3000), at 2 s",
+      "if": "After the axe swing (a3000)",
       "kids": [
        [
         "phase 2: ≤ 3.5 m (29%)",
@@ -840,7 +840,7 @@
     [
      "",
      {
-      "if": "After the second part of the lunging swings (a3005 at 1.8 s, a3004 at 2.8 s)",
+      "if": "After the second part of the lunging swings (a3005, a3004)",
       "kids": [
        [
         "6–13 m",
@@ -911,7 +911,7 @@
     [
      "",
      {
-      "if": "After the whirlwind (a3030, a3029), at 3.8 s",
+      "if": "After the whirlwind (a3030, a3029)",
       "kids": [
        [
         "20 m+",
@@ -945,7 +945,7 @@
     [
      "",
      {
-      "if": "After the wind step, at 1.4 s",
+      "if": "After the wind step",
       "kids": [
        [
         "≤ 7.5 m",
@@ -990,7 +990,7 @@
     [
      "",
      {
-      "if": "After the leap (A25), at 2 s",
+      "if": "After the leap (A25)",
       "kids": [
        [
         "before phase 2: ≤ 5 m",
@@ -1057,7 +1057,7 @@
     [
      "",
      {
-      "if": "After the sweeping breath (a3015), at 4.3 s",
+      "if": "After the sweeping breath (a3015)",
       "kids": [
        [
         "5 m+",
@@ -1076,7 +1076,7 @@
     [
      "",
      {
-      "if": "After the arm swing and breath (a3012), at 4 s",
+      "if": "After the arm swing and breath (a3012)",
       "kids": [
        [
         "5 m+, in front (180°), within 27.8 m",
@@ -1095,7 +1095,7 @@
     [
      "",
      {
-      "if": "During a3004 (at 2 s) and a3013 (at 4.3 s), in phase 2",
+      "if": "During a3004 and a3013, in phase 2",
       "kids": [
        [
         "≤ 3.5 m (56%: nothing)",
@@ -1114,7 +1114,7 @@
     [
      "",
      {
-      "if": "After his phase 2 entrance (a20011), at 7.2 s",
+      "if": "After his phase 2 entrance (a20011)",
       "kids": [
        [
         "5 m+",

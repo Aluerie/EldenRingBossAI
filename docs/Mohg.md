@@ -70,7 +70,7 @@ Each mark stays on him (SpEffects 10641 to 10643), and the arena's event script 
 
 **In phase 2:**
 
-- He deals 10% more damage (not in the cards' numbers), his defences are ×1.3, and he takes 15% less poise damage.
+- He deals 10% more damage, his defences are ×1.3, and he takes 15% less poise damage.
 - He always runs when he approaches.
 - His table changes: the **leaping slam** (A8), the **leap back** (A9), the **slash and thrust** (A12) and the **charging thrust** (A16) join it, and he no longer turns toward you or uses the blood pool from behind.
 - His spear follow-ups can lead to the charges, the long rush and the leaping slam (the last chart).

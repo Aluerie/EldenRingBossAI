@@ -1573,7 +1573,7 @@
     [
      "",
      {
-      "if": "After the slash (a3000), at 1.1 s",
+      "if": "After the slash (a3000)",
       "kids": [
        [
         "≤ 5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -1623,7 +1623,7 @@
     [
      "",
      {
-      "if": "After the two slashes (a3001), at 1.9 s",
+      "if": "After the two slashes (a3001)",
       "kids": [
        [
         "≤ 5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -1669,7 +1669,7 @@
     [
      "",
      {
-      "if": "After the two veering slashes (a3002), at 1.4 s",
+      "if": "After the two veering slashes (a3002)",
       "kids": [
        [
         "≤ 5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -1719,7 +1719,7 @@
     [
      "",
      {
-      "if": "After the two slashes (a3003), at 1.5 s",
+      "if": "After the two slashes (a3003)",
       "kids": [
        [
         "≤ 3.5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -1832,7 +1832,7 @@
     [
      "",
      {
-      "if": "After the two lunging slashes (a3006), at 1.8 s",
+      "if": "After the two lunging slashes (a3006)",
       "kids": [
        [
         "anywhere",
@@ -1855,7 +1855,7 @@
     [
      "",
      {
-      "if": "After the thrust and yank (a3012), at 2.5 s",
+      "if": "After the thrust and yank (a3012)",
       "kids": [
        [
         "≤ 3.5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -1928,7 +1928,7 @@
     [
      "",
      {
-      "if": "After the backstep slash (a3013), at 0.8 s",
+      "if": "After the backstep slash (a3013)",
       "kids": [
        [
         "≤ 5.5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -1974,7 +1974,7 @@
     [
      "",
      {
-      "if": "After the two quick thrusts (a3014), at 1.2 s",
+      "if": "After the two quick thrusts (a3014)",
       "kids": [
        [
         "≤ 4 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2039,7 +2039,7 @@
     [
      "",
      {
-      "if": "After the ring of fire (a3026), at 5.9 s",
+      "if": "After the ring of fire (a3026)",
       "kids": [
        [
         "≤ 5 m, in front (180°) (20%: nothing)",
@@ -2096,7 +2096,7 @@
     [
      "",
      {
-      "if": "After the fire burst (a3029), at 4.0 s",
+      "if": "After the fire burst (a3029)",
       "kids": [
        [
         "≤ 5 m, all around",
@@ -2149,7 +2149,7 @@
     [
      "",
      {
-      "if": "After the slash and leap back (a3030), at 1.9 s",
+      "if": "After the slash and leap back (a3030)",
       "kids": [
        [
         "9–20 m, in front (120°) (30%: nothing)",
@@ -2168,7 +2168,7 @@
     [
      "",
      {
-      "if": "After the two veering slashes (a3031), at 1.4 s",
+      "if": "After the two veering slashes (a3031)",
       "kids": [
        [
         "≤ 5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2237,7 +2237,7 @@
     [
      "",
      {
-      "if": "After the two slashes (a3032), at 1.7 s",
+      "if": "After the two slashes (a3032)",
       "kids": [
        [
         "≤ 3.5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2323,7 +2323,7 @@
     [
      "",
      {
-      "if": "After the slash (a3000), at 1.1 s",
+      "if": "After the slash (a3000)",
       "kids": [
        [
         "≤ 5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2373,7 +2373,7 @@
     [
      "",
      {
-      "if": "After the two slashes (a3001), at 1.9 s",
+      "if": "After the two slashes (a3001)",
       "kids": [
        [
         "≤ 5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2446,7 +2446,7 @@
     [
      "",
      {
-      "if": "After the two veering slashes (a3002), at 1.4 s",
+      "if": "After the two veering slashes (a3002)",
       "kids": [
        [
         "≤ 5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2527,7 +2527,7 @@
     [
      "",
      {
-      "if": "After the two slashes (a3003), at 1.5 s",
+      "if": "After the two slashes (a3003)",
       "kids": [
        [
         "≤ 3.5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2640,7 +2640,7 @@
     [
      "",
      {
-      "if": "After the two lunging slashes (a3006), at 1.8 s",
+      "if": "After the two lunging slashes (a3006)",
       "kids": [
        [
         "≤ 5.5 m, in front (240°)",
@@ -2667,7 +2667,7 @@
     [
      "",
      {
-      "if": "After the lunging overhead (a3007), at 1.6 s",
+      "if": "After the lunging overhead (a3007)",
       "kids": [
        [
         "≤ 5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2766,7 +2766,7 @@
     [
      "",
      {
-      "if": "After the thrust and yank (a3012), at 2.5 s",
+      "if": "After the thrust and yank (a3012)",
       "kids": [
        [
         "≤ 3.5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2839,7 +2839,7 @@
     [
      "",
      {
-      "if": "After the backstep slash (a3013), at 0.8 s",
+      "if": "After the backstep slash (a3013)",
       "kids": [
        [
         "≤ 5.5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2885,7 +2885,7 @@
     [
      "",
      {
-      "if": "After the two quick thrusts (a3014), at 1.2 s",
+      "if": "After the two quick thrusts (a3014)",
       "kids": [
        [
         "≤ 4 m, in front (180°), you down (SpEffect 30 on you)",
@@ -2950,7 +2950,7 @@
     [
      "",
      {
-      "if": "After the ring of fire (a3026), at 5.9 s",
+      "if": "After the ring of fire (a3026)",
       "kids": [
        [
         "≤ 5 m, in front (180°) (20%: nothing)",
@@ -3007,7 +3007,7 @@
     [
      "",
      {
-      "if": "After the fire burst (a3029), at 4.0 s",
+      "if": "After the fire burst (a3029)",
       "kids": [
        [
         "≤ 5 m, all around",
@@ -3060,7 +3060,7 @@
     [
      "",
      {
-      "if": "After the slash and leap back (a3030), at 1.9 s",
+      "if": "After the slash and leap back (a3030)",
       "kids": [
        [
         "5–10 m, in front (180°) (20%: nothing)",
@@ -3106,7 +3106,7 @@
     [
      "",
      {
-      "if": "After the two veering slashes (a3031), at 1.4 s",
+      "if": "After the two veering slashes (a3031)",
       "kids": [
        [
         "≤ 5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -3199,7 +3199,7 @@
     [
      "",
      {
-      "if": "After the two slashes (a3032), at 1.7 s",
+      "if": "After the two slashes (a3032)",
       "kids": [
        [
         "≤ 3.5 m, in front (180°), you down (SpEffect 30 on you)",
@@ -3280,7 +3280,7 @@
     [
      "",
      {
-      "if": "After the lunging overhead (a3034), at 1.4 s",
+      "if": "After the lunging overhead (a3034)",
       "kids": [
        [
         "≤ 5 m, in front (120°)",

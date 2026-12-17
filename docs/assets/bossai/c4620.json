@@ -943,7 +943,7 @@
     [
      "",
      {
-      "if": "2.6 s into a hand swipe (a3004): you 5–20 m away in front (120°)?",
+      "if": "Late in a hand swipe (a3004): you 5–20 m away in front (120°)?",
       "kids": [
        [
         "yes",

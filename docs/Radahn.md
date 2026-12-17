@@ -55,7 +55,7 @@ When his HP falls to 65%, a map event plays the cutscene, puts the phase 2 chara
 
 **In phase 2:**
 
-- Light follows nearly every swing: pillars along the path of the blade, or a burst where it lands, for 747 holy damage.
+- Light follows nearly every swing: pillars along the path of the blade, or a burst where it lands, all holy.
 - New moves join his rolls: the light rush (A12), the light blades (A15, A16), the embrace (A17), and the clones that rush past ahead of him (A18, A19).
 - Some of his old sequences get a longer ending: the gravity stab (a3016) and the gravity pull (A13) go on into clones.
 
