@@ -408,7 +408,7 @@ a[href*="fandom.com"] {
   --ba-green: #8fcf7e;
   container: bossai / inline-size;
   position: relative;
-  overflow-x: auto;
+  overflow: auto hidden;
   margin: 1em 0 2em;
   padding: 6px 4px 10px;
   font-size: 0.75rem;
@@ -417,7 +417,7 @@ a[href*="fandom.com"] {
 .bossai * { box-sizing: border-box; min-width: 0; }
 .bossai > .ba-index { display: none; } /* the moves for the search index, until the chart is drawn */
 .bossai > .ba-inner { position: relative; }
-.bossai .ba-edges { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+.bossai .ba-edges { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; } /* a box sized in whole pixels poked out by a fraction: a scrollbar in Firefox */
 .bossai .ba-edges path { fill: none; stroke: var(--ba-edge); stroke-width: 1.6; }
 .bossai .ba-edges marker path { fill: var(--ba-edge); stroke: none; }
 .bossai .ba-edges text {
@@ -463,6 +463,7 @@ a[href*="fandom.com"] {
 .bossai .ba-an { color: var(--ba-soft); font-size: 0.65rem; }
 /* A hard cooldown takes the move out of the roll; a soft one (every other) only drops it to weight 1. */
 .bossai .ba-hard { color: var(--ba-red); font-weight: 700; }
+.bossai .ba-cd { cursor: help; }
 /* An animation id with the game files' name for its hits: hover shows it, a tap spells it out. */
 .bossai .ba-aid { text-decoration: underline dotted; text-underline-offset: 2px; cursor: help; }
 .bossai .ba-aid.ba-open::after { content: " (" attr(data-n) ")"; font-style: italic; }
@@ -480,7 +481,7 @@ a[href*="fandom.com"] {
 .md-typeset .bossai .ba-d { margin: 3px 0 0; }
 /* Hit strips: a line per animation, a tick per second; bars are hitboxes, P above it: a parry catches it. */
 .bossai .ba-hits { margin-top: 4px; display: grid; gap: 1px; }
-.bossai .ba-hrow { display: flex; align-items: flex-end; gap: 6px; height: 17px; }
+.bossai .ba-hrow { display: flex; align-items: center; gap: 6px; padding: 13px 0 8px; }
 .bossai .ba-hid { flex: 0 0 auto; min-width: 4.6em; font-size: 0.55rem; color: var(--ba-soft); line-height: 1; }
 .bossai .ba-hl {
   position: relative; flex: 1; height: 7px; border-left: 1px solid var(--ba-cardS);
@@ -494,18 +495,29 @@ a[href*="fandom.com"] {
 }
 .bossai .ba-h.ba-h-p { background: var(--ba-gold); }
 .bossai .ba-h.ba-h-x { background: var(--ba-red); }
-.bossai .ba-h.ba-h-b { background: transparent; border: 1.5px solid currentColor; box-sizing: border-box; }
-.bossai .ba-h[data-s]::after {
-  content: attr(data-s); position: absolute; left: 0; bottom: 100%;
-  font: 800 0.5rem/1 var(--md-text-font-family); color: var(--ba-gold); font-style: normal;
+/* Above a bar: P if a parry catches it, then icons for can't be blocked, grab and projectile or explosion. */
+.bossai .ba-hm {
+  position: absolute; bottom: calc(100% + 1px); display: flex; align-items: flex-end; gap: 1px;
+  line-height: 1; cursor: help;
+}
+.bossai .ba-hm b { font: 800 0.5rem/1 var(--md-text-font-family); color: var(--ba-gold); }
+.bossai .ba-ic { width: 12px; height: 12px; fill: var(--md-default-fg-color); }
+.bossai .ba-ic-n { fill: var(--ba-red); }
+/* The "only if" under a card: an icon before the condition. */
+.bossai .ba-only { display: inline-flex; align-items: center; gap: 3px; cursor: help; }
+.bossai .ba-meta .ba-ic { width: 16px; height: 16px; fill: var(--ba-soft); }
+/* A hit's start time, under its bar. */
+.bossai .ba-ht {
+  position: absolute; top: calc(100% + 1px); transform: translateX(-1px);
+  font: 600 0.48rem/1 var(--md-text-font-family); color: var(--ba-soft); white-space: nowrap; pointer-events: none;
 }
 .bossai .ba-meta {
   display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
   margin-top: 6px; font-size: 0.65rem; color: var(--ba-soft);
 }
 .bossai .ba-meta b { color: var(--md-default-fg-color); white-space: nowrap; }
-.bossai .ba-w { flex: 0 0 110px; height: 6px; background: var(--ba-cardS); border-radius: 3px; overflow: hidden; }
-.bossai .ba-w i { display: block; height: 100%; background: var(--md-default-fg-color); border-radius: 3px; }
+/* A card's share of its roll, after its tags; the raw weight on hover. */
+.bossai .ba-share { font-size: 0.65rem; font-weight: 800; white-space: nowrap; cursor: help; }
 /* The author's own notes, moved in from the page's "My notes" section. */
 .bossai .ba-notes:not(:empty) {
   margin-top: 8px; padding: 6px 10px;
@@ -519,6 +531,7 @@ a[href*="fandom.com"] {
 /* A chip's jump target flashes. */
 @keyframes ba-flash { from { box-shadow: 0 0 0 4px var(--md-accent-fg-color); } to { box-shadow: 0 0 0 4px transparent; } }
 .bossai .ba-card.ba-flash { animation: ba-flash 1.6s ease-out; }
+.md-typeset .bossai .ba-count { margin: 0 0 0.4em; font-size: 0.65rem; color: var(--ba-soft); }
 /* At a glance (data-tldr): the same chart, packed to fit a screen, with chips for cards. */
 .bossai.ba-tldr { margin: 0.6em 0 1.4em; }
 .bossai.ba-tldr .ba-br { gap: 26px; }
@@ -543,7 +556,23 @@ a[href*="fandom.com"] {
 .bossai .ba-chip.ba-mv { background: var(--ba-move); border-color: var(--ba-moveS); }
 .bossai .ba-chip.ba-grab { border-color: var(--ba-red); border-width: 2px; }
 .bossai .ba-chip b { color: var(--ba-soft); font-weight: 800; }
+/* The act id before a chip's name, A37. */
+.bossai .ba-chip i { font-style: normal; font-weight: 800; color: var(--ba-soft); margin-right: 4px; }
 .bossai .ba-chip .ba-tag { padding: 0 4px; font-size: 0.55rem; }
+.bossai .ba-chip.ba-flash { animation: ba-flash 1.6s ease-out; }
+/* Hovering a chip lights up every chip of the same move and dims the rest. */
+.bossai.ba-lit .ba-chip { transition: opacity 0.12s; }
+.bossai.ba-lit .ba-chip:not(.ba-same) { opacity: 0.3; }
+.bossai.ba-lit .ba-chip.ba-same { outline: 2px solid var(--md-accent-fg-color); outline-offset: 1px; }
+/* After a chip's jump: back to where you were in the chart. */
+.ba-back {
+  position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 4;
+  padding: 0.4rem 0.9rem; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 0.7rem; font-weight: 700;
+  color: var(--md-default-bg-color); background: var(--md-accent-fg-color);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 30%);
+}
+.ba-back[hidden] { display: none; }
 @container bossai (max-width: 860px) {
   .bossai.ba-tldr .ba-rung { margin-bottom: 30px; }
   .bossai.ba-tldr .ba-no { margin: -24px 0 8px 70px; }

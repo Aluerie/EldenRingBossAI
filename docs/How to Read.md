@@ -9,13 +9,13 @@ Every boss page has the same parts: the charts at a glance, the boss's stats, th
 
 ## 🔎 At a glance
 
-The page's charts, packed small. Each move is a chip with its share of its roll: `24%` means that move comes about one time in four when that roll happens. A `*` marks a move that is only sometimes in the roll (a distance check, a later phase), so its share is the share when every move of the roll is in. Click a chip to jump to its card in the full chart.
+The page's charts, packed small. Each move is a chip with its id (`A14`) and its share of its roll: `24%` means that move comes about one time in four when that roll happens. A `*` marks a move that is only sometimes in the roll (a distance check, a later phase), so its share is the share when every move of the roll is in. Click a chip to jump to its card in the full chart; a "Back to the chart" button then takes you back. Hovering a chip lights up every chip of the same move. Above the chart, the number of different moves in it: the full chart draws some moves in several places.
 
 ## 🌳 The full charts
 
 - **Pink hexagons** are checks the AI script makes. Down the left edge, the checks run top to bottom and the first one that matches wins; the arrows to the right are its answers (yes, a distance, a side).
-- **A dashed box** is a roll: the boss picks one of its cards at random. By **weight**, a card with a bigger number (the bar under it) comes more often. By **chance**, the script gives a fixed percentage.
-- **Cooldowns.** A move used recently drops to weight 1 for its cooldown: it stays in the roll, but next to weights of 50 or 100 it all but disappears. A cooldown written in <span class="c-red">red</span> is *hard*: the move can't be picked at all until it runs out.
+- **A dashed box** is a roll: the boss picks one of its cards at random. By **weight**, a card with a bigger weight comes more often. By **chance**, the script gives a fixed percentage. The card shows its share of the roll, `⚖️ 24%`, next to its animations; hover it for the raw weight. A `*` marks a move that is only sometimes in the roll.
+- **Cooldowns.** A move used recently drops to weight 1 for its cooldown: it stays in the roll, but next to weights of 50 or 100 it all but disappears. On a card, ⏳ marks a cooldown; <span class="c-red">🔒</span> marks a *hard* one: the move can't be picked at all until it runs out.
 
 ## 🔗 Actions and follow-ups
 
@@ -37,8 +37,8 @@ Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how 
 - **Animations** come next, in the order they play: `a20005 → a20007`. Hover an animation id (or tap it) for what the game files call its hits.
 - **Range checks** after an animation, like `a20005 ≤6.5 m · front`: the move only goes on past that animation if it hit you, or if you are that close (and in front of him) as it ends.
 - **Marks:** a red border and <span class="c-red">Grab</span> for a grab; <span class="c-blue">Phase 2</span> for moves only in that phase; a gold mark for moves that need his HP below a threshold; a teal card for movement with no attack.
-- **"only if"** under the weight is a condition for the card to be in that roll at all.
+- **A funnel icon** at the bottom of a card comes before a condition for the card to be in that roll at all, like "phase 2".
 - **Damage** is what the attack deals on a first playthrough before your defence and damage negation, the area's multiplier included.
-- **Hit strips** under the animations, one line per animation that hits, with a tick every second: each bar is a hitbox while it is out. A <span class="c-gold">gold</span> bar with a **P** can be parried, a <span class="c-red">red</span> bar is a grab or can't be blocked, a white bar can be blocked but not parried, and a hollow bar is a projectile or an explosion. A projectile's bar is the moment it is fired, not when it lands. Hover a bar for its times.
+- **Hit strips** under the animations, one line per animation that hits, with a tick every second: each bar is a hitbox while it is out, with the time it comes out under it. A <span class="c-gold">gold</span> bar with a **P** above it can be parried, a <span class="c-red">red</span> bar is a grab or can't be blocked, and a white bar can be blocked but not parried. Icons above a bar: a <span class="c-red">crossed-out shield</span> when it can't be blocked, a hand for a grab, an arrow for a projectile or an explosion. A projectile's bar is the moment it is fired, not when it lands. Hover a mark for the details.
 - **▶ clip** plays a short recording of the move, where one has been cut.
 - **Links:** click a card's id to link to that card; the page then opens scrolled to it.

@@ -69,10 +69,10 @@ It also writes the website's `cXXXX.names.json`, `cXXXX.hits.json` and `cXXXX.co
 
 A boss's flowchart is data in `docs/assets/bossai/cXXXX.json`, drawn by `bossai.js`. [`c2130.json`](../docs/assets/bossai/c2130.json) is the example to copy:
 
-- `acts`: every move, keyed by act (`A14`) or, for a follow-up, by animation (`a3012`). `n` name, `m` animations, `cd` cooldown (parts that say `hard` are shown in red), `d` description, `t` tags (`grab`, `p2`, `p3`, `hp`, `low`), `mv: 1` for movement. A top-level `tags` renames them: `{"hp": "HP ≤ 80%"}`.
+- `acts`: every move, keyed by act (`A14`) or, for a follow-up, by animation (`a3012`). `n` name, `m` animations, `cd` cooldown (the card shows a soft part with ⏳ and a part that says `hard` with 🔒, in red), `d` description, `t` tags (`grab`, `p2`, `p3`, `hp`, `low`), `mv: 1` for movement. A top-level `tags` renames them: `{"hp": "HP ≤ 80%"}`.
 - `scripts`: the battle script each card prefix comes from: `{"": "c2130/213005"}`. A second script's cards are `SA1`, a partner's `BA1`, a third's `LA1`.
 - `prefixes`: how the clip cutter tells which script chose an act: `[{"p": "S", "group": 1}]` or `[{"p": "B", "npc": [21300014]}]`.
-- `charts`: a ladder (`start` plus `ladder`) is a column of checks, the first match wins. Other nodes are `{"if": question, "kids": [[label, node], ...]}`, `{"pick": [{"a": "A14", "w": 100, "only": "...", "also": "..."}]}` (`w` a weight, or `p` a fixed chance in percent) and `{"note": "html"}`.
+- `charts`: a ladder (`start` plus `ladder`) is a column of checks, the first match wins. Other nodes are `{"if": question, "kids": [[label, node], ...]}`, `{"pick": [{"a": "A14", "w": 100, "only": "...", "also": "..."}]}` (`w` a weight, or `p` a fixed chance in percent; the card shows its share of the roll, ⚖️ 24%, with the weight on hover) and `{"note": "html"}`.
 
 The page goes in `docs/` and in `docs/.nav.yml`: copy `Morgott.md`. `data-tldr` on a chart's div draws it at a glance, with chips for cards.
 
