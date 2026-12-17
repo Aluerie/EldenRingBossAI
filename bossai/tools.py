@@ -362,8 +362,8 @@ def squeeze(script: Path, first: int, last: int) -> None:
 @click.option("--out", type=click.Path(file_okay=False, path_type=Path), required=True, help="Folder for the images.")
 @click.option("--port", default=8123)
 def shots(pages: tuple[str, ...], out: Path, port: int) -> None:
-    """Build the site, serve it and screenshot every chart of PAGES (messmer, godskin-duo...), with the console's
-    errors. A page is its URL path, the name of its folder in .site/.
+    """Build the site, serve it and screenshot every chart and stats block of PAGES (messmer, godskin-duo...), with
+    the console's errors. A page is its URL path, the name of its folder in .site/.
 
     Needs Playwright and Edge: uv run --with playwright python -m bossai.tools shots ...
     """
@@ -407,6 +407,8 @@ def shots(pages: tuple[str, ...], out: Path, port: int) -> None:
                 file = slug.replace("/", "_")
                 for i, c in enumerate(charts):
                     c.screenshot(path=str(out / f"{file}{i}.png"))
+                for i, c in enumerate(page.query_selector_all(".bossai-stats")):
+                    c.screenshot(path=str(out / f"{file}-stats{i}.png"))
                 page.evaluate("scrollTo(0, 0)")
                 page.screenshot(path=str(out / f"{file}-top.png"))
             browser.close()

@@ -38,20 +38,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with each area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons. In the Duo the table gives his own HP; the shared bar is on the Duo's page.
 
-| Stat | Volcano Manor | Spiritcaller Cave | Godskin Duo |
-|---|---|---|---|
-| HP | 10,061 | 11,815 | 8,000 (his own; see the Duo page) |
-| Poise | 80 | 80 | 80 |
-| Damage multiplier | ×2.673 | ×3.244 | ×3.53 |
-| Parries before a riposte | 1 | 1 | 1 |
-| Takes more damage from | Slash (+10%) | The same | The same |
-| Takes less damage from | Strike (−35%), magic, lightning (−20%), fire, holy (−40%) | The same | The same |
-| Resistance to poison, scarlet rot, frostbite | 338 | Immune | 346 |
-| Resistance to blood loss | 246 | Immune | 251 |
-| Resistance to sleep | 246 | 248 | 251 |
-| Immune to | Madness, death blight | Every status but sleep | Madness, death blight |
+<div class="bossai-stats" data-chr="c3570" data-rows="35700038 35700950 35700172" data-labels="Volcano Manor|Spiritcaller Cave|Godskin Duo"></div>
 
 ==Damage numbers on the cards are Volcano Manor's. In Spiritcaller Cave he deals 21% more, in the Duo 32% more.==
 

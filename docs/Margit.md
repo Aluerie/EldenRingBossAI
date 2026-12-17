@@ -30,20 +30,11 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with each area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Stormveil Castle | Capital Outskirts |
-|---|---|---|
-| HP | 4,175 | 8,193 |
-| Poise | 80 | 80 |
-| Damage multiplier | ×1.50 (included in every number on this page) | ×2.28 |
-| Parries before a riposte | 2 | 2 |
-| Takes more damage from | Slash (+10%) | Slash (+10%) |
-| Takes less damage from | Holy (−40%) | Holy (−40%) |
-| Resistance to poison, scarlet rot, blood loss, frostbite | 316 | 332 |
-| Immune to | Sleep, madness, death blight | Sleep, madness, death blight |
+<div class="bossai-stats" data-chr="c2130" data-rows="21300014 21300033" data-labels="Stormveil Castle|Capital Outskirts"></div>
 
-At Stormveil, blood loss and frostbite deal 70% of their usual damage to him; in the Capital Outskirts, their full damage. The Capital Outskirts fight deals about 1.5 times the damage on this page.
+The Capital Outskirts fight deals about 1.5 times the damage on this page.
 
 None of his attacks builds up blood loss, unlike Morgott's.
 

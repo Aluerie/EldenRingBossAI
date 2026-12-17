@@ -38,17 +38,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Caria Manor |
-|---|---|
-| HP | 4,215 |
-| Poise | 80 |
-| Damage multiplier | ×1.76 |
-| Parries before a riposte | 1 |
-| Takes more damage from | Nothing |
-| Takes less damage from | Standard, slash, strike, pierce (−10%), magic, fire (−40%), holy (−20%) |
-| Immune to | Every status |
+<div class="bossai-stats" data-chr="c3252" data-rows="32520921" data-labels="Caria Manor"></div>
 
 ==Damage on her own cards (SA1 to SA42) is Caria Manor's. The follow-up cards (a3000 to a6001) are shared with the Haligtree fight and show its damage: here she deals 46% of it.==
 

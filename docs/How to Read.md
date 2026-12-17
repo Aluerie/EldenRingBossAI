@@ -27,7 +27,10 @@ Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how 
 
 ## 📊 The stats
 
-- **Damage multiplier.** The game scales every enemy by its area. For the bosses of Shadow of the Erdtree it does so twice: the attack power like in a late base-game area (about ×3.8), then the damage itself once more (×1.5 to ×1.95). That is why their multipliers are so high.
+- **The table** gives each fight from NG to NG+7. Its buttons switch to one, two or three summons, and on Shadow of the Erdtree bosses a box adds the NG+ bonus for having beaten the DLC. [[Scaling]] explains every multiplier.
+- **Damage ×** multiplies the damage of every attack. The damage numbers on the cards are NG's, alone, with it included. The game scales every enemy by its area; for the bosses of Shadow of the Erdtree it does so twice: the attack power like in a late base-game area (about ×3.8), then the damage itself once more (×1.5 to ×1.95). That is why their multipliers are so high.
+- **Poise** is how much poise damage breaks the boss's stance. NG+ and summons cut the poise damage the boss takes instead of raising its poise, so the table divides by that cut: what the poise works as.
+- **Defence** is the same for every damage type: each boss has 100 in the files, times the multipliers. On top of it, a boss takes more or less damage from some types: the line under the table.
 - **Parries before a riposte** counts your parries: the last one opens the boss, the ones before only stagger.
 - **Resistances** are how much has to build up for the first proc.
 - **Icons.** On the website, statuses carry the game's own icons (blood loss, frostbite, poison, scarlet rot, sleep, madness, death blight), and damage types an icon where the text is about damage, here and on the cards.

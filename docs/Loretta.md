@@ -42,19 +42,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Haligtree Promenade |
-|---|---|
-| HP | 13,398 |
-| Poise | 80 |
-| Damage multiplier | ×3.80 (included in every number on this page) |
-| Parries before a riposte | 1 |
-| Takes more damage from | Nothing |
-| Takes less damage from | Standard, slash, strike, pierce (−10%), magic, fire (−40%), holy (−20%) |
-| Resistance to poison, scarlet rot, sleep | 400 |
-| Resistance to blood loss, frostbite | 654 |
-| Immune to | Madness, death blight |
+<div class="bossai-stats" data-chr="c3252" data-rows="32520054" data-labels="Haligtree Promenade"></div>
 
 **Her sides.** Most of her checks split the space around her four ways: in front (100°), on her left, on her right (each from 50° to 160° off her front), and behind (40°). Her glaive attacks mostly come on her right; on her left she has a few slashes of her own (a3019 to a3022) and leaps back to cast.
 

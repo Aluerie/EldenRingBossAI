@@ -31,19 +31,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with each area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Raya Lucaria | Red Wolf of the Champion |
-|---|---|---|
-| HP | 2,205 | 3,162 |
-| Poise | 120 | 120 |
-| Damage multiplier | ×1.758 | ×2.279 |
-| Parries before a riposte | None: no animation of his has a parry window | None |
-| Takes more damage from | Slash (+10%) | The same |
-| Takes less damage from | Magic (−40%), fire, lightning, holy (−20%) | The same |
-| Resistance to poison, scarlet rot, sleep | 324 | 332 |
-| Resistance to blood loss, frostbite | 530 | 544 |
-| Immune to | Madness, death blight | The same |
+<div class="bossai-stats" data-chr="c3181" data-rows="31811024 31811032" data-labels="Raya Lucaria|Red Wolf of the Champion"></div>
 
 ==Damage numbers on the cards are the Raya Lucaria wolf's. The Red Wolf of the Champion deals 30% more.==
 

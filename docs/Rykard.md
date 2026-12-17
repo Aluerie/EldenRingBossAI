@@ -47,18 +47,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Phase 1: the serpent | Phase 2: Rykard |
-|---|---|---|
-| HP | 30,440 | 59,174 |
-| Poise | 120 | 120 |
-| Damage multiplier | ×3.244 | ×3.244 |
-| Parries before a riposte | None: no animation of his has a parry window | None |
-| Takes less damage from | Fire (−80%), magic and holy (−40%), strike (−35%), lightning (−20%), standard, slash and pierce (−10%) | The same |
-| Resistance to poison, scarlet rot, blood loss, sleep | 557 | 557 |
-| Resistance to frostbite | 248 | 248 |
-| Immune to | Madness, death blight | The same |
+<div class="bossai-stats" data-chr="c4710" data-rows="47100038 47101038" data-labels="Phase 1: the serpent|Phase 2: Rykard"></div>
 
 **Two health bars.** The serpent's bar reads "God-Devouring Serpent", Rykard's "Rykard, Lord of Blasphemy". No event passes damage from one to the other.
 

@@ -33,19 +33,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Phase 1 | Phase 2 |
-|---|---|---|
-| HP | 3,494 | 4,097 |
-| Poise | None to break (−1) | 80 |
-| Damage multiplier | ×1.831 | ×1.831 |
-| Parries before a riposte | None of her attacks can be parried | None |
-| Takes more damage from | Standard, slash, pierce (+10%) | The same |
-| Takes less damage from | Magic (−80%), fire, lightning, holy (−20%) | Magic (−80%), fire, lightning, holy (−40%) |
-| Resistance to poison, scarlet rot, frostbite | 327 | 535 |
-| Resistance to blood loss | 327 | 327 |
-| Immune to | Sleep, madness, death blight | The same |
+<div class="bossai-stats" data-chr="c2030 c2031" data-rows="20300024 20310024" data-labels="Phase 1|Phase 2"></div>
 
 ==Damage numbers on the cards include the ×1.831.==
 

@@ -49,19 +49,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Phase 1 | Phase 2 |
-|---|---|---|
-| HP | 22,898 | 43,263 (his health bar) |
-| Poise | 120 | 120 |
-| Damage multiplier | ×3.53 | ×3.53 |
-| Parries before a riposte | None: no animation of his has a parry window | None |
-| Takes more damage from | Slash (+10%) | The same |
-| Takes less damage from | Fire (−50%), holy (−20%) | The same |
-| Resistance to poison, scarlet rot, blood loss, sleep | 566 | 566 |
-| Resistance to frostbite | 1,217 | 1,217 |
-| Immune to | Madness, death blight | The same |
+<div class="bossai-stats" data-chr="c4760" data-rows="47600050 47601050" data-labels="Phase 1|Phase 2: his health bar"></div>
 
 **One health bar for both phases.** The bar shows phase 2's body. The map event passes the damage phase 1's body takes on to it, and phase 2 starts when phase 1's body is at 0 HP, so if every point is passed on, the bar has 20,365 HP (47%) left by then.
 

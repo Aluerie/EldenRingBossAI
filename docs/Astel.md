@@ -30,16 +30,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with each area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Naturalborn of the Void | Stars of Darkness |
-|---|---|---|
-| HP | 11,170 | 18,618 |
-| Poise | 120 | 120 |
-| Damage multiplier | ×2.673 | ×3.64 |
-| Resistance to poison, scarlet rot, blood loss | 553 | 601 |
-
-Both take 40% less damage from magic, fire, lightning and holy, and 10% less from physical attacks. Blood loss deals 70% of its usual damage. Both are immune to frostbite, sleep, madness and death blight.
+<div class="bossai-stats" data-chr="c4620" data-rows="46200062 46200952" data-labels="Naturalborn of the Void|Stars of Darkness"></div>
 
 ==Damage numbers on the cards are for Naturalborn of the Void, with Stars of Darkness in brackets: 802 (1092).==
 

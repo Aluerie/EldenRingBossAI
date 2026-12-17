@@ -34,20 +34,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included, and without any Scadutree Blessing.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons. Without any Scadutree Blessing. One health bar for both phases.
 
-| Stat | Value |
-|---|---|
-| HP | 46,134, one bar for both phases |
-| Poise | 120 |
-| Damage multiplier | ×7.472 (included in every number on this page) |
-| Parries before a riposte | 3 |
-| Takes less damage from | Standard, slash, strike, magic, fire, lightning (−40%), pierce (−20%); in phase 2 holy too (−40%) |
-| Takes full damage from | Holy, in phase 1 |
-| Resistance to poison | 734 |
-| Resistance to scarlet rot | 326 in phase 1, 734 in phase 2 |
-| Resistance to blood loss, frostbite | 734 (a proc deals 65% of its usual damage) |
-| Immune to | Sleep, madness, death blight |
+<div class="bossai-stats" data-chr="c5220" data-rows="52200089 52201089" data-labels="Phase 1|Phase 2"></div>
 
 ## 🩸 Two phases
 

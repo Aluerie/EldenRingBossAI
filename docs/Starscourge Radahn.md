@@ -34,20 +34,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Wailing Dunes |
-|---|---|
-| HP | 9,572 |
-| Poise | 200 |
-| Damage multiplier | ×2.473 (included in every number on this page) |
-| Parries | None: no animation of his has a parry window |
-| Takes less damage from | Holy (−40%), magic, fire, lightning (−20%), standard, slash, strike (−10%) |
-| Takes full damage from | Pierce |
-| Resistance to poison, blood loss, frostbite | 335 |
-| Resistance to scarlet rot | 244 |
-| Resistance to sleep | 548 |
-| Immune to | Madness, death blight |
+<div class="bossai-stats" data-chr="c4730" data-rows="47300040" data-labels="Wailing Dunes"></div>
 
 **His sides.** Most checks split the space around him four ways: in front (120°), on his left and on his right (each from 30° to 150° off his front), and behind (60°). Many attacks come in a left and a right version, and he picks the one on your side.
 

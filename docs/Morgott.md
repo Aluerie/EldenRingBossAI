@@ -30,21 +30,11 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with Leyndell's area multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Value |
-|---|---|
-| HP | 10,399 |
-| Poise | 80 |
-| Damage multiplier | ×2.67 (included in every number on this page) |
-| Parries before a riposte | 3 |
-| Takes more damage from | Slash (+10%) |
-| Takes less damage from | Holy (−40%) |
-| Resistance to poison, scarlet rot, blood loss, frostbite | 338 |
-| Resistance to sleep | 553 |
-| Immune to | Madness, death blight |
+<div class="bossai-stats" data-chr="c2130" data-rows="21300534" data-labels="Morgott, the Omen King"></div>
 
-Blood loss and frostbite deal 70% of their usual damage to him. His own slashes build up blood loss: 30 each with the cane sword, 70 with the first bleed blade plunge and the grab.
+His own slashes build up blood loss: 30 each with the cane sword, 70 with the first bleed blade plunge and the grab.
 
 ## 🩸 HP thresholds and phase 2
 

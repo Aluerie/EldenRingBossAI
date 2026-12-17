@@ -34,19 +34,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included, and without any Scadutree Blessing.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons. Without any Scadutree Blessing.
 
-| Stat | Value |
-|---|---|
-| HP | 29,724 |
-| Poise | 120 |
-| Damage multiplier | ×5.666 (included in every number on this page) |
-| Parries before a riposte | 2 |
-| Takes less damage from | Slash and magic (−40%), fire (−25%), standard, strike and holy (−20%) |
-| Takes full damage from | Pierce, lightning |
-| Resistance to poison, scarlet rot, sleep | 296 |
-| Resistance to blood loss, frostbite | 408 (a proc deals 65% of its usual damage) |
-| Immune to | Madness, death blight |
+<div class="bossai-stats" data-chr="c5300" data-rows="53000082" data-labels="Rellana, Twin Moon Knight"></div>
 
 ## 🩸 HP thresholds and phase 2
 

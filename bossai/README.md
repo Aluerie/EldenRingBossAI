@@ -76,6 +76,8 @@ A boss's flowchart is data in `docs/assets/bossai/cXXXX.json`, drawn by `bossai.
 
 The page goes in `docs/` and in `docs/.nav.yml`: copy `Morgott.md`. `data-tldr` on a chart's div draws it at a glance, with chips for cards.
 
+A page's `## 📊 Stats` is a `<div class="bossai-stats" data-chr="c2130" data-rows="21300534" data-labels="Morgott, the Omen King"></div>`, drawn by `stats.js` from `cXXXX.stats.json`. `uv run python -m bossai.stats` writes that file for every model a page's stats block names (or for the models given): each placed NpcParam row's HP, poise, damage, defence and status resistances from NG to NG+7, alone and with 1 to 3 summons, and its damage cuts, immunities and parries. `bossai/stats.py`'s docstring says which params it reads; the website's Scaling page explains the numbers. `data-rows` picks the rows in order (by default those with a health bar), `data-labels` names them, split by `|`.
+
 Before publishing a chart, `uv run python -m bossai.tools check cXXXX` lists the cards a chart names that `acts` lacks, and the cards in `acts` no chart uses: both should be `-`.
 
 ## 🔬 Analysing a new boss
@@ -94,5 +96,5 @@ Before publishing a chart, `uv run python -m bossai.tools check cXXXX` lists the
    - `find cXXXX <ids>`: every param row and animation event that names an id. For "what gives him this?".
    - `motion cXXXX [anims]`: how far he moves, at each hit and at the end. Animations sampled at 60 fps are halved.
    - `bullets <base>`, `throws <chr number>`, `player-anims <ids>` (what his grab does to you), `squeeze <script> <first> <last>` (a long `Interrupt` made short).
-   - `shots <pages> --out <folder>`, with `uv run --with playwright`: builds the site and screenshots every chart, with the page's console errors.
-4. Write the chart's JSON and run `bossai.tools check cXXXX`, add the page, its nav and index entries, and lines in `glossary.csv` for the SpEffects the reference leaves unexplained. Run `python -m bossai cXXXX` again so the Meaning columns fill in, and write the summary on top of its `README.md`.
+   - `shots <pages> --out <folder>`, with `uv run --with playwright`: builds the site and screenshots every chart and stats block, with the page's console errors.
+4. Write the chart's JSON and run `bossai.tools check cXXXX`, run `python -m bossai.stats cXXXX` for its stats block, add the page, its nav and index entries, and lines in `glossary.csv` for the SpEffects the reference leaves unexplained. Run `python -m bossai cXXXX` again so the Meaning columns fill in, and write the summary on top of its `README.md`.

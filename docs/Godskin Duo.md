@@ -38,19 +38,9 @@ The Apostle's charts below at a glance: every roll's moves, with their share of 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with each area's multipliers included. The Noble's are on his page.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons. The Noble's are on his page. In the Duo the health bar has 26,350 HP on NG, alone: the table gives the Apostle's own.
 
-| Stat | Godskin Duo | Divine Tower of Caelid | Spiritcaller Cave |
-|---|---|---|---|
-| HP | 6,668 (his own; the bar has 26,350) | 13,597 | 9,848 |
-| Poise | 80 | 80 | 80 |
-| Damage multiplier | ×3.53 | ×3.585 | ×3.244 |
-| Parries before a riposte | 2 | 2 | 2 |
-| Takes more damage from | Slash (+10%) | The same | The same |
-| Takes less damage from | Strike (−10%), magic, lightning (−20%), fire, holy (−40%) | The same | The same |
-| Resistance to poison, scarlet rot, frostbite | 346 | 351 | Immune |
-| Resistance to blood loss, sleep | 251 | 255 | Sleep 248, blood loss immune |
-| Immune to | Madness, death blight | Madness, death blight | Every status but sleep |
+<div class="bossai-stats" data-chr="c3560" data-rows="35600172 35600042 35600950" data-labels="Godskin Duo|Divine Tower of Caelid|Spiritcaller Cave"></div>
 
 ==Damage numbers on the Apostle's cards are the Duo's. In the Divine Tower of Caelid he deals 2% more, in Spiritcaller Cave 8% less.==
 

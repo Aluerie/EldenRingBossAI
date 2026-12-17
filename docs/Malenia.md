@@ -34,21 +34,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons. Phase 2 refills her HP to 80% of what the table gives.
 
-| Stat | Value |
-|---|---|
-| HP | 18,473, then 80% of that again in phase 2 |
-| Poise | 80 |
-| Damage multiplier | ×3.796 (included in every number on this page) |
-| Parries before a riposte | 3 |
-| Takes less damage from | Holy (−40%), magic and lightning (−20%), physical (−10%) |
-| Takes full damage from | Fire |
-| Resistance to poison and scarlet rot | 1,481 |
-| Resistance to sleep | 689 |
-| Resistance to blood loss | 421 (a proc deals 70% of its usual damage) |
-| Resistance to frostbite | 306 (a proc deals 70% of its usual damage) |
-| Immune to | Madness, death blight |
+<div class="bossai-stats" data-chr="c2120" data-rows="21200056" data-labels="Malenia, Blade of Miquella"></div>
 
 ## 🩸 Two phases
 

@@ -34,21 +34,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with each area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Lord of Blood | The Omen |
-|---|---|---|
-| HP | 18,389 | 14,001 |
-| Poise | 110 | 110 |
-| Damage multiplier | ×3.796 | ×3.244 |
-| Parries before a riposte | None of his attacks can be parried | None of his attacks can be parried |
-| Takes less damage from | Physical (−10%), magic, lightning, holy (−40%), fire (−80%) | The same |
-| Resistance to poison, scarlet rot, frostbite | 654 | Immune |
-| Resistance to blood loss | 291 | Immune |
-| Resistance to sleep | 1,406 | Immune |
-| Immune to | Madness, death blight | Every status |
-
-Blood loss deals 50% of its usual damage to Lord of Blood, and frostbite 70%.
+<div class="bossai-stats" data-chr="c4800" data-rows="48000068 48001935" data-labels="Lord of Blood|The Omen"></div>
 
 ==Damage numbers on the cards are for Lord of Blood, with the Omen in brackets: 759 (649). Moves only Lord of Blood's phase 2 uses have his number alone.==
 

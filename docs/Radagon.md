@@ -42,18 +42,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with the area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Radagon | Elden Beast |
-|---|---|---|
-| HP | 13,340 | 22,128 |
-| Poise | 120 | 150 |
-| Damage multiplier | ×3.745 (included in every number on this page) | ×3.745 |
-| Parries before a riposte | 3 | None: no animation of his has a parry window |
-| Takes less damage from | Holy (−80%), standard, slash and pierce (−35%), magic and lightning (−20%), strike (−10%) | Holy (−80%), magic, fire and lightning (−40%), standard, slash, strike and pierce (−10%) |
-| Takes full damage from | Fire | – |
-| Resistance to poison, scarlet rot, frostbite | 627 | Immune |
-| Immune to | Blood loss, sleep, madness, death blight | Every status |
+<div class="bossai-stats" data-chr="c2190 c2200" data-rows="21900078 22000078" data-labels="Radagon|Elden Beast"></div>
 
 ## 🩸 Three phases
 

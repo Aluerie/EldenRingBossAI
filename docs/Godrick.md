@@ -33,17 +33,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with each area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Godrick (Stormveil Castle) | Godefroy (Altus Plateau) |
-|---|---|---|
-| HP | 6,081 | 12,420 |
-| Poise | 105 | 105 |
-| Damage multiplier | ×1.495 | ×2.473 |
-| Parries before a riposte | None: no animation of his has a parry window | None |
-| Takes less damage from | Magic, fire, lightning (−20%), holy (−40%) | The same |
-| Resistance to poison, scarlet rot, blood loss, frostbite, sleep | 319 | 335 |
-| Immune to | Madness, death blight | The same |
+<div class="bossai-stats" data-chr="c4750" data-rows="47500014 47500030" data-labels="Godrick (Stormveil Castle)|Godefroy (Altus Plateau)"></div>
 
 ==Damage numbers on the cards are Godrick's. Godefroy deals 65% more.==
 

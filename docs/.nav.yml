@@ -2,6 +2,7 @@ nav:
   - "index.md"
   - "Guide":
     - "How to Read.md"
+    - "Scaling.md"
   # In the order of the routes on the home page; "Base Game: Other Bosses" and "DLC: Other Bosses" go alphabetically.
   - "Base Game Remembrances Route":
     - "Margit.md"

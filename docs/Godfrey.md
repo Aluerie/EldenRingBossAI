@@ -46,22 +46,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with each area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Golden Shade | Godfrey | Hoarah Loux |
-|---|---|---|---|
-| HP | 7,099 | 11,832 (his own; see below) | 21,904 |
-| Poise | 120 | 120 | 120 |
-| Damage multiplier | ×2.673 | ×3.64 | ×3.64 |
-| Parries before a riposte | None of his attacks can be parried | None | None |
-| Takes more damage from | – | – | Slash (+10%) |
-| Takes less damage from | Standard, slash, strike (−10%), magic, fire (−20%), holy (−40%) | The same | Holy (−40%) |
-| Resistance to poison, scarlet rot | Immune | 367 | 367 |
-| Resistance to blood loss, frostbite | Immune | 601 | 601 |
-| Resistance to sleep | 553 | 601 | 1,293 |
-| Immune to | Every status but sleep | Madness, death blight | Madness, death blight |
-
-Blood loss and frostbite deal 70% of their usual damage to Godfrey and Hoarah Loux.
+<div class="bossai-stats" data-chr="c4720 c4721" data-rows="47200134 47200070 47210070" data-labels="Golden Shade|Godfrey|Hoarah Loux"></div>
 
 ==Damage numbers on Godfrey's cards are his, with the Golden Shade's in brackets: 1019 (748). Moves the Shade never uses have Godfrey's number alone.==
 

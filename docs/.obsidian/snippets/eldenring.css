@@ -668,6 +668,8 @@ a[href*="fandom.com"] {
 .md-typeset .bossai-stats .bs-table { display: table; margin: 0.3em 0 0; font-size: 0.7rem; border: 0; }
 .md-typeset .bossai-stats .bs-table :is(th, td) { padding: 0.2em 0.7em; text-align: right; font-variant-numeric: tabular-nums; }
 .md-typeset .bossai-stats .bs-table tr > th:first-child { text-align: left; white-space: nowrap; }
+/* The status resistance rows, set off from HP, poise, damage and defence. */
+.md-typeset .bossai-stats .bs-table tr:not(.bs-status) + tr.bs-status > * { border-top: 1px solid var(--md-default-fg-color--lightest); }
 
 /* "On this page" dropdown in the header, added by assets/page-toc.js on pages with hide: toc. */
 .ptoc { position: relative; align-self: center; }

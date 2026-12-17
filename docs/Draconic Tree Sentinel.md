@@ -43,18 +43,9 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 ## 📊 Stats
 
-On a first playthrough (NG), from the game's params, with each area's multipliers included.
+From the game's params; [[Scaling]] explains how they grow on NG+ and with summons.
 
-| Stat | Capital Outskirts | Crumbling Farum Azula |
-|---|---|---|
-| HP | 8,398 | 13,362 |
-| Poise | 80 | 80 |
-| Damage multiplier | ×2.673 | ×3.53 |
-| Parries before a riposte | 1 | 1 |
-| Takes less damage from | Slash (−35%), fire, lightning (−40%), magic, holy (−20%), standard, strike, pierce (−10%) | The same |
-| Resistance to poison, scarlet rot, sleep | 338 | 346 |
-| Resistance to blood loss, frostbite | 553 | 566 |
-| Immune to | Madness, death blight | The same |
+<div class="bossai-stats" data-chr="c3250" data-rows="32500033 32500072" data-labels="Capital Outskirts|Crumbling Farum Azula"></div>
 
 **His size.** His collision radius (NpcParam `hitRadius`) is 1.1 m. The tables' distances are measured edge to edge, as the script does; only the run of the charging strike (A24) takes his radius off, stopping at 8.9 m.
 
