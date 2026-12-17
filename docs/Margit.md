@@ -45,7 +45,7 @@ On a first playthrough (NG), from the game's params, with each area's multiplier
 
 At Stormveil, blood loss and frostbite deal 70% of their usual damage to him; in the Capital Outskirts, their full damage. The Capital Outskirts fight deals about 1.5 times the damage on this page.
 
-His cane attacks deal strike damage; his daggers, hammer and golden sword deal holy damage. None of them builds up blood loss, unlike Morgott's.
+None of his attacks builds up blood loss, unlike Morgott's.
 
 ## 🩸 HP thresholds and phase 2
 

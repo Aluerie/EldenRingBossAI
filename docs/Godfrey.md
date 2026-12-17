@@ -63,7 +63,7 @@ On a first playthrough (NG), from the game's params, with each area's multiplier
 
 Blood loss and frostbite deal 70% of their usual damage to Godfrey and Hoarah Loux.
 
-==Damage numbers on Godfrey's cards are his, with the Golden Shade's in brackets: 1019 (748). Moves the Shade never uses have Godfrey's number alone.== All of their damage is physical. Godfrey's axe mostly deals standard damage and his stomps strike damage; every blow of Hoarah Loux's deals strike damage.
+==Damage numbers on Godfrey's cards are his, with the Golden Shade's in brackets: 1019 (748). Moves the Shade never uses have Godfrey's number alone.==
 
 **One health bar for two characters.** In the Ashen Capital the health bar shows Hoarah Loux's HP from the start, under Godfrey's name: the event script passes every hit on Godfrey on to Hoarah Loux. Godfrey himself can't die. When his own HP falls to 1, a cutscene plays and Hoarah Loux takes his place, with the HP the bar shows and a bar named "Hoarah Loux, Warrior". Godfrey's own thresholds below (80%, 50%) are of his own 11,832 HP.
 

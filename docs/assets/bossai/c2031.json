@@ -55,19 +55,19 @@
    "n": "Three swings",
    "m": "a3018",
    "cd": "15 s: weight 5",
-   "d": "Walks to 10 m for at most 2 s. Three swings of her staff, each strike and magic."
+   "d": "Walks to 10 m for at most 2 s. Three swings of her staff."
   },
   "SA13": {
    "n": "Three stepping swings",
    "m": "a3013",
    "cd": "15 s: weight 5",
-   "d": "Walks to 6 m for at most 2 s. Three swings, 1.6 m ahead of her, each strike and magic. She ends 1.4 m back."
+   "d": "Walks to 6 m for at most 2 s. Three swings, 1.6 m ahead of her. She ends 1.4 m back."
   },
   "SA15": {
    "n": "Staff swing",
    "m": "a3014 / a3019",
    "cd": "15 s: weight 5",
-   "d": "Walks to 10 m for at most 2 s. a3014 if you are on her left half, a3019 on her right. One swing, strike and magic, moving her 2.3 m."
+   "d": "Walks to 10 m for at most 2 s. a3014 if you are on her left half, a3019 on her right. One swing, moving her 2.3 m."
   },
   "SA16": {
    "n": "Charged volley",

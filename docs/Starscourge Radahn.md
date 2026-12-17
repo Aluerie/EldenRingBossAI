@@ -49,8 +49,6 @@ On a first playthrough (NG), from the game's params, with the area's multipliers
 | Resistance to sleep | 548 |
 | Immune to | Madness, death blight |
 
-His swords deal physical damage. From phase 2 on, several of them add as much magic again, and his gravity moves are mostly magic.
-
 **His sides.** Most checks split the space around him four ways: in front (120°), on his left and on his right (each from 30° to 150° off his front), and behind (60°). Many attacks come in a left and a right version, and he picks the one on your side.
 
 ## 🩸 Stages and phases

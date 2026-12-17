@@ -50,7 +50,7 @@ On a first playthrough (NG), from the game's params, with the area's multipliers
 | Takes less damage from | Standard, slash, strike, pierce (−10%), magic, fire (−40%), holy (−20%) |
 | Immune to | Every status |
 
-==Damage on her own cards (SA1 to SA42) is Caria Manor's. The follow-up cards (a3000 to a6001) are shared with the Haligtree fight and show its damage: here she deals 46% of it.== Her glaive deals physical damage; her homing swords, soul darts and arrows deal magic damage, and her halberd charge both.
+==Damage on her own cards (SA1 to SA42) is Caria Manor's. The follow-up cards (a3000 to a6001) are shared with the Haligtree fight and show its damage: here she deals 46% of it.==
 
 **Her sides.** Most of her checks split the space around her four ways: in front (100°), on her left, on her right (each from 50° to 160° off her front), and behind (40°). Her glaive attacks mostly come on her right; on her left she has a few slashes of her own (a3019 to a3022) and leaps back to cast.
 

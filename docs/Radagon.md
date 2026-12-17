@@ -55,8 +55,6 @@ On a first playthrough (NG), from the game's params, with the area's multipliers
 | Resistance to poison, scarlet rot, frostbite | 627 | Immune |
 | Immune to | Blood loss, sleep, madness, death blight | Every status |
 
-Most of the Elden Beast's attacks are holy; his sword deals physical damage, some of its swings with holy added.
-
 ## 🩸 Three phases
 
 | His HP | What changes |

@@ -59,7 +59,6 @@ Blood loss and frostbite deal 70% of their usual damage to him. His own slashes 
 **In phase 2:**
 
 - The **bleed blade** (A14) and the **blood grab** (A24) join his rolls, and the quick grab (a3036) his follow-ups.
-- His cane slashes trade 60 physical damage for 100 holy, before the multiplier.
 - His hammers, heavy finishers and spear toss leave a puddle of light that bursts for 748.
 
 The charts' hit strips show his phase 1 animations; where phase 2 swaps in its own version, the hits land at almost the same times.

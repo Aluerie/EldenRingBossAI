@@ -14,7 +14,7 @@ How Elden Ring's bosses pick their moves: scripts that read the game files, and 
 - Pages and cards say what happens and why, with no advice for the player.
 - Never change what is written under a page's `## 📝 My notes`.
 - Derive moves from the game files only, not from guides. Before charting an event or interrupt, check that something actually triggers it.
-- A card's text (`"d"`) says what happens, in words. No hit or warning times, no HP damage numbers, no "can't be blocked/parried": the hit strip shows those. Damage types, status buildup, distances and timings that aren't hits (waits, follow-up checks, effect durations) stay.
+- A card's text (`"d"`) says what happens, in words. No hit or warning times, no HP damage numbers, no "can't be blocked/parried": the hit strip shows those. No damage types either, on cards or pages: the site is for hitless and speedrun play, where they don't matter (say what a move looks like, "a fire blast", not what it deals). Status buildup, distances and timings that aren't hits (waits, follow-up checks, effect durations) stay.
 
 ## 🔧 Checking changes
 

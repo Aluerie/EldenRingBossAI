@@ -52,7 +52,7 @@ On a first playthrough (NG), from the game's params, with each area's multiplier
 | Resistance to blood loss, sleep | 251 | 255 | Sleep 248, blood loss immune |
 | Immune to | Madness, death blight | Madness, death blight | Every status but sleep |
 
-==Damage numbers on the Apostle's cards are the Duo's. In the Divine Tower of Caelid he deals 2% more, in Spiritcaller Cave 8% less.== His glaive's blows deal standard damage, its thrusts pierce.
+==Damage numbers on the Apostle's cards are the Duo's. In the Divine Tower of Caelid he deals 2% more, in Spiritcaller Cave 8% less.==
 
 ## 🩹 One health bar for two
 

@@ -55,7 +55,7 @@
    "t": [
     "p2"
    ],
-   "d": "Runs to 2.4 m. A thrust. In phase 2 rot butterflies burst with it (holy). 49% of the time she breaks off before the hit and dashes in with a3031 instead, if you are 3.4–8.3 m away."
+   "d": "Runs to 2.4 m. A thrust. In phase 2 rot butterflies burst with it. 49% of the time she breaks off before the hit and dashes in with a3031 instead, if you are 3.4–8.3 m away."
   },
   "A11": {
    "n": "Broken-off thrust",
@@ -142,7 +142,7 @@
   "a3004": {
    "n": "Slash and thrust",
    "m": "a3004",
-   "d": "A slash, then a thrust. In phase 2 rot butterflies burst with it (holy)."
+   "d": "A slash, then a thrust. In phase 2 rot butterflies burst with it."
   },
   "a3005": {
    "n": "Delayed slash",
@@ -152,7 +152,7 @@
   "a3006": {
    "n": "Long leap",
    "m": "a3006",
-   "d": "She crouches for 2 s, then crosses 24 m in two hits. In phase 2 rot butterflies burst with it (holy)."
+   "d": "She crouches for 2 s, then crosses 24 m in two hits. In phase 2 rot butterflies burst with it."
   },
   "a3008": {
    "n": "Dashing slash",
@@ -186,7 +186,7 @@
    "t": [
     "p2"
    ],
-   "d": "A thrust. In phase 2 rot butterflies burst with it (holy)."
+   "d": "A thrust. In phase 2 rot butterflies burst with it."
   },
   "a3017": {
    "n": "Flying thrusts",

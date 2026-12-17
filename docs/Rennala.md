@@ -47,7 +47,7 @@ On a first playthrough (NG), from the game's params, with the area's multipliers
 | Resistance to blood loss | 327 | 327 |
 | Immune to | Sleep, madness, death blight | The same |
 
-==Damage numbers on the cards include the ×1.831.== Almost all of her damage is magic; only her staff swings deal strike damage too.
+==Damage numbers on the cards include the ×1.831.==
 
 **Her size.** Her collision radius (NpcParam `hitRadius`) is 0.6 m in phase 1 and 0.8 m in phase 2.
 

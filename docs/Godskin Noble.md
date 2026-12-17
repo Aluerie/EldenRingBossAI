@@ -53,7 +53,7 @@ On a first playthrough (NG), from the game's params, with each area's multiplier
 | Resistance to sleep | 246 | 248 | 251 |
 | Immune to | Madness, death blight | Every status but sleep | Madness, death blight |
 
-==Damage numbers on the cards are Volcano Manor's. In Spiritcaller Cave he deals 21% more, in the Duo 32% more.== Most of his attacks are physical: his rapier pierces or deals standard damage, his slap, tail and rolls strike.
+==Damage numbers on the cards are Volcano Manor's. In Spiritcaller Cave he deals 21% more, in the Duo 32% more.==
 
 **His size.** In Volcano Manor his collision radius (NpcParam `hitRadius`) is 0.7 m; everywhere else it is 1.8 m. The script measures distances from the edge of that circle, and the approach distances on the cards take 1.8 m off, so in Volcano Manor he stops 1.1 m farther from you.
 

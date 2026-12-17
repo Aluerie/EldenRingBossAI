@@ -51,7 +51,7 @@
    "n": "Spear throw",
    "m": "a3015 → follow-up",
    "cd": "10 s",
-   "d": "A thrown spear of light (holy), a physical burst where it lands, and the spot bursts again a moment later (holy)."
+   "d": "A thrown spear of light, a burst where it lands, and the spot bursts again a moment later."
   },
   "A10": {
    "n": "Stomp",
@@ -87,7 +87,7 @@
    "n": "Three shatters",
    "m": "a20006 → a3037",
    "cd": "80 s",
-   "d": "Within 5 m he warps away first (holy). Then three blasts, spaced out, each holy and physical. In phase 2 it starts phase 3."
+   "d": "Within 5 m he warps away first. Then three blasts, spaced out. In phase 2 it starts phase 3."
   },
   "A17": {
    "n": "Fast strike",
@@ -135,7 +135,7 @@
    "t": [
     "p2"
    ],
-   "d": "A thrown spear of light (holy), a physical burst where it lands, and the spot bursts again a moment later (holy). Only plays if you are to his right."
+   "d": "A thrown spear of light, a burst where it lands, and the spot bursts again a moment later. Only plays if you are to his right."
   },
   "A23": {
    "n": "Warp in",
@@ -228,7 +228,7 @@
   "a3015": {
    "n": "Spear throw",
    "m": "a3015",
-   "d": "A thrown spear of light (holy), a physical burst where it lands, and the spot bursts again a moment later (holy)."
+   "d": "A thrown spear of light, a burst where it lands, and the spot bursts again a moment later."
   },
   "a3016": {
    "n": "Stomp",
@@ -306,7 +306,7 @@
    "t": [
     "p2"
    ],
-   "d": "A thrown spear of light (holy), a physical burst where it lands, and the spot bursts again a moment later (holy)."
+   "d": "A thrown spear of light, a burst where it lands, and the spot bursts again a moment later."
   },
   "a3032": {
    "n": "Early slam",

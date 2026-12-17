@@ -56,8 +56,6 @@ On a first playthrough (NG), from the game's params, with the area's multipliers
 | Resistance to blood loss, frostbite | 654 |
 | Immune to | Madness, death blight |
 
-Her glaive deals physical damage; her homing swords, soul darts and arrows deal magic damage, and her halberd charges both.
-
 **Her sides.** Most of her checks split the space around her four ways: in front (100°), on her left, on her right (each from 50° to 160° off her front), and behind (40°). Her glaive attacks mostly come on her right; on her left she has a few slashes of her own (a3019 to a3022) and leaps back to cast.
 
 ## 🩸 Phases

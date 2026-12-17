@@ -55,7 +55,7 @@
    "n": "Whirlwind",
    "m": "a3030 → follow-up",
    "cd": "15–20 s, hard",
-   "d": "No approach. Swings his axe to raise a whirlwind: wind shots, the swing itself, then a blow and a last wind shot. In phase 2 it is a3029, with fire: every hit part physical, part fire."
+   "d": "No approach. Swings his axe to raise a whirlwind: wind shots, the swing itself, then a blow and a last wind shot. In phase 2 it is a3029, with fire."
   },
   "A12": {
    "n": "Charging flurry",
@@ -79,7 +79,7 @@
    "t": [
     "p2"
    ],
-   "d": "Approaches to 15 m, running from 29.3 m away. Five strikes, part physical, part fire, then two bursts of fire."
+   "d": "Approaches to 15 m, running from 29.3 m away. Five strikes, then two bursts of fire."
   },
   "A18": {
    "n": "Fire breath",
@@ -239,7 +239,7 @@
   "a3035": {
    "n": "Wind shots",
    "m": "a3035 → a3037",
-   "d": "A wind shot, then a3037: another. In phase 2 the shots are part physical, mostly fire."
+   "d": "A wind shot, then a3037: another. In phase 2 the shots carry fire."
   },
   "a3036": {
    "n": "Wind leap",

@@ -68,7 +68,7 @@
    "t": [
     "mhp"
    ],
-   "d": "No approach. Charges 17 m: two hits, physical and magic, the second heavier, about 11.2 m in."
+   "d": "No approach. Charges 17 m: two hits, the second heavier, about 11.2 m in."
   },
   "A10": {
    "n": "Buck",
@@ -92,7 +92,7 @@
    "n": "Thrust to her left",
    "m": "a3020 → follow-up",
    "cd": "10 s",
-   "d": "No approach. A thrust to her left (pierce)."
+   "d": "No approach. A thrust to her left."
   },
   "A14": {
    "n": "Heavy slash",
@@ -153,7 +153,7 @@
    "n": "Long halberd charge",
    "m": "a3034",
    "cd": "20 s",
-   "d": "No approach. Charges 12.9 m: three hits, physical and magic, the last two heavier.",
+   "d": "No approach. Charges 12.9 m: three hits, the last two heavier.",
    "t": [
     "p2"
    ]
@@ -179,7 +179,7 @@
   "a3001": {
    "n": "Thrust",
    "m": "a3001",
-   "d": "A thrust (pierce)."
+   "d": "A thrust."
   },
   "a3002": {
    "n": "Slash",
@@ -209,12 +209,12 @@
   "a3011": {
    "n": "Magic halberd charge",
    "m": "a3011",
-   "d": "Charges 17 m: two hits, physical and magic, the second heavier."
+   "d": "Charges 17 m: two hits, the second heavier."
   },
   "a3015": {
    "n": "Thrust",
    "m": "a3015",
-   "d": "A thrust (pierce)."
+   "d": "A thrust."
   },
   "a3016": {
    "n": "Quick slash",
@@ -239,7 +239,7 @@
   "a3020": {
    "n": "Thrust to her left",
    "m": "a3020",
-   "d": "A thrust to her left (pierce)."
+   "d": "A thrust to her left."
   },
   "a3021": {
    "n": "Quick slash to her left",
@@ -284,7 +284,7 @@
   "a3034": {
    "n": "Long halberd charge",
    "m": "a3034",
-   "d": "Charges 12.9 m: three hits, physical and magic, the last two heavier."
+   "d": "Charges 12.9 m: three hits, the last two heavier."
   },
   "a6001": {
    "n": "Step back",
@@ -349,7 +349,7 @@
    "t": [
     "mhp"
    ],
-   "d": "No approach. Charges 17 m: two hits, physical and magic, the second heavier, about 11.2 m in."
+   "d": "No approach. Charges 17 m: two hits, the second heavier, about 11.2 m in."
   },
   "SA10": {
    "n": "Buck",
@@ -373,7 +373,7 @@
    "n": "Thrust to her left",
    "m": "a3020 → follow-up",
    "cd": "10 s",
-   "d": "No approach. A thrust to her left (pierce)."
+   "d": "No approach. A thrust to her left."
   },
   "SA14": {
    "n": "Heavy slash",

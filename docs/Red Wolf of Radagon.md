@@ -45,7 +45,7 @@ On a first playthrough (NG), from the game's params, with each area's multiplier
 | Resistance to blood loss, frostbite | 530 | 544 |
 | Immune to | Madness, death blight | The same |
 
-==Damage numbers on the cards are the Raya Lucaria wolf's. The Red Wolf of the Champion deals 30% more.== His sword and his other attacks deal physical damage; his glintblades and comet deal magic.
+==Damage numbers on the cards are the Raya Lucaria wolf's. The Red Wolf of the Champion deals 30% more.==
 
 **His size.** His collision radius (NpcParam `hitRadius`) is 1 m. The script doesn't add it to its distances: "runs to 6 m" is 6 m between the two of you.
 

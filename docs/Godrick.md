@@ -45,7 +45,7 @@ On a first playthrough (NG), from the game's params, with each area's multiplier
 | Resistance to poison, scarlet rot, blood loss, frostbite, sleep | 319 | 335 |
 | Immune to | Madness, death blight | The same |
 
-==Damage numbers on the cards are Godrick's. Godefroy deals 65% more.== His axe and arms deal physical damage; the dragon head of phase 2 deals fire.
+==Damage numbers on the cards are Godrick's. Godefroy deals 65% more.==
 
 **His size.** His collision radius (NpcParam `hitRadius`) is 1.3 m. The script adds it to most of its distances, and the cards give them with it added: "approaches to 4.5 m" is 3 m plus his radius plus 0.2 m.
 
