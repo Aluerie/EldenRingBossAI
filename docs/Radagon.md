@@ -85,17 +85,25 @@ Each attack has a point in its animation where the script checks how far away yo
 
 <div class="bossai" data-boss="c2190" data-chart="hammer"></div>
 
-\* A follow-up point only works if an earlier step of the same sequence switched it on, and it is used up once it fires. The act that opens with the attack nearly always does that; the steps inside a combo don't always. This is why the leaping slam goes on into a3010 after a spear throw, but ends there when it is picked as A14.
+**Switched-on follow-ups.** A follow-up point only works if a step of the same sequence switched it on, and it is used up once it fires.
+
+- Every act that opens with an attack switches on that attack's point, except the leaping slam (A14).
+- Each answer on these charts switches on the points of the moves it picks, except on the cards marked † ("ends there, unless its follow-up was switched on earlier"). Such a move goes on only if an earlier step of the sequence switched its point on and it hasn't fired yet.
+- The points of the warps, the grabs, the planted spears, the early slam and the guard break are switched on with every new pick, so the first of each in a sequence always goes on.
+
+This is why the leaping slam goes on into a3010 after a spear throw, but ends there when it is picked as A14 or after a heavy swing. And why, after a stomp, the fast strike goes on into a second swing or a grab in some sequences only: those where an earlier step, such as the small spears up close, switched its point on.
 
 ## ✨ Spears, warps and grabs
 
-The same checks for the rest of his attacks.
+The same checks for the rest of his attacks. Cards marked † work as in [[#🔨 Hammer follow-ups|the hammer follow-ups]].
 
 <div class="bossai" data-boss="c2190" data-chart="holy"></div>
 
 ## ⚡ Reactions
 
 <div class="bossai" data-boss="c2190" data-chart="react"></div>
+
+† As in [[#🔨 Hammer follow-ups|the hammer follow-ups]]: the spear throw goes on only if something earlier in the sequence switched its follow-up on.
 
 - **When you parry him.** Your first two parries of his attacks only stagger him, and he answers them with a grab or a planted spear 81% of the time. The third opens him to a riposte. He never parries you.
 - **Guard.** He guards only while he walks up to you after a projectile, and his guard blocks 90% of the damage. A hit on it triggers the follow-up above.

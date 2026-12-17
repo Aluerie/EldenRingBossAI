@@ -1149,7 +1149,7 @@
     [
      "",
      {
-      "if": "After a second swing (a3001, a20003)*",
+      "if": "After a second swing (a3001, a20003)",
       "kids": [
        [
         "3–10 m",
@@ -1157,11 +1157,13 @@
          "pick": [
           {
            "a": "a3002",
-           "p": 70
+           "p": 70,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3026",
-           "p": 30
+           "p": 30,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           }
          ]
         }
@@ -1187,7 +1189,7 @@
     [
      "",
      {
-      "if": "After a slam (a3002, a20004)*",
+      "if": "After a slam (a3002, a20004)",
       "kids": [
        [
         "≤ 7 m",
@@ -1253,7 +1255,8 @@
          "pick": [
           {
            "a": "a3021",
-           "p": 60
+           "p": 60,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3024",
@@ -1283,7 +1286,7 @@
     [
      "",
      {
-      "if": "After a big slam (a3009, a3021, a3029, a3032)*",
+      "if": "After a big slam (a3009, a3021, a3029, a3032)",
       "kids": [
        [
         "≤ 7 m",
@@ -1330,14 +1333,15 @@
     [
      "",
      {
-      "if": "After a stomp (a3016)*",
+      "if": "After a stomp (a3016)",
       "kids": [
        [
         "3–10 m, phase 1",
         {
          "pick": [
           {
-           "a": "a3021"
+           "a": "a3021",
+           "also": "ends there, unless its follow-up was switched on earlier†"
           }
          ]
         }
@@ -1348,7 +1352,8 @@
          "pick": [
           {
            "a": "a3021",
-           "p": 74
+           "p": 74,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a20001",
@@ -1367,7 +1372,8 @@
           },
           {
            "a": "a3026",
-           "p": 50
+           "p": 50,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           }
          ]
         }
@@ -1382,7 +1388,8 @@
           },
           {
            "a": "a3026",
-           "p": 34
+           "p": 34,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a20001",
@@ -1397,7 +1404,7 @@
     [
      "",
      {
-      "if": "After a fast strike (a3026)*",
+      "if": "After a fast strike (a3026)",
       "kids": [
        [
         "≤ 5 m",
@@ -1425,7 +1432,7 @@
     [
      "",
      {
-      "if": "After a spear throw (a3015)*",
+      "if": "After a spear throw (a3015)",
       "kids": [
        [
         "15 m+",
@@ -1513,7 +1520,8 @@
          "pick": [
           {
            "a": "a3015",
-           "p": 60
+           "p": 60,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3025",
@@ -1550,7 +1558,8 @@
         {
          "pick": [
           {
-           "a": "a3021"
+           "a": "a3021",
+           "also": "ends there, unless its follow-up was switched on earlier†"
           }
          ]
         }
@@ -1565,7 +1574,8 @@
           },
           {
            "a": "a3021",
-           "p": 20
+           "p": 20,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3018",
@@ -1573,19 +1583,23 @@
           },
           {
            "a": "a3027",
-           "p": 10
+           "p": 10,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3028",
-           "p": 10
+           "p": 10,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3029",
-           "p": 10
+           "p": 10,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3030",
-           "p": 10
+           "p": 10,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           }
          ]
         }
@@ -1600,7 +1614,8 @@
           },
           {
            "a": "a3026",
-           "p": 50
+           "p": 50,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           }
          ]
         }
@@ -1636,7 +1651,8 @@
         {
          "pick": [
           {
-           "a": "a3021"
+           "a": "a3021",
+           "also": "ends there, unless its follow-up was switched on earlier†"
           }
          ]
         }
@@ -1708,11 +1724,13 @@
          "pick": [
           {
            "a": "a3015",
-           "p": 40
+           "p": 40,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3021",
-           "p": 40
+           "p": 40,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3025",
@@ -1832,7 +1850,8 @@
          "pick": [
           {
            "a": "a3015",
-           "p": 60
+           "p": 60,
+           "also": "ends there, unless its follow-up was switched on earlier†"
           },
           {
            "a": "a3025",

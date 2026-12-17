@@ -5,7 +5,7 @@
 | Radagon of the Golden Order | 19000810 | 21900078 | `219000` | group `a000_` |
 
 - **Openers and follow-ups.** `Activate` picks an opener by phase and distance; the only side check is a 90° cone behind him. Nearly every attack then sends a SpEffect (18550–18569, 18585) at its follow-up point, and `Interrupt` picks the next attack from your distance and a random number.
-- **Switched-on follow-ups.** A follow-up SpEffect only counts while the script observes it. Each act and each interrupt branch switches on the ones its next attack sends, and one is switched off as it fires. 18557, 18563, 18567–18569, 18584, 18588 and 18589 are switched on with every new pick.
+- **Switched-on follow-ups.** A follow-up SpEffect only counts while the script observes it. Each act (but A14) switches on the one its attack sends. Most interrupt branches switch on the ones their next attack sends, but some don't: after a3025 in phase 2+, the flying spears, both grounds of light and the right spear throw play without their own follow-up. One is switched off as it fires. 18557, 18563, 18567–18569, 18584, 18588 and 18589 are switched on with every new pick.
 - **Phases** are SpEffects 18580 (before the first walk), 18581, 18582 and 18583, which replace each other. The carriers are animations: the walk's first step, the flying slam a3018 and the shatter a3037. `Activate` forces A12 at 70% HP in phase 1 and A16 at 40% HP in phase 2.
 - **Phase 2 hammer.** a3018 also gives 18566, which replaces 18591: the timelines then use the holy version of each slam, its shockwave and the stomp.
 - **You down.** SpEffect 90 on the player (getting up, knockdowns, throws) makes A30, a walk of 1 s, his only action, as a pick and as an interrupt.
