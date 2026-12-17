@@ -1,0 +1,628 @@
+{
+ "boss": "Rennala, Queen of the Full Moon",
+ "chr": "c2031",
+ "scripts": {
+  "": "c2031/203100",
+  "S": "c2031/203100"
+ },
+ "tags": {
+  "hp": "HP ≤ 60%"
+ },
+ "acts": {
+  "SA1": {
+   "n": "Glintstone shot",
+   "m": "a3000",
+   "cd": "16 s",
+   "d": "A shot 0.9 s in: 183 magic, bursting for 183."
+  },
+  "SA2": {
+   "n": "Sliding shots",
+   "m": "a3001 → follow-up",
+   "cd": "16 s",
+   "d": "Slides 10.4 m to one side, firing three shots 1.2–1.8 s in: 183 magic each, each bursting for 183."
+  },
+  "SA3": {
+   "n": "Sliding shots, other side",
+   "m": "a3002 → follow-up",
+   "cd": "16 s",
+   "d": "The same as SA2, sliding 10.4 m to the other side."
+  },
+  "SA4": {
+   "n": "Comet",
+   "m": "a3003",
+   "cd": "15 s, hard",
+   "d": "A comet 2.2 s in: 531 magic."
+  },
+  "SA5": {
+   "n": "Full moon",
+   "m": "a3005",
+   "cd": "40 s, hard",
+   "d": "At 5.7 s a full moon that drifts for up to 13 s, then bursts 3.5–4 m wide: 641 magic. The moon and its burst put SpEffect 14596 on you for 60 s: you take 20% more magic damage from enemies (10% more from players). Only with ground 2 m around her on all sides."
+  },
+  "SA8": {
+   "n": "Three bursting shots",
+   "m": "a3008",
+   "cd": "10 s: weight 10",
+   "d": "Three shots 0.6 s in; each bursts 1.2 s later: 293 magic, then 183."
+  },
+  "SA9": {
+   "n": "Eight-shot volley",
+   "m": "a3009",
+   "cd": "10 s: weight 5",
+   "d": "Eight shots from 0.7 s to 1.9 s: 183 magic each. They burst 2.6–3.5 s in, the last one fired first: 183 each."
+  },
+  "SA12": {
+   "n": "Three swings",
+   "m": "a3018",
+   "cd": "15 s: weight 5",
+   "d": "Walks to 10 m for at most 2 s. Three swings of her staff, 0.8–2.4 s in: 183 strike and 101 magic each."
+  },
+  "SA13": {
+   "n": "Three stepping swings",
+   "m": "a3013",
+   "cd": "15 s: weight 5",
+   "d": "Walks to 6 m for at most 2 s. Three swings 0.9–2.6 s in, 1.6 m ahead of her: 183 strike and 101 magic each. She ends 1.4 m back."
+  },
+  "SA15": {
+   "n": "Staff swing",
+   "m": "a3014 / a3019",
+   "cd": "15 s: weight 5",
+   "d": "Walks to 10 m for at most 2 s. a3014 if you are on her left half, a3019 on her right. One swing 1–3 s in, moving her 2.3 m: 183 strike and 183 magic."
+  },
+  "SA16": {
+   "n": "Charged volley",
+   "m": "a3007",
+   "cd": "20 s, hard",
+   "d": "Gathers for 3 s, then shots from 3.1 s to 5 s (183 magic each) and a big one at 5 s: 458 magic."
+  },
+  "SA20": {
+   "n": "Leap back or teleport",
+   "m": "a3015 / a3016 → a3017",
+   "cd": "a3015: 10 s, hard",
+   "d": "With room 4 m behind her: a3015, a 12.3 m leap back firing three shots 0.6–0.9 s in (183 magic each, bursting for 183). Without: a3016, then at 3.2 s a3017: she teleports. No damage."
+  },
+  "SA25": {
+   "n": "Summon the dragon",
+   "m": "a3030",
+   "cd": "once",
+   "t": [
+    "hp"
+   ],
+   "d": "A blast 1 s in: 2 magic, stagger level 7. At 1.6 s SpEffect 14575 has the map event bring in a Flying Dragon. From 5.9 s SpEffect 14590 stays on her until the dragon is gone."
+  },
+  "SA26": {
+   "n": "Summon the Bloodhound Knight",
+   "m": "a3031",
+   "cd": "once",
+   "t": [
+    "hp"
+   ],
+   "d": "A blast 1 s in: 2 magic, stagger level 7. At 1.6 s SpEffect 14580 has the map event bring in a Bloodhound Knight. From 5.9 s SpEffect 14590 stays on her until the knight is gone."
+  },
+  "SA27": {
+   "n": "Summon the troll",
+   "m": "a3032 → follow-up",
+   "cd": "once",
+   "t": [
+    "hp"
+   ],
+   "d": "At once SpEffect 14585 has the map event bring in a troll beside her. A blast 1 s in: 2 magic, stagger level 7. At 3.6 s she warps away, 7 m from you (see the follow-ups). From 5.9 s SpEffect 14590 stays on her until the troll is gone."
+  },
+  "SA28": {
+   "n": "Summon the wolves",
+   "m": "a3033",
+   "cd": "once",
+   "t": [
+    "hp"
+   ],
+   "d": "A blast 1 s in: 2 magic, stagger level 7. At 1.8 s SpEffect 14595 has the map event bring in four wolves. From 5.9 s SpEffect 14590 stays on her until all four are gone."
+  },
+  "SA41": {
+   "n": "Walk in",
+   "m": "walk",
+   "mv": 1,
+   "d": "Her first action: walks toward you for 3 s, to 20 m."
+  },
+  "SA42": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns toward you, for at most 2 s."
+  },
+  "SA43": {
+   "n": "Step back",
+   "m": "a6001",
+   "mv": 1,
+   "d": "10 m back. No damage."
+  },
+  "SA47": {
+   "n": "Keep away",
+   "m": "walk",
+   "mv": 1,
+   "d": "With ground 1.5 m behind her and you within 8 m: backs away to 8 m, for at most 3 s. Otherwise strafes to a random side for 3.5 s."
+  },
+  "a3007": {
+   "n": "Charged volley",
+   "m": "a3007",
+   "d": "Shots from 3.1 s to 5 s (183 magic each) and a big one at 5 s: 458 magic."
+  },
+  "a3015": {
+   "n": "Leap back",
+   "m": "a3015",
+   "d": "A 12.3 m leap back, firing three shots 0.6–0.9 s in: 183 magic each, bursting for 183."
+  },
+  "a3017": {
+   "n": "Teleport",
+   "m": "a3017",
+   "mv": 1,
+   "d": "She reappears. No damage."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "One of her summons out (SpEffect 14590: from 5.9 s into the summon until it is gone)?",
+     "kids": [
+      [
+       "first",
+       {
+        "pick": [
+         {
+          "a": "SA43"
+         }
+        ]
+       }
+      ],
+      [
+       "then, you in front (80°)",
+       {
+        "pick": [
+         {
+          "a": "SA47"
+         }
+        ]
+       }
+      ],
+      [
+       "then, elsewhere",
+       {
+        "pick": [
+         {
+          "a": "SA42"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Her first action?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "SA41",
+          "also": "nearly always*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You in front of her (240°)?",
+     "kids": [
+      [
+       "no",
+       {
+        "pick": [
+         {
+          "a": "SA42"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "20 m+",
+       {
+        "pick": [
+         {
+          "a": "SA26",
+          "w": 80,
+          "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+         },
+         {
+          "a": "SA28",
+          "w": 80,
+          "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+         },
+         {
+          "a": "SA25",
+          "w": 30,
+          "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+         },
+         {
+          "a": "SA27",
+          "w": 30,
+          "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+         },
+         {
+          "a": "SA1",
+          "w": 30
+         },
+         {
+          "a": "SA2",
+          "w": 20
+         },
+         {
+          "a": "SA3",
+          "w": 20
+         },
+         {
+          "a": "SA4",
+          "w": 20
+         },
+         {
+          "a": "SA16",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "10–20 m",
+       {
+        "if": "Ground 2 m around her on all sides?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "SA26",
+             "w": 80,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA28",
+             "w": 80,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA25",
+             "w": 30,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA27",
+             "w": 30,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA5",
+             "w": 40
+            },
+            {
+             "a": "SA1",
+             "w": 20
+            },
+            {
+             "a": "SA4",
+             "w": 20
+            },
+            {
+             "a": "SA2",
+             "w": 15
+            },
+            {
+             "a": "SA3",
+             "w": 15
+            },
+            {
+             "a": "SA9",
+             "w": 15
+            },
+            {
+             "a": "SA16",
+             "w": 10
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "SA26",
+             "w": 80,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA28",
+             "w": 80,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA25",
+             "w": 30,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA27",
+             "w": 30,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA1",
+             "w": 25
+            },
+            {
+             "a": "SA2",
+             "w": 20
+            },
+            {
+             "a": "SA3",
+             "w": 20
+            },
+            {
+             "a": "SA4",
+             "w": 20
+            },
+            {
+             "a": "SA9",
+             "w": 15
+            },
+            {
+             "a": "SA16",
+             "w": 10
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "5–10 m",
+       {
+        "if": "Right after a shot (SpEffect 5032), 10 s since the last time?",
+        "kids": [
+         [
+          "yes (79%)",
+          {
+           "pick": [
+            {
+             "a": "SA12",
+             "w": 70
+            },
+            {
+             "a": "SA15",
+             "w": 30
+            }
+           ]
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "pick": [
+            {
+             "a": "SA5",
+             "w": 50,
+             "only": "ground 2 m around her on all sides"
+            },
+            {
+             "a": "SA8",
+             "w": 45
+            },
+            {
+             "a": "SA9",
+             "w": 30
+            },
+            {
+             "a": "SA26",
+             "w": 30,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA28",
+             "w": 30,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA4",
+             "w": 10
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "under 5 m",
+       {
+        "if": "Right after?",
+        "kids": [
+         [
+          "the three bursting shots (SpEffect 5031), 49%",
+          {
+           "pick": [
+            {
+             "a": "SA13",
+             "w": 80
+            },
+            {
+             "a": "SA12",
+             "w": 15
+            },
+            {
+             "a": "SA20",
+             "w": 5
+            }
+           ]
+          }
+         ],
+         [
+          "another shot (SpEffect 5032), 49%",
+          {
+           "pick": [
+            {
+             "a": "SA12",
+             "w": 50
+            },
+            {
+             "a": "SA13",
+             "w": 30
+            },
+            {
+             "a": "SA20",
+             "w": 5
+            }
+           ]
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "pick": [
+            {
+             "a": "SA26",
+             "w": 200,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA27",
+             "w": 200,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA28",
+             "w": 200,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA25",
+             "w": 160,
+             "only": "HP ≤ 60%; once each; not within 15 s of another summon"
+            },
+            {
+             "a": "SA5",
+             "w": 100,
+             "only": "HP > 60%; ground 2 m around her on all sides"
+            },
+            {
+             "a": "SA13",
+             "w": 50
+            },
+            {
+             "a": "SA20",
+             "w": 30
+            },
+            {
+             "a": "SA12",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "follow": {
+   "start": "An attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the sliding shots (a3001, a3002), at 2.6 s and 2.8 s",
+      "kids": [
+       [
+        "15 m+, in front (90°), a3007 not used in the last 20 s",
+        {
+         "pick": [
+          {
+           "a": "a3007",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a3016 (SA20), at 3.2 s",
+      "kids": [
+       [
+        "always",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Summoning the troll (a3032), at 3.6 s",
+      "kids": [
+       [
+        "always",
+        {
+         "note": "She warps to 7 m from you, on a side with ground"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react": {
+   "start": "You hit her",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You hit her",
+      "kids": [
+       [
+        "within 5 m, in front (300°), not summoning, 10 s since the last time (71%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3015",
+           "p": 29
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

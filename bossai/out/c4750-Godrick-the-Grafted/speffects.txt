@@ -1,0 +1,65 @@
+id	name
+31	Behavior - Counter Frames
+35
+36
+50
+54
+441
+1000
+3000	[Item] Full Heal
+3039
+5016
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5039
+5080
+5240
+5333	NPC: Damage Level Override
+5360	No Stag
+5800
+5851
+5855
+5980
+6002
+6003
+7040	Area Scaling - Tier 05 (Misc. Limgrave)
+7100	Area Scaling - Tier 11 (Leyndell / SE Caelid)
+9600
+9601
+9602
+9603
+9910
+14750
+14751
+14760
+14762
+14765
+14766
+14767
+14769
+14770
+14771
+14780
+14781
+14785
+14790
+14792
+14794
+14796
+18740
+20005	NPC: Poison
+20006	NPC: Poison
+20011	NPC: Poison
+30050	NPC: Cure Sleep
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90400
+95000
+95010

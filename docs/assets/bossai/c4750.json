@@ -1,0 +1,1274 @@
+{
+ "boss": "Godrick the Grafted",
+ "chr": "c4750",
+ "scripts": {
+  "": "c4750/475000"
+ },
+ "tags": {
+  "hp": "HP ≤ 90%",
+  "p2": "Phase 2"
+ },
+ "acts": {
+  "A1": {
+   "n": "Axe swing",
+   "m": "a3000 → follow-up",
+   "cd": "10 s",
+   "d": "Approaches to 4.5 m for at most 4 s, running from 14.5 m away. 339, 1.5 s in."
+  },
+  "A2": {
+   "n": "Lunging swings",
+   "m": "a3021 → a3005",
+   "cd": "18 s; also after a3001",
+   "d": "Approaches to 6.9 m, running from 16.9 m away. a3021 lunges 3.5 m: 387 at 2.5 s, then his arm, 299 at 3 s. If you are within 4.1 m in front as it ends (or it hit you), a3005: 259 at 1 s. In phase 2 these are a3022 (387, then 344 with the dragon arm) and a3004 (299), and the range is 5.3 m."
+  },
+  "A5": {
+   "n": "Leaping slam",
+   "m": "a3009",
+   "cd": "10 s, hard",
+   "d": "Runs to 12 m. Leaps 9.8 m: 387, 1.7 s in."
+  },
+  "A6": {
+   "n": "Two swings",
+   "m": "a3011",
+   "cd": "12 s, hard",
+   "d": "No approach. 299 at 1 s and 2.2 s."
+  },
+  "A7": {
+   "n": "Heavy slam",
+   "m": "a3028",
+   "cd": "15 s, hard",
+   "d": "Approaches to 4.6 m, running from 14.6 m away. 516 at 1.9 s and 434 at 2 s, 2 m ahead."
+  },
+  "A8": {
+   "n": "Axe slam",
+   "m": "a3025",
+   "cd": "10 s",
+   "d": "Approaches to 7.6 m, running from 17.6 m away. 387, 1.7 s in, 3.5 m ahead."
+  },
+  "A9": {
+   "n": "Leaping strikes",
+   "m": "a3027",
+   "cd": "10 s",
+   "d": "Approaches to 15 m, running from 22.8 m away. Carries him 11 m forward: 224 at 1.6 s, 449 at 2.5 s."
+  },
+  "A10": {
+   "n": "Whirlwind",
+   "m": "a3030 → follow-up",
+   "cd": "15–20 s, hard",
+   "d": "No approach. Swings his axe to raise a whirlwind: wind shots at 1 s and 2 s (209 each), the swing itself 1.5–2.5 s (348), and at 3.4 s a blow and a last wind shot (348 each). In phase 2 it is a3029, with fire: shots of 135 + 150 fire, the swing and the last blow and shot 209 + 232 fire."
+  },
+  "A12": {
+   "n": "Charging flurry",
+   "m": "a20006",
+   "cd": "15–20 s, hard",
+   "t": [
+    "hp"
+   ],
+   "d": "Charges 19 m, striking as he goes: five hits of 359 from 3 s to 5.9 s, then 478 at 7.3 s. Only before phase 2."
+  },
+  "A16": {
+   "n": "Rock slams",
+   "m": "a20005 / a3031",
+   "cd": "15 s, hard",
+   "d": "No approach. Above 60% HP a20005: slams that throw rocks, 383 at 2.8 s and 463 at 4.2 s. At 60% or less a3031: 383 at 2.3 s and 3.3 s, 463 at 5.6 s."
+  },
+  "A17": {
+   "n": "Flame strikes",
+   "m": "a3039",
+   "cd": "12–15 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "Approaches to 15 m, running from 29.3 m away. Five hits of 129 + 242 fire from 0.6 s to 2.7 s, then two bursts of fire at 2.7 s: 356 fire each."
+  },
+  "A18": {
+   "n": "Fire breath",
+   "m": "a3017",
+   "cd": "10–15 s, hard; also after a3013 and a20011",
+   "t": [
+    "p2"
+   ],
+   "d": "No approach. Breathes fire from 1.5 s to 4 s: 371 fire."
+  },
+  "A19": {
+   "n": "Dragon grab",
+   "m": "a3016",
+   "cd": "10 s, hard; also after a3034",
+   "t": [
+    "p2",
+    "grab"
+   ],
+   "d": "No approach. A grab with the dragon head, 1.5 s in. If it catches you, the throw (a4100) breathes fire on you from 4.3 s to 6.5 s: 371 fire."
+  },
+  "A20": {
+   "n": "Sweeping breath",
+   "m": "a3015 → follow-up",
+   "cd": "12–15 s, hard",
+   "t": [
+    "p2"
+   ],
+   "d": "Approaches to 15.8 m, running from 25.8 m away. Breathes fire from 2.3 s to 5.1 s while moving 7 m: 371 fire."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns toward you, for at most 2 s."
+  },
+  "A22": {
+   "n": "Walk in",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks to 8 m, for at most 4 s."
+  },
+  "A25": {
+   "n": "Leap",
+   "m": "a6002 / a6003 → follow-up",
+   "cd": "10 s, hard",
+   "mv": 1,
+   "d": "A 13 m leap: a6003 if you are on his left half, a6002 on his right. No damage."
+  },
+  "A30": {
+   "n": "Rock slams, out of reach",
+   "m": "a20005 / a3031",
+   "d": "The rock slams (A16), picked when he can't reach you. Starts timer 0: 15 s without A10, A30, A31."
+  },
+  "A31": {
+   "n": "Whirlwind, out of reach",
+   "m": "a3030 → follow-up",
+   "d": "The whirlwind (A10; a3029 in phase 2), picked when he can't reach you. Starts timer 0: 15 s without A10, A30, A31."
+  },
+  "a3001": {
+   "n": "Lunging swings",
+   "m": "a3001 → a3005",
+   "d": "Lunges 3.5 m: 387 at 2.5 s, 299 at 3 s; then a3005: 259 at 1 s. In phase 2 a3003 → a3004: 387, then 344 at 3.2 s with the dragon arm; then 299 at 1.5 s."
+  },
+  "a3006": {
+   "n": "Leaping slam",
+   "m": "a3006",
+   "d": "Leaps 6.6 m: 420, 2.3 s in."
+  },
+  "a3007": {
+   "n": "Backstep swing",
+   "m": "a3007",
+   "d": "339, 1.3 s in."
+  },
+  "a3008": {
+   "n": "Overhead slam",
+   "m": "a3008",
+   "d": "484, 2.8 s in, 3.3 m ahead."
+  },
+  "a3010": {
+   "n": "Close swing",
+   "m": "a3010",
+   "d": "299, 1 s in."
+  },
+  "a3012": {
+   "n": "Arm swing and breath",
+   "m": "a3012 → follow-up",
+   "t": [
+    "p2"
+   ],
+   "d": "344 with the dragon arm at 1 s, then fire breath from 2 s to 4 s: 371 fire."
+  },
+  "a3013": {
+   "n": "Fire breath",
+   "m": "a3013",
+   "t": [
+    "p2"
+   ],
+   "d": "Breathes fire from 1.5 s to 4 s: 371 fire."
+  },
+  "a3017": {
+   "n": "Fire breath",
+   "m": "a3017",
+   "t": [
+    "p2"
+   ],
+   "d": "Breathes fire from 1.5 s to 4 s: 371 fire."
+  },
+  "a3018": {
+   "n": "Dragon arm swing",
+   "m": "a3018",
+   "t": [
+    "p2"
+   ],
+   "d": "Two hits of 344 at 1.5 s and 1.6 s."
+  },
+  "a3023": {
+   "n": "Quick swing",
+   "m": "a3023 → a3005",
+   "d": "299, 0.3 s in; then a3005: 259 at 1 s."
+  },
+  "a3024": {
+   "n": "Quick dragon swing",
+   "m": "a3024 → a3004",
+   "t": [
+    "p2"
+   ],
+   "d": "344, 0.6 s in; then a3004, if you are within 8 m: 299 at 1.5 s."
+  },
+  "a3025": {
+   "n": "Axe slam",
+   "m": "a3025",
+   "d": "387, 1.7 s in, 3.5 m ahead."
+  },
+  "a3026": {
+   "n": "Advancing breath",
+   "m": "a3026",
+   "t": [
+    "p2"
+   ],
+   "d": "Breathes fire from the start to 3.9 s while moving 9.1 m: 371 fire."
+  },
+  "a3032": {
+   "n": "Wind step",
+   "m": "a3032 / a3033 / a3014 / a3038 → follow-up",
+   "mv": 1,
+   "d": "Before phase 2 a3032 if you are on his right half, a3033 on his left; in phase 2 a3014 and a3038. No damage."
+  },
+  "a3034": {
+   "n": "Dragon grab",
+   "m": "a3034",
+   "t": [
+    "p2",
+    "grab"
+   ],
+   "d": "A grab 1.7 s in. If it catches you, the throw (a4100) breathes fire on you: 371 fire."
+  },
+  "a3035": {
+   "n": "Wind shots",
+   "m": "a3035 → a3037",
+   "d": "A wind shot at 1.3 s (386), then a3037: another at 1.2 s (386). In phase 2 the shots are fire: 120 + 359 fire."
+  },
+  "a3036": {
+   "n": "Wind leap",
+   "m": "a3036",
+   "d": "Leaps 9.4 m: 517, 1.3 s in. In phase 2 an explosion comes with it: 517 fire."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Out of his reach (map areas), and timer 0 done?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 200,
+          "also": "added to the roll below*"
+         },
+         {
+          "a": "A31",
+          "w": 200,
+          "also": "added to the roll below*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him (back half, within 30 m)?",
+     "kids": [
+      [
+       "18 m+",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 50
+         },
+         {
+          "a": "A22",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "10–18 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 50
+         },
+         {
+          "a": "A12",
+          "w": 45,
+          "only": "HP ≤ 90%"
+         },
+         {
+          "a": "A21",
+          "w": 25
+         },
+         {
+          "a": "A22",
+          "w": 25
+         }
+        ]
+       }
+      ],
+      [
+       "3–10 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 60
+         },
+         {
+          "a": "A12",
+          "w": 45,
+          "only": "HP ≤ 90%"
+         },
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A10",
+          "w": 20,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         }
+        ]
+       }
+      ],
+      [
+       "under 3 m",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 40,
+          "only": "HP ≤ 90%"
+         },
+         {
+          "a": "A25",
+          "w": 30
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A7",
+          "w": 20
+         },
+         {
+          "a": "A10",
+          "w": 20,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         },
+         {
+          "a": "A16",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "13 m+",
+       {
+        "pick": [
+         {
+          "a": "A9",
+          "w": 40
+         },
+         {
+          "a": "A5",
+          "w": 30
+         },
+         {
+          "a": "A10",
+          "w": 30,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         },
+         {
+          "a": "A22",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "8–13 m",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 45,
+          "only": "HP ≤ 90%"
+         },
+         {
+          "a": "A5",
+          "w": 30
+         },
+         {
+          "a": "A10",
+          "w": 30,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A9",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A22",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "3–8 m",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 45,
+          "only": "HP ≤ 90%"
+         },
+         {
+          "a": "A2",
+          "w": 40
+         },
+         {
+          "a": "A10",
+          "w": 30,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         },
+         {
+          "a": "A1",
+          "w": 25
+         },
+         {
+          "a": "A16",
+          "w": 20,
+          "only": "within 7.5 m"
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A25",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "under 3 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 45,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         },
+         {
+          "a": "A12",
+          "w": 45,
+          "only": "HP ≤ 90%"
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A7",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A25",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "phase2": {
+   "start": "He picks a new action, in phase 2",
+   "ladder": [
+    {
+     "if": "Out of his reach (map areas), and timer 0 done?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 200,
+          "also": "added to the roll below*"
+         },
+         {
+          "a": "A31",
+          "w": 200,
+          "also": "added to the roll below*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You guarding, within 2 m?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A19",
+          "w": 200,
+          "also": "added to the roll below*"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him (back half, within 30 m)?",
+     "kids": [
+      [
+       "18 m+",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 50
+         },
+         {
+          "a": "A22",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "10–18 m",
+       {
+        "pick": [
+         {
+          "a": "A17",
+          "w": 30
+         },
+         {
+          "a": "A18",
+          "w": 30
+         },
+         {
+          "a": "A5",
+          "w": 25
+         },
+         {
+          "a": "A21",
+          "w": 15
+         }
+        ]
+       }
+      ],
+      [
+       "3–10 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 60
+         },
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A10",
+          "w": 20,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         }
+        ]
+       }
+      ],
+      [
+       "under 3 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 30
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A7",
+          "w": 20
+         },
+         {
+          "a": "A25",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "13 m+",
+       {
+        "pick": [
+         {
+          "a": "A17",
+          "w": 30
+         },
+         {
+          "a": "A9",
+          "w": 20
+         },
+         {
+          "a": "A18",
+          "w": 20
+         },
+         {
+          "a": "A20",
+          "w": 20
+         },
+         {
+          "a": "A5",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "7.5–13 m",
+       {
+        "pick": [
+         {
+          "a": "A17",
+          "w": 30
+         },
+         {
+          "a": "A10",
+          "w": 20,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         },
+         {
+          "a": "A18",
+          "w": 20
+         },
+         {
+          "a": "A20",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "3–7.5 m",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 30
+         },
+         {
+          "a": "A10",
+          "w": 20,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A18",
+          "w": 10
+         },
+         {
+          "a": "A25",
+          "w": 10
+         },
+         {
+          "a": "A1",
+          "w": 5
+         },
+         {
+          "a": "A19",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "under 3 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 20,
+          "only": "not in the first 10 s, nor 15 s after A30 or A31 (timer 0)"
+         },
+         {
+          "a": "A1",
+          "w": 15
+         },
+         {
+          "a": "A7",
+          "w": 15
+         },
+         {
+          "a": "A16",
+          "w": 15
+         },
+         {
+          "a": "A25",
+          "w": 15
+         },
+         {
+          "a": "A6",
+          "w": 10
+         },
+         {
+          "a": "A19",
+          "w": 5
+         },
+         {
+          "a": "A20",
+          "w": 5
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "follow": {
+   "start": "An attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the axe swing (a3000), at 2 s",
+      "kids": [
+       [
+        "phase 2: ≤ 3.5 m (29%)",
+        {
+         "pick": [
+          {
+           "a": "a3034",
+           "p": 29
+          }
+         ]
+        }
+       ],
+       [
+        "1.5–7.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 100,
+           "also": "phase 2: a3003"
+          }
+         ]
+        }
+       ],
+       [
+        "under 1.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3007",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the second part of the lunging swings (a3005 at 1.8 s, a3004 at 2.8 s)",
+      "kids": [
+       [
+        "6–13 m",
+        {
+         "pick": [
+          {
+           "a": "a3006",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "before phase 2: 2–6 m",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "before phase 2: under 2 m",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "phase 2: ≤ 3.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3034",
+           "p": 49
+          },
+          {
+           "a": "a3018",
+           "p": 26
+          },
+          {
+           "a": "a3012",
+           "p": 25
+          }
+         ]
+        }
+       ],
+       [
+        "phase 2: 3.5–6 m, or 13 m+",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the whirlwind (a3030, a3029), at 3.8 s",
+      "kids": [
+       [
+        "20 m+",
+        {
+         "pick": [
+          {
+           "a": "a3035",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "under 20 m",
+        {
+         "pick": [
+          {
+           "a": "a3032",
+           "p": 80
+          },
+          {
+           "a": "a3035",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the wind step, at 1.4 s",
+      "kids": [
+       [
+        "≤ 7.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3036",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "7.5–11 m",
+        {
+         "pick": [
+          {
+           "a": "a3035",
+           "p": 61
+          },
+          {
+           "a": "a3036",
+           "p": 39
+          }
+         ]
+        }
+       ],
+       [
+        "11 m+",
+        {
+         "pick": [
+          {
+           "a": "a3035",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the leap (A25), at 2 s",
+      "kids": [
+       [
+        "before phase 2: ≤ 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3023",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "before phase 2: 7–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3025",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "phase 2: ≤ 3.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3034",
+           "p": 40
+          },
+          {
+           "a": "a3024",
+           "p": 60
+          }
+         ]
+        }
+       ],
+       [
+        "phase 2: 3.5–7 m",
+        {
+         "pick": [
+          {
+           "a": "a3024",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "phase 2: 7.8 m+, no fire breath (a3013, a3017) in the last 15 s (40%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "p": 60
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the sweeping breath (a3015), at 4.3 s",
+      "kids": [
+       [
+        "5 m+",
+        {
+         "pick": [
+          {
+           "a": "a3026",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the arm swing and breath (a3012), at 4 s",
+      "kids": [
+       [
+        "5 m+, in front (180°), within 27.8 m",
+        {
+         "pick": [
+          {
+           "a": "a3013",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "During a3004 (at 2 s) and a3013 (at 4.3 s), in phase 2",
+      "kids": [
+       [
+        "≤ 3.5 m (56%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3034",
+           "p": 44
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After his phase 2 entrance (a20011), at 7.2 s",
+      "kids": [
+       [
+        "5 m+",
+        {
+         "pick": [
+          {
+           "a": "A5",
+           "p": 50
+          },
+          {
+           "a": "A9",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "under 5 m",
+        {
+         "pick": [
+          {
+           "a": "A2",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react": {
+   "start": "Something happens while he fights",
+   "kids": [
+    [
+     "",
+     {
+      "if": "A projectile comes at him",
+      "kids": [
+       [
+        "before phase 2, 5 m+*",
+        {
+         "pick": [
+          {
+           "a": "A10",
+           "p": 70,
+           "only": "within 30 m; no whirlwind in the last 15 s"
+          },
+          {
+           "a": "A9",
+           "p": 5,
+           "only": "within 14.5 m"
+          },
+          {
+           "a": "A5",
+           "p": 10,
+           "only": "within 12 m"
+          },
+          {
+           "a": "A25",
+           "p": 15
+          }
+         ]
+        }
+       ],
+       [
+        "phase 2, 5 m+*",
+        {
+         "pick": [
+          {
+           "a": "A10",
+           "p": 50,
+           "only": "within 30 m; no a3029 in the last 15 s"
+          },
+          {
+           "a": "A18",
+           "p": 15,
+           "only": "within 27.8 m; no a3017 in the last 15 s"
+          },
+          {
+           "a": "A20",
+           "p": 10,
+           "only": "within 15.8 m; no a3015 in the last 15 s"
+          },
+          {
+           "a": "A17",
+           "p": 10,
+           "only": "within 19.3 m; no a3039 in the last 15 s"
+          },
+          {
+           "a": "A5",
+           "p": 5,
+           "only": "within 12 m; no a3009 in the last 10 s"
+          },
+          {
+           "a": "A25",
+           "p": 10
+          }
+         ]
+        }
+       ],
+       [
+        "under 5 m (50%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "A10",
+           "p": 50,
+           "also": "once his current action ends"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You hit him",
+      "kids": [
+       [
+        "within 3 m, no rock slams in the last 25 s",
+        {
+         "pick": [
+          {
+           "a": "A16",
+           "p": 15
+          },
+          {
+           "a": "A10",
+           "p": 5,
+           "only": "no whirlwind in the last 25 s"
+          }
+         ]
+        }
+       ],
+       [
+        "farther (80%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "A10",
+           "p": 20,
+           "only": "no whirlwind in the last 25 s"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

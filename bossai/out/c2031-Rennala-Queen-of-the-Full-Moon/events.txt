@@ -1,0 +1,731 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  20310000: HP 1703 (1703 ×1), damage ×1, poise 80, radius 0.8 m
+  20310024: HP 4097 (1703 ×2.406), damage ×1.831, poise 80, radius 0.8 m
+  20310100: HP 1703 (1703 ×1), damage ×1, poise 80, radius 0.8 m
+  20310124: HP 4097 (1703 ×2.406), damage ×1.831, poise 80, radius 0.8 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  20310000:
+    5400
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    14370
+    5851
+  20310024:
+    5400
+    7070 Area Scaling - Tier 08 (Caelid)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    14370
+    5851
+  20310100:
+    5400
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    9642
+    5800
+    14370
+    5851
+    18699 Unknown FFX
+    440
+  20310124:
+    5400
+    7070 Area Scaling - Tier 08 (Caelid)
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    9642
+    5800
+    14370
+    5851
+    18699 Unknown FFX
+    440
+
+Map events that name him (entity 14000800), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m14_00_00_00 event 14002800
+    0  GOTO IF Event Flag  Label: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14000804
+    1  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 0
+    2  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 0
+    3  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 0
+    4  Move Bloodstain and Dropped Items  Source Area Entity ID: 14002840; Destination Area Entity ID: 14002843
+    5  END Unconditionally  Execution End Type: 0
+    6  Label 1  
+    7  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+    8  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 14000800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
+    9  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+   10  Play SE  Entity ID: 14008000; Sound Type: 5; Sound ID: 888880000
+   11  IF Player Is In World Type  Result Condition Group: 2; World Type: 0
+   12  IF Character Dead/Alive  Result Condition Group: 2; Target Entity ID: 14000800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  IF Character Has SpEffect  Result Condition Group: 2; Target Entity ID: 10000; SpEffect ID: 9646; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   14  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 2
+   15  IF Event Flag  Result Condition Group: -2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+   16  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   17  Force Character Death  Entity ID: 14005810; Should Receive Runes: 0
+   18  Handle Boss Defeat and Display Banner  Entity ID: 14000800 (him); Banner Type: 15
+   19  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14000800; Desired Flag State: 1
+   20  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9118; Desired Flag State: 1
+   21  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   22  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61118; Desired Flag State: 1
+   23  Set Player Respawn Point  Respawn Area Entity ID: 14003900
+   24  Save Request  Dummy: 0
+   25  WAIT Fixed Time (Seconds)  Time (Seconds): 8
+   26  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+   27  Label 0  
+   28  Warp Player  Area ID: 14; Block ID: 0; Region ID: 0; Index ID: 0; Initial Area Entity ID: 14003900; Subarea Name Popup Message ID: 0
+   29  Set Player Respawn Point  Respawn Area Entity ID: 14003900
+   30  Save Request  Dummy: 0
+   31  Change Weather  Weather: -1; Lifespan (seconds): -1; Should Switch Immediately: 0
+   32  Set ObjAct State  Entity ID: 14001606; ObjAct Param ID: 199630; State: 1
+   33  Move Bloodstain and Dropped Items  Source Area Entity ID: 14002840; Destination Area Entity ID: 14002843
+   34  Reproduce Asset Animation  Target Asset Entity ID: 14001810; Animation ID: 0
+   35  Reproduce Asset Animation  Target Asset Entity ID: 14001811; Animation ID: 0
+   36  Reproduce Asset Animation  Target Asset Entity ID: 14001812; Animation ID: 0
+   37  Reproduce Asset Animation  Target Asset Entity ID: 14001813; Animation ID: 0
+   38  Reproduce Asset Animation  Target Asset Entity ID: 14001814; Animation ID: 0
+   39  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 0
+   40  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 0
+   41  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 0
+   42  Spawn Map SFX  Entity ID: 14002600
+   43  Spawn Map SFX  Entity ID: 14002601
+   44  Spawn Map SFX  Entity ID: 14002602
+   45  Spawn Map SFX  Entity ID: 14002603
+   46  Spawn Map SFX  Entity ID: 14002604
+   47  Spawn Map SFX  Entity ID: 14002605
+   48  Spawn Map SFX  Entity ID: 14002606
+   49  Spawn Map SFX  Entity ID: 14002607
+   50  Spawn Map SFX  Entity ID: 14002608
+   51  Spawn Map SFX  Entity ID: 14002609
+   52  Spawn Map SFX  Entity ID: 14002610
+   53  Spawn Map SFX  Entity ID: 14002611
+   54  Spawn Map SFX  Entity ID: 14002612
+   55  Spawn Map SFX  Entity ID: 14002613
+   56  Spawn Map SFX  Entity ID: 14002614
+   57  Spawn Map SFX  Entity ID: 14002615
+   58  Spawn Map SFX  Entity ID: 14002616
+   59  Spawn Map SFX  Entity ID: 14002617
+   60  Spawn Map SFX  Entity ID: 14002618
+   61  Spawn Map SFX  Entity ID: 14002619
+   62  Spawn Map SFX  Entity ID: 14002620
+   63  Spawn Map SFX  Entity ID: 14002621
+   64  Spawn Map SFX  Entity ID: 14002622
+   65  Spawn Map SFX  Entity ID: 14002623
+   66  Spawn Map SFX  Entity ID: 14002624
+   67  Spawn Map SFX  Entity ID: 14002625
+   68  Spawn Map SFX  Entity ID: 14002626
+   69  Spawn Map SFX  Entity ID: 14002627
+   70  Spawn Map SFX  Entity ID: 14002628
+   71  Spawn Map SFX  Entity ID: 14002629
+   72  Spawn Map SFX  Entity ID: 14002630
+   73  Spawn Map SFX  Entity ID: 14002631
+   74  Spawn Map SFX  Entity ID: 14002680
+   75  Spawn Map SFX  Entity ID: 14002681
+   76  Spawn Map SFX  Entity ID: 14002682
+   77  Spawn Map SFX  Entity ID: 14002683
+   78  Spawn Map SFX  Entity ID: 14002684
+   79  Spawn Map SFX  Entity ID: 14002685
+   80  Spawn Map SFX  Entity ID: 14002686
+   81  Spawn Map SFX  Entity ID: 14002687
+   82  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14000804; Desired Flag State: 1
+   83  Set Character Default Backread State  Entity ID: 35000; Disabled/Enabled: 0
+   84  Set Network Update Rate  Entity ID: 35000; Use Fixed Frequency: 1; Update Frequency: 105
+
+== m14_00_00_00 event 14002810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+    1  Change Character Enable State  Character Entity ID: 14005800; Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 14005800; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 14005800; Should Receive Runes: 0
+    4  Change Character Enable State  Character Entity ID: 14000700; Disabled/Enabled: 1
+    5  Change Character Collision State  Entity ID: 14000700; Disabled/Enabled: 1
+    6  END Unconditionally  Execution End Type: 0
+    7  Label 0  
+    8  Set Character AI State  Entity ID: 14005800; Disabled/Enabled: 0
+    9  Change Character Enable State  Character Entity ID: 14000700; Disabled/Enabled: 0
+   10  Change Character Collision State  Entity ID: 14000700; Disabled/Enabled: 0
+   11  Change Character Enable State  Character Entity ID: 14000800 (him); Disabled/Enabled: 0
+   12  Change Character Collision State  Entity ID: 14000800 (him); Disabled/Enabled: 0
+   13  Set ObjAct State  Entity ID: 14001606; ObjAct Param ID: 199630; State: 0
+   14  Move Bloodstain and Dropped Items  Source Area Entity ID: 14002840; Destination Area Entity ID: 14002841
+   15  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000801
+   16  Change Character Enable State  Character Entity ID: 14005800; Disabled/Enabled: 0
+   17  Change Character Collision State  Entity ID: 14005800; Disabled/Enabled: 0
+   18  Reproduce Asset Animation  Target Asset Entity ID: 14001810; Animation ID: 10
+   19  Reproduce Asset Animation  Target Asset Entity ID: 14001811; Animation ID: 10
+   20  Reproduce Asset Animation  Target Asset Entity ID: 14001812; Animation ID: 10
+   21  Reproduce Asset Animation  Target Asset Entity ID: 14001813; Animation ID: 10
+   22  Reproduce Asset Animation  Target Asset Entity ID: 14001814; Animation ID: 10
+   23  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 1
+   24  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 1
+   25  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 1
+   26  Delete Map SFX  Entity ID: 14002600; Only Delete Root: 0
+   27  Delete Map SFX  Entity ID: 14002601; Only Delete Root: 0
+   28  Delete Map SFX  Entity ID: 14002602; Only Delete Root: 0
+   29  Delete Map SFX  Entity ID: 14002603; Only Delete Root: 0
+   30  Delete Map SFX  Entity ID: 14002604; Only Delete Root: 0
+   31  Delete Map SFX  Entity ID: 14002605; Only Delete Root: 0
+   32  Delete Map SFX  Entity ID: 14002606; Only Delete Root: 0
+   33  Delete Map SFX  Entity ID: 14002607; Only Delete Root: 0
+   34  Delete Map SFX  Entity ID: 14002608; Only Delete Root: 0
+   35  Delete Map SFX  Entity ID: 14002609; Only Delete Root: 0
+   36  Delete Map SFX  Entity ID: 14002610; Only Delete Root: 0
+   37  Delete Map SFX  Entity ID: 14002611; Only Delete Root: 0
+   38  Delete Map SFX  Entity ID: 14002612; Only Delete Root: 0
+   39  Delete Map SFX  Entity ID: 14002613; Only Delete Root: 0
+   40  Delete Map SFX  Entity ID: 14002614; Only Delete Root: 0
+   41  Delete Map SFX  Entity ID: 14002615; Only Delete Root: 0
+   42  Delete Map SFX  Entity ID: 14002616; Only Delete Root: 0
+   43  Delete Map SFX  Entity ID: 14002617; Only Delete Root: 0
+   44  Delete Map SFX  Entity ID: 14002618; Only Delete Root: 0
+   45  Delete Map SFX  Entity ID: 14002619; Only Delete Root: 0
+   46  Delete Map SFX  Entity ID: 14002620; Only Delete Root: 0
+   47  Delete Map SFX  Entity ID: 14002621; Only Delete Root: 0
+   48  Delete Map SFX  Entity ID: 14002622; Only Delete Root: 0
+   49  Delete Map SFX  Entity ID: 14002623; Only Delete Root: 0
+   50  Delete Map SFX  Entity ID: 14002624; Only Delete Root: 0
+   51  Delete Map SFX  Entity ID: 14002625; Only Delete Root: 0
+   52  Delete Map SFX  Entity ID: 14002626; Only Delete Root: 0
+   53  Delete Map SFX  Entity ID: 14002627; Only Delete Root: 0
+   54  Delete Map SFX  Entity ID: 14002628; Only Delete Root: 0
+   55  Delete Map SFX  Entity ID: 14002629; Only Delete Root: 0
+   56  Delete Map SFX  Entity ID: 14002630; Only Delete Root: 0
+   57  Delete Map SFX  Entity ID: 14002631; Only Delete Root: 0
+   58  Delete Map SFX  Entity ID: 14002680; Only Delete Root: 0
+   59  Delete Map SFX  Entity ID: 14002681; Only Delete Root: 0
+   60  Delete Map SFX  Entity ID: 14002682; Only Delete Root: 0
+   61  Delete Map SFX  Entity ID: 14002683; Only Delete Root: 0
+   62  Delete Map SFX  Entity ID: 14002684; Only Delete Root: 0
+   63  Delete Map SFX  Entity ID: 14002685; Only Delete Root: 0
+   64  Delete Map SFX  Entity ID: 14002686; Only Delete Root: 0
+   65  Delete Map SFX  Entity ID: 14002687; Only Delete Root: 0
+   66  Set Character Fade On Enable  Character Entity ID: 14000810; State: 0
+   67  Set Character Fade On Enable  Character Entity ID: 14000811; State: 0
+   68  Set Character Fade On Enable  Character Entity ID: 14000812; State: 0
+   69  Set Character Fade On Enable  Character Entity ID: 14000813; State: 0
+   70  Set Character Fade On Enable  Character Entity ID: 14000814; State: 0
+   71  Set Character Fade On Enable  Character Entity ID: 14000815; State: 0
+   72  Set Character Fade On Enable  Character Entity ID: 14000816; State: 0
+   73  Set Character Fade On Enable  Character Entity ID: 14000817; State: 0
+   74  Set Character Fade On Enable  Character Entity ID: 14000818; State: 0
+   75  Set Character Fade On Enable  Character Entity ID: 14000819; State: 0
+   76  Set Character Fade On Enable  Character Entity ID: 14000820; State: 0
+   77  Set Character Fade On Enable  Character Entity ID: 14000821; State: 0
+   78  Set Character Fade On Enable  Character Entity ID: 14000822; State: 0
+   79  Set Character Fade On Enable  Character Entity ID: 14000823; State: 0
+   80  Set Character Fade On Enable  Character Entity ID: 14000824; State: 0
+   81  Set Character Fade On Enable  Character Entity ID: 14000825; State: 0
+   82  Set Character Fade On Enable  Character Entity ID: 14000826; State: 0
+   83  Set Character Fade On Enable  Character Entity ID: 14000827; State: 0
+   84  Set Character Fade On Enable  Character Entity ID: 14000828; State: 0
+   85  Set Character Fade On Enable  Character Entity ID: 14000829; State: 0
+   86  Set Character Fade On Enable  Character Entity ID: 14000830; State: 0
+   87  Set Character Fade On Enable  Character Entity ID: 14000831; State: 0
+   88  Set Character Fade On Enable  Character Entity ID: 14000832; State: 0
+   89  Set Character Fade On Enable  Character Entity ID: 14000833; State: 0
+   90  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+   91  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 14002801; Number of Target Characters: 1
+   92  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+   93  IF Damage Type  Result Condition Group: -1; Target Entity ID: 14000801; Attacker Entity ID: 10000; Damage Type: 0
+   94  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   95  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9021; Desired Flag State: 1
+   96  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   97  Send Invading Phantoms Home  Unknown: 0
+   98  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+   99  Play Cutscene to Player and Warp  Cutscene ID: 14000000; Playback Method: 0; Area Entity ID: 14002802; Map ID: 14000000; Player Entity ID: 10000; Unknown14: 0; Unknown18: 0
+  100  SKIP Unconditionally  Number Of Skipped Lines: 1
+  101  Play Cutscene to Player  Cutscene ID: 14000000; Playback Method: 0; Player Entity ID: 10000
+  102  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+  103  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14000801; Desired Flag State: 1
+  104  Change Character Enable State  Character Entity ID: 14000801; Disabled/Enabled: 1
+  105  Change Character Collision State  Entity ID: 14000801; Disabled/Enabled: 1
+  106  Change Character Enable State  Character Entity ID: 14005810; Disabled/Enabled: 1
+  107  Change Character Collision State  Entity ID: 14005810; Disabled/Enabled: 1
+  108  Reproduce Asset Animation  Target Asset Entity ID: 14001810; Animation ID: 0
+  109  Reproduce Asset Animation  Target Asset Entity ID: 14001811; Animation ID: 0
+  110  Reproduce Asset Animation  Target Asset Entity ID: 14001812; Animation ID: 0
+  111  Reproduce Asset Animation  Target Asset Entity ID: 14001813; Animation ID: 0
+  112  Reproduce Asset Animation  Target Asset Entity ID: 14001814; Animation ID: 0
+  113  Force Animation Playback  Entity ID: 14001814; Animation ID: 0; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+  114  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 0
+  115  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 0
+  116  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 0
+  117  Spawn Map SFX  Entity ID: 14002600
+  118  Spawn Map SFX  Entity ID: 14002601
+  119  Spawn Map SFX  Entity ID: 14002602
+  120  Spawn Map SFX  Entity ID: 14002603
+  121  Spawn Map SFX  Entity ID: 14002604
+  122  Spawn Map SFX  Entity ID: 14002605
+  123  Spawn Map SFX  Entity ID: 14002606
+  124  Spawn Map SFX  Entity ID: 14002607
+  125  Spawn Map SFX  Entity ID: 14002608
+  126  Spawn Map SFX  Entity ID: 14002609
+  127  Spawn Map SFX  Entity ID: 14002610
+  128  Spawn Map SFX  Entity ID: 14002611
+  129  Spawn Map SFX  Entity ID: 14002612
+  130  Spawn Map SFX  Entity ID: 14002613
+  131  Spawn Map SFX  Entity ID: 14002614
+  132  Spawn Map SFX  Entity ID: 14002615
+  133  Spawn Map SFX  Entity ID: 14002616
+  134  Spawn Map SFX  Entity ID: 14002617
+  135  Spawn Map SFX  Entity ID: 14002618
+  136  Spawn Map SFX  Entity ID: 14002619
+  137  Spawn Map SFX  Entity ID: 14002620
+  138  Spawn Map SFX  Entity ID: 14002621
+  139  Spawn Map SFX  Entity ID: 14002622
+  140  Spawn Map SFX  Entity ID: 14002623
+  141  Spawn Map SFX  Entity ID: 14002624
+  142  Spawn Map SFX  Entity ID: 14002625
+  143  Spawn Map SFX  Entity ID: 14002626
+  144  Spawn Map SFX  Entity ID: 14002627
+  145  Spawn Map SFX  Entity ID: 14002628
+  146  Spawn Map SFX  Entity ID: 14002629
+  147  Spawn Map SFX  Entity ID: 14002630
+  148  Spawn Map SFX  Entity ID: 14002631
+  149  Spawn Map SFX  Entity ID: 14002680
+  150  Spawn Map SFX  Entity ID: 14002681
+  151  Spawn Map SFX  Entity ID: 14002682
+  152  Spawn Map SFX  Entity ID: 14002683
+  153  Spawn Map SFX  Entity ID: 14002684
+  154  Spawn Map SFX  Entity ID: 14002685
+  155  Spawn Map SFX  Entity ID: 14002686
+  156  Spawn Map SFX  Entity ID: 14002687
+  157  GOTO Unconditionally  Label: 2
+  158  Label 1  
+  159  Reproduce Asset Animation  Target Asset Entity ID: 14001810; Animation ID: 0
+  160  Reproduce Asset Animation  Target Asset Entity ID: 14001811; Animation ID: 0
+  161  Reproduce Asset Animation  Target Asset Entity ID: 14001812; Animation ID: 0
+  162  Reproduce Asset Animation  Target Asset Entity ID: 14001813; Animation ID: 0
+  163  Reproduce Asset Animation  Target Asset Entity ID: 14001814; Animation ID: 0
+  164  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 0
+  165  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 0
+  166  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 0
+  167  Spawn Map SFX  Entity ID: 14002600
+  168  Spawn Map SFX  Entity ID: 14002601
+  169  Spawn Map SFX  Entity ID: 14002602
+  170  Spawn Map SFX  Entity ID: 14002603
+  171  Spawn Map SFX  Entity ID: 14002604
+  172  Spawn Map SFX  Entity ID: 14002605
+  173  Spawn Map SFX  Entity ID: 14002606
+  174  Spawn Map SFX  Entity ID: 14002607
+  175  Spawn Map SFX  Entity ID: 14002608
+  176  Spawn Map SFX  Entity ID: 14002609
+  177  Spawn Map SFX  Entity ID: 14002610
+  178  Spawn Map SFX  Entity ID: 14002611
+  179  Spawn Map SFX  Entity ID: 14002612
+  180  Spawn Map SFX  Entity ID: 14002613
+  181  Spawn Map SFX  Entity ID: 14002614
+  182  Spawn Map SFX  Entity ID: 14002615
+  183  Spawn Map SFX  Entity ID: 14002616
+  184  Spawn Map SFX  Entity ID: 14002617
+  185  Spawn Map SFX  Entity ID: 14002618
+  186  Spawn Map SFX  Entity ID: 14002619
+  187  Spawn Map SFX  Entity ID: 14002620
+  188  Spawn Map SFX  Entity ID: 14002621
+  189  Spawn Map SFX  Entity ID: 14002622
+  190  Spawn Map SFX  Entity ID: 14002623
+  191  Spawn Map SFX  Entity ID: 14002624
+  192  Spawn Map SFX  Entity ID: 14002625
+  193  Spawn Map SFX  Entity ID: 14002626
+  194  Spawn Map SFX  Entity ID: 14002627
+  195  Spawn Map SFX  Entity ID: 14002628
+  196  Spawn Map SFX  Entity ID: 14002629
+  197  Spawn Map SFX  Entity ID: 14002630
+  198  Spawn Map SFX  Entity ID: 14002631
+  199  Spawn Map SFX  Entity ID: 14002680
+  200  Spawn Map SFX  Entity ID: 14002681
+  201  Spawn Map SFX  Entity ID: 14002682
+  202  Spawn Map SFX  Entity ID: 14002683
+  203  Spawn Map SFX  Entity ID: 14002684
+  204  Spawn Map SFX  Entity ID: 14002685
+  205  Spawn Map SFX  Entity ID: 14002686
+  206  Spawn Map SFX  Entity ID: 14002687
+  207  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14002805
+  208  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 14002800; Number of Target Characters: 1
+  209  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+  210  Label 2  
+  211  Set Character AI State  Entity ID: 14005800; Disabled/Enabled: 1
+  212  Set Network Update Rate  Entity ID: 14000801; Use Fixed Frequency: 1; Update Frequency: 0
+  213  Set Network Update Rate  Entity ID: 14005810; Use Fixed Frequency: 1; Update Frequency: 105
+  214  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 14000801; Slot Number: 0; Name ID: 902030000
+
+== m14_00_00_00 event 14002811
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+    1  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+    2  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 14000801; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14002802; Desired Flag State: 1
+    5  Set Character Fade On Enable  Character Entity ID: 14000800 (him); State: 0
+    6  Reproduce Asset Animation  Target Asset Entity ID: 14001810; Animation ID: 10
+    7  Reproduce Asset Animation  Target Asset Entity ID: 14001811; Animation ID: 10
+    8  Reproduce Asset Animation  Target Asset Entity ID: 14001812; Animation ID: 10
+    9  Reproduce Asset Animation  Target Asset Entity ID: 14001813; Animation ID: 10
+   10  Reproduce Asset Animation  Target Asset Entity ID: 14001814; Animation ID: 10
+   11  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 1
+   12  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 1
+   13  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 1
+   14  Delete Map SFX  Entity ID: 14002600; Only Delete Root: 0
+   15  Delete Map SFX  Entity ID: 14002601; Only Delete Root: 0
+   16  Delete Map SFX  Entity ID: 14002602; Only Delete Root: 0
+   17  Delete Map SFX  Entity ID: 14002603; Only Delete Root: 0
+   18  Delete Map SFX  Entity ID: 14002604; Only Delete Root: 0
+   19  Delete Map SFX  Entity ID: 14002605; Only Delete Root: 0
+   20  Delete Map SFX  Entity ID: 14002606; Only Delete Root: 0
+   21  Delete Map SFX  Entity ID: 14002607; Only Delete Root: 0
+   22  Delete Map SFX  Entity ID: 14002608; Only Delete Root: 0
+   23  Delete Map SFX  Entity ID: 14002609; Only Delete Root: 0
+   24  Delete Map SFX  Entity ID: 14002610; Only Delete Root: 0
+   25  Delete Map SFX  Entity ID: 14002611; Only Delete Root: 0
+   26  Delete Map SFX  Entity ID: 14002612; Only Delete Root: 0
+   27  Delete Map SFX  Entity ID: 14002613; Only Delete Root: 0
+   28  Delete Map SFX  Entity ID: 14002614; Only Delete Root: 0
+   29  Delete Map SFX  Entity ID: 14002615; Only Delete Root: 0
+   30  Delete Map SFX  Entity ID: 14002616; Only Delete Root: 0
+   31  Delete Map SFX  Entity ID: 14002617; Only Delete Root: 0
+   32  Delete Map SFX  Entity ID: 14002618; Only Delete Root: 0
+   33  Delete Map SFX  Entity ID: 14002619; Only Delete Root: 0
+   34  Delete Map SFX  Entity ID: 14002620; Only Delete Root: 0
+   35  Delete Map SFX  Entity ID: 14002621; Only Delete Root: 0
+   36  Delete Map SFX  Entity ID: 14002622; Only Delete Root: 0
+   37  Delete Map SFX  Entity ID: 14002623; Only Delete Root: 0
+   38  Delete Map SFX  Entity ID: 14002624; Only Delete Root: 0
+   39  Delete Map SFX  Entity ID: 14002625; Only Delete Root: 0
+   40  Delete Map SFX  Entity ID: 14002626; Only Delete Root: 0
+   41  Delete Map SFX  Entity ID: 14002627; Only Delete Root: 0
+   42  Delete Map SFX  Entity ID: 14002628; Only Delete Root: 0
+   43  Delete Map SFX  Entity ID: 14002629; Only Delete Root: 0
+   44  Delete Map SFX  Entity ID: 14002630; Only Delete Root: 0
+   45  Delete Map SFX  Entity ID: 14002631; Only Delete Root: 0
+   46  Delete Map SFX  Entity ID: 14002680; Only Delete Root: 0
+   47  Delete Map SFX  Entity ID: 14002681; Only Delete Root: 0
+   48  Delete Map SFX  Entity ID: 14002682; Only Delete Root: 0
+   49  Delete Map SFX  Entity ID: 14002683; Only Delete Root: 0
+   50  Delete Map SFX  Entity ID: 14002684; Only Delete Root: 0
+   51  Delete Map SFX  Entity ID: 14002685; Only Delete Root: 0
+   52  Delete Map SFX  Entity ID: 14002686; Only Delete Root: 0
+   53  Delete Map SFX  Entity ID: 14002687; Only Delete Root: 0
+   54  Set Player Position Display  State: 0; Aboveground: 1; Area ID: 14; Block ID: 0; Region ID: 0; Index ID: 0; X: 42.02; Y: 154.2; Z: -23.89
+   55  Set Character Default Backread State  Entity ID: 14000800 (him); Disabled/Enabled: 1
+   56  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+   57  Play Cutscene to Player and Warp  Cutscene ID: 14000010; Playback Method: 0; Area Entity ID: 14002803; Map ID: 14000000; Player Entity ID: 10000; Unknown14: 0; Unknown18: 0
+   58  SKIP Unconditionally  Number Of Skipped Lines: 1
+   59  Play Cutscene to Player and Warp  Cutscene ID: 14000010; Playback Method: 0; Area Entity ID: 14002806; Map ID: 14000000; Player Entity ID: 10000; Unknown14: 0; Unknown18: 0
+   60  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   61  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   62  Set Camera Angle  X Angle: 4.96; Y Angle: -117.8
+   63  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14002803; Desired Flag State: 1
+   64  Set Character Default Backread State  Entity ID: 35000; Disabled/Enabled: 1
+   65  Set Network Update Rate  Entity ID: 35000; Use Fixed Frequency: 1; Update Frequency: 105
+   66  Warp Character and Copy Floor  Entity ID: 35000; Warp Entity Type: 1; Warp Destination Entity ID: 14002806; Dummypoly ID: -1; Entity ID to Copy Floor From: 14000800 (him)
+   67  Warp Character and Copy Floor  Entity ID: 14000106; Warp Entity Type: 1; Warp Destination Entity ID: 14002806; Dummypoly ID: -1; Entity ID to Copy Floor From: 14000800 (him)
+   68  Set Character Talk Range  Entity ID: 14000106; Range: 200
+   69  Change Weather  Weather: 0; Lifespan (seconds): -1; Should Switch Immediately: 0
+   70  Change Character Enable State  Character Entity ID: 14000800 (him); Disabled/Enabled: 1
+   71  Change Character Collision State  Entity ID: 14000800 (him); Disabled/Enabled: 1
+   72  Force Animation Playback  Entity ID: 14000800 (him); Animation ID: 20005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   73  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 14000800 (him); Slot Number: 0; Name ID: 902030001
+   74  Set Network Update Rate  Entity ID: 14000800 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   75  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   76  Attach Asset to Character  Character Entity ID: 14000106; Dummypoly ID: 10; Asset Entity ID: 14001106
+
+== m14_00_00_00 event 14003880
+    0  Set Network Sync State  Disabled/Enabled: 0
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000899
+    2  GOTO IF Event Flag  Label: 10; Desired Flag State: 0; Target Event Flag Type: 2; Target Event Flag ID: 0
+    3  IF Character Type  Result Condition Group: -14; Target Entity ID: 20000; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  END IF Condition Group State (Uncompiled)  Execution End Type: 0; Desired Condition Group State: 0; Target Condition Group: -14
+    5  SKIP IF Event Flag  Number Of Skipped Lines: 3; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+    6  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+    7  Warp Character and Copy Floor  Entity ID: 20000; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+    8  END Unconditionally  Execution End Type: 0
+    9  SKIP IF Event Flag  Number Of Skipped Lines: 3; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   10  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   11  Warp Character and Copy Floor  Entity ID: 20000; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   12  END Unconditionally  Execution End Type: 0
+   13  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   14  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   15  Warp Character and Copy Floor  Entity ID: 20000; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   16  END Unconditionally  Execution End Type: 0
+   17  Label 10  
+   18  IF Character Type  Result Condition Group: -15; Target Entity ID: 20000; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+   19  IF Character Type  Result Condition Group: -15; Target Entity ID: 20000; Target Type: 2; Comparison Type: 0; Number of Target Characters: 1
+   20  SKIP IF Condition Group State (Uncompiled)  Number Of Skipped Lines: 1; Desired Condition Group State: 0; Target Condition Group: -15
+   21  END Unconditionally  Execution End Type: 0
+   22  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 0; Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
+   23  WAIT Fixed Time (Frames)  Time (Frames): 1
+   24  Set Character AI State  Entity ID: 14000800 (him); Disabled/Enabled: 0
+   25  Set Network Update Rate  Entity ID: 14005810; Use Fixed Frequency: 1; Update Frequency: -1
+   26  Set Network Update Rate  Entity ID: 0; Use Fixed Frequency: 1; Update Frequency: -1
+   27  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+   28  Warp Character and Copy Floor  Entity ID: 10000; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   29  Display Boss Health Bar  Disabled/Enabled: 0; Entity ID: 0; Slot Number: 0; Name ID: 0
+   30  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+   31  IF Character Type  Result Condition Group: 10; Target Entity ID: 10001; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+   32  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 0; Target Condition Group: 10
+   33  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   34  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   35  Warp Character and Copy Floor  Entity ID: 10001; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   36  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   37  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   38  Warp Character and Copy Floor  Entity ID: 10001; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   39  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   40  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   41  Warp Character and Copy Floor  Entity ID: 10001; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   42  Label 0  
+   43  IF Character Type  Result Condition Group: 11; Target Entity ID: 10002; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+   44  GOTO IF Condition Group State (Uncompiled)  Label: 1; Desired Condition Group State: 0; Target Condition Group: 11
+   45  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   46  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   47  Warp Character and Copy Floor  Entity ID: 10002; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   48  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   49  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   50  Warp Character and Copy Floor  Entity ID: 10002; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   51  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   52  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   53  Warp Character and Copy Floor  Entity ID: 10002; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   54  Label 1  
+   55  IF Character Type  Result Condition Group: 12; Target Entity ID: 10003; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+   56  GOTO IF Condition Group State (Uncompiled)  Label: 2; Desired Condition Group State: 0; Target Condition Group: 12
+   57  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   58  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   59  Warp Character and Copy Floor  Entity ID: 10003; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   60  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   61  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   62  Warp Character and Copy Floor  Entity ID: 10003; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   63  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   64  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   65  Warp Character and Copy Floor  Entity ID: 10003; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   66  Label 2  
+   67  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   68  IF Character Type  Result Condition Group: 13; Target Entity ID: 10004; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+   69  GOTO IF Condition Group State (Uncompiled)  Label: 3; Desired Condition Group State: 0; Target Condition Group: 13
+   70  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   71  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   72  Warp Character and Copy Floor  Entity ID: 10004; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   73  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   74  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   75  Warp Character and Copy Floor  Entity ID: 10004; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   76  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   77  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   78  Warp Character and Copy Floor  Entity ID: 10004; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   79  Label 3  
+   80  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   81  IF Character Type  Result Condition Group: 14; Target Entity ID: 10005; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+   82  GOTO IF Condition Group State (Uncompiled)  Label: 4; Desired Condition Group State: 0; Target Condition Group: 14
+   83  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   84  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   85  Warp Character and Copy Floor  Entity ID: 10005; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   86  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   87  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   88  Warp Character and Copy Floor  Entity ID: 10005; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   89  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   90  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 0; Desired Flag State: 1
+   91  Warp Character and Copy Floor  Entity ID: 10005; Warp Entity Type: 1; Warp Destination Entity ID: 0; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   92  Label 4  
+
+== common_func template 14003922, started by:
+     m14_00_00_00 event 0, given 14003920 14000800 14000840
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000800 (him); SpEffect ID: 14580; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003920
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Change Character Enable State  Character Entity ID: 14000840; Disabled/Enabled: 1
+    4  Warp Character and Copy Floor  Entity ID: 14000840; Warp Entity Type: 2; Warp Destination Entity ID: 14000800 (him); Dummypoly ID: 230; Entity ID to Copy Floor From: 14000800 (him)
+    5  Set Network Update Rate  Entity ID: 14000840; Use Fixed Frequency: 1; Update Frequency: 0
+    6  Clear SpEffect  Entity ID: 14000840; SpEffect ID: 14574
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003920; Desired Flag State: 1
+    8  Request Character AI Re-plan  Entity ID: 14000840
+    9  WAIT Fixed Time (Frames)  Time (Frames): 1
+   10  Force Animation Playback  Entity ID: 14000840; Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   11  WAIT Fixed Time (Seconds)  Time (Seconds): 0.8
+   12  Change Character Collision State  Entity ID: 14000840; Disabled/Enabled: 1
+   13  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003923, started by:
+     m14_00_00_00 event 0, given 14003920 14003921 14000840 14000800
+   as run by the first of them:
+    0  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003921
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14003920
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000840; SpEffect ID: 14572; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000840; SpEffect ID: 14573; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    6  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003921; Desired Flag State: 1
+    7  Clear SpEffect  Entity ID: 14000800 (him); SpEffect ID: 14590
+    8  Request Character AI Re-plan  Entity ID: 14000800 (him)
+    9  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+   10  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003937, started by:
+     m14_00_00_00 event 0, given 14003935 14000800 14000841 14000842 14000843 14000844
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000800 (him); SpEffect ID: 14595; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003935
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Change Character Enable State  Character Entity ID: 14000841; Disabled/Enabled: 1
+    4  Change Character Collision State  Entity ID: 14000841; Disabled/Enabled: 1
+    5  Warp Character and Copy Floor  Entity ID: 14000841; Warp Entity Type: 2; Warp Destination Entity ID: 14000800 (him); Dummypoly ID: 71; Entity ID to Copy Floor From: 14000800 (him)
+    6  Request Character AI Re-plan  Entity ID: 14000842
+    7  WAIT Fixed Time (Frames)  Time (Frames): 1
+    8  Set Network Update Rate  Entity ID: 14000841; Use Fixed Frequency: 1; Update Frequency: 0
+    9  Force Animation Playback  Entity ID: 14000841; Animation ID: 20015; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   10  Clear SpEffect  Entity ID: 14000841; SpEffect ID: 14574
+   11  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003935; Desired Flag State: 1
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+   13  Change Character Enable State  Character Entity ID: 14000842; Disabled/Enabled: 1
+   14  Change Character Collision State  Entity ID: 14000842; Disabled/Enabled: 1
+   15  Warp Character and Copy Floor  Entity ID: 14000842; Warp Entity Type: 2; Warp Destination Entity ID: 14000800 (him); Dummypoly ID: 72; Entity ID to Copy Floor From: 14000800 (him)
+   16  Request Character AI Re-plan  Entity ID: 14000842
+   17  WAIT Fixed Time (Frames)  Time (Frames): 1
+   18  Set Network Update Rate  Entity ID: 14000842; Use Fixed Frequency: 1; Update Frequency: 0
+   19  Force Animation Playback  Entity ID: 14000842; Animation ID: 20015; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   20  Clear SpEffect  Entity ID: 14000842; SpEffect ID: 14574
+   21  WAIT Fixed Time (Seconds)  Time (Seconds): 0.2
+   22  Change Character Enable State  Character Entity ID: 14000843; Disabled/Enabled: 1
+   23  Change Character Collision State  Entity ID: 14000843; Disabled/Enabled: 1
+   24  Warp Character and Copy Floor  Entity ID: 14000843; Warp Entity Type: 2; Warp Destination Entity ID: 14000800 (him); Dummypoly ID: 73; Entity ID to Copy Floor From: 14000800 (him)
+   25  Request Character AI Re-plan  Entity ID: 14000843
+   26  WAIT Fixed Time (Frames)  Time (Frames): 1
+   27  Set Network Update Rate  Entity ID: 14000843; Use Fixed Frequency: 1; Update Frequency: 0
+   28  Force Animation Playback  Entity ID: 14000843; Animation ID: 20015; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   29  Clear SpEffect  Entity ID: 14000843; SpEffect ID: 14574
+   30  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+   31  Change Character Enable State  Character Entity ID: 14000844; Disabled/Enabled: 1
+   32  Change Character Collision State  Entity ID: 14000844; Disabled/Enabled: 1
+   33  Warp Character and Copy Floor  Entity ID: 14000844; Warp Entity Type: 2; Warp Destination Entity ID: 14000800 (him); Dummypoly ID: 70; Entity ID to Copy Floor From: 14000800 (him)
+   34  Request Character AI Re-plan  Entity ID: 14000844
+   35  WAIT Fixed Time (Frames)  Time (Frames): 1
+   36  Set Network Update Rate  Entity ID: 14000844; Use Fixed Frequency: 1; Update Frequency: 0
+   37  Force Animation Playback  Entity ID: 14000844; Animation ID: 20015; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   38  Clear SpEffect  Entity ID: 14000844; SpEffect ID: 14574
+   39  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003938, started by:
+     m14_00_00_00 event 0, given 14003935 14003936 14000841 14000842 14000843 14000844 14000800
+   as run by the first of them:
+    0  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003936
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14003935
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000841; SpEffect ID: 14572; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000841; SpEffect ID: 14573; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 14000842; SpEffect ID: 14572; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 14000842; SpEffect ID: 14573; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -2
+    8  IF Character Has SpEffect  Result Condition Group: -3; Target Entity ID: 14000843; SpEffect ID: 14572; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    9  IF Character Has SpEffect  Result Condition Group: -3; Target Entity ID: 14000843; SpEffect ID: 14573; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -3
+   11  IF Character Has SpEffect  Result Condition Group: -4; Target Entity ID: 14000844; SpEffect ID: 14572; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   12  IF Character Has SpEffect  Result Condition Group: -4; Target Entity ID: 14000844; SpEffect ID: 14573; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -4
+   14  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   15  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003936; Desired Flag State: 1
+   16  Clear SpEffect  Entity ID: 14000800 (him); SpEffect ID: 14590
+   17  Request Character AI Re-plan  Entity ID: 14000800 (him)
+   18  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003962, started by:
+     m14_00_00_00 event 0, given 14003960 14000800 14000845
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000800 (him); SpEffect ID: 14585; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003960
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Change Character Enable State  Character Entity ID: 14000845; Disabled/Enabled: 1
+    4  Warp Character and Copy Floor  Entity ID: 14000845; Warp Entity Type: 2; Warp Destination Entity ID: 14000800 (him); Dummypoly ID: 243; Entity ID to Copy Floor From: 14000800 (him)
+    5  Set Network Update Rate  Entity ID: 14000845; Use Fixed Frequency: 1; Update Frequency: 0
+    6  Clear SpEffect  Entity ID: 14000845; SpEffect ID: 14574
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003960; Desired Flag State: 1
+    8  Request Character AI Re-plan  Entity ID: 14000845
+    9  WAIT Fixed Time (Frames)  Time (Frames): 1
+   10  Force Animation Playback  Entity ID: 14000845; Animation ID: 20026; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   11  Change Character Collision State  Entity ID: 14000845; Disabled/Enabled: 0
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+   13  Change Character Collision State  Entity ID: 14000845; Disabled/Enabled: 1
+   14  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003963, started by:
+     m14_00_00_00 event 0, given 14003960 14003961 14000845 14000800
+   as run by the first of them:
+    0  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003961
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14003960
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000845; SpEffect ID: 14572; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000845; SpEffect ID: 14573; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    6  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003961; Desired Flag State: 1
+    7  Clear SpEffect  Entity ID: 14000800 (him); SpEffect ID: 14590
+    8  Request Character AI Re-plan  Entity ID: 14000800 (him)
+    9  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003972, started by:
+     m14_00_00_00 event 0, given 14003970 14000800 14000846
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000800 (him); SpEffect ID: 14575; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003970
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Change Character Enable State  Character Entity ID: 14000846; Disabled/Enabled: 1
+    4  Warp Character and Copy Floor  Entity ID: 14000846; Warp Entity Type: 2; Warp Destination Entity ID: 14000800 (him); Dummypoly ID: 65; Entity ID to Copy Floor From: 14000800 (him)
+    5  Set Network Update Rate  Entity ID: 14000846; Use Fixed Frequency: 1; Update Frequency: 0
+    6  Clear SpEffect  Entity ID: 14000846; SpEffect ID: 14574
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003970; Desired Flag State: 1
+    8  Request Character AI Re-plan  Entity ID: 14000846
+    9  WAIT Fixed Time (Frames)  Time (Frames): 1
+   10  Force Animation Playback  Entity ID: 14000846; Animation ID: 20026; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   11  WAIT Fixed Time (Seconds)  Time (Seconds): 0.8
+   12  Change Character Collision State  Entity ID: 14000846; Disabled/Enabled: 1
+   13  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003973, started by:
+     m14_00_00_00 event 0, given 14003970 14003971 14000846 14000800
+   as run by the first of them:
+    0  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003971
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14003970
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000846; SpEffect ID: 14572; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000846; SpEffect ID: 14573; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    6  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003971; Desired Flag State: 1
+    7  Clear SpEffect  Entity ID: 14000800 (him); SpEffect ID: 14590
+    8  Request Character AI Re-plan  Entity ID: 14000800 (him)
+    9  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003977, started by:
+     m14_00_00_00 event 0, given 14000800 14005820
+   as run by the first of them:
+    0  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 14000800 (him); Comparison Type: 0; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
+    1  Set SpEffect  Entity ID: 14005820; SpEffect ID: 14572
+    2  Request Character AI Re-plan  Entity ID: 14005820
+
+== common_func template 140028122, started by:
+     m14_00_00_00 event 0, given 14000800 14585 14575
+   as run by the first of them:
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000800 (him); SpEffect ID: 14585; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000800 (him); SpEffect ID: 14575; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    5  GOTO IF Character Has SpEffect  Label: 1; Target Entity ID: 14000800 (him); SpEffect ID: 14585; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  GOTO IF Character Has SpEffect  Label: 2; Target Entity ID: 14000800 (him); SpEffect ID: 14575; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  Label 1  
+    8  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14002720; Desired Flag State: 1
+    9  GOTO Unconditionally  Label: 20
+   10  Label 2  
+   11  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14002722; Desired Flag State: 1
+   12  GOTO Unconditionally  Label: 20
+   13  Label 20  
+   14  IF Batch Event Flags  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Starting Target Event Flag ID: 14002720; Ending Target Event Flag ID: 14002723
+   15  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000800 (him); SpEffect ID: 14585; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   16  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000800 (him); SpEffect ID: 14575; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   17  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   18  END Unconditionally  Execution End Type: 1

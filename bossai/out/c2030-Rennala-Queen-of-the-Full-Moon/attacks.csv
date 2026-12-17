@@ -1,0 +1,7 @@
+judge,behavior,kind,name,damage,type,stamina,poise,stagger,blockable,grab,hits,speffects,note
+100,220300100,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+110,220300110,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier
+120,220300120,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+130,220300130,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+140,220300140,bullet,Bullet,280 magic,Standard,80,60,7,yes,,player,,
+150,220300150,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier

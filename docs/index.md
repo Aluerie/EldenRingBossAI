@@ -17,6 +17,8 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 ## 🏆 Base Game Remembrances
 
 - [[Margit|🦯 Margit, the Fell Omen]]
+- [[Godrick|🪓 Godrick the Grafted]]
+- [[Rennala|🌕 Rennala, Queen of the Full Moon]]
 - [[Starscourge Radahn|🌠 Starscourge Radahn]]
 - [[Morgott|👑 Morgott, the Omen King]]
 - [[Godskin Noble|🧵 Godskin Noble]]
@@ -29,6 +31,10 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - [[Astel|🌌 Astel, Naturalborn of the Void and Stars of Darkness]]
 - [[Royal Knight Loretta|👻 Royal Knight Loretta]]
 
+## ⚔️ Base Game: Other Bosses
+
+- [[Red Wolf of Radagon|🐺 Red Wolf of Radagon and the Red Wolf of the Champion]]
+
 ## 🌳 DLC Legends
 
 - [[Rellana|🌙 Rellana, Twin Moon Knight]]
@@ -36,7 +42,7 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - [[Midra|🔥 Midra, Lord of Frenzied Flame]]
 - [[Radahn|☄️ Promised Consort Radahn]]
 
-%% Remembrances and Legends follow the order of their routes; "## ⚔️ Base Game: Other Bosses" and "## 🗡️ DLC: Other Bosses" go here, alphabetically, once they have a page. %%
+%% Remembrances and Legends follow the order of their routes; the "Other Bosses" sections go alphabetically. "## 🗡️ DLC: Other Bosses" goes here once it has a page. %%
 
 ## 🔗 See also
 

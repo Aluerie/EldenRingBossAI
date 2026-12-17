@@ -17,9 +17,9 @@ START, END = "<!-- bossai:generated -->", "<!-- /bossai:generated -->"
 CAP = 8
 
 FUNC = re.compile(r"^(?:Goal|Logic)\.(\w+) = function|^function (?:self\.)?(\w+)|^(\w+) = function")
-# Scripts name their acts and helpers as globals with the script's id in front, Morgott213005_Act01: read as
-# self.Act01, so that a call looks the same in every script.
-PREFIX = re.compile(r"\b[A-Za-z]\w*?\d{6}_([A-Za-z]\w*)\b(?=\(|\))")
+# Scripts name their acts and helpers as globals with the script's id in front, Morgott213005_Act01 (or the
+# model's, RuneWolf3181_Act01): read as self.Act01, so that a call looks the same in every script.
+PREFIX = re.compile(r"\b[A-Za-z]\w*?(?<!\d)(?:\d{4}|\d{6})_([A-Za-z]\w*)\b(?=\(|\))")
 TABLE_GOAL = re.compile(r"RegisterTableGoal\(\w+, \"(\w+)\"\)")
 REGIST = re.compile(r"acts\[(\d+)\] = REGIST_FUNC\(\w+, \w+, self\.(\w+)\)")
 # SetCoolTime's last argument is the weight while the animation is on cooldown: 1 keeps the act in the roll at

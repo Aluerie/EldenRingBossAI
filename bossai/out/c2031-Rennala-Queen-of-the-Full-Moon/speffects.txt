@@ -1,0 +1,45 @@
+id	name
+31	Behavior - Counter Frames
+35
+36
+40
+41
+50
+440
+441
+1000
+3000	[Item] Full Heal
+5025
+5026
+5027
+5028
+5031
+5032
+5033
+5034
+5400
+5800
+5851
+5980
+6001
+7070	Area Scaling - Tier 08 (Caelid)
+9642
+13390
+14370
+14372
+14575
+14580
+14585
+14586
+14590
+14592
+14595
+18699	Unknown FFX
+20000	NPC: Poison
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95000
+95010

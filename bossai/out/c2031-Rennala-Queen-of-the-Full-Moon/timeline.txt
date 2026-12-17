@@ -1,0 +1,269 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~5.83s
+      0.00- 0.93 SPFX 13390
+      0.93- 1.03 BULLET j100 Bullet: 100 magic
+      2.53- 3.80 SPFX 5032
+      2.70- 5.23 CANCEL
+* a3001  ~6.33s
+      0.87- 2.37 SPFX 14592
+      1.17- 1.27 BULLET j110 : 100 magic
+      1.43- 1.53 BULLET j110 : 100 magic
+      1.70- 1.80 BULLET j110 : 100 magic
+      2.63- 2.70 SPFX 5033
+      2.67- 5.60 CANCEL
+      2.70- 3.97 SPFX 5032
+* a3002  ~6.33s
+      0.87- 2.37 SPFX 14592
+      1.10- 1.20 BULLET j110 : 100 magic
+      1.43- 1.53 BULLET j110 : 100 magic
+      1.80- 1.90 BULLET j110 : 100 magic
+      2.70- 3.97 SPFX 5032
+      2.83- 2.90 SPFX 5033
+      2.87- 5.60 CANCEL
+* a3003  ~8.97s
+      2.20- 2.30 BULLET j130 Comet: 290 magic
+      2.47- 8.77 CANCEL
+      3.27- 4.70 SPFX 5032
+* a3005  ~10.53s
+      5.73- 5.83 BULLET j150 Bullet: 350 magic
+      8.00-10.53 CANCEL
+  a3006  ~9.67s
+      3.10- 5.03 BULLET j160 Bullet: 250 magic
+      3.10- 5.03 BULLET j161 Bullet: 120 fire
+      6.73- 8.00 SPFX 5032
+      7.10- 9.63 CANCEL
+* a3007  ~9.07s
+      0.00- 3.13 SPFX 13390
+      3.10- 5.03 BULLET j175 Bullet: 100 magic
+      3.10- 5.03 BULLET j176 Bullet: 100 magic
+      5.00- 5.03 BULLET j170 : 250 magic
+      6.33- 7.60 SPFX 5032
+      6.50- 9.03 CANCEL
+* a3008  ~5.30s
+      0.63- 0.77 BULLET j180 Bullet: 160 magic / 100 magic
+      0.63- 0.77 BULLET j183 : 160 magic / 100 magic
+      0.63- 0.77 BULLET j185 : 160 magic / 100 magic
+      2.47- 3.00 SPFX 5031
+      2.77- 5.30 CANCEL
+* a3009  ~6.37s
+      0.73- 0.80 BULLET j190 Bullet: 100 magic
+      0.90- 0.97 BULLET j191 : 100 magic
+      1.07- 1.13 BULLET j192 : 100 magic
+      1.23- 1.30 BULLET j193 : 100 magic
+      1.40- 1.47 BULLET j194 : 100 magic
+      1.57- 1.63 BULLET j195 : 100 magic
+      1.73- 1.80 BULLET j196 : 100 magic
+      1.90- 1.97 BULLET j197 : 100 magic
+      3.60- 4.87 SPFX 5032
+      3.83- 6.37 CANCEL
+* a3013  ~6.27s
+      0.90- 1.47 HIT j261 : 100 physical + 55 magic
+      1.50- 2.03 HIT j261 : 100 physical + 55 magic
+      2.07- 2.60 HIT j261 : 100 physical + 55 magic
+      3.17- 6.13 CANCEL
+* a3014  ~6.37s
+      1.03- 2.90 HIT j260 : 100 physical + 100 magic
+      3.17- 6.13 CANCEL
+* a3015  ~5.53s
+      0.00- 2.20 SPFX 13390
+      0.60- 0.70 BULLET j250 Bullet: 100 magic
+      0.77- 0.87 BULLET j250 Bullet: 100 magic
+      0.93- 1.03 BULLET j250 Bullet: 100 magic
+      1.93- 3.20 SPFX 5032
+      2.10- 5.53 CANCEL
+* a3016  ~5.67s
+      3.17- 3.27 SPFX 5027
+      3.20- 5.67 CANCEL
+* a3017  ~6.20s
+      0.03- 0.10 SPFX 14372
+      2.77- 6.20 CANCEL
+* a3018  ~5.80s
+      0.77- 1.33 HIT j262 : 100 physical + 55 magic
+      1.37- 1.90 HIT j262 : 100 physical + 55 magic
+      1.93- 2.40 HIT j262 : 100 physical + 55 magic
+      2.83- 5.80 CANCEL
+* a3019  ~6.37s
+      1.03- 3.00 HIT j260 : 100 physical + 100 magic
+      3.17- 6.13 CANCEL
+* a3030  ~9.17s
+      0.00-99.00 SPFX 5034
+      0.97- 1.07 HIT j800 : 1 magic
+      1.60- 1.70 SPFX 14575
+      5.93-99.00 SPFX 14590
+      6.03- 8.57 CANCEL
+* a3031  ~9.17s
+      0.00-99.00 SPFX 5034
+      0.97- 1.07 HIT j800 : 1 magic
+      1.60- 1.70 SPFX 14580
+      5.93-99.00 SPFX 14590
+      6.03- 8.57 CANCEL
+* a3032  ~9.17s
+      0.00-99.00 SPFX 5034
+      0.03- 0.13 SPFX 14585
+      0.97- 1.07 HIT j800 : 1 magic
+      3.57- 3.67 SPFX 14586
+      5.93-99.00 SPFX 14590
+      6.03- 8.57 CANCEL
+* a3033  ~9.17s
+      0.00-99.00 SPFX 5034
+      0.97- 1.07 HIT j800 : 1 magic
+      1.77- 1.87 SPFX 14595
+      5.93-99.00 SPFX 14590
+      6.03- 8.57 CANCEL
+  a3034  ~6.60s
+  a5000  ~4.03s
+      0.67- 4.03 CANCEL
+  a5001  ~4.03s
+      0.67- 4.03 CANCEL
+  a5002  ~4.23s
+      0.87- 4.23 CANCEL
+  a5003  ~4.23s
+      0.87- 4.23 CANCEL
+* a6001  ~5.60s
+      0.00- 3.83 SPFX 13390
+      2.23- 5.60 CANCEL
+  a6002  ~5.60s
+      0.00- 3.83 SPFX 13390
+      2.23- 5.60 CANCEL
+  a6003  ~5.60s
+      0.00- 3.83 SPFX 13390
+      2.23- 5.60 CANCEL
+  a7000  ~4.23s
+  a7400  ~0.60s
+      1.10-99.00 CANCEL
+  a8030  ~3.83s
+      0.40- 3.83 CANCEL
+  a8031  ~3.83s
+      0.40- 3.83 CANCEL
+  a8032  ~3.83s
+      0.40- 3.83 CANCEL
+  a8033  ~3.83s
+      0.40- 3.83 CANCEL
+  a8034  ~3.83s
+      0.40- 3.83 CANCEL
+  a8035  ~3.83s
+      0.40- 3.83 CANCEL
+  a8036  ~3.83s
+      0.40- 3.83 CANCEL
+  a8037  ~3.83s
+      0.40- 3.83 CANCEL
+  a8040  ~4.23s
+      0.80- 4.23 CANCEL
+  a8041  ~4.23s
+      0.80- 4.23 CANCEL
+  a8042  ~4.23s
+      0.80- 4.23 CANCEL
+  a8043  ~4.23s
+      0.80- 4.23 CANCEL
+  a8044  ~4.23s
+      0.80- 4.23 CANCEL
+  a8045  ~4.23s
+      0.80- 4.23 CANCEL
+  a8046  ~4.23s
+      0.80- 4.23 CANCEL
+  a8047  ~4.23s
+      0.80- 4.23 CANCEL
+  a8050  ~4.60s
+      1.17- 4.60 CANCEL
+  a8051  ~4.60s
+      1.17- 4.60 CANCEL
+  a8052  ~4.60s
+      1.17- 4.60 CANCEL
+  a8053  ~4.60s
+      1.17- 4.60 CANCEL
+  a8054  ~4.60s
+      1.17- 4.60 CANCEL
+  a8055  ~4.60s
+      1.17- 4.60 CANCEL
+  a8056  ~4.60s
+      1.17- 4.60 CANCEL
+  a8057  ~4.60s
+      1.17- 4.60 CANCEL
+  a8100  ~14.47s
+      0.00- 2.83 SPFX 35
+      3.00- 4.40 CANCEL
+  a8101  ~14.47s
+      0.00- 3.33 SPFX 35
+      3.33- 5.17 CANCEL
+  a8110  ~14.47s
+      0.00- 2.00 SPFX 35
+      2.00- 3.63 CANCEL
+  a8120  ~14.47s
+      1.17- 2.40 CANCEL
+  a8121  ~14.47s
+      1.17- 2.40 CANCEL
+  a8130  ~14.47s
+      0.00- 3.00 SPFX 35
+      3.00- 4.40 CANCEL
+  a8140  ~14.47s
+      1.17- 2.57 CANCEL
+  a8141  ~14.47s
+      1.17- 2.57 CANCEL
+  a8142  ~14.47s
+      1.17- 2.57 CANCEL
+  a8143  ~14.47s
+      1.17- 2.57 CANCEL
+  a8700  ~5.17s
+      0.00- 1.00 SPFX 41
+      0.00- 2.67 SPFX 36
+      0.00-99.00 SPFX 50
+      0.00-99.00 SPFX 40
+      3.63- 4.13 CANCEL
+  a9000  ~0.10s
+  a9200  ~0.00s
+  a9210  ~0.00s
+  a9400  ~0.00s
+  a9401  ~0.00s
+  a9402  ~0.00s
+  a9410  ~0.00s
+  a9411  ~0.00s
+  a9412  ~0.00s
+  a9420  ~0.00s
+  a9421  ~0.00s
+  a9422  ~0.00s
+  a9430  ~0.00s
+  a9431  ~0.00s
+  a9432  ~0.00s
+  a9440  ~0.00s
+  a9441  ~0.00s
+  a9442  ~0.00s
+  a9450  ~0.00s
+  a9451  ~0.00s
+  a9452  ~0.00s
+  a9460  ~0.00s
+  a9461  ~0.00s
+  a9462  ~0.00s
+  a9470  ~0.00s
+  a9471  ~0.00s
+  a9472  ~0.00s
+  a9480  ~0.00s
+  a9481  ~0.00s
+  a9482  ~0.00s
+  a9500  ~0.00s
+  a10000  ~6.83s
+  a10001  ~0.23s
+  a11060  ~6.00s
+      0.00- 3.50 SPFX 441
+      5.67- 6.00 CANCEL
+  a11061  ~8.10s
+  a11070  ~6.63s
+      0.00- 2.83 SPFX 441
+      5.10- 6.50 CANCEL
+  a11071  ~4.90s
+* a20000  ~19.30s
+  a20005  ~10.23s
+      0.00- 4.20 SPFX 13390
+      4.17- 6.10 BULLET j175 Bullet: 100 magic
+      4.17- 6.10 BULLET j176 Bullet: 100 magic
+      6.07- 6.10 BULLET j170 : 250 magic
+      7.47- 8.73 SPFX 5032
+      7.67-10.20 CANCEL
+  a41000  ~0.00s
+  a41001  ~0.00s
+  a41002  ~0.00s
+
+Animation ids in the AI scripts that this character does not have: 3004 3010 3011 3026 3029

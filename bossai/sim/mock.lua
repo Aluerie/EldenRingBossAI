@@ -24,7 +24,7 @@ local function u()
   return (((K * mult[calls % 16 + 1] * 61 + calls * 37) % NN) + 0.5) / NN
 end
 local function rint(a, b) if not b then a, b = 0, a end; a = math.floor(a); b = math.floor(b); if b <= a then return a end; return a + math.floor(u() * (b - a + 1)) end
-local base = {AI_DIR_TYPE_F=0, AI_DIR_TYPE_R=90, AI_DIR_TYPE_B=180, AI_DIR_TYPE_L=-90}
+local base = {AI_DIR_TYPE_F=0, AI_DIR_TYPE_R=90, AI_DIR_TYPE_B=180, AI_DIR_TYPE_L=-90, AI_DIR_TYPE_FR=45, AI_DIR_TYPE_FL=-45, AI_DIR_TYPE_BR=135, AI_DIR_TYPE_BL=-135}
 local function inside(d, w, mx)
   local diff = math.abs(((cfg.ang or 0) - (base[d] or 0) + 180) % 360 - 180)
   return diff <= w / 2 and (not mx or cfg.d <= mx)

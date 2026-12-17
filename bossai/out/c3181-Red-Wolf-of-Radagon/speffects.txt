@@ -1,0 +1,63 @@
+id	name
+31	Behavior - Counter Frames
+33
+35
+36
+40
+41
+46
+50
+54
+55
+89	HKS - Unk Toughness Increase
+98	HKS - Unk Is Jump Attacking
+441
+1000
+3000	[Item] Full Heal
+4301	Enemy: Fade After Death (Boss)
+4421
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5080
+5081	PLAN_SP_EFFECT_INITIAL_STANDBY
+5091
+5092
+5111	PLAN_SP_EFFECT_ANIME_COLLECTSLEEPING
+5262	Enemy: Golden Eyes Chance (1%)
+5360	No Stag
+5851
+5855
+5980
+5990
+6000	Enemy - Pushed by Rolls
+6001
+6002
+6003
+6992	PLAN_SP_EFFECT_TRUNK_COLLAPSE
+7060	Area Scaling - Tier 07 (Liurnia / Caria Manor / Academy)
+7090	Area Scaling - Tier 10 (Mt. Gelmir / Capital Outskirts / Nokron)
+7130	Area Scaling - Tier 14 (Moonlight Altar / Leyndell Sewers)
+7160	Area Scaling - Tier 17 (Consecrated Snowfield)
+9910
+16902
+16903
+16904
+16905
+16940
+16941
+16942
+30050	NPC: Cure Sleep
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90301
+90400
+95000
+95010
+95020

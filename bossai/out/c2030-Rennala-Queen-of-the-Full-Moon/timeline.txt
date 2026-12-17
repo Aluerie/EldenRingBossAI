@@ -1,0 +1,63 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~62.33s
+      0.00-99.00 CANCEL
+      0.27- 0.37 BULLET j150 : no damage
+      0.30- 0.37 SPFX 14350
+     18.73-18.83 SPFX 5026
+* a3001  ~62.33s
+      0.00-99.00 CANCEL
+      5.13- 5.23 SPFX 5028
+      5.40- 5.50 SPFX 5029
+      5.77- 5.87 SPFX 14378
+  a3010  ~62.33s
+      3.77- 4.67 SPFX 14359
+      3.77-10.40 SPFX 14358
+      5.67- 5.77 SPFX 14579
+      5.80-13.33 SPFX 5401 Animation Offset +1m - Generic
+* a3011  ~62.33s
+      0.00- 7.47 SPFX 5400
+      0.00-99.00 SPFX 5852
+      2.23- 2.27 SPFX 14387
+      2.23- 2.33 BULLET j140 Bullet: 280 magic
+  a5000  ~62.33s
+  a5001  ~62.33s
+  a5002  ~62.33s
+  a5003  ~62.33s
+  a9000  ~0.10s
+  a9500  ~0.00s
+  a10000  ~3.43s
+  a10001  ~0.00s
+  a12020  ~62.33s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 0.03 SPFX 5855
+      0.00- 3.87 SPFX 5401 Animation Offset +1m - Generic
+      0.00- 4.07 SPFX 14358
+      0.00- 4.07 SPFX 14360
+      0.00-99.00 SPFX 54
+      4.27- 5.30 SPFX 5950
+* a20001  ~62.33s  (events imported from a3010)
+      3.77- 4.67 SPFX 14359
+      3.77-10.40 SPFX 14358
+      5.67- 5.77 SPFX 14579
+      5.80-13.33 SPFX 5401 Animation Offset +1m - Generic
+  a20010  ~1.67s
+  a20011  ~1.27s
+  a20025  ~7.83s
+  a30000  ~62.33s
+      0.00- 3.87 SPFX 5401 Animation Offset +1m - Generic
+      0.00- 4.07 SPFX 14358
+      0.00- 4.07 SPFX 14360
+      0.00-99.00 SPFX 5851
+  a30010  ~3.77s
+  a30011  ~0.33s
+  a30025  ~0.33s
+  a41000  ~0.00s
+  a41001  ~0.00s
+  a41002  ~0.00s
+  a41600  ~0.00s
+  a001_9000  ~0.10s
+  a001_9500  ~0.00s

@@ -1,0 +1,342 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~5.23s
+      0.70- 0.93 HIT j100 : 160 physical
+      1.27- 1.50 HIT j101 : 180 physical
+      1.90- 1.93 SPFX 5027
+      1.90-99.00 CANCEL
+      1.93- 1.97 SPFX 5027
+      1.97- 2.00 SPFX 5027
+      2.00- 2.03 SPFX 5027
+      2.47- 2.73 HIT j102 : 220 physical
+* a3001  ~3.43s
+      0.00- 1.60 HIT j900 : 0
+      0.77- 1.30 SPFX 46
+      1.33- 1.57 HIT j110 : 280 physical
+      3.20-99.00 CANCEL
+* a3002  ~4.00s
+      0.00- 2.33 HIT j900 : 0
+      0.90- 1.13 HIT j120 : 240 physical
+      2.00- 2.03 SPFX 5028
+      2.00-99.00 CANCEL
+      2.03- 2.07 SPFX 5028
+      2.07- 2.10 SPFX 5028
+      2.10- 2.13 SPFX 5028
+* a3003  ~4.70s
+      0.00- 3.87 HIT j900 : 0
+      1.30- 1.50 HIT j210 Sword: 220 physical
+      2.50- 2.73 HIT j211 Sword: 240 physical
+      3.70- 3.73 SPFX 5030
+      3.70-99.00 CANCEL
+      3.73- 3.77 SPFX 5030
+      3.77- 3.80 SPFX 5030
+      3.80- 3.83 SPFX 5030
+      3.83- 3.87 SPFX 5030
+* a3004  ~2.13s
+      0.77- 1.00 HIT j130 : 200 physical
+      1.60-99.00 CANCEL
+* a3005  ~2.67s
+      0.00- 1.10 HIT j900 : 0
+      0.73- 1.03 HIT j140 : 220 physical
+      1.30-99.00 CANCEL
+      1.47- 1.50 SPFX 5029
+      1.50- 1.53 SPFX 5029
+      1.53- 1.57 SPFX 5029
+      1.57- 1.60 SPFX 5029
+      1.60- 1.63 SPFX 5029
+* a3006  ~7.53s
+      0.00- 5.80 HIT j900 : 0
+      0.80- 1.03 HIT j130 : 200 physical
+      1.80- 2.07 HIT j130 : 200 physical
+      2.40- 2.67 HIT j130 : 200 physical
+      3.50- 3.73 HIT j130 : 200 physical
+      6.17-99.00 CANCEL
+* a3007  ~3.97s
+      0.00- 2.00 HIT j900 : 0
+      1.70- 1.83 HIT j220 Sword: 240 physical
+      2.70-99.00 CANCEL
+* a3008  ~3.07s
+      0.00- 2.10 HIT j900 : 0
+      1.20- 1.37 HIT j230 Sword: 220 physical
+      2.60- 2.63 SPFX 5030
+      2.63- 2.67 SPFX 5030
+      2.67- 2.70 SPFX 5030
+      2.67-99.00 CANCEL
+      2.70- 2.73 SPFX 5030
+      2.73- 2.77 SPFX 5030
+* a3009  ~3.43s
+      0.00- 1.70 HIT j900 : 0
+      1.13- 1.37 HIT j120 : 240 physical
+      2.27-99.00 CANCEL
+* a3010  ~1.47s
+      0.00-99.00 HIT j900 : 0
+      1.03-99.00 CANCEL
+* a3011  ~2.30s
+      0.00-99.00 HIT j900 : 0
+      0.33- 0.43 BULLET j500 Glintblade: 140 magic
+      1.10- 1.13 SPFX 5031
+      1.10-99.00 CANCEL
+      1.13- 1.17 SPFX 5031
+      1.17- 1.20 SPFX 5031
+      1.20- 1.23 SPFX 5031
+* a3012  ~2.30s
+      0.00-99.00 HIT j900 : 0
+      0.33- 0.43 BULLET j500 Glintblade: 140 magic
+      1.10- 1.13 SPFX 5031
+      1.10-99.00 CANCEL
+      1.13- 1.17 SPFX 5031
+      1.17- 1.20 SPFX 5031
+      1.20- 1.23 SPFX 5031
+* a3013  ~2.70s
+      0.00-99.00 HIT j900 : 0
+      1.07- 1.10 SPFX 5032
+      1.07-99.00 CANCEL
+      1.10- 1.13 SPFX 5032
+      1.13- 1.17 SPFX 5032
+      1.17- 1.20 SPFX 5032
+      1.20- 1.23 SPFX 5032
+* a3014  ~2.70s
+      0.00-99.00 HIT j900 : 0
+      1.07- 1.10 SPFX 5032
+      1.07-99.00 CANCEL
+      1.10- 1.13 SPFX 5032
+      1.13- 1.17 SPFX 5032
+      1.17- 1.20 SPFX 5032
+      1.20- 1.23 SPFX 5032
+* a3015  ~4.37s
+      0.00-99.00 HIT j900 : 0
+      1.37- 1.40 BULLET j500 Glintblade: 140 magic
+      1.50- 1.53 BULLET j500 Glintblade: 140 magic
+      1.63- 1.67 BULLET j500 Glintblade: 140 magic
+      1.93- 1.97 SPFX 5025
+      1.93-99.00 CANCEL
+      1.97- 2.00 SPFX 5025
+      2.00- 2.03 SPFX 5025
+      2.03- 2.07 SPFX 5025
+* a3016  ~4.37s
+      0.00-99.00 HIT j900 : 0
+      1.37- 1.40 BULLET j500 Glintblade: 140 magic
+      1.50- 1.53 BULLET j500 Glintblade: 140 magic
+      1.63- 1.67 BULLET j500 Glintblade: 140 magic
+      2.07- 2.10 SPFX 5026
+      2.07-99.00 CANCEL
+      2.10- 2.13 SPFX 5026
+      2.13- 2.17 SPFX 5026
+      2.17- 2.20 SPFX 5026
+* a3017  ~4.70s
+      0.00- 3.77 HIT j900 : 0
+      2.20- 2.57 BULLET j510 Comet: 280 magic
+      4.10-99.00 CANCEL
+* a3018  ~6.63s
+      0.00-99.00 SPFX 16942
+      3.23- 3.33 BULLET j800 : no damage
+      3.23- 3.60 BULLET j520 Howl: no damage
+      3.23-99.00 SPFX 16905
+* a3019  ~3.53s
+      0.00-99.00 HIT j900 : 0
+      1.37- 1.53 HIT j200 Sword: 240 physical
+      1.60-99.00 CANCEL
+* a3020  ~3.17s
+      0.00-99.00 HIT j900 : 0
+      0.67- 1.27 SPFX 46
+      1.17- 1.27 HIT j202 Sword: 260 physical
+      2.77-99.00 CANCEL
+* a3021  ~3.77s
+      0.00-99.00 HIT j900 : 0
+      1.53- 1.93 HIT j240 Sword: 280 physical
+      3.50-99.00 CANCEL
+* a3022  ~4.33s
+      0.00-99.00 HIT j900 : 0
+      2.43- 2.63 HIT j250 Sword High Jump: 320 physical
+      4.33-99.00 CANCEL
+* a3023  ~3.07s
+      0.00-99.00 HIT j900 : 0
+      0.77- 1.17 HIT j201 Sword: 220 physical
+      1.17-99.00 CANCEL
+      2.07- 2.10 SPFX 5029
+      2.10- 2.13 SPFX 5029
+      2.13- 2.17 SPFX 5029
+      2.17- 2.20 SPFX 5029
+      2.20- 2.23 SPFX 5029
+  a5000  ~0.67s
+      0.00-99.00 HIT j900 : 0
+      0.50-99.00 CANCEL
+  a5001  ~0.67s
+      0.00-99.00 HIT j900 : 0
+      0.50-99.00 CANCEL
+  a5002  ~1.33s
+      0.00-99.00 HIT j900 : 0
+      1.07-99.00 CANCEL
+  a5003  ~1.37s
+      0.00-99.00 HIT j900 : 0
+      1.07-99.00 CANCEL
+  a5010  ~1.30s
+      0.00-99.00 HIT j900 : 0
+      0.83-99.00 CANCEL
+  a5011  ~1.37s
+      0.00-99.00 HIT j900 : 0
+      0.83-99.00 CANCEL
+  a5012  ~2.07s
+      0.00-99.00 HIT j900 : 0
+      1.67-99.00 CANCEL
+  a5013  ~2.07s
+      0.00-99.00 HIT j900 : 0
+      1.67-99.00 CANCEL
+* a6000  ~2.43s
+      0.00-99.00 HIT j900 : 0
+      1.33- 1.37 SPFX 5030
+      1.33-99.00 CANCEL
+      1.37- 1.40 SPFX 5030
+      1.40- 1.43 SPFX 5030
+      1.43- 1.47 SPFX 5030
+* a6001  ~1.47s
+      0.00-99.00 HIT j900 : 0
+      1.03- 1.07 SPFX 5030
+      1.03-99.00 CANCEL
+      1.07- 1.10 SPFX 5030
+      1.10- 1.13 SPFX 5030
+      1.13- 1.17 SPFX 5030
+      1.17- 1.20 SPFX 5030
+* a6002  ~2.30s
+      0.00-99.00 HIT j900 : 0
+      0.33- 0.43 BULLET j500 Glintblade: 140 magic
+      1.10- 1.13 SPFX 5031
+      1.10-99.00 CANCEL
+      1.13- 1.17 SPFX 5031
+      1.17- 1.20 SPFX 5031
+      1.20- 1.23 SPFX 5031
+* a6003  ~2.30s
+      0.00-99.00 HIT j900 : 0
+      0.33- 0.43 BULLET j500 Glintblade: 140 magic
+      1.10- 1.13 SPFX 5031
+      1.10-99.00 CANCEL
+      1.13- 1.17 SPFX 5031
+      1.17- 1.20 SPFX 5031
+      1.20- 1.23 SPFX 5031
+  a6100  ~1.50s
+      0.00-99.00 HIT j900 : 0
+      0.17- 0.90 SPFX 89 HKS - Unk Toughness Increase
+      1.30-99.00 CANCEL
+  a7000  ~5.67s
+      0.00-99.00 HIT j900 : 0
+  a7100  ~1.23s
+  a7400  ~1.07s
+      0.73-99.00 CANCEL
+  a7401  ~2.50s
+      1.67- 2.50 CANCEL
+  a7430  ~7.97s
+      0.67- 1.50 CANCEL
+  a7600  ~3.47s
+  a8040  ~1.33s
+      0.80-99.00 CANCEL
+  a8041  ~1.30s  (events imported from a8040)
+  a8042  ~1.30s  (events imported from a8040)
+  a8043  ~1.30s  (events imported from a8040)
+  a8044  ~1.30s  (events imported from a8040)
+  a8045  ~1.17s
+      0.80-99.00 CANCEL
+  a8046  ~1.47s
+      0.80-99.00 CANCEL
+  a8047  ~1.47s
+      0.80-99.00 CANCEL
+  a8050  ~1.23s
+      1.37-99.00 CANCEL
+  a8051  ~1.17s  (events imported from a8050)
+  a8052  ~1.17s  (events imported from a8050)
+  a8053  ~1.17s  (events imported from a8050)
+  a8054  ~1.17s  (events imported from a8050)
+  a8055  ~1.90s
+      1.03-99.00 CANCEL
+  a8056  ~1.77s
+      1.23-99.00 CANCEL
+  a8057  ~1.83s
+      1.47-99.00 CANCEL
+  a8100  ~2.33s
+      0.00- 2.33 SPFX 35
+      2.27-99.00 CANCEL
+  a8140  ~1.60s
+      1.47-99.00 CANCEL
+  a8150  ~1.40s
+      0.27- 1.40 SPFX 98 HKS - Unk Is Jump Attacking
+  a8190  ~0.10s
+      0.33-99.00 CANCEL
+  a8191  ~0.10s
+      0.33-99.00 CANCEL
+  a8300  ~1.50s
+      0.00-99.00 SPFX 55
+      1.10-99.00 CANCEL
+  a8700  ~4.80s
+      0.00- 1.37 SPFX 41
+      0.00-99.00 SPFX 50
+      1.10- 3.33 SPFX 36
+      3.90- 4.80 CANCEL
+  a9000  ~0.10s
+  a9210  ~0.00s
+  a9430  ~0.00s  (events imported from a9500)
+  a9431  ~0.00s  (events imported from a9500)
+  a9432  ~0.00s  (events imported from a9500)
+  a9440  ~0.00s  (events imported from a9500)
+  a9441  ~0.00s  (events imported from a9500)
+  a9442  ~0.00s  (events imported from a9500)
+  a9450  ~0.00s  (events imported from a9500)
+  a9451  ~0.00s  (events imported from a9500)
+  a9452  ~0.00s  (events imported from a9500)
+  a9460  ~0.00s  (events imported from a9500)
+  a9461  ~0.00s  (events imported from a9500)
+  a9462  ~0.00s  (events imported from a9500)
+  a9470  ~0.00s  (events imported from a9500)
+  a9471  ~0.00s  (events imported from a9500)
+  a9472  ~0.00s  (events imported from a9500)
+  a9480  ~0.00s  (events imported from a9500)
+  a9481  ~0.00s  (events imported from a9500)
+  a9482  ~0.00s  (events imported from a9500)
+  a9500  ~0.00s
+  a10000  ~5.67s
+  a10001  ~0.13s
+  a10010  ~5.47s
+  a10030  ~2.93s
+  a10040  ~3.37s
+  a11050  ~7.00s
+      0.00- 3.00 SPFX 441
+      5.87- 6.73 CANCEL
+  a11051  ~2.90s
+  a11060  ~7.00s
+      0.00- 3.00 SPFX 441
+      6.00- 6.87 CANCEL
+  a11061  ~4.90s
+  a12020  ~5.10s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 0.03 SPFX 5855
+      0.00-99.00 SPFX 54
+      3.33-99.00 CANCEL
+  a14100  ~0.33s
+      0.00-99.00 SPFX 54
+      0.00-99.00 SPFX 40
+      0.00-99.00 SPFX 90301
+      0.00-99.00 SPFX 5111 PLAN_SP_EFFECT_ANIME_COLLECTSLEEPING
+      0.00-99.00 SPFX 4421
+      0.00-99.00 SPFX 33
+      0.00-99.00 SPFX 5990
+  a14102  ~6.67s
+      0.00- 1.20 SPFX 33
+      0.00- 1.20 SPFX 5990
+      0.00-99.00 SPFX 54
+      0.00-99.00 SPFX 40
+      4.90-99.00 CANCEL
+  a14110  ~3.57s
+  a20001  ~1.40s
+      0.00-99.00 HIT j900 : 0
+  a20002  ~1.57s
+  a20011  ~1.40s
+      0.00-99.00 HIT j900 : 0
+  a20012  ~1.57s
+  a20020  ~6.63s
+  a30001  ~0.00s
+      0.00-99.00 SPFX 5080
+  a30002  ~0.40s
+      0.00-99.00 SPFX 5080
+  a30020  ~0.23s
+      0.00-99.00 SPFX 5080

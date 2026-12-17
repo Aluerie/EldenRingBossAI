@@ -533,3 +533,78 @@ speffect:473000_battle:5034,follow-up point of the dashing slash a3015
 speffect:473000_battle:5035,follow-up point of the far lunge a3018
 speffect:473000_battle:5036,follow-up point of the far lunge a3019
 speffect:220000_battle:5033,"near the end of most attacks: he picks a new action at once"
+speffect:475000_battle:5025,"follow-up point of the wind steps (a3014, a3032, a3033, a3038) and a11070"
+speffect:475000_battle:5026,"follow-up point of the whirlwind (a3029, a3030)"
+speffect:475000_battle:5027,"follow-up point of the leap (a6002, a6003)"
+speffect:475000_battle:5028,follow-up point of the sweeping breath (a3015)
+speffect:475000_battle:5029,follow-up point of the lunging swings' second part (a3004 and a3005)
+speffect:475000_battle:5030,"watched for, but no animation of his sends it"
+speffect:475000_battle:5031,follow-up point of the arm swing and breath (a3012)
+speffect:475000_battle:5032,follow-up point of the axe swing (a3000)
+speffect:475000_battle:14750,phase 2 is on: the dragon head
+speffect:475000_battle:14767,follow-up point of his phase 2 entrance (a20011)
+speffect:475000_battle:14790,"he stands in the first area of an out-of-reach pair (map event)"
+speffect:475000_battle:14792,you stand in the other area of the first pair
+speffect:475000_battle:14794,"he stands in the first area of the second out-of-reach pair (map event)"
+speffect:475000_battle:14796,you stand in the other area of the second pair
+timer:475000_battle:0,"the whirlwind and the out-of-reach moves wait: 10 s at the start, 15 s after A30 or A31"
+named:475000_battle:CantMoveErea,1 while you are out of his reach (14790 with 14792 or 14794 with 14796)
+named:475000_battle:c4750_stormflag,1 once timer 0 has been started for the start of the fight
+named:475000_battle:_stormtimer,"copy of timer 0, for debugging; never read"
+named:475000_battle:_eventno,"copy of the event request, for debugging; never read"
+named:475000_battle:___________,"separator for debugging; never read"
+named:475000_battle:____________,"separator for debugging; never read"
+speffect:203000_battle:5025,"watched for, but never read, and no animation of hers sends it"
+speffect:203000_battle:5026,the song (a3000) ends: starts timer 0
+speffect:203000_battle:5030,"read, but no animation of hers sends it"
+speffect:203000_battle:14356,a singing scholar stood her up: her next action is the rising burst
+speffect:203000_battle:14357,her barrier is broken
+speffect:203000_battle:14358,she lies on the floor after the fall
+speffect:203000_battle:14359,she has fallen once: the song can come
+timer:203000_battle:0,40 s after the song
+named:203000_battle:Dist_BackStep,never read
+named:203000_battle:Dist_SideStep,never read
+speffect:203100_battle:5025,"watched for, but never read"
+speffect:203100_battle:5026,"the comet's follow-up, but no animation of hers sends it"
+speffect:203100_battle:5027,follow-up point of a3016: a3017 comes next
+speffect:203100_battle:5028,"the swings' follow-up, but no animation of hers sends it"
+speffect:203100_battle:5031,right after the three bursting shots (a3008)
+speffect:203100_battle:5032,right after a shot or the leap back
+speffect:203100_battle:5033,"follow-up point of a3001 and a3002"
+speffect:203100_battle:5034,she is summoning
+speffect:203100_battle:14586,"the troll's summon (a3032), 3.6 s in: she warps"
+speffect:203100_battle:14590,a summon is fighting: she doesn't attack
+number:203100_battle:1,1 once the fight's first action is picked
+timer:203100_battle:0,the swings right after a shot wait 10 s
+timer:203100_battle:1,the leap back when hit waits 10 s
+timer:203100_battle:2,15 s between summons
+named:203100_battle:BackStepFlg,1 once she has stepped back (SA43) while a summon fights
+named:203100_battle:MoonPosibleFlg,1 when there is ground 2 m around her in all eight directions: the moon (SA5) can come
+named:203100_battle:Warp_Cnt,counts her teleports; never used
+named:203100_battle:Dist_BackStep,never read
+named:203100_battle:Dist_SideStep,never read
+speffect:318100_battle:5025,follow-up point of the glintblade dash a3015
+speffect:318100_battle:5026,follow-up point of the glintblade dash a3016
+speffect:318100_battle:5027,follow-up point of the three-hit combo (a3000)
+speffect:318100_battle:5028,follow-up point of the charge (a3002)
+speffect:318100_battle:5029,"follow-up point of the lunge (a3005) and a3023, where the sword combo stops"
+speffect:318100_battle:5030,"follow-up point of the sword slashes (a3003), the slash and dash (a3008) and the leaps (a6000, a6001)"
+speffect:318100_battle:5031,"follow-up point of the side leaps (a6002, a6003)"
+speffect:318100_battle:5032,"follow-up point of the side dashes (a3013, a3014)"
+speffect:318100_battle:6992,"you are knocked down; the script never watches for it, so never reads it"
+speffect:318100_battle:16902,he has the sword (from his NpcParam row)
+speffect:318100_battle:16903,he walks sideways (a2002 or a2003)
+speffect:318100_battle:16904,"would bring the howl, but nothing gives it"
+speffect:318100_battle:16940,"would bring the howl, but nothing gives it"
+speffect:318100_battle:16941,"would bring the howl, but nothing gives it"
+number:318100_battle:1,1 after the howl; never read
+number:318100_battle:2,1 once he has circled you (A23)
+number:318100_battle:3,1 once he has used two dashes and a high jump (A9)
+named:203100_battle:ExistMeshOnLine_SELF_F,"how far the ground goes ahead of her, for the troll's warp: it goes toward a side with 8 m of ground"
+named:203100_battle:ExistMeshOnLine_SELF_FL,"how far the ground goes ahead-left of her, for the troll's warp"
+named:203100_battle:ExistMeshOnLine_SELF_FR,"how far the ground goes ahead-right of her, for the troll's warp"
+named:203100_battle:ExistMeshOnLine_SELF_L,"how far the ground goes to her left, for the troll's warp"
+named:203100_battle:ExistMeshOnLine_SELF_R,"how far the ground goes to her right, for the troll's warp"
+named:203100_battle:ExistMeshOnLine_SELF_B,"how far the ground goes behind her, measured for the troll's warp but never read"
+named:203100_battle:ExistMeshOnLine_SELF_BL,"how far the ground goes behind-left of her, for the troll's warp"
+named:203100_battle:ExistMeshOnLine_SELF_BR,"how far the ground goes behind-right of her, for the troll's warp"

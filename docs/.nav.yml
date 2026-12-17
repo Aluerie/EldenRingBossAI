@@ -5,6 +5,8 @@ nav:
   # In the order of the remembrance and legend routes; the "Other" sections go alphabetically.
   - "Base Game Remembrances":
     - "Margit.md"
+    - "Godrick.md"
+    - "Rennala.md"
     - "Starscourge Radahn.md"
     - "Morgott.md"
     - "Godskin Noble.md"
@@ -16,6 +18,8 @@ nav:
     - "Malenia.md"
     - "Astel.md"
     - "Royal Knight Loretta.md"
+  - "Base Game: Other Bosses":
+    - "Red Wolf of Radagon.md"
   - "DLC Legends":
     - "Rellana.md"
     - "Messmer.md"

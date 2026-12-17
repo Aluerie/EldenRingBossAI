@@ -1,0 +1,24 @@
+judge,behavior,kind,name,damage,type,stamina,poise,stagger,blockable,grab,hits,speffects,note
+100,231810100,attack,,160 physical,Standard,60,10,1,yes,,player,,
+101,231810101,attack,,180 physical,Standard,80,10,2,yes,,player,,
+102,231810102,attack,,220 physical,Standard,100,10,3,yes,,player,,
+110,231810110,attack,,280 physical,Standard,140,25,7,yes,,player,,
+120,231810120,attack,,240 physical,Standard,120,25,3,yes,,player,,
+130,231810130,attack,,200 physical,Standard,120,10,3,yes,,player,,
+140,231810140,attack,,220 physical,Standard,120,10,2,yes,,player,,
+200,231810200,attack,Sword,240 physical,Standard,120,20,2,yes,,player,,
+201,231810201,attack,Sword,220 physical,Standard,120,20,2,yes,,player,,
+202,231810202,attack,Sword,260 physical,Standard,140,40,6,yes,,player,,
+210,231810210,attack,Sword,220 physical,Standard,110,40,2,yes,,player,,
+211,231810211,attack,Sword,240 physical,Standard,120,40,3,yes,,player,,
+220,231810220,attack,Sword,240 physical,Standard,120,20,3,yes,,player,,
+230,231810230,attack,Sword,220 physical,Standard,115,20,2,yes,,player,,
+240,231810240,attack,Sword,280 physical,Standard,160,40,4,yes,,player,,
+250,231810250,attack,Sword High Jump,320 physical,Standard,180,60,10,yes,,player,,
+500,231810500,bullet,Glintblade,140 magic,Standard,60,10,1,yes,,player,,
+501,231810501,bullet,Glintblade,140 magic,Standard,60,10,1,yes,,player,,
+510,231810510,bullet,Comet,280 magic,Standard,120,15,2,yes,,player,,
+520,231810520,bullet,Howl,,,,,,,,,,deals no damage: only a visual or a carrier
+521,231810521,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+800,231810800,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+900,231810900,attack,,0,Strike,0,0,0,yes,,player,,

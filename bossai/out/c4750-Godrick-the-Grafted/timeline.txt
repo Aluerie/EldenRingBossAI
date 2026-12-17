@@ -1,0 +1,301 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~3.13s
+      1.50- 1.63 HIT j100 : 227 physical
+      1.97-99.00 CANCEL
+      1.97-99.00 SPFX 5032
+* a3001  ~5.47s
+      2.47- 2.80 HIT j110 : 259 physical
+      3.00- 3.27 HIT j111 Arm: 200 physical
+      3.43-99.00 CANCEL
+* a3002  ~2.27s
+* a3003  ~6.23s
+      2.47- 2.80 HIT j110 : 259 physical
+      3.17- 3.43 HIT j112 Dragon Arm: 230 physical
+      3.70-99.00 CANCEL
+* a3004  ~4.60s
+      1.53- 1.87 HIT j140 : 200 physical
+      2.00- 2.60 SPFX 5039
+      2.00-99.00 CANCEL
+      2.80- 3.53 SPFX 5029
+* a3005  ~3.30s
+      0.97- 1.27 HIT j150 : 173 physical
+      1.80- 2.10 SPFX 5029
+      1.80-99.00 CANCEL
+* a3006  ~8.57s
+      1.97- 2.30 HIT j610 Attack: 0
+      2.30- 2.50 HIT j160 : 281 physical
+      4.87-99.00 CANCEL
+* a3007  ~3.20s
+      1.30- 1.50 HIT j170 : 227 physical
+      2.83-99.00 CANCEL
+* a3008  ~5.77s
+      2.83- 3.07 HIT j180 : 324 physical
+      5.30-99.00 CANCEL
+* a3009  ~3.40s
+      0.83- 1.63 HIT j610 Attack: 0
+      1.70- 1.93 HIT j190 : 259 physical
+      3.30-99.00 CANCEL
+* a3010  ~3.97s
+      0.97- 1.40 HIT j200 : 200 physical
+      2.93-99.00 CANCEL
+* a3011  ~4.00s
+      0.97- 1.20 HIT j210 : 200 physical
+      2.17- 2.53 HIT j210 : 200 physical
+      3.07-99.00 CANCEL
+* a3012  ~9.80s
+      1.00- 1.10 HIT j225 Dragon Arm: 230 physical
+      1.97- 4.00 BULLET j220 Bullet: 248 fire
+      4.00- 4.40 SPFX 5031
+      4.00-99.00 CANCEL
+* a3013  ~9.43s
+      1.50- 4.00 BULLET j230 Bullet: 248 fire
+      4.33-99.00 CANCEL
+      4.33-99.00 SPFX 5039
+* a3014  ~4.90s
+      1.40- 1.93 SPFX 5025
+      1.40-99.00 CANCEL
+* a3015  ~10.47s
+      2.33- 5.10 BULLET j250 Bullet: 248 fire
+      4.33- 4.37 SPFX 5028
+      4.33-99.00 CANCEL
+      4.37- 4.40 SPFX 5028
+      4.40- 4.43 SPFX 5028
+      4.43- 4.47 SPFX 5028
+* a3016  ~4.93s
+      1.47- 1.63 HIT j260 Dragon Grab: 0
+      3.93-99.00 CANCEL
+* a3017  ~10.37s
+      1.50- 4.00 BULLET j230 Bullet: 248 fire
+      5.40-99.00 CANCEL
+* a3018  ~5.90s
+      1.50- 1.63 HIT j280 Dragon Arm: 230 physical
+      1.60- 1.73 HIT j281 : 230 physical
+      3.70-99.00 CANCEL
+* a3019  ~6.63s
+      0.97- 1.27 HIT j150 : 173 physical
+      1.83- 2.13 SPFX 5029
+      1.83-99.00 CANCEL
+* a3020  ~7.97s
+      1.53- 1.93 HIT j140 : 200 physical
+      2.77- 3.50 SPFX 5029
+      2.77-99.00 CANCEL
+* a3021  ~6.07s
+      2.47- 2.80 HIT j110 : 259 physical
+      3.00- 3.27 HIT j111 Arm: 200 physical
+      3.43-99.00 CANCEL
+* a3022  ~7.00s
+      2.47- 2.80 HIT j110 : 259 physical
+      3.17- 3.43 HIT j112 Dragon Arm: 230 physical
+      3.70-99.00 CANCEL
+* a3023  ~3.93s
+      0.30- 0.70 HIT j330 : 200 physical
+      0.67-99.00 CANCEL
+* a3024  ~5.53s
+      0.60- 0.87 HIT j340 Dragon Arm: 230 physical
+      1.03-99.00 CANCEL
+* a3025  ~4.40s
+      1.73- 1.87 HIT j350 Axe Slam: 259 physical
+      1.83- 1.97 HIT j355 ?: no damage
+      4.37-99.00 CANCEL
+* a3026  ~6.37s
+      0.00- 3.93 BULLET j250 Bullet: 248 fire
+      4.97-99.00 CANCEL
+* a3027  ~7.23s
+      0.73- 1.07 SPFX 14765
+      1.57- 2.23 HIT j370 : 150 physical
+      2.47- 2.80 HIT j371 : 300 physical
+      4.60-99.00 CANCEL
+* a3028  ~7.23s
+      1.60- 1.90 HIT j610 Attack: 0
+      1.87- 2.03 HIT j380 : 345 physical
+      2.00- 2.13 HIT j381 : 290 physical
+      3.37-99.00 CANCEL
+* a3029  ~8.27s
+      0.97- 1.10 BULLET j390 Bullet - Fire Whirlwind: 90 physical + 100 fire
+      0.97- 3.63 BULLET j800 Whirlwind Deflect: no damage
+      1.47- 2.50 HIT j395 : 140 physical + 155 fire
+      1.97- 2.13 BULLET j390 Bullet - Fire Whirlwind: 90 physical + 100 fire
+      2.80- 3.13 SPFX 14762
+      3.43- 3.60 HIT j396 Dragon Arm: 140 physical + 155 fire
+      3.43- 3.60 BULLET j392 Bullet - Fire Whirlwind 2: 140 physical + 155 fire
+      3.43- 4.03 SPFX 9603
+      3.77- 4.10 SPFX 5026
+      3.77-99.00 CANCEL
+* a3030  ~8.27s
+      0.97- 1.13 BULLET j400 Bullet - Whirlwind: 140 physical
+      0.97- 3.77 BULLET j800 Whirlwind Deflect: no damage
+      1.47- 2.50 HIT j405 : 233 physical
+      1.97- 2.13 BULLET j400 Bullet - Whirlwind: 140 physical
+      2.80- 3.10 SPFX 14760
+      3.43- 3.60 HIT j406 Arm: 233 physical
+      3.43- 4.03 SPFX 9602
+      3.47- 3.63 BULLET j402 Bullet - Whirlwind 2: 233 physical
+      3.77- 4.07 SPFX 5026
+      3.77-99.00 CANCEL
+* a3031  ~10.40s
+      2.30- 2.43 HIT j412 Rocks: 256 physical
+      2.33- 2.50 BULLET j416 : no damage
+      2.37- 2.53 BULLET j410 Bullet - Rocks Triple: 256 physical
+      3.33- 3.43 HIT j412 Rocks: 256 physical
+      3.37- 3.53 BULLET j416 : no damage
+      3.40- 3.57 BULLET j410 Bullet - Rocks Triple: 256 physical
+      5.63- 5.77 HIT j415 Rocks: 310 physical
+      5.70- 5.87 BULLET j418 : no damage
+      5.73- 5.90 BULLET j413 Bullet - Rocks Triple: 310 physical
+     10.17-99.00 CANCEL
+* a3032  ~4.90s
+      1.40- 1.93 SPFX 5025
+      1.40-99.00 CANCEL
+* a3033  ~4.90s
+      1.40- 1.93 SPFX 5025
+      1.40-99.00 CANCEL
+* a3034  ~7.23s
+      1.73- 2.00 HIT j260 Dragon Grab: 0
+      3.93-99.00 CANCEL
+* a3035  ~6.10s
+      1.33- 1.50 BULLET j450 Wind Bullet: 258 physical  (only with SpEffect 14770)
+      1.33- 1.50 BULLET j451 Fire Wind Bullet: 80 physical + 240 fire  (only with SpEffect 14771)
+      1.37- 1.43 HIT j455 Wind Bullet Melee: 258 physical
+      1.43-99.00 CANCEL
+      2.03- 2.37 SPFX 14765
+* a3036  ~7.23s
+      0.00- 1.30 HIT j610 Attack: 0
+      1.30- 1.50 HIT j460 After Wind Jump Attack: 346 physical
+      1.40- 1.57 BULLET j462 Bullet - Explosion: 346 fire  (only with SpEffect 14771)
+      1.57- 1.90 SPFX 14765
+      3.60-99.00 CANCEL
+* a3037  ~3.07s
+      1.17- 1.33 HIT j475 Wind Bullet Melee 2: 258 physical
+      1.17- 1.33 BULLET j470 Wind Bullet: 258 physical  (only with SpEffect 14770)
+      1.17- 1.33 BULLET j471 Fire Wind Bullet: 80 physical + 240 fire  (only with SpEffect 14771)
+      1.47- 1.80 SPFX 14765
+      2.57-99.00 CANCEL
+* a3038  ~4.90s
+      1.40- 1.93 SPFX 5025
+      1.40-99.00 CANCEL
+* a3039  ~8.97s
+      0.63- 0.73 HIT j495 : 86 physical + 162 fire
+      0.90- 1.30 HIT j496 : 86 physical + 162 fire
+      1.37- 1.77 HIT j496 : 86 physical + 162 fire
+      1.80- 2.20 HIT j496 : 86 physical + 162 fire
+      2.57- 2.70 HIT j497 : 86 physical + 162 fire
+      2.67- 2.83 BULLET j490 Fire Volcano: 238 fire
+      2.67- 2.83 BULLET j491 Fire Volcano: 238 fire
+      4.97-99.00 CANCEL
+  a4100  ~10.30s
+      4.27- 6.50 BULLET j262 Bullet: 248 fire
+      8.77-99.00 CANCEL
+  a4101  ~10.30s
+      0.00- 2.00 BULLET j521 ?: no damage
+      5.20-99.00 CANCEL
+  a5000  ~1.13s
+      0.67-99.00 CANCEL
+  a5001  ~1.23s
+      0.67-99.00 CANCEL
+  a5002  ~1.30s
+      1.13-99.00 CANCEL
+  a5003  ~1.30s
+      1.13-99.00 CANCEL
+  a6000  ~4.90s  (events imported from a3032)
+      1.40- 1.93 SPFX 5025
+      1.40-99.00 CANCEL
+* a6002  ~8.60s
+      2.00- 2.67 SPFX 5027
+      2.00-99.00 CANCEL
+* a6003  ~8.60s
+      2.00- 2.67 SPFX 5027
+      2.00-99.00 CANCEL
+  a6010  ~4.90s  (events imported from a3014)
+      1.40- 1.93 SPFX 5025
+      1.40-99.00 CANCEL
+  a7000  ~2.50s
+      0.00- 0.17 HIT j610 Attack: 0
+      0.00- 0.33 SPFX 14765
+      0.27- 0.43 HIT j610 Attack: 0
+      0.53- 0.70 HIT j610 Attack: 0
+      0.80- 0.97 HIT j610 Attack: 0
+      1.07- 1.23 HIT j610 Attack: 0
+      1.33- 1.50 HIT j610 Attack: 0
+      1.60- 1.77 HIT j610 Attack: 0
+      1.87- 2.03 HIT j610 Attack: 0
+      2.13- 2.30 HIT j610 Attack: 0
+  a7400  ~0.23s
+      0.90-99.00 CANCEL
+  a8700  ~9.73s
+      0.00- 0.33 SPFX 14765
+      0.00- 4.10 SPFX 36
+      0.00-99.00 SPFX 50
+      5.07-99.00 CANCEL
+  a9000  ~0.10s
+  a9500  ~0.00s
+  a10000  ~13.50s
+      0.00- 0.33 SPFX 14765
+  a10001  ~10.37s
+  a11060  ~6.40s
+      0.00- 3.33 SPFX 441
+      0.00- 5.13 SPFX 5240
+      3.43- 4.03 SPFX 9601
+      5.07- 6.33 CANCEL
+  a11061  ~10.37s
+  a11070  ~6.40s
+      0.00- 3.33 SPFX 441
+      0.00- 5.13 SPFX 5240
+      2.60- 3.20 SPFX 5025
+      5.07- 6.33 CANCEL
+  a11071  ~10.37s
+  a12020  ~4.20s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 0.03 SPFX 5855
+      0.00-99.00 SPFX 54
+      3.33-99.00 CANCEL
+  a20000  ~6.27s
+      2.57-99.00 CANCEL
+* a20005  ~7.27s
+      2.77- 2.93 BULLET j556 : no damage
+      2.80- 2.93 HIT j552 Rocks: 256 physical
+      2.80- 2.97 BULLET j550 Bullet - Rocks Doubble: 256 physical
+      4.20- 4.37 BULLET j558 : no damage
+      4.23- 4.40 BULLET j553 Bullet - Rocks Doubble: 310 physical
+      7.47-99.00 CANCEL
+* a20006  ~9.43s
+      3.00- 3.13 HIT j561 : 240 physical
+      3.00- 3.20 HIT j560 : 240 physical
+      3.50- 3.70 HIT j562 : 240 physical
+      4.70- 4.90 HIT j563 : 240 physical
+      5.93- 6.03 HIT j564 : 240 physical
+      7.27- 7.37 HIT j566 : 320 physical
+      9.20-99.00 CANCEL
+  a20010  ~7.67s
+      0.00- 0.33 SPFX 14765
+      0.00-99.00 SPFX 14769
+      0.00-99.00 SPFX 14771
+      0.00-99.00 SPFX 14781
+      5.73- 5.87 HIT j600 Phase Shift: 180 physical
+      7.30- 7.67 SPFX 14766
+      7.43-99.00 SPFX 14785
+* a20011  ~11.77s
+      0.00-99.00 SPFX 14781
+      1.03- 1.63 SPFX 9600
+      3.00- 7.17 BULLET j230 Bullet: 248 fire
+      4.33- 7.17 BULLET j520 ?: no damage
+      7.20- 7.23 SPFX 14767
+      7.23- 7.27 SPFX 14767
+      7.27- 7.30 SPFX 14767
+      7.30- 7.33 SPFX 14767
+      7.33- 7.37 SPFX 14767
+      7.37- 7.40 SPFX 14767
+      7.40- 7.43 SPFX 14767
+      7.43-99.00 CANCEL
+  a20012  ~3.33s
+      0.00- 2.00 SPFX 35
+      3.17-99.00 CANCEL
+  a30000  ~0.03s
+      0.00-99.00 SPFX 5080
+  a40000  ~0.00s
+  a41000  ~0.00s
+  a41001  ~0.00s
+  a41002  ~0.00s

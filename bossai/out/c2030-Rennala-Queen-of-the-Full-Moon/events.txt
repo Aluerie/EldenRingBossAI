@@ -1,0 +1,865 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  20300000: HP 1452 (1452 ×1), damage ×1, poise -1, radius 0.6 m
+  20300024: HP 3494 (1452 ×2.406), damage ×1.831, poise -1, radius 0.6 m
+  20300100: HP 1452 (1452 ×1), damage ×1, poise -1, radius 0.6 m
+  20300124: HP 3494 (1452 ×2.406), damage ×1.831, poise -1, radius 0.6 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  20300000:
+    5400
+    90030 NPC: Disable Death Blight
+    5852
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    14356
+  20300024:
+    5400
+    7070 Area Scaling - Tier 08 (Caelid)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    5852
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    14356
+    14361
+  20300100:
+    5400
+    90030 NPC: Disable Death Blight
+    5852
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    9642
+    5800
+    18699 Unknown FFX
+    440
+  20300124:
+    5400
+    7070 Area Scaling - Tier 08 (Caelid)
+    90030 NPC: Disable Death Blight
+    5852
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    9642
+    5800
+    18699 Unknown FFX
+    440
+
+Map events that name him (entity 14000700, 14000701, 14000801), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m14_00_00_00 event 50
+    0  Set Character Backread State  Entity ID: 14000700 (him); Removed: 1
+    1  Set Character Backread State  Entity ID: 14000701 (him); Removed: 1
+    2  Set Character Backread State  Entity ID: 14000710; Removed: 1
+    3  Set Character Backread State  Entity ID: 14000711; Removed: 1
+    4  Set Character Backread State  Entity ID: 14000712; Removed: 1
+    5  Set Character Backread State  Entity ID: 14000713; Removed: 1
+    6  Set Character Backread State  Entity ID: 14000715; Removed: 1
+    7  Set Character Backread State  Entity ID: 14000716; Removed: 1
+    8  Set Character Backread State  Entity ID: 14000717; Removed: 1
+    9  Set Character Backread State  Entity ID: 14000720; Removed: 1
+   10  Set Character Backread State  Entity ID: 14000721; Removed: 1
+   11  Set Character Backread State  Entity ID: 14000740; Removed: 1
+   12  Change Asset Enable State  Target Asset Entity ID: 14006710; State: 0
+   13  Initialize Event  Event Slot ID: 0; Event ID: 14000519; Parameters: [0]
+   14  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000200, 14002200, 0, -1]
+   15  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000201, 14002200, 0, -1]
+   16  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000210, 30000, 20000, 14002451, 1065353216, 0, 0, 0, 0]
+   17  Initialize Common Event  Event Slot ID: 0; Event ID: 90005210; Parameters: [14000228, 30000, 20000, 14002228, 1097859072, 1065353216, 0, 0, 0, 0]
+   18  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000229, 14002228, 0, -1]
+   19  Initialize Common Event  Event Slot ID: 0; Event ID: 90005210; Parameters: [14000230, 30000, 20000, 14002228, 1097859072, 1061997773, 0, 0, 0, 0]
+   20  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000231, 14002228, 0, -1]
+   21  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000221, 14002222, 0, -1]
+   22  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000233, 14002222, 0, -1]
+   23  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000250, 14002251, 1056964608, -1]
+   24  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000251, 14002251, 0, -1]
+   25  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000252, 14002252, 0, -1]
+   26  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000260, 14002260, 0, -1]
+   27  Initialize Common Event  Event Slot ID: 0; Event ID: 90005251; Parameters: [14000261, 1092616192, 0, -1]
+   28  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000262, 14002260, 0, -1]
+   29  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000263, 14002260, 0, -1]
+   30  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000257, 14002267, 0, -1]
+   31  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000265, 14002267, 0, -1]
+   32  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000267, 14002267, 0, -1]
+   33  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000266, 14002266, 0, -1]
+   34  Initialize Common Event  Event Slot ID: 0; Event ID: 90005261; Parameters: [14000268, 14002268, 1077936128, 1065353216, -1]
+   35  Initialize Common Event  Event Slot ID: 0; Event ID: 90005261; Parameters: [14000269, 14002268, 1077936128, 0, -1]
+   36  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000276, 14002276, 0, -1]
+   37  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000277, 14002276, 0, -1]
+   38  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000285, 14002285, 0, -1]
+   39  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000286, 14002285, 0, -1]
+   40  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000287, 14002285, 0, -1]
+   41  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000300, 14002300, 0, -1]
+   42  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000305, 30005, 20005, 14002305, 0, 0, 0, 0, 0]
+   43  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000310, 14002310, 0, -1]
+   44  Initialize Common Event  Event Slot ID: 0; Event ID: 90005201; Parameters: [14000311, 30000, 20000, 1084227584, 0, 0, 0, 0, 0]
+   45  Initialize Common Event  Event Slot ID: 0; Event ID: 90005201; Parameters: [14000312, 30000, 20000, 1084227584, 0, 0, 0, 0, 0]
+   46  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000315, 30005, 20005, 14002315, 0, 0, 0, 0, 0]
+   47  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000316, 30000, 20000, 14002315, 1056964608, 0, 0, 0, 0]
+   48  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000317, 30006, 20006, 14002315, 1065353216, 0, 0, 0, 0]
+   49  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000318, 30000, 20000, 14002315, 1060320051, 0, 0, 0, 0]
+   50  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000319, 30000, 20000, 14002315, 1061997773, 0, 0, 0, 0]
+   51  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000321, 30000, 20000, 14002315, 1058642330, 0, 0, 0, 0]
+   52  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000322, 30000, 20000, 14002315, 1056964608, 0, 0, 0, 0]
+   53  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000323, 14002323, 0, -1]
+   54  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000325, 30000, 20000, 14002325, 1061997773, 0, 0, 0, 0]
+   55  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000326, 30000, 20000, 14002325, 1065353216, 0, 0, 0, 0]
+   56  Initialize Common Event  Event Slot ID: 0; Event ID: 90005261; Parameters: [14000335, 14002335, 1077936128, 0, -1]
+   57  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000327, 30000, 20000, 14002325, 1069547520, 0, 0, 0, 0]
+   58  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000328, 30000, 20000, 14002325, 1065353216, 0, 0, 0, 0]
+   59  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000329, 30000, 20000, 14002325, 1072064102, 0, 0, 0, 0]
+   60  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000340, 30006, 20006, 14002340, 0, 0, 0, 0, 0]
+   61  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000341, 30000, 20000, 14002340, 0, 0, 0, 0, 0]
+   62  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000342, 30000, 20000, 14002340, 0, 0, 0, 0, 0]
+   63  Initialize Common Event  Event Slot ID: 0; Event ID: 90005201; Parameters: [14000345, 30000, 20000, 1077936128, 0, 0, 0, 0, 0]
+   64  Initialize Common Event  Event Slot ID: 0; Event ID: 90005201; Parameters: [14000346, 30000, 20000, 1077936128, 0, 0, 0, 0, 0]
+   65  Initialize Common Event  Event Slot ID: 0; Event ID: 90005201; Parameters: [14000347, 30000, 20000, 1077936128, 0, 0, 0, 0, 0]
+   66  Initialize Common Event  Event Slot ID: 0; Event ID: 90005211; Parameters: [14000355, 30000, 20000, 14002355, 1084227584, 1056964608, 0, 0, 0, 0]
+   67  Initialize Common Event  Event Slot ID: 0; Event ID: 90005211; Parameters: [14000356, 30000, 20000, 14002355, 1084227584, 1056964608, 0, 0, 0, 0]
+   68  Initialize Common Event  Event Slot ID: 0; Event ID: 90005221; Parameters: [14000360, 30006, 20006, 0, 0]
+   69  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000361, 30006, 20006, 14002361, 1065353216, 0, 0, 0, 0]
+   70  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000362, 30006, 20006, 14002361, 1068708659, 0, 0, 0, 0]
+   71  Initialize Common Event  Event Slot ID: 0; Event ID: 90005251; Parameters: [14000383, 1098907648, 0, -1]
+   72  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000388, 14002345, 0, -1]
+   73  Initialize Common Event  Event Slot ID: 0; Event ID: 90005211; Parameters: [14000392, 30000, 20000, 14002355, 1084227584, 0, 0, 0, 0, 0]
+   74  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000394, 30006, 20006, 14002361, 1056964608, 0, 0, 0, 0]
+   75  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000396, 30001, 20001, 14002396, 0, 0, 0, 0, 0]
+   76  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000398, 30001, 20001, 14002396, 1073741824, 0, 0, 0, 0]
+   77  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000399, 30001, 20001, 14002396, 1056964608, 0, 0, 0, 0]
+   78  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000290, 14002345, 0, -1]
+   79  Initialize Common Event  Event Slot ID: 0; Event ID: 90005211; Parameters: [14000291, 30001, 20001, 14002345, 1084227584, 0, 0, 1, 0, 0]
+   80  Initialize Common Event  Event Slot ID: 0; Event ID: 90005211; Parameters: [14000297, 30001, 20001, 14002345, 1084227584, 0, 0, 1, 0, 0]
+   81  Initialize Common Event  Event Slot ID: 0; Event ID: 90005211; Parameters: [14000299, 30001, 20001, 14002345, 1084227584, 0, 0, 1, 0, 0]
+   82  Initialize Common Event  Event Slot ID: 0; Event ID: 90005221; Parameters: [14000417, 30000, 20000, 0, 0]
+   83  Initialize Common Event  Event Slot ID: 0; Event ID: 90005221; Parameters: [14000418, 30000, 20000, 0, 0]
+   84  Initialize Common Event  Event Slot ID: 0; Event ID: 90005221; Parameters: [14000419, 30000, 20000, 0, 0]
+   85  Initialize Common Event  Event Slot ID: 0; Event ID: 90005221; Parameters: [14000420, 30000, 20000, 0, 0]
+   86  Initialize Common Event  Event Slot ID: 0; Event ID: 90005221; Parameters: [14000421, 30000, 20000, 0, 0]
+   87  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000438, 30001, 20001, 14002267, 1069547520, 0, 0, 0, 0]
+   88  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000439, 30001, 20001, 14002267, 1065353216, 0, 0, 0, 0]
+   89  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000440, 30001, 20001, 14002267, 1072064102, 0, 0, 0, 0]
+   90  Initialize Common Event  Event Slot ID: 0; Event ID: 90005221; Parameters: [14000441, 30000, 20000, 0, 0]
+   91  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000443, 14002267, 0, -1]
+   92  Initialize Common Event  Event Slot ID: 0; Event ID: 90005221; Parameters: [14000442, 30000, 20000, 0, 0]
+   93  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000600, 30000, 20000, 14002228, 1092616192, 0, 0, 0, 0]
+   94  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000410, 30000, 20000, 14002410, 1065353216, 0, 0, 0, 0]
+   95  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000411, 30000, 20000, 14002410, 1065353216, 0, 0, 0, 0]
+   96  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000412, 30000, 20000, 14002410, 1065353216, 0, 0, 0, 0]
+   97  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000413, 30000, 20000, 14002410, 1065353216, 0, 0, 0, 0]
+   98  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000414, 30000, 20000, 14002410, 1065353216, 0, 0, 0, 0]
+   99  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000415, 30000, 20000, 14002410, 1065353216, 0, 0, 0, 0]
+  100  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000400, 30000, 20000, 14002252, 1082130432, 0, 0, 0, 0]
+  101  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000402, 30000, 20000, 14002252, 1086324736, 0, 0, 0, 0]
+  102  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000403, 30000, 20000, 14002252, 1088421888, 0, 0, 0, 0]
+  103  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000405, 30000, 20000, 14002252, 1073741824, 0, 0, 0, 0]
+  104  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000406, 30000, 20000, 14002252, 1075838976, 0, 0, 0, 0]
+  105  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000635, 30001, 20001, 14002635, 0, 0, 0, 0, 0]
+  106  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000636, 30001, 20001, 14002636, 0, 0, 0, 0, 0]
+  107  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000450, 30010, 20010, 14002450, 0, 0, 1, 0, 0]
+  108  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000451, 30010, 20010, 14002451, 0, 0, 0, 0, 0]
+  109  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000453, 30010, 20010, 14002451, 1069547520, 0, 0, 0, 0]
+  110  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000452, 30010, 20010, 14002452, 0, 0, 1, 0, 0]
+  111  Initialize Common Event  Event Slot ID: 0; Event ID: 90005261; Parameters: [14000461, 14002461, 1101004800, 0, -1]
+  112  Initialize Common Event  Event Slot ID: 0; Event ID: 90005251; Parameters: [14000474, 1077936128, 0, -1]
+  113  Initialize Common Event  Event Slot ID: 0; Event ID: 90005251; Parameters: [14000477, 1077936128, 0, -1]
+  114  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000472, 30010, 20010, 14002472, 0, 0, 0, 0, 0]
+  115  Initialize Common Event  Event Slot ID: 0; Event ID: 90005200; Parameters: [14000473, 30010, 20010, 14002472, 1056964608, 0, 0, 0, 0]
+  116  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000480, 14002487, 0, -1]
+  117  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000481, 14002487, 0, -1]
+  118  Initialize Common Event  Event Slot ID: 0; Event ID: 90005211; Parameters: [14000495, 30000, 20001, 14002495, 1077936128, 0, 0, 0, 0, 0]
+  119  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000483, 14002396, 0, -1]
+  120  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000484, 14002396, 0, -1]
+  121  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000675, 14002675, 0, -1]
+  122  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000295, 14002276, 0, -1]
+  123  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000293, 14002293, 0, -1]
+  124  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000294, 14002294, 0, -1]
+  125  Initialize Common Event  Event Slot ID: 0; Event ID: 90005250; Parameters: [14000499, 14002499, 0, -1]
+
+== m14_00_00_00 event 14000700
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14009205
+    1  Set Character Talk Range  Entity ID: 14000700 (him); Range: 30
+    2  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+    3  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 3468
+    4  IF Entity In/Outside Radius Of Entity  Result Condition Group: 1; Desired State: 1; Target Entity ID A: 14000700 (him); Target Entity ID B: 10000; Target Distance: 10; Number of Target Characters: 1
+    5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    6  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14002705; Desired Flag State: 1
+    7  END Unconditionally  Execution End Type: 0
+
+== m14_00_00_00 event 14000701
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14009210
+    1  Set Character Talk Range  Entity ID: 14000700 (him); Range: 30
+    2  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+    3  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 3468
+    4  IF Entity In/Outside Radius Of Entity  Result Condition Group: 1; Desired State: 1; Target Entity ID A: 14000701 (him); Target Entity ID B: 10000; Target Distance: 10; Number of Target Characters: 1
+    5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    6  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14002706; Desired Flag State: 1
+    7  END Unconditionally  Execution End Type: 0
+
+== m14_00_00_00 event 14000702
+    0  WAIT Fixed Time (Frames)  Time (Frames): 1
+    1  Change Character Enable State  Character Entity ID: 14000700 (him); Disabled/Enabled: 0
+    2  Set Character Backread State  Entity ID: 14000700 (him); Removed: 1
+    3  Change Character Enable State  Character Entity ID: 14000701 (him); Disabled/Enabled: 0
+    4  Set Character Backread State  Entity ID: 14000701 (him); Removed: 1
+    5  WAIT For Event Flag  Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9118
+    6  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 3468
+    7  GOTO IF Condition Group State (Uncompiled)  Label: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    8  Label 0  
+    9  Change Character Enable State  Character Entity ID: 14000700 (him); Disabled/Enabled: 1
+   10  Set Character Backread State  Entity ID: 14000700 (him); Removed: 0
+   11  Force Animation Playback  Entity ID: 14000700 (him); Animation ID: 930010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   12  GOTO Unconditionally  Label: 20
+   13  Label 1  
+   14  Change Character Enable State  Character Entity ID: 14000701 (him); Disabled/Enabled: 1
+   15  Set Character Backread State  Entity ID: 14000701 (him); Removed: 0
+   16  Force Animation Playback  Entity ID: 14000701 (him); Animation ID: 930010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   17  GOTO Unconditionally  Label: 20
+   18  Label 20  
+   19  END Unconditionally  Execution End Type: 0
+
+== m14_00_00_00 event 14002810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+    1  Change Character Enable State  Character Entity ID: 14005800; Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 14005800; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 14005800; Should Receive Runes: 0
+    4  Change Character Enable State  Character Entity ID: 14000700 (him); Disabled/Enabled: 1
+    5  Change Character Collision State  Entity ID: 14000700 (him); Disabled/Enabled: 1
+    6  END Unconditionally  Execution End Type: 0
+    7  Label 0  
+    8  Set Character AI State  Entity ID: 14005800; Disabled/Enabled: 0
+    9  Change Character Enable State  Character Entity ID: 14000700 (him); Disabled/Enabled: 0
+   10  Change Character Collision State  Entity ID: 14000700 (him); Disabled/Enabled: 0
+   11  Change Character Enable State  Character Entity ID: 14000800; Disabled/Enabled: 0
+   12  Change Character Collision State  Entity ID: 14000800; Disabled/Enabled: 0
+   13  Set ObjAct State  Entity ID: 14001606; ObjAct Param ID: 199630; State: 0
+   14  Move Bloodstain and Dropped Items  Source Area Entity ID: 14002840; Destination Area Entity ID: 14002841
+   15  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000801
+   16  Change Character Enable State  Character Entity ID: 14005800; Disabled/Enabled: 0
+   17  Change Character Collision State  Entity ID: 14005800; Disabled/Enabled: 0
+   18  Reproduce Asset Animation  Target Asset Entity ID: 14001810; Animation ID: 10
+   19  Reproduce Asset Animation  Target Asset Entity ID: 14001811; Animation ID: 10
+   20  Reproduce Asset Animation  Target Asset Entity ID: 14001812; Animation ID: 10
+   21  Reproduce Asset Animation  Target Asset Entity ID: 14001813; Animation ID: 10
+   22  Reproduce Asset Animation  Target Asset Entity ID: 14001814; Animation ID: 10
+   23  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 1
+   24  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 1
+   25  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 1
+   26  Delete Map SFX  Entity ID: 14002600; Only Delete Root: 0
+   27  Delete Map SFX  Entity ID: 14002601; Only Delete Root: 0
+   28  Delete Map SFX  Entity ID: 14002602; Only Delete Root: 0
+   29  Delete Map SFX  Entity ID: 14002603; Only Delete Root: 0
+   30  Delete Map SFX  Entity ID: 14002604; Only Delete Root: 0
+   31  Delete Map SFX  Entity ID: 14002605; Only Delete Root: 0
+   32  Delete Map SFX  Entity ID: 14002606; Only Delete Root: 0
+   33  Delete Map SFX  Entity ID: 14002607; Only Delete Root: 0
+   34  Delete Map SFX  Entity ID: 14002608; Only Delete Root: 0
+   35  Delete Map SFX  Entity ID: 14002609; Only Delete Root: 0
+   36  Delete Map SFX  Entity ID: 14002610; Only Delete Root: 0
+   37  Delete Map SFX  Entity ID: 14002611; Only Delete Root: 0
+   38  Delete Map SFX  Entity ID: 14002612; Only Delete Root: 0
+   39  Delete Map SFX  Entity ID: 14002613; Only Delete Root: 0
+   40  Delete Map SFX  Entity ID: 14002614; Only Delete Root: 0
+   41  Delete Map SFX  Entity ID: 14002615; Only Delete Root: 0
+   42  Delete Map SFX  Entity ID: 14002616; Only Delete Root: 0
+   43  Delete Map SFX  Entity ID: 14002617; Only Delete Root: 0
+   44  Delete Map SFX  Entity ID: 14002618; Only Delete Root: 0
+   45  Delete Map SFX  Entity ID: 14002619; Only Delete Root: 0
+   46  Delete Map SFX  Entity ID: 14002620; Only Delete Root: 0
+   47  Delete Map SFX  Entity ID: 14002621; Only Delete Root: 0
+   48  Delete Map SFX  Entity ID: 14002622; Only Delete Root: 0
+   49  Delete Map SFX  Entity ID: 14002623; Only Delete Root: 0
+   50  Delete Map SFX  Entity ID: 14002624; Only Delete Root: 0
+   51  Delete Map SFX  Entity ID: 14002625; Only Delete Root: 0
+   52  Delete Map SFX  Entity ID: 14002626; Only Delete Root: 0
+   53  Delete Map SFX  Entity ID: 14002627; Only Delete Root: 0
+   54  Delete Map SFX  Entity ID: 14002628; Only Delete Root: 0
+   55  Delete Map SFX  Entity ID: 14002629; Only Delete Root: 0
+   56  Delete Map SFX  Entity ID: 14002630; Only Delete Root: 0
+   57  Delete Map SFX  Entity ID: 14002631; Only Delete Root: 0
+   58  Delete Map SFX  Entity ID: 14002680; Only Delete Root: 0
+   59  Delete Map SFX  Entity ID: 14002681; Only Delete Root: 0
+   60  Delete Map SFX  Entity ID: 14002682; Only Delete Root: 0
+   61  Delete Map SFX  Entity ID: 14002683; Only Delete Root: 0
+   62  Delete Map SFX  Entity ID: 14002684; Only Delete Root: 0
+   63  Delete Map SFX  Entity ID: 14002685; Only Delete Root: 0
+   64  Delete Map SFX  Entity ID: 14002686; Only Delete Root: 0
+   65  Delete Map SFX  Entity ID: 14002687; Only Delete Root: 0
+   66  Set Character Fade On Enable  Character Entity ID: 14000810; State: 0
+   67  Set Character Fade On Enable  Character Entity ID: 14000811; State: 0
+   68  Set Character Fade On Enable  Character Entity ID: 14000812; State: 0
+   69  Set Character Fade On Enable  Character Entity ID: 14000813; State: 0
+   70  Set Character Fade On Enable  Character Entity ID: 14000814; State: 0
+   71  Set Character Fade On Enable  Character Entity ID: 14000815; State: 0
+   72  Set Character Fade On Enable  Character Entity ID: 14000816; State: 0
+   73  Set Character Fade On Enable  Character Entity ID: 14000817; State: 0
+   74  Set Character Fade On Enable  Character Entity ID: 14000818; State: 0
+   75  Set Character Fade On Enable  Character Entity ID: 14000819; State: 0
+   76  Set Character Fade On Enable  Character Entity ID: 14000820; State: 0
+   77  Set Character Fade On Enable  Character Entity ID: 14000821; State: 0
+   78  Set Character Fade On Enable  Character Entity ID: 14000822; State: 0
+   79  Set Character Fade On Enable  Character Entity ID: 14000823; State: 0
+   80  Set Character Fade On Enable  Character Entity ID: 14000824; State: 0
+   81  Set Character Fade On Enable  Character Entity ID: 14000825; State: 0
+   82  Set Character Fade On Enable  Character Entity ID: 14000826; State: 0
+   83  Set Character Fade On Enable  Character Entity ID: 14000827; State: 0
+   84  Set Character Fade On Enable  Character Entity ID: 14000828; State: 0
+   85  Set Character Fade On Enable  Character Entity ID: 14000829; State: 0
+   86  Set Character Fade On Enable  Character Entity ID: 14000830; State: 0
+   87  Set Character Fade On Enable  Character Entity ID: 14000831; State: 0
+   88  Set Character Fade On Enable  Character Entity ID: 14000832; State: 0
+   89  Set Character Fade On Enable  Character Entity ID: 14000833; State: 0
+   90  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+   91  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 14002801; Number of Target Characters: 1
+   92  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+   93  IF Damage Type  Result Condition Group: -1; Target Entity ID: 14000801 (him); Attacker Entity ID: 10000; Damage Type: 0
+   94  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   95  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9021; Desired Flag State: 1
+   96  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   97  Send Invading Phantoms Home  Unknown: 0
+   98  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+   99  Play Cutscene to Player and Warp  Cutscene ID: 14000000; Playback Method: 0; Area Entity ID: 14002802; Map ID: 14000000; Player Entity ID: 10000; Unknown14: 0; Unknown18: 0
+  100  SKIP Unconditionally  Number Of Skipped Lines: 1
+  101  Play Cutscene to Player  Cutscene ID: 14000000; Playback Method: 0; Player Entity ID: 10000
+  102  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+  103  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14000801; Desired Flag State: 1
+  104  Change Character Enable State  Character Entity ID: 14000801 (him); Disabled/Enabled: 1
+  105  Change Character Collision State  Entity ID: 14000801 (him); Disabled/Enabled: 1
+  106  Change Character Enable State  Character Entity ID: 14005810; Disabled/Enabled: 1
+  107  Change Character Collision State  Entity ID: 14005810; Disabled/Enabled: 1
+  108  Reproduce Asset Animation  Target Asset Entity ID: 14001810; Animation ID: 0
+  109  Reproduce Asset Animation  Target Asset Entity ID: 14001811; Animation ID: 0
+  110  Reproduce Asset Animation  Target Asset Entity ID: 14001812; Animation ID: 0
+  111  Reproduce Asset Animation  Target Asset Entity ID: 14001813; Animation ID: 0
+  112  Reproduce Asset Animation  Target Asset Entity ID: 14001814; Animation ID: 0
+  113  Force Animation Playback  Entity ID: 14001814; Animation ID: 0; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+  114  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 0
+  115  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 0
+  116  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 0
+  117  Spawn Map SFX  Entity ID: 14002600
+  118  Spawn Map SFX  Entity ID: 14002601
+  119  Spawn Map SFX  Entity ID: 14002602
+  120  Spawn Map SFX  Entity ID: 14002603
+  121  Spawn Map SFX  Entity ID: 14002604
+  122  Spawn Map SFX  Entity ID: 14002605
+  123  Spawn Map SFX  Entity ID: 14002606
+  124  Spawn Map SFX  Entity ID: 14002607
+  125  Spawn Map SFX  Entity ID: 14002608
+  126  Spawn Map SFX  Entity ID: 14002609
+  127  Spawn Map SFX  Entity ID: 14002610
+  128  Spawn Map SFX  Entity ID: 14002611
+  129  Spawn Map SFX  Entity ID: 14002612
+  130  Spawn Map SFX  Entity ID: 14002613
+  131  Spawn Map SFX  Entity ID: 14002614
+  132  Spawn Map SFX  Entity ID: 14002615
+  133  Spawn Map SFX  Entity ID: 14002616
+  134  Spawn Map SFX  Entity ID: 14002617
+  135  Spawn Map SFX  Entity ID: 14002618
+  136  Spawn Map SFX  Entity ID: 14002619
+  137  Spawn Map SFX  Entity ID: 14002620
+  138  Spawn Map SFX  Entity ID: 14002621
+  139  Spawn Map SFX  Entity ID: 14002622
+  140  Spawn Map SFX  Entity ID: 14002623
+  141  Spawn Map SFX  Entity ID: 14002624
+  142  Spawn Map SFX  Entity ID: 14002625
+  143  Spawn Map SFX  Entity ID: 14002626
+  144  Spawn Map SFX  Entity ID: 14002627
+  145  Spawn Map SFX  Entity ID: 14002628
+  146  Spawn Map SFX  Entity ID: 14002629
+  147  Spawn Map SFX  Entity ID: 14002630
+  148  Spawn Map SFX  Entity ID: 14002631
+  149  Spawn Map SFX  Entity ID: 14002680
+  150  Spawn Map SFX  Entity ID: 14002681
+  151  Spawn Map SFX  Entity ID: 14002682
+  152  Spawn Map SFX  Entity ID: 14002683
+  153  Spawn Map SFX  Entity ID: 14002684
+  154  Spawn Map SFX  Entity ID: 14002685
+  155  Spawn Map SFX  Entity ID: 14002686
+  156  Spawn Map SFX  Entity ID: 14002687
+  157  GOTO Unconditionally  Label: 2
+  158  Label 1  
+  159  Reproduce Asset Animation  Target Asset Entity ID: 14001810; Animation ID: 0
+  160  Reproduce Asset Animation  Target Asset Entity ID: 14001811; Animation ID: 0
+  161  Reproduce Asset Animation  Target Asset Entity ID: 14001812; Animation ID: 0
+  162  Reproduce Asset Animation  Target Asset Entity ID: 14001813; Animation ID: 0
+  163  Reproduce Asset Animation  Target Asset Entity ID: 14001814; Animation ID: 0
+  164  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 0
+  165  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 0
+  166  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 0
+  167  Spawn Map SFX  Entity ID: 14002600
+  168  Spawn Map SFX  Entity ID: 14002601
+  169  Spawn Map SFX  Entity ID: 14002602
+  170  Spawn Map SFX  Entity ID: 14002603
+  171  Spawn Map SFX  Entity ID: 14002604
+  172  Spawn Map SFX  Entity ID: 14002605
+  173  Spawn Map SFX  Entity ID: 14002606
+  174  Spawn Map SFX  Entity ID: 14002607
+  175  Spawn Map SFX  Entity ID: 14002608
+  176  Spawn Map SFX  Entity ID: 14002609
+  177  Spawn Map SFX  Entity ID: 14002610
+  178  Spawn Map SFX  Entity ID: 14002611
+  179  Spawn Map SFX  Entity ID: 14002612
+  180  Spawn Map SFX  Entity ID: 14002613
+  181  Spawn Map SFX  Entity ID: 14002614
+  182  Spawn Map SFX  Entity ID: 14002615
+  183  Spawn Map SFX  Entity ID: 14002616
+  184  Spawn Map SFX  Entity ID: 14002617
+  185  Spawn Map SFX  Entity ID: 14002618
+  186  Spawn Map SFX  Entity ID: 14002619
+  187  Spawn Map SFX  Entity ID: 14002620
+  188  Spawn Map SFX  Entity ID: 14002621
+  189  Spawn Map SFX  Entity ID: 14002622
+  190  Spawn Map SFX  Entity ID: 14002623
+  191  Spawn Map SFX  Entity ID: 14002624
+  192  Spawn Map SFX  Entity ID: 14002625
+  193  Spawn Map SFX  Entity ID: 14002626
+  194  Spawn Map SFX  Entity ID: 14002627
+  195  Spawn Map SFX  Entity ID: 14002628
+  196  Spawn Map SFX  Entity ID: 14002629
+  197  Spawn Map SFX  Entity ID: 14002630
+  198  Spawn Map SFX  Entity ID: 14002631
+  199  Spawn Map SFX  Entity ID: 14002680
+  200  Spawn Map SFX  Entity ID: 14002681
+  201  Spawn Map SFX  Entity ID: 14002682
+  202  Spawn Map SFX  Entity ID: 14002683
+  203  Spawn Map SFX  Entity ID: 14002684
+  204  Spawn Map SFX  Entity ID: 14002685
+  205  Spawn Map SFX  Entity ID: 14002686
+  206  Spawn Map SFX  Entity ID: 14002687
+  207  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14002805
+  208  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 14002800; Number of Target Characters: 1
+  209  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+  210  Label 2  
+  211  Set Character AI State  Entity ID: 14005800; Disabled/Enabled: 1
+  212  Set Network Update Rate  Entity ID: 14000801 (him); Use Fixed Frequency: 1; Update Frequency: 0
+  213  Set Network Update Rate  Entity ID: 14005810; Use Fixed Frequency: 1; Update Frequency: 105
+  214  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 14000801 (him); Slot Number: 0; Name ID: 902030000
+
+== m14_00_00_00 event 14002811
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+    1  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+    2  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 14000801 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14002802; Desired Flag State: 1
+    5  Set Character Fade On Enable  Character Entity ID: 14000800; State: 0
+    6  Reproduce Asset Animation  Target Asset Entity ID: 14001810; Animation ID: 10
+    7  Reproduce Asset Animation  Target Asset Entity ID: 14001811; Animation ID: 10
+    8  Reproduce Asset Animation  Target Asset Entity ID: 14001812; Animation ID: 10
+    9  Reproduce Asset Animation  Target Asset Entity ID: 14001813; Animation ID: 10
+   10  Reproduce Asset Animation  Target Asset Entity ID: 14001814; Animation ID: 10
+   11  Reproduce Asset Animation  Target Asset Entity ID: 14001841; Animation ID: 1
+   12  Reproduce Asset Animation  Target Asset Entity ID: 14001842; Animation ID: 1
+   13  Reproduce Asset Animation  Target Asset Entity ID: 14001846; Animation ID: 1
+   14  Delete Map SFX  Entity ID: 14002600; Only Delete Root: 0
+   15  Delete Map SFX  Entity ID: 14002601; Only Delete Root: 0
+   16  Delete Map SFX  Entity ID: 14002602; Only Delete Root: 0
+   17  Delete Map SFX  Entity ID: 14002603; Only Delete Root: 0
+   18  Delete Map SFX  Entity ID: 14002604; Only Delete Root: 0
+   19  Delete Map SFX  Entity ID: 14002605; Only Delete Root: 0
+   20  Delete Map SFX  Entity ID: 14002606; Only Delete Root: 0
+   21  Delete Map SFX  Entity ID: 14002607; Only Delete Root: 0
+   22  Delete Map SFX  Entity ID: 14002608; Only Delete Root: 0
+   23  Delete Map SFX  Entity ID: 14002609; Only Delete Root: 0
+   24  Delete Map SFX  Entity ID: 14002610; Only Delete Root: 0
+   25  Delete Map SFX  Entity ID: 14002611; Only Delete Root: 0
+   26  Delete Map SFX  Entity ID: 14002612; Only Delete Root: 0
+   27  Delete Map SFX  Entity ID: 14002613; Only Delete Root: 0
+   28  Delete Map SFX  Entity ID: 14002614; Only Delete Root: 0
+   29  Delete Map SFX  Entity ID: 14002615; Only Delete Root: 0
+   30  Delete Map SFX  Entity ID: 14002616; Only Delete Root: 0
+   31  Delete Map SFX  Entity ID: 14002617; Only Delete Root: 0
+   32  Delete Map SFX  Entity ID: 14002618; Only Delete Root: 0
+   33  Delete Map SFX  Entity ID: 14002619; Only Delete Root: 0
+   34  Delete Map SFX  Entity ID: 14002620; Only Delete Root: 0
+   35  Delete Map SFX  Entity ID: 14002621; Only Delete Root: 0
+   36  Delete Map SFX  Entity ID: 14002622; Only Delete Root: 0
+   37  Delete Map SFX  Entity ID: 14002623; Only Delete Root: 0
+   38  Delete Map SFX  Entity ID: 14002624; Only Delete Root: 0
+   39  Delete Map SFX  Entity ID: 14002625; Only Delete Root: 0
+   40  Delete Map SFX  Entity ID: 14002626; Only Delete Root: 0
+   41  Delete Map SFX  Entity ID: 14002627; Only Delete Root: 0
+   42  Delete Map SFX  Entity ID: 14002628; Only Delete Root: 0
+   43  Delete Map SFX  Entity ID: 14002629; Only Delete Root: 0
+   44  Delete Map SFX  Entity ID: 14002630; Only Delete Root: 0
+   45  Delete Map SFX  Entity ID: 14002631; Only Delete Root: 0
+   46  Delete Map SFX  Entity ID: 14002680; Only Delete Root: 0
+   47  Delete Map SFX  Entity ID: 14002681; Only Delete Root: 0
+   48  Delete Map SFX  Entity ID: 14002682; Only Delete Root: 0
+   49  Delete Map SFX  Entity ID: 14002683; Only Delete Root: 0
+   50  Delete Map SFX  Entity ID: 14002684; Only Delete Root: 0
+   51  Delete Map SFX  Entity ID: 14002685; Only Delete Root: 0
+   52  Delete Map SFX  Entity ID: 14002686; Only Delete Root: 0
+   53  Delete Map SFX  Entity ID: 14002687; Only Delete Root: 0
+   54  Set Player Position Display  State: 0; Aboveground: 1; Area ID: 14; Block ID: 0; Region ID: 0; Index ID: 0; X: 42.02; Y: 154.2; Z: -23.89
+   55  Set Character Default Backread State  Entity ID: 14000800; Disabled/Enabled: 1
+   56  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+   57  Play Cutscene to Player and Warp  Cutscene ID: 14000010; Playback Method: 0; Area Entity ID: 14002803; Map ID: 14000000; Player Entity ID: 10000; Unknown14: 0; Unknown18: 0
+   58  SKIP Unconditionally  Number Of Skipped Lines: 1
+   59  Play Cutscene to Player and Warp  Cutscene ID: 14000010; Playback Method: 0; Area Entity ID: 14002806; Map ID: 14000000; Player Entity ID: 10000; Unknown14: 0; Unknown18: 0
+   60  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   61  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   62  Set Camera Angle  X Angle: 4.96; Y Angle: -117.8
+   63  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14002803; Desired Flag State: 1
+   64  Set Character Default Backread State  Entity ID: 35000; Disabled/Enabled: 1
+   65  Set Network Update Rate  Entity ID: 35000; Use Fixed Frequency: 1; Update Frequency: 105
+   66  Warp Character and Copy Floor  Entity ID: 35000; Warp Entity Type: 1; Warp Destination Entity ID: 14002806; Dummypoly ID: -1; Entity ID to Copy Floor From: 14000800
+   67  Warp Character and Copy Floor  Entity ID: 14000106; Warp Entity Type: 1; Warp Destination Entity ID: 14002806; Dummypoly ID: -1; Entity ID to Copy Floor From: 14000800
+   68  Set Character Talk Range  Entity ID: 14000106; Range: 200
+   69  Change Weather  Weather: 0; Lifespan (seconds): -1; Should Switch Immediately: 0
+   70  Change Character Enable State  Character Entity ID: 14000800; Disabled/Enabled: 1
+   71  Change Character Collision State  Entity ID: 14000800; Disabled/Enabled: 1
+   72  Force Animation Playback  Entity ID: 14000800; Animation ID: 20005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   73  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 14000800; Slot Number: 0; Name ID: 902030001
+   74  Set Network Update Rate  Entity ID: 14000800; Use Fixed Frequency: 1; Update Frequency: 0
+   75  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+   76  Attach Asset to Character  Character Entity ID: 14000106; Dummypoly ID: 10; Asset Entity ID: 14001106
+
+== m14_00_00_00 event 14002820
+    0  Set Character AI State  Entity ID: 0; Disabled/Enabled: 0
+    1  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 20000; Area Entity ID: 14002812; Number of Target Characters: 1
+    2  IF Character AI State  Result Condition Group: 1; Target Entity ID: 14000810; AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Set Character AI State  Entity ID: 0; Disabled/Enabled: 1
+    5  Change Asset Enable State  Target Asset Entity ID: 14001800; State: 0
+    6  Change Asset Enable State  Target Asset Entity ID: 14006800; State: 0
+    7  Set Network Update Rate  Entity ID: 14000801 (him); Use Fixed Frequency: 1; Update Frequency: 0
+    8  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 0; Slot Number: 0; Name ID: 0
+    9  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14002810
+   10  WAIT Fixed Time (Frames)  Time (Frames): 1
+   11  Display Boss Health Bar  Disabled/Enabled: 0; Entity ID: 14000801 (him); Slot Number: 0; Name ID: 0
+   12  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 0; Slot Number: 0; Name ID: 0
+
+== m14_00_00_00 event 14002821
+    0  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity ID A: 20000; Target Entity ID B: 0; Target Distance: 30; Number of Target Characters: 1
+    1  IF Character HP Ratio  Result Condition Group: -1; Target Entity ID: 0; Comparison Type: 0; Target HP Ratio: 1; Comparison Type 2: 1; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    3  Set Network Update Rate  Entity ID: 14000801 (him); Use Fixed Frequency: 0; Update Frequency: 0
+    4  Set Character AI State  Entity ID: 0; Disabled/Enabled: 1
+    5  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 0; Slot Number: 0; Name ID: 0
+
+== m14_00_00_00 event 140028121
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14000800
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000801 (him); SpEffect ID: 14350; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    4  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14002707; Desired Flag State: 1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14002707
+    6  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000801 (him); SpEffect ID: 14350; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    8  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003801, started by:
+     m14_00_00_00 event 0, given 14003800 14000801 14005810 14000810 14000811 14000812 14000813 14000814 14000815 14000816 14000817 14000818 14000819 14000820 14000821 14000822 14000823 14000824 14000825 14000826 14000827 14000828 14000829 140008230 14000831 14000832 14000833
+   as run by the first of them:
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  IF Event Flag  Result Condition Group: 10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14002805
+    2  WAIT For Condition Group State  Desired Condition Group State: 1; Target Condition Group: 10
+    3  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14003800
+    4  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14005810; SpEffect ID: 14394; Should Have: 1; Comparison Type: 3; Number of Target Characters: 1
+    5  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000801 (him); SpEffect ID: 14357; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000801 (him); SpEffect ID: 14361; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000801 (him); SpEffect ID: 14368; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14000801 (him); SpEffect ID: 14369; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    9  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+   10  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   11  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003802; Desired Flag State: 0
+   12  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003803; Desired Flag State: 0
+   13  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003804; Desired Flag State: 0
+   14  WAIT Fixed Time (Frames)  Time (Frames): 1
+   15  Randomly Set Event Flag In Range  Event Flag ID Min: 14003802; Event Flag ID Max: 14003804; Flag State: 1
+   16  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14003804
+   17  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14003802
+   18  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14003803
+   19  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000810; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   20  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000810; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   21  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000810; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   22  Set SpEffect  Entity ID: 14000810; SpEffect ID: 14394
+   23  Request Character AI Re-plan  Entity ID: 14000810
+   24  END Unconditionally  Execution End Type: 1
+   25  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000811; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   26  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000811; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   27  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000811; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   28  Set SpEffect  Entity ID: 14000811; SpEffect ID: 14394
+   29  Request Character AI Re-plan  Entity ID: 14000811
+   30  END Unconditionally  Execution End Type: 1
+   31  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000812; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   32  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000812; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   33  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000812; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   34  Set SpEffect  Entity ID: 14000812; SpEffect ID: 14394
+   35  Request Character AI Re-plan  Entity ID: 14000812
+   36  END Unconditionally  Execution End Type: 1
+   37  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000813; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   38  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000813; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   39  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000813; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   40  Set SpEffect  Entity ID: 14000813; SpEffect ID: 14394
+   41  Request Character AI Re-plan  Entity ID: 14000813
+   42  END Unconditionally  Execution End Type: 1
+   43  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000814; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   44  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000814; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   45  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000814; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   46  Set SpEffect  Entity ID: 14000814; SpEffect ID: 14394
+   47  Request Character AI Re-plan  Entity ID: 14000814
+   48  END Unconditionally  Execution End Type: 1
+   49  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000815; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   50  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000815; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   51  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000815; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   52  Set SpEffect  Entity ID: 14000815; SpEffect ID: 14394
+   53  Request Character AI Re-plan  Entity ID: 14000815
+   54  END Unconditionally  Execution End Type: 1
+   55  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000816; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   56  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000816; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   57  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000816; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   58  Set SpEffect  Entity ID: 14000816; SpEffect ID: 14394
+   59  Request Character AI Re-plan  Entity ID: 14000816
+   60  END Unconditionally  Execution End Type: 1
+   61  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000817; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   62  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000817; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   63  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000817; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   64  Set SpEffect  Entity ID: 14000817; SpEffect ID: 14394
+   65  Request Character AI Re-plan  Entity ID: 14000817
+   66  END Unconditionally  Execution End Type: 1
+   67  Label 0  
+   68  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000818; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   69  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000818; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   70  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000818; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   71  Set SpEffect  Entity ID: 14000818; SpEffect ID: 14394
+   72  Request Character AI Re-plan  Entity ID: 14000818
+   73  END Unconditionally  Execution End Type: 1
+   74  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000819; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   75  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000819; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   76  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000819; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   77  Set SpEffect  Entity ID: 14000819; SpEffect ID: 14394
+   78  Request Character AI Re-plan  Entity ID: 14000819
+   79  END Unconditionally  Execution End Type: 1
+   80  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000820; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   81  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000820; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   82  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000820; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   83  Set SpEffect  Entity ID: 14000820; SpEffect ID: 14394
+   84  Request Character AI Re-plan  Entity ID: 14000820
+   85  END Unconditionally  Execution End Type: 1
+   86  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000821; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   87  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000821; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   88  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000821; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   89  Set SpEffect  Entity ID: 14000821; SpEffect ID: 14394
+   90  Request Character AI Re-plan  Entity ID: 14000821
+   91  END Unconditionally  Execution End Type: 1
+   92  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000822; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   93  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000822; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   94  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000822; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   95  Set SpEffect  Entity ID: 14000822; SpEffect ID: 14394
+   96  Request Character AI Re-plan  Entity ID: 14000822
+   97  END Unconditionally  Execution End Type: 1
+   98  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000823; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   99  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000823; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  100  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000823; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  101  Set SpEffect  Entity ID: 14000823; SpEffect ID: 14394
+  102  Request Character AI Re-plan  Entity ID: 14000823
+  103  END Unconditionally  Execution End Type: 1
+  104  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000824; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  105  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000824; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  106  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000824; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  107  Set SpEffect  Entity ID: 14000824; SpEffect ID: 14394
+  108  Request Character AI Re-plan  Entity ID: 14000824
+  109  END Unconditionally  Execution End Type: 1
+  110  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000825; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  111  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000825; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  112  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000825; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  113  Set SpEffect  Entity ID: 14000825; SpEffect ID: 14394
+  114  Request Character AI Re-plan  Entity ID: 14000825
+  115  END Unconditionally  Execution End Type: 1
+  116  Label 1  
+  117  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000826; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  118  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000826; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  119  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000826; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  120  Set SpEffect  Entity ID: 14000826; SpEffect ID: 14394
+  121  Request Character AI Re-plan  Entity ID: 14000826
+  122  END Unconditionally  Execution End Type: 1
+  123  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000827; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  124  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000827; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  125  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000827; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  126  Set SpEffect  Entity ID: 14000827; SpEffect ID: 14394
+  127  Request Character AI Re-plan  Entity ID: 14000827
+  128  END Unconditionally  Execution End Type: 1
+  129  GOTO Unconditionally  Label: 10
+  130  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000828; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  131  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000828; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  132  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000828; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  133  Set SpEffect  Entity ID: 14000828; SpEffect ID: 14394
+  134  Request Character AI Re-plan  Entity ID: 14000828
+  135  END Unconditionally  Execution End Type: 1
+  136  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000829; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  137  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000829; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  138  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000829; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  139  Set SpEffect  Entity ID: 14000829; SpEffect ID: 14394
+  140  Request Character AI Re-plan  Entity ID: 14000829
+  141  END Unconditionally  Execution End Type: 1
+  142  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 140008230; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  143  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 140008230; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  144  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 140008230; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  145  Set SpEffect  Entity ID: 140008230; SpEffect ID: 14394
+  146  Request Character AI Re-plan  Entity ID: 140008230
+  147  END Unconditionally  Execution End Type: 1
+  148  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000831; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  149  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000831; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  150  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000831; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  151  Set SpEffect  Entity ID: 14000831; SpEffect ID: 14394
+  152  Request Character AI Re-plan  Entity ID: 14000831
+  153  END Unconditionally  Execution End Type: 1
+  154  Label 10  
+  155  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 5; Target Entity ID: 14000832; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  156  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000832; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  157  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000832; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  158  Set SpEffect  Entity ID: 14000832; SpEffect ID: 14394
+  159  Request Character AI Re-plan  Entity ID: 14000832
+  160  END Unconditionally  Execution End Type: 1
+  161  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 4; Target Entity ID: 14000833; SpEffect ID: 14351 [Rennala]; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  162  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 3; Target Entity ID: 14000833; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+  163  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 2; Target Entity ID: 14000833; SpEffect ID: 14393; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+  164  Set SpEffect  Entity ID: 14000833; SpEffect ID: 14394
+  165  Request Character AI Re-plan  Entity ID: 14000833
+  166  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003805, started by:
+     m14_00_00_00 event 0, given 14003806 14000801 14005810 14005811
+   as run by the first of them:
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000801 (him); SpEffect ID: 14356; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14005810; SpEffect ID: 14396; Should Have: 1; Comparison Type: 0; Number of Target Characters: 0
+    3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14005810; SpEffect ID: 14394; Should Have: 1; Comparison Type: 0; Number of Target Characters: 0
+    4  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14003806
+    5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    6  GOTO IF Character Has SpEffect  Label: 1; Target Entity ID: 14000801 (him); SpEffect ID: 14369; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  GOTO IF Character Has SpEffect  Label: 0; Target Entity ID: 14000801 (him); SpEffect ID: 14368; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  END IF Character Has SpEffect  Execution End Type: 1; Target Entity ID: 14000801 (him); SpEffect ID: 14361; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    9  Set SpEffect  Entity ID: 14000801 (him); SpEffect ID: 14368
+   10  IF Character Has SpEffect  Result Condition Group: -15; Target Entity ID: 14005810; SpEffect ID: 14394; Should Have: 1; Comparison Type: 4; Number of Target Characters: 1
+   11  WAIT For Condition Group State  Desired Condition Group State: 1; Target Condition Group: -15
+   12  END Unconditionally  Execution End Type: 1
+   13  Label 0  
+   14  Set SpEffect  Entity ID: 14000801 (him); SpEffect ID: 14369
+   15  IF Character Has SpEffect  Result Condition Group: -15; Target Entity ID: 14005810; SpEffect ID: 14394; Should Have: 1; Comparison Type: 4; Number of Target Characters: 1
+   16  WAIT For Condition Group State  Desired Condition Group State: 1; Target Condition Group: -15
+   17  END Unconditionally  Execution End Type: 1
+   18  Label 1  
+   19  Set SpEffect  Entity ID: 14000801 (him); SpEffect ID: 14357
+   20  Set SpEffect  Entity ID: 14005810; SpEffect ID: 14384
+   21  Set SpEffect  Entity ID: 14000801 (him); SpEffect ID: 14578
+   22  Request Character AI Re-plan  Entity ID: 14000801 (him)
+   23  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003816; Desired Flag State: 1
+   24  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003800; Desired Flag State: 0
+   25  Set SpEffect  Entity ID: 14005810; SpEffect ID: 14388
+   26  Set SpEffect  Entity ID: 14005811; SpEffect ID: 14388
+   27  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003807, started by:
+     m14_00_00_00 event 0, given 14000801 14005810
+   as run by the first of them:
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000801 (him); SpEffect ID: 14357; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000801 (him); SpEffect ID: 14358; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14005810; SpEffect ID: 14396; Should Have: 1; Comparison Type: 4; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    5  Set SpEffect  Entity ID: 14000801 (him); SpEffect ID: 14356
+    6  Set SpEffect  Entity ID: 14005810; SpEffect ID: 14589
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003816; Desired Flag State: 0
+    8  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003808, started by:
+     m14_00_00_00 event 0, given 14003800 14000801
+   as run by the first of them:
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000801 (him); SpEffect ID: 14358; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000801 (him); SpEffect ID: 14357; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003800
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    5  WAIT Fixed Time (Seconds)  Time (Seconds): 10
+    6  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003800; Desired Flag State: 1
+    7  IF Character Has SpEffect  Result Condition Group: -15; Target Entity ID: 14000801 (him); SpEffect ID: 14356; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  WAIT For Condition Group State  Desired Condition Group State: 0; Target Condition Group: -15
+    9  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003809, started by:
+     m14_00_00_00 event 0, given 14003810 14000801
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 14000801 (him); SpEffect ID: 14350; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003810
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003810; Desired Flag State: 1
+    4  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    5  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003810; Desired Flag State: 0
+    6  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003814, started by:
+     m14_00_00_00 event 0, given 14000801 14000805
+   as run by the first of them:
+    0  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  Set Character Gravity  Entity ID: 14000805; Disabled/Enabled: 0
+    2  Issue Short Warp Request  Entity ID: 14000805; Warp Entity Type: 2; Warp Destination Entity ID: 14000801 (him); Dummypoly ID: 20
+    3  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    4  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003815, started by:
+     m14_00_00_00 event 0, given 14000801 14000805
+   as run by the first of them:
+    0  IF Character AI State  Result Condition Group: 0; Target Entity ID: 14000801 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+    1  Trigger AISound  AI Sound Param ID: 203000; Entity ID: 14000805; Origin Entity Type: 2
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 5
+    3  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003825, started by:
+     m14_00_00_00 event 0, given 14003800 14000801 14005810
+   as run by the first of them:
+    0  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+    1  IF Character Backread Status  Result Condition Group: 10; Target Entity ID: 14000801 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Backread Status  Result Condition Group: 10; Target Entity ID: 14000810; Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Backread Status  Result Condition Group: 10; Target Entity ID: 14000818; Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Character Backread Status  Result Condition Group: 10; Target Entity ID: 14000826; Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Event Flag  Result Condition Group: 10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 14002805
+    6  WAIT For Condition Group State  Desired Condition Group State: 1; Target Condition Group: 10
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003802; Desired Flag State: 0
+    8  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003803; Desired Flag State: 0
+    9  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003804; Desired Flag State: 0
+   10  WAIT Fixed Time (Frames)  Time (Frames): 1
+   11  Randomly Set Event Flag In Range  Event Flag ID Min: 14003802; Event Flag ID Max: 14003804; Flag State: 1
+   12  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003802
+   13  Set SpEffect  Entity ID: 14000810; SpEffect ID: 14394
+   14  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003803
+   15  Set SpEffect  Entity ID: 14000818; SpEffect ID: 14394
+   16  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 14003804
+   17  Set SpEffect  Entity ID: 14000826; SpEffect ID: 14394
+   18  Set SpEffect  Entity ID: 14000801 (him); SpEffect ID: 14361
+   19  WAIT Fixed Time (Frames)  Time (Frames): 1
+   20  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003800; Desired Flag State: 1
+   21  Set Event Flag  Target Event Flag Type: 2; Target Event Flag ID: 0; Desired Flag State: 1
+   22  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 14005810; SpEffect ID: 14396; Should Have: 1; Comparison Type: 4; Number of Target Characters: 1
+   23  WAIT For Condition Group State  Desired Condition Group State: 1; Target Condition Group: -1
+   24  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 14003806; Desired Flag State: 1
+   25  END Unconditionally  Execution End Type: 0
+
+== common_func template 14003892, started by:
+     m14_00_00_00 event 0, given 14000801 14005810
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 14000801 (him); SpEffect ID: 14378; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  Set Network Update Rate  Entity ID: 14005810; Use Fixed Frequency: 0; Update Frequency: 0
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    3  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003893, started by:
+     m14_00_00_00 event 0, given 14000801 14005810
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 14000801 (him); SpEffect ID: 5028; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  Set SpEffect  Entity ID: 14005810; SpEffect ID: 14353 [Rennala]
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    3  END Unconditionally  Execution End Type: 1
+
+== common_func template 14003894, started by:
+     m14_00_00_00 event 0, given 14000801 14005810
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 14000801 (him); SpEffect ID: 5029; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  Set SpEffect  Entity ID: 14005810; SpEffect ID: 14355
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    3  END Unconditionally  Execution End Type: 1

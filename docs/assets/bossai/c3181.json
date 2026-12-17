@@ -1,0 +1,840 @@
+{
+ "boss": "Red Wolf of Radagon",
+ "chr": "c3181",
+ "scripts": {
+  "": "c3181/318100"
+ },
+ "tags": {
+  "hp": "HP ≤ 70%",
+  "low": "HP ≤ 30%"
+ },
+ "acts": {
+  "A1": {
+   "n": "Three-hit combo",
+   "m": "a3000 → follow-up",
+   "cd": "10–12 s, hard",
+   "d": "Runs to 6 m, for at most 3 s. 281 at 0.7 s, 316 at 1.3 s and 387 at 2.5 s. The follow-up comes at 1.9 s; when it starts an attack, the third hit doesn't come."
+  },
+  "A2": {
+   "n": "Heavy strike",
+   "m": "a3001",
+   "cd": "10–12 s, hard",
+   "d": "Runs to 7 m, for at most 3 s. 492, 1.3 s in."
+  },
+  "A3": {
+   "n": "Charge",
+   "m": "a3002 → follow-up",
+   "cd": "7–12 s",
+   "d": "Runs to 17 m, for at most 3 s. Dashes 32 m: 422 at 0.9 s, 12 m in."
+  },
+  "A4": {
+   "n": "Lunge and sword combo",
+   "m": "a3005 → a3019 → a3023 → a3020",
+   "cd": "7–12 s",
+   "d": "Runs to 12 m, for at most 3 s. a3005 lunges 8 m: 387 at 0.7 s. If you are within 10 m in front as it ends (or it hit you), a3019: 422 at 1.4 s; within 6 m, a3023: 387 at 0.8 s; within 2.5 m, a3020: 457 at 1.2 s. Where it stops after a3005 or a3023, a follow-up comes."
+  },
+  "A5": {
+   "n": "Turning sword slash",
+   "m": "a3007",
+   "cd": "7–12 s",
+   "d": "No approach. 422, 1.7 s in, 5 m ahead."
+  },
+  "A6": {
+   "n": "Glintblade dash",
+   "m": "a3015 / a3016 → follow-up",
+   "cd": "10–15 s",
+   "d": "No approach. a3015 if you are ahead to his left, a3016 ahead to his right, either one otherwise. Dashes 17 m sideways and fires three glintblades, at 1.4, 1.5 and 1.6 s: 246 magic each."
+  },
+  "A7": {
+   "n": "Comet",
+   "m": "a3017",
+   "cd": "15–20 s",
+   "t": [
+    "hp"
+   ],
+   "d": "Runs to 30 m, for at most 3 s. Moves 14 m forward and fires a comet at 2.2 s: 492 magic. Only from follow-ups, at 70% HP or less."
+  },
+  "A9": {
+   "n": "Two dashes and a high jump",
+   "m": "a3015 → a3015 → a3022",
+   "t": [
+    "low"
+   ],
+   "d": "Once, at 30% HP or less, from a follow-up. Two glintblade dashes (the script names a3016 for the second, but plays a3015 again), then the high jump slash: 563 at 2.4 s, 15 m ahead."
+  },
+  "A10": {
+   "n": "Sword combo",
+   "m": "a3019 → a3023 → a3020",
+   "cd": "7–12 s, hard",
+   "d": "Runs to 6 m, for at most 3 s. a3019: 422 at 1.4 s. Within 7 m, a3023: 387 at 0.8 s. Within 2.5 m in front, a3020: 457 at 1.2 s, stepping 2.5 m back."
+  },
+  "A11": {
+   "n": "Two sword slashes",
+   "m": "a3003 → follow-up",
+   "cd": "10–15 s, hard",
+   "d": "No approach. 387 at 1.3 s and 422 at 2.5 s, then he leaps 8 m back. The follow-up comes at 3.7 s."
+  },
+  "A13": {
+   "n": "Heavy sword slash",
+   "m": "a3021",
+   "cd": "15–20 s, hard",
+   "d": "No approach. 492, 1.5 s in."
+  },
+  "A14": {
+   "n": "High jump slash",
+   "m": "a3022",
+   "cd": "15–20 s, hard",
+   "d": "Runs to 20 m, for at most 3 s. Leaps 15 m: 563, 2.4 s in."
+  },
+  "A22": {
+   "n": "Back away",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks back, facing you, for at most 2 s."
+  },
+  "A23": {
+   "n": "Circle",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks sideways around you for 2.5–3 s. Within 5 m, he breaks off into the side leap (A26)."
+  },
+  "A25": {
+   "n": "Leap back",
+   "m": "a6001 → follow-up",
+   "cd": "5–10 s, hard",
+   "mv": 1,
+   "d": "Leaps 8 m back. No damage. The follow-up comes at 1 s."
+  },
+  "A26": {
+   "n": "Side leap",
+   "m": "a6002 / a6003 → follow-up",
+   "cd": "8–13 s",
+   "mv": 1,
+   "d": "a6003 if you are on his left half, a6002 on his right. Leaps 8 m sideways and fires a glintblade at 0.3 s: 246 magic. The follow-up comes at 1.1 s."
+  },
+  "A27": {
+   "n": "Leap forward",
+   "m": "a6000 → follow-up",
+   "cd": "8–13 s",
+   "mv": 1,
+   "d": "Leaps 14 m forward, away from you when you are behind him. No damage. The follow-up comes at 1.3 s."
+  },
+  "a3004": {
+   "n": "Quick strike",
+   "m": "a3004",
+   "d": "352, 0.8 s in."
+  },
+  "a3008": {
+   "n": "Slash and dash",
+   "m": "a3008 → follow-up",
+   "d": "A sword slash, 387 at 1.2 s, then he dashes 21 m away. The follow-up comes at 2.6 s."
+  },
+  "a3010": {
+   "n": "a3010",
+   "m": "a3010",
+   "d": "Deals no damage and doesn't move him. The script waits for a follow-up from it, but a3010 sends none."
+  },
+  "a3013": {
+   "n": "Side dash",
+   "m": "a3013 / a3014 → follow-up",
+   "mv": 1,
+   "d": "Dashes 17 m sideways, one animation for each side. No damage. The follow-up comes at 1.1 s."
+  },
+  "a3019": {
+   "n": "Sword combo",
+   "m": "a3019 → a3023 → a3020",
+   "d": "a3019: 422 at 1.4 s. Within 6 m in front, a3023: 387 at 0.8 s. Within 2.5 m in front, a3020: 457 at 1.2 s."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Hasn't circled you yet (A23), and 7 m+ away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A23",
+          "p": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him (back 120°, within 50 m)?",
+     "kids": [
+      [
+       "under 5 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 50
+         },
+         {
+          "a": "A27",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "5 m+",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "p": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You in front of him (60°, within 50 m)?",
+     "kids": [
+      [
+       "under 7 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A10",
+          "w": 30
+         },
+         {
+          "a": "A11",
+          "w": 25
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A13",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "7–15 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 45
+         },
+         {
+          "a": "A6",
+          "w": 25
+         },
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A26",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "15 m+",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 35
+         },
+         {
+          "a": "A14",
+          "w": 25
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "At his side: distance?",
+     "kids": [
+      [
+       "under 7 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A26",
+          "w": 30
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A25",
+          "w": 10
+         },
+         {
+          "a": "A27",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "7–15 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A1",
+          "w": 25
+         },
+         {
+          "a": "A26",
+          "w": 25
+         },
+         {
+          "a": "A10",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "15 m+",
+       {
+        "pick": [
+         {
+          "a": "A23",
+          "w": 40
+         },
+         {
+          "a": "A14",
+          "w": 30
+         },
+         {
+          "a": "A6",
+          "w": 20
+         },
+         {
+          "a": "A10",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "follow": {
+   "start": "An attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the three-hit combo (a3000), at 1.9 s",
+      "kids": [
+       [
+        "behind him (back half), within 6 m",
+        {
+         "pick": [
+          {
+           "a": "A5",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "within 5 m, ahead to his left (40%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 60,
+           "only": "no a3019 in the last 20 s"
+          }
+         ]
+        }
+       ],
+       [
+        "3–7 m in front",
+        {
+         "pick": [
+          {
+           "a": "a3019",
+           "p": 100,
+           "only": "no a3019 in the last 20 s",
+           "also": "otherwise a3003 (A11) within 5 m, if it wasn't used in the last 20 s"
+          }
+         ]
+        }
+       ],
+       [
+        "8–20 m in front",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the charge (a3002), at 2 s",
+      "kids": [
+       [
+        "HP ≤ 30%, 7 m+, the first time",
+        {
+         "pick": [
+          {
+           "a": "A9",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "HP ≤ 70%, 15 m+ (30%: as below)",
+        {
+         "pick": [
+          {
+           "a": "A7",
+           "p": 70,
+           "only": "no comet in the last 20 s"
+          }
+         ]
+        }
+       ],
+       [
+        "12 m+",
+        {
+         "pick": [
+          {
+           "a": "A4",
+           "p": 70,
+           "also": "20%: after circling you for 1.5–3 s first"
+          },
+          {
+           "a": "A6",
+           "p": 30,
+           "also": "after circling you for 1.5–3 s first"
+          }
+         ]
+        }
+       ],
+       [
+        "under 12 m",
+        {
+         "pick": [
+          {
+           "a": "A4",
+           "p": 100,
+           "also": "50%: after circling you for 1.5–3 s first"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two sword slashes (a3003, 3.7 s), the slash and dash (a3008, 2.6 s) or a leap (a6000, a6001)",
+      "kids": [
+       [
+        "HP ≤ 30%, the first time",
+        {
+         "pick": [
+          {
+           "a": "A9",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "HP ≤ 70%, 15 m+ (30%: as below)",
+        {
+         "pick": [
+          {
+           "a": "A7",
+           "p": 70,
+           "only": "no comet in the last 20 s"
+          }
+         ]
+        }
+       ],
+       [
+        "12 m+",
+        {
+         "pick": [
+          {
+           "a": "A6",
+           "p": 100,
+           "only": "no glintblade dash in the last 10 s; otherwise as below"
+          }
+         ]
+        }
+       ],
+       [
+        "under 12 m",
+        {
+         "pick": [
+          {
+           "a": "a3013",
+           "p": 100,
+           "also": "8 m+: 40% after circling you for 2.5–3 s"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the glintblade dash (a3015 at 1.9 s, a3016 at 2.1 s)",
+      "kids": [
+       [
+        "HP ≤ 70%, 15 m+",
+        {
+         "pick": [
+          {
+           "a": "A3",
+           "p": 30,
+           "only": "no charge in the last 15 s"
+          },
+          {
+           "a": "A7",
+           "p": 20,
+           "only": "no comet in the last 20 s"
+          },
+          {
+           "a": "a3013",
+           "p": 50
+          }
+         ]
+        }
+       ],
+       [
+        "10 m+, charge used in the last 15 s",
+        {
+         "pick": [
+          {
+           "a": "A22",
+           "p": 30,
+           "only": "no high jump slash in the last 15 s"
+          },
+          {
+           "a": "a3013",
+           "p": 70,
+           "also": "10% after circling you for 2.5–3 s"
+          }
+         ]
+        }
+       ],
+       [
+        "7 m+",
+        {
+         "pick": [
+          {
+           "a": "A3",
+           "p": 30,
+           "only": "no charge in the last 15 s"
+          },
+          {
+           "a": "a3013",
+           "p": 70,
+           "also": "8 m+: 10% after circling you for 2.5–3 s"
+          }
+         ]
+        }
+       ],
+       [
+        "under 7 m",
+        {
+         "pick": [
+          {
+           "a": "a3013",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the lunge (a3005, 1.5 s) or a3023 (2.1 s), where the sword combo stops",
+      "kids": [
+       [
+        "within 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3019",
+           "p": 60,
+           "only": "no a3019 in the last 15 s"
+          },
+          {
+           "a": "A11",
+           "p": 40,
+           "only": "no a3003 in the last 20 s",
+           "also": "if neither is ready: a3001 (A2) in front, or the side leap"
+          }
+         ]
+        }
+       ],
+       [
+        "5 m+",
+        {
+         "pick": [
+          {
+           "a": "A26",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the side leap (a6002, a6003), at 1.1 s",
+      "kids": [
+       [
+        "within 7.5 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 100
+          }
+         ]
+        }
+       ],
+       [
+        "within 7.5 m, elsewhere",
+        {
+         "pick": [
+          {
+           "a": "A10",
+           "p": 100,
+           "only": "no a3019 in the last 10 s",
+           "also": "otherwise within 5 m: A1 (70%) or A2, if not used in the last 15 s"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a side dash (a3013, a3014), at 1.1 s",
+      "kids": [
+       [
+        "under 12 m",
+        {
+         "pick": [
+          {
+           "a": "A4",
+           "p": 70
+          },
+          {
+           "a": "A7",
+           "p": 30,
+           "only": "no comet in the last 20 s"
+          }
+         ]
+        }
+       ],
+       [
+        "12–22 m",
+        {
+         "pick": [
+          {
+           "a": "A14",
+           "p": 100,
+           "only": "no high jump slash in the last 20 s; otherwise as below"
+          }
+         ]
+        }
+       ],
+       [
+        "22 m+",
+        {
+         "pick": [
+          {
+           "a": "A26",
+           "p": 60
+          },
+          {
+           "a": "A4",
+           "p": 40
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "While he circles you",
+      "kids": [
+       [
+        "within 5 m",
+        {
+         "pick": [
+          {
+           "a": "A26",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "react": {
+   "start": "Something happens while he fights",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You hit him",
+      "kids": [
+       [
+        "within 5 m (85–90%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "A13",
+           "p": 5,
+           "only": "no a3021 in the last 15 s"
+          },
+          {
+           "a": "A11",
+           "p": 5,
+           "only": "in front (60°); no a3003 in the last 15 s"
+          },
+          {
+           "a": "a3008",
+           "p": 5,
+           "only": "ahead to his left; no a3008 in the last 15 s"
+          }
+         ]
+        }
+       ],
+       [
+        "5–6 m (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "A5",
+           "p": 50,
+           "only": "no a3007 in the last 15 s; otherwise the leap forward"
+          },
+          {
+           "a": "A27",
+           "p": 15
+          },
+          {
+           "a": "A26",
+           "p": 15
+          }
+         ]
+        }
+       ],
+       [
+        "6 m+ (20%: nothing)",
+        {
+         "pick": [
+          {
+           "a": "A27",
+           "p": 65
+          },
+          {
+           "a": "A26",
+           "p": 15
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You fire a projectile",
+      "kids": [
+       [
+        "7 m+",
+        {
+         "pick": [
+          {
+           "a": "a3013",
+           "p": 80
+          },
+          {
+           "a": "A3",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

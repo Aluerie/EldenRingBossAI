@@ -21,7 +21,7 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 3. - [x] Godskin Noble; Godskin Duo (Noble and Apostle)
 4. - [x] Royal Knight Loretta and Loretta, Knight of the Haligtree (c3252)
 5. - [x] Elden Beast (on the Radagon page); Starscourge Radahn
-6. - [ ] Godrick the Grafted (c4750); Red Wolf of Radagon; Rennala, Queen of the Full Moon
+6. - [x] Godrick the Grafted (c4750); Red Wolf of Radagon; Rennala, Queen of the Full Moon
 7. - [ ] Draconic Tree Sentinel; Fire Giant; Rykard, Lord of Blasphemy
 8. - [ ] Dragonlord Placidusax; Lichdragon Fortissax; Regal Ancestor Spirit
 9. - [ ] Beast Clergyman and Maliketh; Commander Niall; Valiant Gargoyles (c4770)
@@ -88,6 +88,22 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 - [ ] Check in game that the gravity stomp (a3029) comes at 80% HP and the falling star at 50%.
 - [ ] Find what a3039 (the gravity hold) looks like: it has no hits, and three follow-up points.
 - [ ] Check in game that SpEffects 13902 and 13903/13904 stay on him together: the script needs both for phase 2 and 3.
+
+## 🪓 Godrick
+
+- [ ] Check in game that the knockdown reaction never fires: the script waits for type 90 but only watches for type 83 (falling from a horse).
+- [ ] Check in game that Godefroy never grafts the dragon head: his row lacks SpEffect 14780.
+
+## 🌕 Rennala
+
+- [ ] Check in game when she stands up from the floor: the map event needs a singing scholar while 14358 is on.
+- [ ] Check in game that the rising burst (a3011) brings the barrier back at once (14387 turning into 14361).
+
+## 🐺 Red Wolf of Radagon
+
+- [ ] Find what a3010 looks like: no hits, no movement, and the follow-up the script waits for after it never comes.
+- [ ] Check in game that he never howls (a3018): nothing gives him 16904, 16940 or 16941.
+- [ ] Check in game whether a3005 and a3023 send their follow-up (5029) when the sword combo stops there.
 
 ## 📊 Stats
 

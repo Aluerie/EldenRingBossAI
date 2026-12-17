@@ -1,0 +1,119 @@
+{
+ "boss": "Rennala, Queen of the Full Moon",
+ "chr": "c2030",
+ "scripts": {
+  "": "c2030/203000"
+ },
+ "acts": {
+  "A1": {
+   "n": "Lie still",
+   "m": "wait",
+   "mv": 1,
+   "d": "Waits 2 s. Picked while she lies on the floor with the barrier broken (SpEffects 14357 and 14358)."
+  },
+  "A2": {
+   "n": "Song",
+   "m": "a3000 → a3001",
+   "cd": "40 s from the end of a3000 (timer 0)",
+   "d": "Only after her first fall. No damage. 0.3 s in, a bullet marks everyone within 10 m of her (SpEffect 14577, 3 s), and SpEffect 14350 has the map event call one marked scholar (SpEffect 14351). At 18.7 s she goes on into a3001, which signals the scholars at 5.1 s and 5.4 s (SpEffects 5028, 5029; the map event passes them on as 14353 and 14355)."
+  },
+  "A3": {
+   "n": "Fall",
+   "m": "a20001",
+   "d": "Picked when the barrier breaks. No damage. She takes no damage until 5.7 s in (SpEffect 14578, which 14579 takes away), and lies on the floor from 3.8 s to 10.4 s (SpEffect 14358). At 3.8 s SpEffect 14359 goes on her for good: from then on she can sing (A2)."
+  },
+  "A4": {
+   "n": "Rising burst",
+   "m": "a3011",
+   "d": "Picked when the map event stands her back up while she lies on the floor. A burst 5 m around her, 2.2 s in: 513 magic. SpEffect 14387 at the same moment turns into 14361: the barrier is back."
+  },
+  "A20": {
+   "n": "Drift",
+   "m": "move",
+   "mv": 1,
+   "d": "Floats toward her next move point for 1.5 s; with no move point, stays where she is for 10 s."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "Barrier broken (SpEffect 14357), and not lying on the floor?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A3"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Lying on the floor (SpEffect 14358: 3.8–10.4 s into the fall)?",
+     "kids": [
+      [
+       "barrier still broken",
+       {
+        "pick": [
+         {
+          "a": "A1"
+         }
+        ]
+       }
+      ],
+      [
+       "stood up by the map event (SpEffect 14356)",
+       {
+        "pick": [
+         {
+          "a": "A4"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "After her first fall (SpEffect 14359)?",
+     "kids": [
+      [
+       "yes, 40 s since the last song",
+       {
+        "pick": [
+         {
+          "a": "A2"
+         }
+        ]
+       }
+      ],
+      [
+       "yes, sooner",
+       {
+        "pick": [
+         {
+          "a": "A20"
+         }
+        ]
+       }
+      ],
+      [
+       "no",
+       {
+        "pick": [
+         {
+          "a": "A20"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
