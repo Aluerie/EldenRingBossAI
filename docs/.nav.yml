@@ -2,20 +2,22 @@ nav:
   - "index.md"
   - "Guide":
     - "How to Read.md"
-  - "Bosses":
+  # In the order of the remembrance and legend routes; the "Other" sections go alphabetically.
+  - "Base Game Remembrances":
     - "Margit.md"
+    - "Starscourge Radahn.md"
     - "Morgott.md"
-    - "Astel.md"
-    - "Godfrey.md"
-    - "Godskin Duo.md"
     - "Godskin Noble.md"
+    - "Godskin Duo.md"
+    - "Godfrey.md"
+    - "Radagon.md"
+    - "Mohg.md"
     - "Loretta.md"
     - "Malenia.md"
+    - "Astel.md"
+    - "Royal Knight Loretta.md"
+  - "DLC Legends":
+    - "Rellana.md"
     - "Messmer.md"
     - "Midra.md"
-    - "Mohg.md"
-    - "Radagon.md"
     - "Radahn.md"
-    - "Rellana.md"
-    - "Royal Knight Loretta.md"
-    - "Starscourge Radahn.md"

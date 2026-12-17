@@ -14,24 +14,29 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 
 - [[How to Read|📖 How to read the charts]]
 
-## ⚔️ Bosses
+## 🏆 Base Game Remembrances
 
 - [[Margit|🦯 Margit, the Fell Omen]]
+- [[Starscourge Radahn|🌠 Starscourge Radahn]]
 - [[Morgott|👑 Morgott, the Omen King]]
-- [[Astel|🌌 Astel, Naturalborn of the Void and Stars of Darkness]]
-- [[Godfrey|🦁 Godfrey, First Elden Lord, Hoarah Loux and the Golden Shade]]
-- [[Godskin Duo|👥 Godskin Duo and the Godskin Apostle]]
 - [[Godskin Noble|🧵 Godskin Noble]]
+- [[Godskin Duo|👥 Godskin Duo and the Godskin Apostle]]
+- [[Godfrey|🦁 Godfrey, First Elden Lord, Hoarah Loux and the Golden Shade]]
+- [[Radagon|🔨 Radagon of the Golden Order and the Elden Beast]]
+- [[Mohg|🩸 Mohg, Lord of Blood and Mohg, the Omen]]
 - [[Loretta|🐎 Loretta, Knight of the Haligtree]]
 - [[Malenia|🦋 Malenia, Blade of Miquella]]
+- [[Astel|🌌 Astel, Naturalborn of the Void and Stars of Darkness]]
+- [[Royal Knight Loretta|👻 Royal Knight Loretta]]
+
+## 🌳 DLC Legends
+
+- [[Rellana|🌙 Rellana, Twin Moon Knight]]
 - [[Messmer|🐍 Messmer the Impaler]]
 - [[Midra|🔥 Midra, Lord of Frenzied Flame]]
-- [[Mohg|🩸 Mohg, Lord of Blood and Mohg, the Omen]]
-- [[Radagon|🔨 Radagon of the Golden Order and the Elden Beast]]
 - [[Radahn|☄️ Promised Consort Radahn]]
-- [[Rellana|🌙 Rellana, Twin Moon Knight]]
-- [[Royal Knight Loretta|👻 Royal Knight Loretta]]
-- [[Starscourge Radahn|🌠 Starscourge Radahn]]
+
+%% Remembrances and Legends follow the order of their routes; "## ⚔️ Base Game: Other Bosses" and "## 🗡️ DLC: Other Bosses" go here, alphabetically, once they have a page. %%
 
 ## 🔗 See also
 
