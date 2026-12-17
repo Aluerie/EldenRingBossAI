@@ -1,6 +1,11 @@
 site_name: Elden Ring Boss AI
 site_description: How Elden Ring's bosses pick their moves, read from the game's AI scripts and animations.
 site_url: https://aluerie.github.io/EldenRingBossAI/
+copyright: >-
+  Status icons from Elden Ring, © FromSoftware and Bandai Namco.
+  Damage type icons by Lorc and Carl Olsen,
+  <a href="https://game-icons.net">game-icons.net</a>,
+  <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
 
 docs_dir: docs
 site_dir: .site  # build output, recreated by every build
@@ -17,6 +22,7 @@ hooks:
   - website/hooks/obsidian.py
   - website/hooks/clips.py
   - website/hooks/bossai.py  # chart moves in the search index
+  - website/hooks/icons.py  # status and damage type icons in the text
 
 extra_css:
   - assets/eldenring.css

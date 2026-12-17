@@ -18,6 +18,9 @@ website = [
 ]
 clips = ["obsws-python>=1.8.1"]
 dev = ["ruff", "ty"]
+icons = [
+    "pillow>=13.0.0",
+]
 
 [tool.uv]
 default-groups = ["dev", "website"]

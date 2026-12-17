@@ -82,6 +82,32 @@
     return `${shown}<span class="ba-cond" title="${esc(title)}">${esc(cond.replace(/(, )?in front/g, (_, sep) => (sep ? " · front" : "front")))}</span>`;
   });
 
+  // Elden Ring: an icon in front of status effects and damage types in a card's text, as website/hooks/icons.py does
+  // for the pages, with the same patterns (change both together); eldenring.css draws the icons. Damage types only
+  // where the text is about damage: "fire damage", "damage from magic, fire and holy".
+  const STATUS = [
+    ["blood-loss", "blood loss|bleed(?! blade| swing)"],
+    ["frostbite", "frostbite"],
+    ["poison", "poison"],
+    ["scarlet-rot", "scarlet rot"],
+    ["sleep", "sleep(?! animation)"],
+    ["madness", "madness"],
+    ["death-blight", "death blight"],
+  ];
+  const STATUS_RE = new RegExp(`\\b(?:${STATUS.map(([, p]) => `(${p})`).join("|")})\\b`, "gi");
+  const TYPE = "(?:physical|standard|strike|slash|pierce|magic|fire|lightning|holy)";
+  const TYPE_RE = new RegExp(`\\b${TYPE}\\b`, "gi");
+  const TYPE_LIST = `\\b${TYPE}(?:(?:,? and |,? or |, )${TYPE})*\\b`;
+  const DAMAGE_RE = new RegExp(`(?<=damage from )${TYPE_LIST}|${TYPE_LIST}(?= (?:damage|attacks)\\b)`, "gi");
+  const typeSpan = t => `<span class="er-damage er-${/^standard$/i.test(t) ? "physical" : t.toLowerCase()}">${t}</span>`;
+  const statusSpan = (m, ...groups) => {
+    const i = groups.slice(0, STATUS.length).findIndex(g => g !== undefined);
+    return `<span class="er-status er-${STATUS[i][0]}">${m}</span>`;
+  };
+  const gameIcons = html => html.split(/(<[^>]+>)/).map(part => part.startsWith("<") ? part : part
+    .replace(DAMAGE_RE, list => list.replace(TYPE_RE, typeSpan))
+    .replace(STATUS_RE, statusSpan)).join("");
+
   // The range checks of a card's act (cXXXX.combos.json, written by `python -m bossai`): the chart's "scripts"
   // names the script each card prefix comes from, e.g. {"": "c2130/213005"}.
   function combosOf(data, key) {
@@ -173,7 +199,7 @@
     return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
       + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${share(item, total)}${o.cd ? cooldown(o.cd) : ""}${clipButton(data, item.a)}</div>`
       + hitStrips(data, item.a, o.m)
-      + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
+      + `<p class="ba-d">${gameIcons(animIds(data, o.d))}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
   }
 
   // The at-a-glance chart's chip: name, tags and the move's share of its roll ("*" marks a move that is only

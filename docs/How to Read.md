@@ -30,6 +30,7 @@ Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how 
 - **Damage multiplier.** The game scales every enemy by its area. For the bosses of Shadow of the Erdtree it does so twice: the attack power like in a late base-game area (about ×3.8), then the damage itself once more (×1.5 to ×1.95). That is why their multipliers are so high.
 - **Parries before a riposte** counts your parries: the last one opens the boss, the ones before only stagger.
 - **Resistances** are how much has to build up for the first proc.
+- **Icons.** On the website, statuses carry the game's own icons (blood loss, frostbite, poison, scarlet rot, sleep, madness, death blight), and damage types an icon where the text is about damage, here and on the cards.
 
 ## 🃏 The cards
 

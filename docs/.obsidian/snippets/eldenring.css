@@ -388,6 +388,54 @@ a[href*="fandom.com"] {
   --link-brand: #fa005a;
 }
 
+/* ==================  Status and damage type icons  ===================
+   On the website, website/hooks/icons.py (pages) and bossai.js (cards)
+   wrap the words, <span class="er-status er-blood-loss">, and the icon
+   goes in front. Obsidian shows the plain words.
+   Status icons: the game's own, cut by `python -m gamedata.icons`.
+   Damage type icons: game-icons.net (CC BY 3.0), credited in
+   mkdocs.yml. The paths are relative to assets/eldenring.css.          */
+
+.er-status,
+.er-damage {
+  white-space: nowrap;
+}
+.er-status::before,
+.er-damage::before {
+  content: "";
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  margin-right: 0.25em;
+  vertical-align: -0.25em;
+}
+.er-status::before {
+  background: var(--er-icon) center / contain no-repeat;
+  border-radius: 3px;
+}
+.er-damage::before {
+  background-color: var(--er-tint);
+  -webkit-mask: var(--er-icon) center / contain no-repeat;
+  mask: var(--er-icon) center / contain no-repeat;
+}
+
+.er-blood-loss { --er-icon: url("icons/blood-loss.png"); }
+.er-frostbite { --er-icon: url("icons/frostbite.png"); }
+.er-poison { --er-icon: url("icons/poison.png"); }
+.er-scarlet-rot { --er-icon: url("icons/scarlet-rot.png"); }
+.er-sleep { --er-icon: url("icons/sleep.png"); }
+.er-madness { --er-icon: url("icons/madness.png"); }
+.er-death-blight { --er-icon: url("icons/death-blight.png"); }
+
+.er-physical { --er-icon: url("icons/physical.svg"); --er-tint: #9c968c; }
+.er-strike { --er-icon: url("icons/strike.svg"); --er-tint: #9c968c; }
+.er-slash { --er-icon: url("icons/slash.svg"); --er-tint: #9c968c; }
+.er-pierce { --er-icon: url("icons/pierce.svg"); --er-tint: #9c968c; }
+.er-magic { --er-icon: url("icons/magic.svg"); --er-tint: #4f8fe8; }
+.er-fire { --er-icon: url("icons/fire.svg"); --er-tint: #e0692a; }
+.er-lightning { --er-icon: url("icons/lightning.svg"); --er-tint: #d9a91c; }
+.er-holy { --er-icon: url("icons/holy.svg"); --er-tint: #c9a44c; }
+
 /* ===================================================================
    Boss AI flowcharts: drawn by assets/bossai/bossai.js on the website.
    =================================================================== */

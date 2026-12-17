@@ -13,9 +13,10 @@ Charted so far: **Morgott, the Omen King**.
 | `clips/` | Cuts boss move clips out of recordings for the chart cards. See [`clips/README.md`](clips/README.md) |
 | `docs/` | The Obsidian vault and the website content: one page per fight |
 | `docs/assets/bossai/` | Chart data (`cXXXX.json`, plus generated names, range checks, hit timings and clips) and the script that draws it (`bossai.js`) |
+| `docs/assets/icons/` | Status icons cut from the game's menu textures (`uv run --group icons python -m gamedata.icons`) and damage type icons from game-icons.net |
 | `docs/.obsidian/snippets/eldenring.css` | Styles, shared by Obsidian and the website |
 | `mkdocs.yml` | Website settings |
-| `website/hooks/` | `obsidian.py` converts Obsidian syntax; `bossai.py` puts the charts' moves in the search index; `clips.py` serves local clips during `mkdocs serve` |
+| `website/hooks/` | `obsidian.py` converts Obsidian syntax; `bossai.py` puts the charts' moves in the search index; `clips.py` serves local clips during `mkdocs serve`; `icons.py` puts status and damage type icons in the text |
 | `TODO.md` | Open tasks |
 
 ## 👀 Local preview
