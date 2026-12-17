@@ -8,7 +8,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How Radagon, the first half of the last fight, picks his next move, read from his decompiled AI script (`219000_battle.lua`) and his animation timelines. The Elden Beast that follows him is a boss of its own, with its own script.
+How Radagon, the first half of the last fight, picks his next move, read from his decompiled AI script (`219000_battle.lua`) and his animation timelines. The Elden Beast that follows him is a boss of its own, with its own script (`220000_battle.lua`): its charts are [[#🌌 The Elden Beast|further down]] this page.
 
 New to these charts? [[How to Read|📖 How to read them]].
 
@@ -32,20 +32,30 @@ The charts below at a glance: every roll's moves, with their share of it. Click 
 
 <div class="bossai" data-boss="c2190" data-chart="react" data-tldr></div>
 
+**The Elden Beast: picking a new action**
+
+<div class="bossai" data-boss="c2200" data-chart="choice" data-tldr></div>
+
+**The Elden Beast's follow-ups**
+
+<div class="bossai" data-boss="c2200" data-chart="follow" data-tldr></div>
+
 ## 📊 Stats
 
 On a first playthrough (NG), from the game's params, with the area's multipliers included.
 
-| Stat | Value |
-|---|---|
-| HP | 13,340 |
-| Poise | 120 |
-| Damage multiplier | ×3.745 (included in every number on this page) |
-| Parries before a riposte | 3 |
-| Takes less damage from | Holy (−80%), standard, slash and pierce (−35%), magic and lightning (−20%), strike (−10%) |
-| Takes full damage from | Fire |
-| Resistance to poison, scarlet rot, frostbite | 627 |
-| Immune to | Blood loss, sleep, madness, death blight |
+| Stat | Radagon | Elden Beast |
+|---|---|---|
+| HP | 13,340 | 22,128 |
+| Poise | 120 | 150 |
+| Damage multiplier | ×3.745 (included in every number on this page) | ×3.745 |
+| Parries before a riposte | 3 | None: no animation of his has a parry window |
+| Takes less damage from | Holy (−80%), standard, slash and pierce (−35%), magic and lightning (−20%), strike (−10%) | Holy (−80%), magic, fire and lightning (−40%), standard, slash, strike and pierce (−10%) |
+| Takes full damage from | Fire | – |
+| Resistance to poison, scarlet rot, frostbite | 627 | Immune |
+| Immune to | Blood loss, sleep, madness, death blight | Every status |
+
+Most of the Elden Beast's attacks are holy; his sword deals physical damage, some of its swings with holy added.
 
 ## 🩸 Three phases
 
@@ -105,6 +115,43 @@ The same checks for the rest of his attacks.
 
 - **Start.** He stands still until you are within 20 m, then plays an entrance (a20010) and the AI takes over. Its first action is always a walk of 2.5 s.
 - **Death.** The event script waits 3 s, then sets the flags that bring in the Elden Beast.
+
+## 🌌 The Elden Beast
+
+The second half of the fight, with a health bar of its own. Its script keeps track of the fight in stages, each a SpEffect that replaces the one before; this page names them after the move that starts them.
+
+| | What changes |
+|---|---|
+| Its first action | Always **light from above** (SA34), which starts stage 2 |
+| Stage 2, HP 80% or less | The **ring of light** (SA32) gets a weight of 100 next to weights of 10, and starts the stage after the ring |
+| After the ring | The **charge** (SA19) and the two **flying rains of light** (SA30, SA31) join the rolls. At 50% HP or less, **Elden Stars** (SA22) gets a weight of 100 and starts the stage after Elden Stars |
+| After Elden Stars | At 30% HP or less, the **three rings** (SA33) get a weight of 100 and start the last stage |
+
+The three big moves come back: the ring 340 s after the last one (until Elden Stars), Elden Stars 200 s after the last one, the three rings 240 s after the last one. Each of them leaves a SpEffect on it for that long. Within 10 m it steps away before a ring.
+
+Each stage changes the rolls only through these moves: the ring, Elden Stars and the three rings, and from the ring on the charge and the flying rains. Every other weight stays the same for the whole fight.
+
+## 🌳 The Elden Beast: picking a new action
+
+Checked every time its previous action ends, top to bottom. Distances are from the edge of its body, 10 m in radius, so they go below 0 when you stand under it.
+
+<div class="bossai" data-boss="c2200" data-chart="choice"></div>
+
+\* Not checks of their own in the script. The big moves are in the ordinary rolls, with a weight of 1,000 next to weights of 5 to 30, everywhere except 100 m away or more and behind it beyond 8 m.
+
+**Shared waits.** The rain of light (SA14) and the two flying rains (SA30, SA31) all wait 25 s after any of them.
+
+## 🔗 The Elden Beast's follow-ups
+
+<div class="bossai" data-boss="c2200" data-chart="follow"></div>
+
+**The swords that never come.** The script has one more follow-up, for the last stage: a turn (a6011) and a sword beam (a3023), which the map's event script would join with four copies of the Elden Beast slamming beams around it. The script never asks to be told when the last stage starts, so this check only runs along with another follow-up, and every one of those clears what it queued. By the files, it never plays.
+
+## 🚪 The Elden Beast's map events
+
+- **Start.** Once Radagon's death has set its flag, or once you hit it, the event script plays the cutscene, places the Elden Beast and plays its entrance (a20000), then shows its health bar.
+- **Camera.** During its entrance and the rings (SA32, SA33) it carries SpEffect 18606, and the event script switches to another camera while it does.
+- **Death.** When its HP reaches 0, the event script waits 4 s and for its death, then shows the banner.
 
 ## 📝 My notes
 
@@ -223,3 +270,65 @@ The same checks for the rest of his attacks.
 ### 🖌️ a20004 Slam out of the warp
 
 ### 🖌️ a20005 Planted spear out of the warp
+
+### 🌌 The Elden Beast
+
+### 🖌️ SA1 Burst of light
+
+### 🖌️ SA3 Sword sweep
+
+### 🖌️ SA4 Light bolt
+
+### 🖌️ SA5 Sword strike
+
+### 🖌️ SA6 Sword dance
+
+### 🖌️ SA7 Wave swipe
+
+### 🖌️ SA8 Light from above
+
+### 🈲 SA10 Grab
+
+### 🖌️ SA11 Lunging sweep
+
+### 🖌️ SA12 Lunging slash
+
+### 🖌️ SA13 Four sword beams
+
+### 🖌️ SA14 Rain of light
+
+### 🖌️ SA15 Sword stabs
+
+### 🖌️ SA18 Swim away
+
+### 🖌️ SA19 Charge
+
+### 🖌️ SA20 Three light bolts
+
+### 🖌️ SA21 Pillar of light
+
+### 🖌️ SA22 Elden Stars
+
+### 🖌️ SA24 Turn around
+
+### 🖌️ SA30 Flying rain of light
+
+### 🖌️ SA31 Flying rain of light, second pass
+
+### 🖌️ SA32 Ring of light
+
+### 🖌️ SA33 Three rings
+
+### 🖌️ SA34 Light from above, opening
+
+### 🖌️ SA35 Swim closer
+
+### 🖌️ a000_3003 Two sweeps
+
+### 🖌️ a000_3010 Sword strike
+
+### 🖌️ a000_3018 Second lunging slash
+
+### 🖌️ a000_3031 Turning sweep
+
+### 🖌️ a000_3034 Third slash

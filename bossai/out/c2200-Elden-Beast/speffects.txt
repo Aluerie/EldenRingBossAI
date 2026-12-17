@@ -1,0 +1,45 @@
+id	name
+31	Behavior - Counter Frames
+36
+50
+1000
+3000	[Item] Full Heal
+5033
+5360	No Stag
+5400
+5890
+5980
+6000	Enemy - Pushed by Rolls
+6001
+6002
+6003
+7170	Area Scaling - Tier 18 (Mohgwyn Palace)
+9910
+18600
+18601
+18602
+18603
+18604
+18605
+18606
+18607
+18608
+18609
+18611
+18612
+18613
+18614
+18615
+18616
+18617
+18618
+18619
+90000	NPC: Disable Poison
+90010	NPC: Disable Scarlet Rot
+90020	NPC: Disable Blood Loss
+90030	NPC: Disable Death Blight
+90040	NPC: Disable Frostbite
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400

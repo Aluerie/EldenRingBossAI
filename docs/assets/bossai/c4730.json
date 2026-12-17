@@ -1,0 +1,1655 @@
+{
+ "boss": "Starscourge Radahn",
+ "chr": "c4730",
+ "scripts": {
+  "": "c4730/473000"
+ },
+ "tags": {
+  "p2": "Phase 2+",
+  "p3": "Phase 3",
+  "hp": "HP ≤ 80%",
+  "hp50": "HP ≤ 50%"
+ },
+ "acts": {
+  "A1": {
+   "n": "Leaping slash",
+   "m": "a3000 → follow-up",
+   "cd": "15 s; 5 s after a3005",
+   "d": "Runs to 24 m first. A leap of about 20 m onto both swords: 841 each, 890 from phase 2."
+  },
+  "A2": {
+   "n": "Lunging slash",
+   "m": "a3001 / a3003 → follow-up",
+   "cd": "10 s",
+   "d": "Runs to 9 m first. A lunge of 10 m with the sword on your side (a3001 when you are to his right): 668, 717 from phase 2."
+  },
+  "A3": {
+   "n": "Two-sword slash",
+   "m": "a3005 → follow-up",
+   "cd": "15 s; 5 s after a3000",
+   "d": "Runs to 12 m first. Both swords: 791 each, 841 from phase 2."
+  },
+  "A4": {
+   "n": "Stepping slash",
+   "m": "a3008 / a3010 → follow-up",
+   "cd": "10 s",
+   "d": "Runs to 8 m first. A step and a slash on your side: 643, 692 from phase 2."
+  },
+  "A5": {
+   "n": "Dashing slash",
+   "m": "a3014 / a3015 → follow-up",
+   "cd": "10 s",
+   "d": "Runs to 10 m first. A dash of nearly 40 m with the sword on your side: 692, 742 from phase 2."
+  },
+  "A6": {
+   "n": "Two-sword slam",
+   "m": "a3020",
+   "cd": "15 s",
+   "d": "Both swords at once, right in front of him: 717, 767 from phase 2."
+  },
+  "A7": {
+   "n": "Two slashes in place",
+   "m": "a3021",
+   "cd": "20 s",
+   "d": "618 each. From phase 2 they turn half magic (915 each) and add a lightning shockwave (940)."
+  },
+  "A8": {
+   "n": "Two slashes",
+   "m": "a3022 → follow-up",
+   "cd": "15 s",
+   "d": "618 each, 668 from phase 2."
+  },
+  "A9": {
+   "n": "Slam with orbs",
+   "m": "a3025",
+   "cd": "15 s",
+   "t": [
+    "p2"
+   ],
+   "d": "A slam (841, half of it magic) and five orbs (one of 544, four of 198). Picked on its own, nothing follows it."
+  },
+  "A10": {
+   "n": "Gravity stomp",
+   "m": "a3029 → follow-up",
+   "t": [
+    "hp"
+   ],
+   "d": "A stomp (890, half of it magic) and two magic shockwaves (742 each). Starts phase 2: every sword attack after it uses its phase 2 version."
+  },
+  "A11": {
+   "n": "Sword dance",
+   "m": "a3030",
+   "cd": "25 s; 10 s after a20015",
+   "d": "Runs to 27 m first. Seven slashes over 33 m: 495 to 594. From phase 2: 544 to 643, the last two half magic (915, 940) with a lightning shockwave."
+  },
+  "A12": {
+   "n": "Gathering meteors",
+   "m": "a3031",
+   "t": [
+    "p3"
+   ],
+   "d": "Both swords (767 each) and a shockwave (519), then a magic burst (742) as four meteors rise around him. They stay until A14 launches them."
+  },
+  "A13": {
+   "n": "Falling star",
+   "m": "a3035 → a3037",
+   "t": [
+    "hp50"
+   ],
+   "d": "He leaps into the sky (a3035) and the event script hides him. 5 s later it brings him down on you (a3037): 1558, most of it fire. The first one starts phase 3; below 20% HP he does it again every 180 s."
+  },
+  "A14": {
+   "n": "Gravity hold",
+   "m": "a3039 → follow-up",
+   "cd": "30 s",
+   "t": [
+    "p2"
+   ],
+   "d": "No hit of its own: what he does next is on the gravity chart. In phase 2 and 3 it comes whenever 35 s have passed since his last A10, A12 or A14."
+  },
+  "A15": {
+   "n": "Gravity pull",
+   "m": "a20012 → follow-up",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Pulls you in from every side (371 magic), then a slam if you are within 20 m in front."
+  },
+  "A16": {
+   "n": "Whirling charge",
+   "m": "a20014",
+   "cd": "30 s",
+   "t": [
+    "p3"
+   ],
+   "d": "Runs to 12 m first. Twelve passes of both swords, 396 each, then a last blow of 1113. Only while no meteors are gathered."
+  },
+  "A17": {
+   "n": "Six slashes",
+   "m": "a20015",
+   "cd": "25 s; 10 s after a3030",
+   "d": "Runs to 12 m first. Seven hits over about 40 m: 420 to 519."
+  },
+  "A20": {
+   "n": "Scattershot",
+   "m": "a3100",
+   "cd": "5 s",
+   "d": "Two arrows: 396 each."
+  },
+  "A21": {
+   "n": "Arrow rain",
+   "m": "a3101",
+   "cd": "15 s",
+   "d": "Arrows fall around you: 223 each. For 7 s after it, his only shot between 40 and 120 m is the scattershot."
+  },
+  "A22": {
+   "n": "Fast bolt",
+   "m": "a3102",
+   "cd": "5 s",
+   "d": "One bolt: 841, half of it magic."
+  },
+  "A30": {
+   "n": "Walk up",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks towards you for up to 2 s."
+  },
+  "A31": {
+   "n": "Turn around",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you, for up to 2 s."
+  },
+  "A32": {
+   "n": "Side step",
+   "m": "a6002 / a6003 → follow-up",
+   "cd": "10 s",
+   "d": "Steps to the side, slashing: 594, 643 from phase 2."
+  },
+  "A33": {
+   "n": "Draw the swords",
+   "m": "a20005",
+   "mv": 1,
+   "d": "Starts the fight with the swords, when you come within 40 m in front of him."
+  },
+  "A34": {
+   "n": "Put the bow away",
+   "m": "a20006",
+   "mv": 1,
+   "d": "Ends the bow and draws the swords."
+  },
+  "A35": {
+   "n": "Draw the bow",
+   "m": "a20007",
+   "mv": 1,
+   "d": "Starts the fight with the bow, when you are 40 m or more in front of him."
+  },
+  "a3000": {
+   "n": "Leaping slash",
+   "m": "a3000 → follow-up",
+   "d": "A leap of about 20 m onto both swords: 841 each, 890 from phase 2."
+  },
+  "a3001": {
+   "n": "Lunging slash, right",
+   "m": "a3001 → follow-up",
+   "d": "668, 717 from phase 2."
+  },
+  "a3002": {
+   "n": "Second lunge, right",
+   "m": "a3002",
+   "d": "668, 717 from phase 2."
+  },
+  "a3003": {
+   "n": "Lunging slash, left",
+   "m": "a3003 → follow-up",
+   "d": "668, 717 from phase 2."
+  },
+  "a3004": {
+   "n": "Second lunge, left",
+   "m": "a3004",
+   "d": "668, 717 from phase 2."
+  },
+  "a3006": {
+   "n": "Turning slash, right",
+   "m": "a3006",
+   "d": "569, 618 from phase 2."
+  },
+  "a3007": {
+   "n": "Turning slash, left",
+   "m": "a3007",
+   "d": "569, 618 from phase 2."
+  },
+  "a3008": {
+   "n": "Stepping slash, right",
+   "m": "a3008 → follow-up",
+   "d": "643, 692 from phase 2."
+  },
+  "a3009": {
+   "n": "Two slashes, leaping back",
+   "m": "a3009 → follow-up",
+   "d": "544 each, 594 from phase 2. Ends about 12 m back."
+  },
+  "a3010": {
+   "n": "Stepping slash, left",
+   "m": "a3010 → follow-up",
+   "d": "643, 692 from phase 2."
+  },
+  "a3011": {
+   "n": "Two slashes, leaping back, left",
+   "m": "a3011 → follow-up",
+   "d": "544 each, 594 from phase 2. Ends about 12 m back."
+  },
+  "a3012": {
+   "n": "Three slashes and a shockwave",
+   "m": "a3012",
+   "d": "594 each and a shockwave of 594. From phase 2 half magic: 915, 915, 940 and two lightning bursts (742, 940)."
+  },
+  "a3013": {
+   "n": "Three slashes and a shockwave, left",
+   "m": "a3013",
+   "d": "The same from the other side."
+  },
+  "a3016": {
+   "n": "Side-stepping slash, right",
+   "m": "a3016",
+   "d": "594, 643 from phase 2."
+  },
+  "a3017": {
+   "n": "Side-stepping slash, left",
+   "m": "a3017",
+   "d": "594, 643 from phase 2."
+  },
+  "a3018": {
+   "n": "Lunging slash, far",
+   "m": "a3018 → follow-up",
+   "d": "A lunge of about 15 m: 668, 717 from phase 2."
+  },
+  "a3019": {
+   "n": "Lunging slash, far, left",
+   "m": "a3019 → follow-up",
+   "d": "A lunge of about 15 m: 668, 717 from phase 2."
+  },
+  "a3023": {
+   "n": "Glide",
+   "m": "a3023",
+   "mv": 1,
+   "d": "A short glide towards you, repeated until you are within 25 m."
+  },
+  "a3024": {
+   "n": "Landing slam",
+   "m": "a3024",
+   "d": "1212, part of it magic, and a lightning shockwave of 940."
+  },
+  "a3025": {
+   "n": "Slam with orbs",
+   "m": "a3025 → follow-up",
+   "d": "A slam (841, half of it magic) and five orbs (one of 544, four of 198)."
+  },
+  "a3026": {
+   "n": "Lift-off",
+   "m": "a3026",
+   "mv": 1,
+   "d": "Rises into the air before the slam with orbs."
+  },
+  "a3027": {
+   "n": "Meteor launch",
+   "m": "a3027 → follow-up",
+   "d": "Two swings (791 each) that throw the gathered meteors: 742 each."
+  },
+  "a3038": {
+   "n": "Glide",
+   "m": "a3038",
+   "mv": 1,
+   "d": "A short glide towards you, repeated until you are within 30 m."
+  },
+  "a6002": {
+   "n": "Side step, slashing",
+   "m": "a6002",
+   "d": "594, 643 from phase 2."
+  },
+  "a6003": {
+   "n": "Side step, slashing, left",
+   "m": "a6003 → follow-up",
+   "d": "594, 643 from phase 2."
+  },
+  "a20011": {
+   "n": "Lunge after the step",
+   "m": "a20011 → follow-up",
+   "d": "A lunge of about 10 m: 668, 717 from phase 2."
+  },
+  "a20012": {
+   "n": "Gravity pull",
+   "m": "a20012 → follow-up",
+   "d": "Pulls you in from every side: 371 magic."
+  },
+  "a20013": {
+   "n": "Gravity slam",
+   "m": "a20013",
+   "d": "Both swords (1286 each) and a blast of magic (717)."
+  }
+ },
+ "charts": {
+  "bow": {
+   "start": "Radahn picks a new action, before he draws his swords",
+   "ladder": [
+    {
+     "if": "Start of the fight?",
+     "kids": [
+      [
+       "40 m+, in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A35"
+         }
+        ]
+       }
+      ],
+      [
+       "under 40 m, in front",
+       {
+        "pick": [
+         {
+          "a": "A33"
+         }
+        ]
+       }
+      ],
+      [
+       "not in front",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Bow drawn: his HP at 80% or less?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A34"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Bow drawn: you not in front (120°)?",
+     "kids": [
+      [
+       "40 m+",
+       {
+        "pick": [
+         {
+          "a": "A31"
+         }
+        ]
+       }
+      ],
+      [
+       "under 40 m",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Bow drawn: 40–120 m, an arrow rain in the last 7 s?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A20"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Bow drawn: distance?",
+     "kids": [
+      [
+       "120 m+",
+       {
+        "pick": [
+         {
+          "a": "A22"
+         }
+        ]
+       }
+      ],
+      [
+       "80–120 m",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 80
+         },
+         {
+          "a": "A22",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "60–80 m",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 60
+         },
+         {
+          "a": "A21",
+          "w": 20
+         },
+         {
+          "a": "A22",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "40–60 m",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 60
+         },
+         {
+          "a": "A22",
+          "w": 40
+         }
+        ]
+       }
+      ],
+      [
+       "under 40 m",
+       {
+        "pick": [
+         {
+          "a": "A34"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "choice": {
+   "start": "Radahn picks a new action, swords drawn",
+   "ladder": [
+    {
+     "if": "Phase 1, his HP at 80% or less?",
+     "kids": [
+      [
+       "in front (120°), within 100 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "also": "starts phase 2"
+         }
+        ]
+       }
+      ],
+      [
+       "elsewhere",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, his HP at 50% or less?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A13",
+          "also": "starts phase 3"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 3, his HP at 20% or less, 180 s since the last falling star?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A13"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 3, no meteors around him, 35 s since he last gathered or launched them?",
+     "kids": [
+      [
+       "in front (120°), or at his side within 10 m",
+       {
+        "pick": [
+         {
+          "a": "A12"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2 or 3, 35 s since his last A10, A12 or A14?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A14"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You not in front of him (120°)?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ],
+      [
+       "5–10 m, to his left",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 60
+         },
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A4",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "5–10 m, to his right",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 50
+         },
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A4",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "2.5–5 m, to a side",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 60
+         },
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A4",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "under 2.5 m, to a side",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 30
+         },
+         {
+          "a": "A6",
+          "w": 30
+         },
+         {
+          "a": "A8",
+          "w": 30
+         },
+         {
+          "a": "A2",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "2.5–10 m, behind (60°)",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 50
+         },
+         {
+          "a": "A30",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "under 2.5 m, behind",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 40
+         },
+         {
+          "a": "A8",
+          "w": 40
+         },
+         {
+          "a": "A30",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "In front of him: distance?",
+     "kids": [
+      [
+       "40 m+, phase 1",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ],
+      [
+       "30 m+",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "w": 200,
+          "only": "phase 3, no meteors around him"
+         },
+         {
+          "a": "A9",
+          "w": 100,
+          "only": "phase 2 or 3"
+         },
+         {
+          "a": "A11",
+          "w": 60
+         },
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A3",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "20–30 m",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "w": 200,
+          "only": "phase 3, no meteors around him"
+         },
+         {
+          "a": "A15",
+          "w": 150,
+          "only": "phase 2 or 3"
+         },
+         {
+          "a": "A9",
+          "w": 100,
+          "only": "phase 2 or 3"
+         },
+         {
+          "a": "A11",
+          "w": 60
+         },
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A3",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "10–20 m",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "w": 200,
+          "only": "phase 3, no meteors around him"
+         },
+         {
+          "a": "A15",
+          "w": 150,
+          "only": "phase 2 or 3"
+         },
+         {
+          "a": "A9",
+          "w": 100,
+          "only": "phase 2 or 3"
+         },
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A11",
+          "w": 30
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A3",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "5–10 m",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "w": 200,
+          "only": "phase 3, no meteors around him"
+         },
+         {
+          "a": "A15",
+          "w": 150,
+          "only": "phase 2 or 3"
+         },
+         {
+          "a": "A17",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A11",
+          "w": 20
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A3",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "2.5–5 m",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "w": 200,
+          "only": "phase 3, no meteors around him"
+         },
+         {
+          "a": "A17",
+          "w": 100
+         },
+         {
+          "a": "A7",
+          "w": 30
+         },
+         {
+          "a": "A8",
+          "w": 30
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A3",
+          "w": 10
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "under 2.5 m",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "w": 200,
+          "only": "phase 3, no meteors around him"
+         },
+         {
+          "a": "A17",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 30
+         },
+         {
+          "a": "A8",
+          "w": 30
+         },
+         {
+          "a": "A7",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "follow": {
+   "start": "A sword attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After a leaping slash (a3000) or a two-sword slash (a3005)",
+      "kids": [
+       [
+        "≤ 10 m, in front (100°)",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 40
+          },
+          {
+           "a": "a3010",
+           "p": 40,
+           "also": "20%: neither"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 10 m, to his left (140°)",
+        {
+         "pick": [
+          {
+           "a": "a3007"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 10 m, to his right (140°)",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a lunging slash, right (a3001)",
+      "kids": [
+       [
+        "≤ 5 m, to his right (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 25
+          },
+          {
+           "a": "a3008",
+           "p": 25
+          },
+          {
+           "a": "a3019",
+           "p": 25
+          },
+          {
+           "a": "a6002",
+           "p": 25
+          }
+         ]
+        }
+       ],
+       [
+        "5–12.5 m, to his right",
+        {
+         "pick": [
+          {
+           "a": "a3016",
+           "p": 40
+          },
+          {
+           "a": "a3002",
+           "p": 30
+          },
+          {
+           "a": "a3008",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a lunging slash, left (a3003)",
+      "kids": [
+       [
+        "≤ 5 m, to his left (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 25
+          },
+          {
+           "a": "a3010",
+           "p": 25
+          },
+          {
+           "a": "a3018",
+           "p": 25
+          },
+          {
+           "a": "a6003",
+           "p": 25
+          }
+         ]
+        }
+       ],
+       [
+        "5–12.5 m, to his left",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "p": 40
+          },
+          {
+           "a": "a3004",
+           "p": 30
+          },
+          {
+           "a": "a3010",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a stepping slash, right (a3008)",
+      "kids": [
+       [
+        "≤ 5 m, to his right (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 40
+          },
+          {
+           "a": "a6002",
+           "p": 40
+          },
+          {
+           "a": "a3002",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "5–12.5 m, to his right",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 40
+          },
+          {
+           "a": "a3016",
+           "p": 40
+          },
+          {
+           "a": "a3002",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a stepping slash, left (a3010)",
+      "kids": [
+       [
+        "≤ 5 m, to his left (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 40
+          },
+          {
+           "a": "a6003",
+           "p": 40
+          },
+          {
+           "a": "a3004",
+           "p": 20
+          }
+         ]
+        }
+       ],
+       [
+        "5–12.5 m, to his left",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "p": 40
+          },
+          {
+           "a": "a3017",
+           "p": 40
+          },
+          {
+           "a": "a3004",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After two slashes, leaping back (a3009)",
+      "kids": [
+       [
+        "≤ 10 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "p": 70
+          },
+          {
+           "a": "a3011",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After two slashes, leaping back, left (a3011)",
+      "kids": [
+       [
+        "≤ 10 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3013",
+           "p": 70
+          },
+          {
+           "a": "a3010",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a dashing slash, right (a3014)",
+      "kids": [
+       [
+        "≤ 10 m, to his right (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3008",
+           "p": 70
+          },
+          {
+           "a": "a3001",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a dashing slash, left (a3015)",
+      "kids": [
+       [
+        "≤ 10 m, to his left (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3010",
+           "p": 70
+          },
+          {
+           "a": "a3003",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a far lunge, right (a3018)",
+      "kids": [
+       [
+        "≤ 10 m, to his right (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3001",
+           "p": 80,
+           "also": "20%: nothing"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a far lunge, left (a3019)",
+      "kids": [
+       [
+        "≤ 10 m, to his left (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3003",
+           "p": 80,
+           "also": "20%: nothing"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two slashes (a3022)",
+      "kids": [
+       [
+        "phase 2+, ≤ 10 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3013"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise, 1.5–17.5 m, in front",
+        {
+         "pick": [
+          {
+           "a": "a3000",
+           "p": 80,
+           "also": "20%: nothing"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the side step, left (a6003)",
+      "kids": [
+       [
+        "≤ 12.5 m, in front (140°)",
+        {
+         "pick": [
+          {
+           "a": "a20011",
+           "p": 40,
+           "also": "60%: nothing"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the lunge after the step (a20011)",
+      "kids": [
+       [
+        "≤ 5 m, to his left (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3018",
+           "p": 40
+          },
+          {
+           "a": "a3004",
+           "p": 30
+          },
+          {
+           "a": "a3010",
+           "p": 30
+          }
+         ]
+        }
+       ],
+       [
+        "5–12.5 m, to his left",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "p": 40
+          },
+          {
+           "a": "a3004",
+           "p": 30
+          },
+          {
+           "a": "a3010",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "gravity": {
+   "start": "A gravity move reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the gravity stomp (a3029)",
+      "kids": [
+       [
+        "≤ 30 m, any side",
+        {
+         "pick": [
+          {
+           "a": "a20012"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the gravity pull (a20012)",
+      "kids": [
+       [
+        "≤ 20 m, in front (240°)",
+        {
+         "pick": [
+          {
+           "a": "a20013"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Gravity hold (a3039): within 100 m, checked three times",
+      "kids": [
+       [
+        "3.1 s, no meteors around him",
+        {
+         "pick": [
+          {
+           "a": "a3026",
+           "p": 35,
+           "also": "65%: on to the next check"
+          }
+         ]
+        }
+       ],
+       [
+        "3.2 s, meteors around him",
+        {
+         "pick": [
+          {
+           "a": "a3027"
+          }
+         ]
+        }
+       ],
+       [
+        "4.1 s",
+        {
+         "pick": [
+          {
+           "a": "a3023"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the lift-off (a3026), you in his front half?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3025"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the slam with orbs (a3025)*, you in his front half?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3038"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Gliding (a3038), you in his front half?",
+      "kids": [
+       [
+        "≤ 30 m",
+        {
+         "pick": [
+          {
+           "a": "a3000"
+          }
+         ]
+        }
+       ],
+       [
+        "farther",
+        {
+         "pick": [
+          {
+           "a": "a3038",
+           "also": "glides again"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the meteor launch (a3027), you in his front half?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3023"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Gliding (a3023), you in his front half?",
+      "kids": [
+       [
+        "≤ 25 m",
+        {
+         "pick": [
+          {
+           "a": "a3024"
+          }
+         ]
+        }
+       ],
+       [
+        "farther",
+        {
+         "pick": [
+          {
+           "a": "a3023",
+           "also": "glides again"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

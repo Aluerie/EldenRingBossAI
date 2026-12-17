@@ -1,0 +1,347 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~16.67s
+      1.60- 1.80 BULLET j100 Bullet - Hand Slam Explosion: 260 holy
+      3.97- 4.40 SPFX 5033
+      4.00- 4.47 CANCEL
+  a3001  ~16.67s
+      1.50- 1.87 HIT j110 Sword: 240 physical
+      2.50- 2.60 SPFX 18611
+      2.53- 4.67 CANCEL
+      4.40- 4.83 SPFX 5033
+  a3002  ~16.67s
+      1.20- 1.37 HIT j120 Sword: 240 physical
+      1.63- 1.73 SPFX 18612
+      1.67- 4.13 CANCEL
+      3.87- 4.30 SPFX 5033
+* a3003  ~16.67s
+      1.63- 1.83 HIT j130 Sword: 280 physical
+      4.00- 4.27 HIT j131 Sword: 280 physical
+      8.20- 8.63 SPFX 5033
+      8.27- 8.50 CANCEL
+* a3004  ~16.67s
+      1.10- 1.23 HIT j140 Sword: 240 physical
+      1.20- 1.30 SPFX 18613
+      1.23- 3.53 CANCEL
+      3.13- 3.57 SPFX 5033
+  a3005  ~16.67s
+      1.30- 1.77 HIT j150 Sword: 240 physical
+      1.80- 2.70 HIT j150 Sword: 240 physical
+      6.53- 6.97 SPFX 5033
+      6.60- 6.97 CANCEL
+* a3006  ~16.67s
+      2.60- 2.93 HIT j160 Sword: 280 physical
+      3.07- 3.17 SPFX 18614
+      3.13- 7.20 CANCEL
+      6.53- 6.97 SPFX 5033
+  a3007  ~16.67s
+      1.07- 1.40 HIT j170 Sword: 280 physical
+      2.37- 2.47 SPFX 18618
+      2.40- 5.07 CANCEL
+      4.27- 4.70 SPFX 5033
+* a3008  ~16.67s
+      1.37- 1.47 BULLET j190 Bullet: 240 holy
+      2.23- 2.63 SPFX 18618
+      2.27- 3.97 CANCEL
+* a3010  ~16.67s
+      1.67- 1.90 HIT j200 Sword: 260 physical
+      6.43- 6.80 CANCEL
+      6.47- 6.80 SPFX 5033
+* a3011  ~16.67s
+      3.03- 3.37 HIT j210 Sword: 200 physical + 90 holy
+      3.83- 3.93 HIT j211 Sword: 200 physical + 90 holy
+      5.23- 5.33 HIT j211 Sword: 200 physical + 90 holy
+      6.20- 6.33 HIT j211 Sword: 200 physical + 90 holy
+      7.40- 7.93 HIT j210 Sword: 200 physical + 90 holy
+      9.00- 9.10 HIT j213 Sword: 200 physical + 150 holy
+      9.07- 9.47 BULLET j214 Sword Slam: 310 holy
+     14.27-14.90 SPFX 5033
+     14.43-15.53 CANCEL
+* a3012  ~16.67s
+      2.83- 3.23 HIT j220 Sword: 200 physical + 180 holy
+      2.97- 3.10 BULLET j221 Swipe Wave 1: 105 holy
+      2.97- 3.10 BULLET j222 Swipe Wave 1: 105 holy
+      3.20- 3.33 BULLET j223 Swipe Wave 2: 260 holy
+      3.20- 3.33 BULLET j224 Swipe Wave 2: 260 holy
+      7.67- 8.10 SPFX 5033
+      7.87- 8.80 CANCEL
+* a3013  ~16.67s
+      0.00- 0.33 BULLET j600 : no damage  (only with SpEffect 18601)
+      3.20- 5.40 BULLET j231 Down Fire: 260 holy
+      3.27- 5.33 BULLET j230 Down Fire: 260 holy
+      7.30- 8.23 SPFX 5033
+      7.33- 8.20 CANCEL
+      7.40- 7.50 SPFX 18619
+* a3015  ~16.67s
+      2.27- 2.43 HIT j250 Grab: 380 physical
+      7.27- 7.83 SPFX 5033
+      7.33- 7.73 CANCEL
+* a3016  ~16.67s
+      4.97- 5.20 HIT j260 Sword: 250 physical
+      5.10- 5.20 SPFX 18616
+      5.13- 8.20 CANCEL
+      7.83- 8.27 SPFX 5033
+* a3017  ~16.67s
+      3.40- 3.60 HIT j270 Sword: 250 physical
+      3.97- 4.07 SPFX 18615
+      4.00- 6.80 CANCEL
+      6.50- 6.93 SPFX 5033
+* a3018  ~16.67s
+      1.63- 2.07 HIT j280 Sword: 250 physical
+      2.30- 2.40 SPFX 18617
+      2.33- 5.37 CANCEL
+      4.90- 5.33 SPFX 5033
+* a3019  ~16.67s
+      1.80- 2.00 HIT j290 Sword: 200 physical + 100 holy
+      1.87- 2.27 BULLET j294 Sword Beam 1: 240 holy
+      2.67- 2.77 HIT j291 Sword: 200 physical + 100 holy
+      2.67- 3.07 BULLET j295 Sword Beam 2: 240 holy
+      4.30- 4.43 HIT j292 Sword: 200 physical + 100 holy
+      4.37- 4.77 BULLET j296 Sword Beam 3: 240 holy
+      5.93- 6.10 HIT j293 Sword: 250 physical + 120 holy
+      5.97- 6.37 BULLET j297 Sword Beam 4: 280 holy
+     10.77-11.20 SPFX 5033
+     10.87-11.63 CANCEL
+* a3020  ~16.67s
+      1.93- 3.03 BULLET j450 Stationary Bombardment: 70 holy
+      1.97- 3.07 BULLET j450 Stationary Bombardment: 70 holy
+      2.00- 3.10 BULLET j450 Stationary Bombardment: 70 holy
+      2.03- 3.13 BULLET j450 Stationary Bombardment: 70 holy
+      2.07- 3.17 BULLET j450 Stationary Bombardment: 70 holy
+      2.10- 3.20 BULLET j450 Stationary Bombardment: 70 holy
+      2.13- 3.23 BULLET j450 Stationary Bombardment: 70 holy
+      2.17- 3.27 BULLET j450 Stationary Bombardment: 70 holy
+      2.20- 3.30 BULLET j450 Stationary Bombardment: 70 holy
+      2.23- 3.33 BULLET j450 Stationary Bombardment: 70 holy
+      2.27- 3.37 BULLET j450 Stationary Bombardment: 70 holy
+      2.30- 3.40 BULLET j450 Stationary Bombardment: 70 holy
+      2.33- 3.43 BULLET j450 Stationary Bombardment: 70 holy
+      2.37- 3.47 BULLET j450 Stationary Bombardment: 70 holy
+      2.40- 3.50 BULLET j450 Stationary Bombardment: 70 holy
+      2.43- 3.53 BULLET j450 Stationary Bombardment: 70 holy
+      3.10- 4.20 BULLET j450 Stationary Bombardment: 70 holy
+      3.13- 4.23 BULLET j450 Stationary Bombardment: 70 holy
+      3.17- 4.27 BULLET j450 Stationary Bombardment: 70 holy
+      3.20- 4.30 BULLET j450 Stationary Bombardment: 70 holy
+      3.23- 4.33 BULLET j450 Stationary Bombardment: 70 holy
+      3.27- 4.37 BULLET j450 Stationary Bombardment: 70 holy
+      3.30- 4.40 BULLET j450 Stationary Bombardment: 70 holy
+      3.33- 4.43 BULLET j450 Stationary Bombardment: 70 holy
+      3.37- 4.47 BULLET j450 Stationary Bombardment: 70 holy
+      3.40- 4.50 BULLET j450 Stationary Bombardment: 70 holy
+      3.43- 4.53 BULLET j450 Stationary Bombardment: 70 holy
+      3.47- 4.57 BULLET j450 Stationary Bombardment: 70 holy
+      3.53- 4.63 BULLET j450 Stationary Bombardment: 70 holy
+      3.57- 4.67 BULLET j450 Stationary Bombardment: 70 holy
+      3.60- 4.70 BULLET j450 Stationary Bombardment: 70 holy
+      3.63- 4.73 BULLET j450 Stationary Bombardment: 70 holy
+      7.10- 8.20 CANCEL
+      7.80- 8.23 SPFX 5033
+* a3021  ~16.67s
+      1.83- 2.00 BULLET j310 Sword Stab: 95 holy
+      2.53- 2.70 BULLET j310 Sword Stab: 95 holy
+      2.97- 3.13 BULLET j310 Sword Stab: 95 holy
+      3.27- 3.43 BULLET j310 Sword Stab: 95 holy
+      3.57- 3.73 BULLET j310 Sword Stab: 95 holy
+      3.83- 3.90 BULLET j310 Sword Stab: 95 holy
+      3.97- 4.03 BULLET j310 Sword Stab: 95 holy
+      4.07- 4.17 BULLET j310 Sword Stab: 95 holy
+      4.13- 4.20 BULLET j311 Sword Stab: 260 holy
+      9.43- 9.87 SPFX 5033
+      9.50-10.60 CANCEL
+  a3022  ~13.87s
+      0.00- 0.40 BULLET j610 : no damage  (only with SpEffect 10136/10241/10424/10435)
+     13.10-13.27 SPFX 18605
+     13.20-13.63 CANCEL
+* a3023  ~16.67s
+      0.00- 0.17 SPFX 18600
+      3.00- 3.40 BULLET j330 Vertical Sword Beam: 280 holy
+      6.20- 6.63 SPFX 5033
+      6.23- 6.47 CANCEL
+* a3024  ~16.67s
+      3.70- 3.83 HIT j340 : no damage
+      3.70- 3.87 BULLET j311 Sword Stab: 260 holy
+      5.27- 5.50 CANCEL
+* a3025  ~16.67s
+      1.93- 2.43 BULLET j360 Bullet: 180 holy
+      2.17- 2.67 BULLET j360 Bullet: 180 holy
+      2.33- 2.83 BULLET j360 Bullet: 180 holy
+      4.13- 5.17 CANCEL
+      4.17- 4.60 SPFX 5033
+* a3026  ~16.67s
+      1.80- 2.03 BULLET j370 : 380 holy
+     10.43-11.03 SPFX 5033
+     10.57-13.40 CANCEL
+* a3027  ~16.67s
+      3.17- 3.93 BULLET j450 Stationary Bombardment: 70 holy
+      3.20- 3.97 BULLET j450 Stationary Bombardment: 70 holy
+      3.23- 4.00 BULLET j450 Stationary Bombardment: 70 holy
+      3.27- 4.03 BULLET j450 Stationary Bombardment: 70 holy
+      3.30- 4.07 BULLET j450 Stationary Bombardment: 70 holy
+      3.33- 4.10 BULLET j450 Stationary Bombardment: 70 holy
+      3.37- 4.13 BULLET j450 Stationary Bombardment: 70 holy
+      3.40- 4.17 BULLET j450 Stationary Bombardment: 70 holy
+      3.43- 4.20 BULLET j450 Stationary Bombardment: 70 holy
+      3.47- 4.23 BULLET j450 Stationary Bombardment: 70 holy
+      3.50- 4.27 BULLET j450 Stationary Bombardment: 70 holy
+      3.53- 4.30 BULLET j450 Stationary Bombardment: 70 holy
+      3.57- 4.33 BULLET j450 Stationary Bombardment: 70 holy
+      3.60- 4.37 BULLET j450 Stationary Bombardment: 70 holy
+      3.63- 4.40 BULLET j450 Stationary Bombardment: 70 holy
+      3.67- 4.43 BULLET j450 Stationary Bombardment: 70 holy
+      4.03- 4.87 BULLET j450 Stationary Bombardment: 70 holy
+      4.07- 4.90 BULLET j450 Stationary Bombardment: 70 holy
+      4.10- 4.93 BULLET j450 Stationary Bombardment: 70 holy
+      4.13- 4.97 BULLET j450 Stationary Bombardment: 70 holy
+      4.17- 5.00 BULLET j450 Stationary Bombardment: 70 holy
+      4.20- 5.03 BULLET j450 Stationary Bombardment: 70 holy
+      4.23- 5.07 BULLET j450 Stationary Bombardment: 70 holy
+      4.27- 5.10 BULLET j450 Stationary Bombardment: 70 holy
+      4.30- 5.13 BULLET j450 Stationary Bombardment: 70 holy
+      4.33- 5.17 BULLET j450 Stationary Bombardment: 70 holy
+      4.37- 5.20 BULLET j450 Stationary Bombardment: 70 holy
+      4.40- 5.23 BULLET j450 Stationary Bombardment: 70 holy
+      4.47- 5.30 BULLET j450 Stationary Bombardment: 70 holy
+      4.50- 5.33 BULLET j450 Stationary Bombardment: 70 holy
+      4.53- 5.37 BULLET j450 Stationary Bombardment: 70 holy
+      4.57- 5.40 BULLET j450 Stationary Bombardment: 70 holy
+      5.83- 6.27 SPFX 5033
+      7.93- 8.80 CANCEL
+* a3028  ~16.67s
+      2.73- 3.40 BULLET j460 : 70 holy
+      2.77- 3.43 BULLET j460 : 70 holy
+      2.80- 3.47 BULLET j460 : 70 holy
+      2.83- 3.50 BULLET j460 : 70 holy
+      2.87- 3.53 BULLET j460 : 70 holy
+      2.90- 3.57 BULLET j460 : 70 holy
+      2.93- 3.60 BULLET j460 : 70 holy
+      2.97- 3.63 BULLET j460 : 70 holy
+      3.00- 3.67 BULLET j460 : 70 holy
+      3.03- 3.70 BULLET j460 : 70 holy
+      3.07- 3.73 BULLET j460 : 70 holy
+      3.10- 3.77 BULLET j460 : 70 holy
+      3.13- 3.80 BULLET j460 : 70 holy
+      3.17- 3.83 BULLET j460 : 70 holy
+      3.20- 3.87 BULLET j460 : 70 holy
+      3.23- 3.90 BULLET j460 : 70 holy
+      3.60- 4.27 BULLET j460 : 70 holy
+      3.63- 4.30 BULLET j460 : 70 holy
+      3.67- 4.33 BULLET j460 : 70 holy
+      3.70- 4.37 BULLET j460 : 70 holy
+      3.73- 4.40 BULLET j460 : 70 holy
+      3.77- 4.43 BULLET j460 : 70 holy
+      3.80- 4.47 BULLET j460 : 70 holy
+      3.83- 4.50 BULLET j460 : 70 holy
+      3.87- 4.53 BULLET j460 : 70 holy
+      3.90- 4.57 BULLET j460 : 70 holy
+      3.93- 4.60 BULLET j460 : 70 holy
+      3.97- 4.63 BULLET j460 : 70 holy
+      4.00- 4.67 BULLET j460 : 70 holy
+      4.03- 4.70 BULLET j460 : 70 holy
+      4.07- 4.73 BULLET j460 : 70 holy
+      4.10- 4.77 BULLET j460 : 70 holy
+      6.10- 6.70 HIT j430 Bullet: 70 physical
+      8.63- 9.07 SPFX 5033
+      8.73- 9.37 CANCEL
+  a3029  ~16.67s
+      1.67- 4.70 BULLET j221 Swipe Wave 1: 105 holy
+      3.60- 4.67 BULLET j222 Swipe Wave 1: 105 holy
+      6.57- 7.00 SPFX 5033
+      6.73- 7.10 CANCEL
+  a3030  ~14.10s
+     13.10-13.27 SPFX 18605
+* a3031  ~16.67s
+      3.07- 3.27 HIT j380 Sword: 240 physical
+      4.37- 6.80 CANCEL
+      6.50- 6.93 SPFX 5033
+* a3032  ~16.67s
+      0.00- 0.33 BULLET j620 : no damage  (only with SpEffect 10242/11329/12407/12646)
+      0.03- 0.37 SPFX 18608
+      3.50- 3.63 BULLET j390 Elden Stars: 50 holy / 240 holy
+      5.50- 5.93 SPFX 5033
+      5.53- 6.20 CANCEL
+* a3033  ~16.67s
+      5.60- 5.73 HIT j400 Sword: 200 physical + 180 holy
+      5.67- 5.87 BULLET j402 Bullet: 340 holy
+      5.70- 6.33 HIT j401 : 220 physical
+     11.13-11.57 SPFX 5033
+     11.27-11.57 CANCEL
+* a3034  ~16.67s
+      1.57- 1.67 HIT j281 Sword: 250 physical
+      5.50- 5.93 SPFX 5033
+      5.53- 5.80 CANCEL
+* a3035  ~16.67s
+      0.00- 0.33 BULLET j610 : no damage  (only with SpEffect 10136/10241/10424/10435)
+      0.03- 0.37 SPFX 18607
+      2.83- 3.20 BULLET j430 Bullet: 70 physical
+      2.97- 8.40 SPFX 18606
+      8.60- 8.97 BULLET j410 Bullet: 360 holy
+      8.60- 8.97 BULLET j415 : no damage
+      8.60- 8.97 BULLET j420 Bullet - Ring Push: 20 holy
+     15.17-15.60 SPFX 5033
+     15.20-15.87 CANCEL
+* a3036  ~16.67s
+      0.00- 0.33 BULLET j630 : no damage  (only with SpEffect 10243/12408/13086/13266)
+      0.03- 0.37 SPFX 18609
+      2.83- 3.20 BULLET j430 Bullet: 70 physical
+      2.97- 8.23 SPFX 18606
+      7.97- 8.33 BULLET j423 : no damage
+      7.97- 8.33 BULLET j415 : no damage
+      7.97- 8.33 BULLET j420 Bullet - Ring Push: 20 holy
+      9.47- 9.83 BULLET j425 : no damage
+      9.47- 9.83 BULLET j415 : no damage
+      9.47- 9.83 BULLET j420 Bullet - Ring Push: 20 holy
+     11.17-11.53 BULLET j427 : 360 holy
+     11.17-11.53 BULLET j415 : no damage
+     11.17-11.53 BULLET j420 Bullet - Ring Push: 20 holy
+     15.13-15.57 SPFX 5033
+     15.17-15.83 CANCEL
+  a4100  ~16.67s
+      9.67-11.13 CANCEL
+  a4101  ~16.67s
+  a5000  ~16.67s
+      1.17- 3.20 CANCEL
+  a5001  ~16.67s
+      1.17- 3.20 CANCEL
+  a5002  ~16.67s
+      2.40- 4.43 CANCEL
+  a5003  ~16.67s
+      2.40- 4.43 CANCEL
+* a6000  ~16.67s
+      6.07- 6.40 CANCEL
+* a6001  ~16.67s
+      6.10- 6.43 CANCEL
+* a6002  ~16.67s
+      6.13- 6.47 CANCEL
+* a6003  ~16.67s
+      6.10- 6.43 CANCEL
+  a6010  ~16.67s
+      0.97- 1.07 CANCEL
+* a6011  ~16.67s
+      0.97- 1.07 CANCEL
+  a7000  ~2.50s
+  a7400  ~16.67s
+      0.67- 1.50 CANCEL
+  a8700  ~16.67s
+      0.00- 9.37 SPFX 36
+      0.00-99.00 SPFX 50
+      9.77-10.50 CANCEL
+  a9000  ~16.67s
+  a9500  ~0.00s
+  a10000  ~5.33s
+      0.00- 0.10 BULLET j999 Bullet: no damage
+  a10001  ~0.10s
+  a11060  ~17.93s
+  a11061  ~8.33s
+      0.00- 0.10 BULLET j999 Bullet: no damage
+  a20000  ~16.67s
+      0.00- 0.10 SPFX 18606
+* a001_3000  ~16.67s
+      2.30- 2.70 BULLET j330 Vertical Sword Beam: 280 holy
+  a001_5000  ~0.50s
+  a001_5001  ~0.50s
+  a001_5002  ~0.50s
+  a001_5003  ~0.50s

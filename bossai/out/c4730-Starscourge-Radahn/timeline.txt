@@ -1,0 +1,608 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~4.17s
+      0.00- 3.00 SPFX 5039
+      1.30- 1.77 SPFX 46
+      1.83- 1.93 HIT j100 R: 340 physical
+      1.90- 1.97 HIT j101 L: 340 physical
+      2.13- 2.23 SPFX 5025
+      2.20- 4.17 CANCEL
+* a3001  ~4.50s
+      0.00- 3.00 SPFX 5039
+      1.17- 1.43 SPFX 46
+      1.50- 1.80 HIT j110 R: 270 physical
+      1.80- 1.90 SPFX 5026
+      1.90- 4.50 CANCEL
+* a3002  ~2.83s
+      0.83- 0.97 SPFX 46
+      1.03- 1.27 HIT j120 R: 270 physical
+      2.50- 2.83 CANCEL
+* a3003  ~4.50s
+      0.00- 3.00 SPFX 5039
+      1.17- 1.43 SPFX 46
+      1.50- 1.80 HIT j130 L: 270 physical
+      1.80- 1.90 SPFX 5027
+      1.90- 4.50 CANCEL
+* a3004  ~3.50s
+      1.33- 1.57 SPFX 46
+      1.63- 1.87 HIT j140 L: 270 physical
+      3.17- 3.50 CANCEL
+* a3005  ~3.50s
+      0.00- 2.33 SPFX 5039
+      1.00- 1.27 SPFX 46
+      1.33- 1.43 HIT j150 R: 320 physical
+      1.40- 1.53 HIT j151 L: 320 physical
+      1.57- 1.67 SPFX 5028
+      1.67- 3.50 CANCEL
+* a3006  ~2.83s
+      1.17- 1.43 SPFX 46
+      1.50- 1.77 HIT j160 R: 230 physical
+      2.50- 2.83 CANCEL
+* a3007  ~2.83s
+      1.17- 1.43 SPFX 46
+      1.50- 1.77 HIT j170 L: 230 physical
+      2.50- 2.83 CANCEL
+* a3008  ~3.50s
+      0.00- 2.50 SPFX 5039
+      1.17- 1.53 SPFX 46
+      1.60- 1.67 HIT j180 R: 260 physical
+      1.93- 2.03 SPFX 5029
+      2.03- 3.50 CANCEL
+* a3009  ~4.33s
+      0.00- 2.67 SPFX 5039
+      0.67- 1.00 SPFX 46
+      1.07- 1.30 HIT j190 R: 220 physical
+      1.63- 1.90 HIT j191 L: 220 physical
+      1.80- 1.90 SPFX 5030
+      1.90- 4.33 CANCEL
+* a3010  ~3.50s
+      0.00- 2.50 SPFX 5039
+      1.17- 1.53 SPFX 46
+      1.60- 1.67 HIT j200 L: 260 physical
+      1.93- 2.03 SPFX 5031
+      2.07- 3.50 CANCEL
+* a3011  ~4.33s
+      0.00- 2.67 SPFX 5039
+      0.67- 1.03 SPFX 46
+      1.10- 1.30 HIT j210 L: 220 physical
+      1.63- 1.90 HIT j211 R: 220 physical
+      1.83- 1.93 SPFX 5032
+      1.93- 4.33 CANCEL
+* a3012  ~5.33s
+      1.33- 1.77 SPFX 46
+      1.83- 1.93 HIT j220 L: 240 physical
+      1.90- 2.00 HIT j221 R: 240 physical
+      1.90- 2.00 BULLET j223 Bullet - Shockwave: 240 physical
+      2.43- 2.57 HIT j222 RL: 240 physical
+      5.00- 5.33 CANCEL
+* a3013  ~5.33s
+      1.33- 1.77 SPFX 46
+      1.83- 1.93 HIT j230 R: 240 physical
+      1.90- 2.00 HIT j231 L: 240 physical
+      1.90- 2.00 BULLET j233 Bullet - Shockwave: 240 physical
+      2.43- 2.57 HIT j232 RL: 240 physical
+      5.00- 5.33 CANCEL
+* a3014  ~4.00s
+      0.00- 3.17 SPFX 5039
+      2.17- 2.50 SPFX 46
+      2.57- 2.77 HIT j240 R: 280 physical
+      2.70- 2.80 SPFX 5033
+      2.80- 4.00 CANCEL
+* a3015  ~3.83s
+      0.00- 3.17 SPFX 5039
+      2.17- 2.47 SPFX 46
+      2.53- 2.73 HIT j250 L: 280 physical
+      2.70- 2.80 SPFX 5034
+      2.80- 3.83 CANCEL
+* a3016  ~3.00s
+      0.00- 2.00 SPFX 5039
+      0.50- 0.87 SPFX 46
+      0.93- 1.13 HIT j260 R: 240 physical
+      2.50- 3.00 CANCEL
+* a3017  ~3.00s
+      0.00- 2.00 SPFX 5039
+      0.50- 0.87 SPFX 46
+      0.93- 1.13 HIT j270 L: 240 physical
+      2.50- 3.00 CANCEL
+* a3018  ~3.17s
+      0.00- 2.50 SPFX 5039
+      1.00- 1.33 SPFX 46
+      1.40- 1.60 HIT j280 R: 270 physical
+      1.70- 1.80 SPFX 5035
+      1.80- 3.17 CANCEL
+* a3019  ~3.17s
+      0.00- 2.50 SPFX 5039
+      1.00- 1.33 SPFX 46
+      1.40- 1.60 HIT j290 L: 270 physical
+      1.70- 1.80 SPFX 5036
+      1.80- 3.17 CANCEL
+* a3020  ~4.17s
+      0.33- 0.70 SPFX 46
+      0.77- 0.87 HIT j300 RL: 290 physical
+      3.83- 4.17 CANCEL
+* a3021  ~6.17s
+      1.67- 2.17 SPFX 46
+      2.23- 2.47 HIT j310 L: 250 physical
+      2.57- 2.87 HIT j311 R: 250 physical
+      5.33- 6.17 CANCEL
+* a3022  ~3.83s
+      0.83- 1.17 SPFX 46
+      1.23- 1.43 HIT j320 L: 250 physical
+      1.53- 1.93 HIT j321 R: 250 physical
+      2.00- 2.10 SPFX 13907
+      2.10- 3.83 CANCEL
+      2.67- 2.77 SPFX 13908
+* a3023  ~0.67s
+      0.00- 0.03 SPFX 13909
+      0.10- 0.13 SPFX 13909
+      0.20- 0.23 SPFX 13909
+      0.30- 0.33 SPFX 13909
+      0.40- 0.43 SPFX 13909
+      0.47- 0.67 CANCEL
+* a3024  ~4.07s
+* a3025  ~3.00s
+      1.00- 1.30 SPFX 46
+      1.37- 1.47 HIT j330 2RL: 190 physical + 150 magic
+      1.43- 1.53 BULLET j331 Small Orbs: 220 magic
+      1.43- 1.53 BULLET j332 Small Orbs: 80 magic
+      1.43- 1.53 BULLET j333 Small Orbs: 80 magic
+      1.43- 1.53 BULLET j334 Small Orbs: 80 magic
+      1.43- 1.53 BULLET j335 Small Orbs: 80 magic
+      2.23- 2.33 SPFX 13910
+      2.33- 3.00 CANCEL
+* a3026  ~1.83s
+      1.23- 1.33 SPFX 13911
+      1.33- 1.83 CANCEL
+* a3027  ~2.50s
+      0.17- 0.47 SPFX 46
+      0.53- 0.73 HIT j340 2R: 170 physical + 150 magic
+      0.57- 0.67 BULLET j342 Meteor Launch: 150 physical + 150 magic
+      0.60- 0.70 BULLET j343 Meteor Launch: 150 physical + 150 magic
+      0.93- 1.03 BULLET j344 Meteor Launch: 150 physical + 150 magic
+      0.97- 1.07 BULLET j345 Meteor Launch: 150 physical + 150 magic
+      1.07- 1.17 BULLET j347 Bullet: no damage
+      1.17- 1.37 HIT j341 2L: 170 physical + 150 magic
+      1.33- 1.43 SPFX 13912
+      1.43- 2.50 CANCEL
+  a3028  ~4.00s
+* a3029  ~6.17s
+      0.00- 0.10 SPFX 5401 Animation Offset +1m - Generic
+      0.00- 0.10 SPFX 13903
+      1.50- 1.93 SPFX 46
+      2.00- 2.10 HIT j350 RL: 210 physical + 150 magic
+      2.07- 2.17 BULLET j351 Bullet - Magic Shockwave: 150 physical + 150 magic
+      3.67- 3.77 BULLET j353 Bullet - Magic Shockwave: 150 physical + 150 magic
+      5.40- 5.50 SPFX 13913
+      5.40- 5.50 SPFX 13926
+      5.50- 6.17 CANCEL
+* a3030  ~12.00s
+      2.50- 3.00 SPFX 46
+      3.07- 3.17 HIT j360 R: 240 physical
+      3.67- 3.77 HIT j361 L: 240 physical
+      5.40- 5.50 HIT j362 R: 200 physical
+      5.83- 5.93 HIT j363 L: 200 physical
+      6.43- 6.53 HIT j364 R: 200 physical
+      7.30- 7.40 HIT j365 RL: 240 physical
+      8.40- 8.60 HIT j366 RL: 240 physical
+     11.77-12.00 CANCEL
+* a3031  ~7.50s
+      1.83- 2.37 SPFX 46
+      2.43- 2.57 HIT j370 2R: 310 physical
+      2.47- 2.60 HIT j371 2L: 310 physical
+      2.53- 2.63 BULLET j372 Bullet - Weak Shockwave: 210 physical
+      4.23- 4.33 BULLET j379 Meteor Spawn 4: no damage
+      4.33- 4.43 BULLET j374 Bullet - Magic Shockwave: 150 physical + 150 magic
+      4.33- 4.43 BULLET j377 Meteor Spawn 2: no damage
+      4.43- 4.53 BULLET j378 Meteor Spawn 3: no damage
+      4.67- 4.77 BULLET j376 Meteor Spawn 1: no damage
+      5.27- 5.37 SPFX 13934
+      5.40- 5.50 SPFX 13931
+      5.53- 5.63 SPFX 13933
+      5.57- 6.37 SPFX 13920
+      5.77- 5.87 SPFX 13930
+      7.00- 7.50 CANCEL
+  a3032  ~3.93s
+  a3033  ~3.93s
+  a3034  ~5.33s
+* a3035  ~4.17s
+      0.00- 0.10 SPFX 13904
+      0.00- 0.10 SPFX 13928
+      0.00- 4.17 SPFX 5480
+      2.27- 2.37 BULLET j390 Bullet: no damage  (only with SpEffect 13930)
+      2.27- 2.37 BULLET j392 Bullet: no damage  (only with SpEffect 13933)
+      2.30- 2.40 BULLET j391 Bullet: no damage  (only with SpEffect 13931)
+      2.30- 2.40 BULLET j393 Bullet: no damage  (only with SpEffect 13934)
+      2.33- 2.43 BULLET j394 Bullet: no damage
+      3.77- 3.87 SPFX 13906
+      3.97- 4.17 CANCEL
+  a3037  ~8.17s
+      0.00- 5.57 SPFX 13945
+      0.67- 8.17 SPFX 5480
+      3.17- 3.67 SPFX 46
+      3.73- 4.23 BULLET j401 Falling Star: 100 physical + 530 fire
+      4.20- 4.33 HIT j400 2RL: 100 physical + 530 fire
+      7.50- 8.17 CANCEL
+* a3038  ~0.83s
+      0.00- 0.03 SPFX 13914
+      0.10- 0.13 SPFX 13914
+      0.20- 0.23 SPFX 13914
+      0.30- 0.33 SPFX 13914
+      0.40- 0.43 SPFX 13914
+      0.50- 0.83 CANCEL
+* a3039  ~5.00s
+      3.07- 3.17 SPFX 13915
+      3.17- 5.00 CANCEL
+      3.20- 3.30 SPFX 13916
+      4.07- 4.17 SPFX 13917
+* a3100  ~4.33s
+      2.00- 2.50 SPFX 46
+      2.57- 2.67 BULLET j410 Scattershot: 160 physical
+      2.57- 2.67 BULLET j411 Scattershot: 160 physical
+      4.17- 4.33 CANCEL
+* a3101  ~4.33s
+      2.00- 2.50 SPFX 46
+      2.57- 2.67 BULLET j420 Bullet - Arrow Rain: 90 physical
+      2.57- 2.67 BULLET j426 Bullet - Arrow Rain: no damage
+      2.57- 2.67 SPFX 13943
+      4.17- 4.33 CANCEL
+* a3102  ~6.00s
+      3.67- 4.13 SPFX 46
+      4.23- 4.33 BULLET j430 Fast Bolt: 190 physical + 150 magic
+      5.83- 6.00 CANCEL
+  a3103  ~0.23s
+  a5000  ~1.33s
+      0.93- 1.33 SPFX 13947
+      1.00- 1.33 CANCEL
+  a5001  ~1.33s
+      0.93- 1.33 SPFX 13947
+      1.00- 1.33 CANCEL
+  a5002  ~2.00s
+      1.03- 1.37 SPFX 13947
+      1.17- 2.00 CANCEL
+  a5003  ~2.00s
+      1.10- 1.43 SPFX 13947
+      1.17- 2.00 CANCEL
+  a5010  ~9.20s
+  a5011  ~9.23s
+  a5012  ~9.20s
+  a5013  ~9.20s
+  a5020  ~1.73s
+  a5021  ~1.73s
+* a6002  ~2.83s
+      0.50- 0.97 SPFX 46
+      1.03- 1.20 HIT j440 R: 240 physical
+      1.17- 1.27 SPFX 13919
+      1.27- 2.83 CANCEL
+* a6003  ~2.83s
+      0.50- 0.97 SPFX 46
+      1.03- 1.20 HIT j450 L: 240 physical
+      1.17- 1.27 SPFX 13929
+      1.27- 2.83 CANCEL
+  a6100  ~3.50s
+      0.87- 1.67 SPFX 89 HKS - Unk Toughness Increase
+      3.13- 3.50 CANCEL
+  a7000  ~1.17s
+      0.87- 1.17 CANCEL
+  a7400  ~2.00s
+      1.70- 2.00 CANCEL
+  a8140  ~5.53s
+  a8141  ~5.53s
+  a8142  ~5.53s
+  a8143  ~5.53s
+  a8700  ~5.67s
+      0.00- 1.00 SPFX 41
+      0.00- 5.67 SPFX 40
+      0.00- 5.67 SPFX 50
+      1.17- 3.83 SPFX 36
+      5.17- 5.67 CANCEL
+  a9000  ~0.10s
+  a9090  ~0.10s
+  a9100  ~0.10s
+  a9110  ~0.10s
+  a9120  ~0.10s
+  a9130  ~0.10s
+  a9140  ~0.10s
+  a9150  ~0.10s
+  a9160  ~0.10s
+  a9500  ~0.00s
+  a10000  ~3.97s
+  a10001  ~0.33s
+  a11060  ~6.17s
+      0.00- 3.33 SPFX 441
+      5.50- 6.17 CANCEL
+  a11061  ~3.70s
+  a12020  ~4.17s
+      0.00- 0.03 SPFX 5855
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 1.00 SPFX 41
+      0.00- 4.17 SPFX 40
+      0.00- 4.17 SPFX 54
+      3.67- 4.17 CANCEL
+  a20000  ~4.17s
+      3.77- 4.00 SPFX 13907
+      3.83- 4.17 CANCEL
+  a20001  ~4.17s
+      0.00- 4.17 SPFX 5480
+  a20002  ~6.67s
+      0.00- 2.50 SPFX 5480
+      3.07- 3.70 SPFX 13918
+      5.67- 6.67 CANCEL
+* a20005  ~2.00s
+      0.00- 0.10 SPFX 13902
+      1.60- 2.00 CANCEL
+* a20006  ~2.00s
+      0.00- 0.10 SPFX 13902
+      1.60- 2.00 CANCEL
+* a20007  ~1.67s
+      0.00- 0.10 SPFX 13901
+      0.00- 1.67 SPFX 5822
+      1.33- 1.67 CANCEL
+* a20008  ~4.83s
+      1.67- 4.83 CANCEL
+* a20010  ~4.50s
+      1.00- 1.43 SPFX 46
+      1.50- 1.77 HIT j460 R: 270 physical
+      1.77- 1.87 SPFX 13936
+      1.87- 4.50 CANCEL
+* a20011  ~4.50s
+      1.00- 1.43 SPFX 46
+      1.50- 1.77 HIT j470 L: 270 physical
+      1.77- 1.87 SPFX 13937
+      1.87- 4.50 CANCEL
+* a20012  ~4.17s
+      0.67- 1.40 SPFX 46
+      1.47- 1.57 HIT j480 Pull: 150 magic
+      1.47- 1.57 HIT j481 Pull: 150 magic
+      1.47- 1.57 HIT j482 Pull: 150 magic
+      1.47- 1.57 HIT j483 Pull: 150 magic
+      1.47- 1.57 HIT j484 Pull: 150 magic
+      1.47- 1.57 HIT j485 Pull: 150 magic
+      2.23- 2.33 SPFX 13938
+      2.33- 4.17 CANCEL
+* a20013  ~5.83s
+      1.00- 2.47 SPFX 46
+      2.53- 2.63 HIT j490 2L: 370 physical + 150 magic
+      2.60- 2.70 HIT j491 2R: 370 physical + 150 magic
+      2.60- 2.70 BULLET j492 Giant AoE Slam: 290 magic
+      5.50- 5.83 CANCEL
+* a20014  ~12.17s
+      0.00- 8.17 SPFX 5480
+      2.50- 4.67 SPFX 46
+      4.73- 4.83 HIT j500 2R: 10 physical + 150 magic
+      4.73- 4.83 HIT j502 2L: 10 physical + 150 magic
+      4.83- 4.93 HIT j501 2R: 10 physical + 150 magic
+      4.83- 4.93 HIT j503 2L: 10 physical + 150 magic
+      4.93- 5.03 HIT j500 2R: 10 physical + 150 magic
+      4.93- 5.03 HIT j502 2L: 10 physical + 150 magic
+      5.03- 5.13 HIT j501 2R: 10 physical + 150 magic
+      5.03- 5.13 HIT j503 2L: 10 physical + 150 magic
+      5.13- 5.23 HIT j500 2R: 10 physical + 150 magic
+      5.13- 5.23 HIT j502 2L: 10 physical + 150 magic
+      5.23- 5.33 HIT j501 2R: 10 physical + 150 magic
+      5.23- 5.33 HIT j503 2L: 10 physical + 150 magic
+      5.67- 7.37 SPFX 46
+      7.43- 7.50 HIT j504 2R: 10 physical + 150 magic
+      7.43- 7.50 HIT j506 2L: 10 physical + 150 magic
+      7.50- 7.57 HIT j505 2R: 10 physical + 150 magic
+      7.50- 7.57 HIT j507 2L: 10 physical + 150 magic
+      7.57- 7.63 HIT j504 2R: 10 physical + 150 magic
+      7.57- 7.63 HIT j506 2L: 10 physical + 150 magic
+      7.63- 7.70 HIT j505 2R: 10 physical + 150 magic
+      7.63- 7.70 HIT j507 2L: 10 physical + 150 magic
+      8.07- 8.13 HIT j508 2RL: 300 physical + 150 magic
+     11.17-12.17 CANCEL
+* a20015  ~8.00s
+      1.00- 2.10 SPFX 46
+      2.17- 2.40 HIT j510 L: 170 physical
+      2.40- 2.50 HIT j511 R: 170 physical
+      3.03- 3.17 HIT j512 L: 190 physical
+      3.50- 4.10 SPFX 46
+      4.17- 4.33 HIT j513 L: 170 physical
+      4.37- 4.53 HIT j514 R: 190 physical
+      4.87- 5.33 SPFX 46
+      5.40- 5.53 HIT j515 L: 190 physical
+      5.47- 5.63 HIT j516 R: 210 physical
+      7.80- 8.00 CANCEL
+  a20054  ~0.17s
+  a20055  ~0.50s
+  a20056  ~0.33s
+  a20057  ~0.33s
+  a20058  ~0.33s
+  a20059  ~0.33s
+  a30000  ~0.00s
+  a30028  ~0.67s
+  a30029  ~0.33s
+  a40000  ~0.00s
+  a40001  ~0.00s
+* a001_3000  ~4.17s
+      0.00- 3.00 SPFX 5039
+      1.33- 1.77 SPFX 46
+      1.83- 1.93 HIT j520 2R: 360 physical
+      1.90- 1.97 HIT j521 2L: 360 physical
+      2.13- 2.23 SPFX 5025
+      2.20- 4.17 CANCEL
+* a001_3001  ~4.50s
+      0.00- 3.00 SPFX 5039
+      1.00- 1.43 SPFX 46
+      1.50- 1.80 HIT j530 2R: 290 physical
+      1.80- 1.90 SPFX 5026
+      1.90- 4.50 CANCEL
+* a001_3002  ~2.83s
+      0.50- 0.97 SPFX 46
+      1.03- 1.33 HIT j540 2R: 290 physical
+      2.50- 2.83 CANCEL
+* a001_3003  ~4.50s
+      0.00- 3.00 SPFX 5039
+      1.00- 1.43 SPFX 46
+      1.50- 1.80 HIT j550 2L: 290 physical
+      1.80- 1.90 SPFX 5027
+      1.90- 4.50 CANCEL
+* a001_3004  ~3.50s
+      1.17- 1.60 SPFX 46
+      1.67- 1.97 HIT j560 2L: 290 physical
+      3.17- 3.50 CANCEL
+* a001_3005  ~3.50s
+      0.00- 2.33 SPFX 5039
+      0.83- 1.27 SPFX 46
+      1.33- 1.43 HIT j570 2R: 340 physical
+      1.40- 1.53 HIT j571 2L: 340 physical
+      1.57- 1.67 SPFX 5028
+      1.67- 3.50 CANCEL
+* a001_3006  ~2.83s
+      1.00- 1.43 SPFX 46
+      1.50- 1.77 HIT j580 2R: 250 physical
+      2.50- 2.83 CANCEL
+* a001_3007  ~2.83s
+      1.00- 1.43 SPFX 46
+      1.50- 1.77 HIT j590 2L: 250 physical
+      2.50- 2.83 CANCEL
+* a001_3008  ~3.50s
+      0.00- 2.50 SPFX 5039
+      1.17- 1.53 SPFX 46
+      1.60- 1.67 HIT j600 2R: 280 physical
+      1.93- 2.03 SPFX 5029
+      2.03- 3.50 CANCEL
+* a001_3009  ~4.33s
+      0.00- 2.67 SPFX 5039
+      0.67- 1.03 SPFX 46
+      1.10- 1.30 HIT j610 2R: 240 physical
+      1.67- 1.93 HIT j611 2L: 240 physical
+      1.80- 1.90 SPFX 5030
+      1.90- 4.33 CANCEL
+* a001_3010  ~3.50s
+      0.00- 2.50 SPFX 5039
+      1.17- 1.53 SPFX 46
+      1.60- 1.67 HIT j620 2L: 280 physical
+      1.93- 2.03 SPFX 5031
+      2.07- 3.50 CANCEL
+* a001_3011  ~4.33s
+      0.00- 2.67 SPFX 5039
+      0.67- 1.03 SPFX 46
+      1.10- 1.30 HIT j630 2L: 240 physical
+      1.67- 1.93 HIT j631 2R: 240 physical
+      1.83- 1.93 SPFX 5032
+      1.93- 4.33 CANCEL
+* a001_3012  ~5.33s
+      1.33- 1.77 SPFX 46
+      1.83- 1.93 HIT j640 2L: 220 physical + 150 magic
+      1.90- 2.00 HIT j641 2R: 220 physical + 150 magic
+      1.90- 2.00 BULLET j643 Lightning Spawn AoE: 150 physical + 150 magic
+      2.43- 2.57 HIT j642 2RL: 230 physical + 150 magic
+      2.47- 2.57 BULLET j645 Lightning Ground Shockwave: 230 physical + 150 magic
+      5.00- 5.33 CANCEL
+* a001_3013  ~5.33s
+      1.33- 1.80 SPFX 46
+      1.87- 1.93 HIT j650 2R: 220 physical + 150 magic
+      1.90- 2.00 HIT j651 2L: 220 physical + 150 magic
+      1.90- 2.00 BULLET j653 Lightning Spawn AoE: 150 physical + 150 magic
+      2.43- 2.57 HIT j652 2RL: 230 physical + 150 magic
+      2.47- 2.57 BULLET j655 Lightning Ground Shockwave: 230 physical + 150 magic
+      5.00- 5.33 CANCEL
+* a001_3014  ~4.00s
+      0.00- 3.17 SPFX 5039
+      2.17- 2.50 SPFX 46
+      2.57- 2.77 HIT j660 2R: 300 physical
+      2.70- 2.80 SPFX 5033
+      2.80- 4.00 CANCEL
+* a001_3015  ~3.83s
+      0.00- 3.17 SPFX 5039
+      2.17- 2.47 SPFX 46
+      2.53- 2.73 HIT j670 2L: 300 physical
+      2.70- 2.80 SPFX 5034
+      2.80- 3.83 CANCEL
+* a001_3016  ~3.00s
+      0.00- 2.00 SPFX 5039
+      0.50- 0.90 SPFX 46
+      0.97- 1.13 HIT j680 2R: 260 physical
+      2.50- 3.00 CANCEL
+* a001_3017  ~3.00s
+      0.00- 2.00 SPFX 5039
+      0.50- 0.90 SPFX 46
+      0.97- 1.10 HIT j690 2L: 260 physical
+      2.50- 3.00 CANCEL
+* a001_3018  ~3.17s
+      0.00- 2.50 SPFX 5039
+      1.00- 1.33 SPFX 46
+      1.40- 1.60 HIT j700 2R: 290 physical
+      1.70- 1.80 SPFX 5035
+      1.80- 3.17 CANCEL
+* a001_3019  ~3.17s
+      0.00- 2.50 SPFX 5039
+      1.00- 1.33 SPFX 46
+      1.40- 1.60 HIT j710 2L: 290 physical
+      1.70- 1.80 SPFX 5036
+      1.80- 3.17 CANCEL
+* a001_3020  ~4.17s
+      0.33- 0.70 SPFX 46
+      0.77- 0.87 HIT j720 2RL: 310 physical
+      3.83- 4.17 CANCEL
+* a001_3021  ~6.17s
+      1.83- 2.17 SPFX 46
+      2.23- 2.50 HIT j730 2L: 220 physical + 150 magic
+      2.57- 2.87 HIT j731 2R: 220 physical + 150 magic
+      2.67- 2.77 BULLET j732 Lightning Ground Shockwave: 230 physical + 150 magic
+      5.33- 6.17 CANCEL
+* a001_3022  ~3.83s
+      0.83- 1.23 SPFX 46
+      1.27- 1.43 HIT j740 2L: 270 physical
+      1.57- 1.97 HIT j741 2R: 270 physical
+      2.00- 2.10 SPFX 13907
+      2.10- 3.83 CANCEL
+      2.67- 2.77 SPFX 13908
+* a001_3024  ~4.17s
+      1.33- 1.73 SPFX 46
+      1.80- 2.03 HIT j750 2RL: 340 physical + 150 magic
+      1.93- 2.03 BULLET j751 Lightning Ground Shockwave: 230 physical + 150 magic
+      3.97- 4.17 CANCEL
+* a001_3030  ~12.00s
+      2.50- 3.00 SPFX 46
+      3.07- 3.17 HIT j760 2R: 260 physical
+      3.67- 3.77 HIT j761 2L: 260 physical
+      5.40- 5.50 HIT j762 2R: 220 physical
+      5.83- 5.93 HIT j763 2L: 220 physical
+      6.43- 6.53 HIT j764 2R: 220 physical
+      7.30- 7.40 HIT j765 2RL: 220 physical + 150 magic
+      8.40- 8.60 HIT j766 2RL: 230 physical + 150 magic
+      8.50- 8.60 BULLET j767 Lightning Ground Shockwave: 230 physical + 150 magic
+     11.77-12.00 CANCEL
+* a001_6002  ~2.83s
+      0.50- 0.97 SPFX 46
+      1.03- 1.20 HIT j770 2R: 260 physical
+      1.17- 1.27 SPFX 13919
+      1.27- 2.83 CANCEL
+* a001_6003  ~2.83s
+      0.50- 0.97 SPFX 46
+      1.03- 1.20 HIT j780 2L: 260 physical
+      1.17- 1.27 SPFX 13929
+      1.27- 2.83 CANCEL
+  a001_20000  ~4.17s
+      3.77- 4.00 SPFX 13907
+      3.83- 4.17 CANCEL
+* a001_20005  ~2.00s
+      0.00- 0.10 SPFX 13902
+      1.60- 2.00 CANCEL
+* a001_20010  ~4.50s
+      1.00- 1.43 SPFX 46
+      1.50- 1.77 HIT j790 2R: 290 physical
+      1.77- 1.87 SPFX 13936
+      1.87- 4.50 CANCEL
+* a001_20011  ~4.50s
+      1.00- 1.43 SPFX 46
+      1.50- 1.77 HIT j800 2L: 290 physical
+      1.77- 1.87 SPFX 13937
+      1.87- 4.50 CANCEL
+* a001_20015  ~8.00s
+      1.00- 2.10 SPFX 46
+      2.17- 2.40 HIT j810 2L: 190 physical
+      2.40- 2.50 HIT j811 2R: 190 physical
+      3.03- 3.17 HIT j812 2L: 210 physical
+      3.50- 4.10 SPFX 46
+      4.17- 4.33 HIT j813 2L: 190 physical
+      4.37- 4.53 HIT j814 2R: 210 physical
+      4.87- 5.33 SPFX 46
+      5.40- 5.53 HIT j815 2L: 210 physical
+      5.47- 5.63 HIT j816 2R: 220 physical
+      7.80- 8.00 CANCEL

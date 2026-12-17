@@ -20,7 +20,7 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 2. - [x] Godfrey (Golden Shade, c4720); Godfrey, First Elden Lord and Hoarah Loux (c4720, c4721)
 3. - [x] Godskin Noble; Godskin Duo (Noble and Apostle)
 4. - [x] Royal Knight Loretta and Loretta, Knight of the Haligtree (c3252)
-5. - [ ] Elden Beast (on the Radagon page); Starscourge Radahn
+5. - [x] Elden Beast (on the Radagon page); Starscourge Radahn
 6. - [ ] Godrick the Grafted (c4750); Red Wolf of Radagon; Rennala, Queen of the Full Moon
 7. - [ ] Draconic Tree Sentinel; Fire Giant; Rykard, Lord of Blasphemy
 8. - [ ] Dragonlord Placidusax; Lichdragon Fortissax; Regal Ancestor Spirit
@@ -78,6 +78,16 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 
 - [ ] Find where the marked part of the arena is, the one that keeps the serpent away.
 - [ ] Check in game that he never reacts to projectiles.
+
+## 🌌 Elden Beast
+
+- [ ] Check in game whether the Elden Beast ever plays the sword beam with four copies (a6011, a3023) in its last stage. By the script it can't: every interrupt that runs the check clears it again.
+
+## 🌠 Starscourge Radahn
+
+- [ ] Check in game that the gravity stomp (a3029) comes at 80% HP and the falling star at 50%.
+- [ ] Find what a3039 (the gravity hold) looks like: it has no hits, and three follow-up points.
+- [ ] Check in game that SpEffects 13902 and 13903/13904 stay on him together: the script needs both for phase 2 and 3.
 
 ## 📊 Stats
 

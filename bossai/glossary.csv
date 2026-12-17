@@ -472,3 +472,64 @@ speffect:13817,follow-up point of the homing swords a3025 in phase 1
 speffect:13822,"Royal Knight Loretta's starting look (stateInfo 432, a visual effect)"
 speffect:13823,"Loretta, Knight of the Haligtree starts with it (stateInfo 420)"
 speffect:13824,Royal Knight Loretta starts with it (stateInfo 421)
+speffect:18600,"sent by the sword beam a3023; the map event then places four copies of the Elden Beast around it"
+speffect:18601,"Elden Beast, stage 1: it starts with it; its first action is A34"
+speffect:18602,"Elden Beast, stage 2: from the opening light from above (A34, bullet 2200600)"
+speffect:18603,"Elden Beast, after the ring: from the ring of light a3035 (bullet 2200610)"
+speffect:18604,"Elden Beast, after Elden Stars: from a3032 (bullet 2200620)"
+speffect:18605,"Elden Beast, last stage: from the three rings a3036 (bullet 2200630); never observed, so its interrupt never stands"
+speffect:18606,during its entrance and the rings; the map event switches the camera
+speffect:18607,"ring of light a3035 used in the last 340 s"
+speffect:18608,"Elden Stars a3032 used in the last 200 s"
+speffect:18609,"three rings a3036 used in the last 240 s"
+speffect:18614,follow-up point of the sword sweep a3006
+speffect:18615,follow-up point of the lunging slash a3017
+speffect:18616,follow-up point of the lunging sweep a3016
+speffect:18617,follow-up point of the second lunging slash a3018
+speffect:18618,follow-up point of the light bolt a3008
+speffect:18619,"sent by a3013 near its end; observed, but no interrupt branch reads it"
+timer:220000_battle:0,"25 s after A14, A30 or A31: all three wait"
+number:220000_battle:0,set to 1 by A5; never read
+speffect:13900,"Starscourge Radahn: start of the fight, before bow or swords"
+speffect:13901,Starscourge Radahn: bow drawn (a20007)
+speffect:13902,Starscourge Radahn: swords drawn (a20005 or a20006)
+speffect:13903,"Starscourge Radahn, phase 2: from the gravity stomp a3029"
+speffect:13904,"Starscourge Radahn, phase 3: from the falling star a3035"
+speffect:13906,"sent by the falling star a3035; the map event hides him and brings him down on you with a3037"
+speffect:13907,follow-up point of the two slashes a3022
+speffect:13908,second follow-up point of the two slashes a3022
+speffect:13909,"the glide a3023 checks again (every 0.1 s)"
+speffect:13910,follow-up point of the slam with orbs a3025
+speffect:13911,follow-up point of the lift-off a3026
+speffect:13912,follow-up point of the meteor launch a3027
+speffect:13913,follow-up point of the gravity stomp a3029
+speffect:13914,"the glide a3038 checks again (every 0.1 s)"
+speffect:13915,first follow-up point of the gravity hold a3039 (lift-off)
+speffect:13916,second follow-up point of the gravity hold a3039 (meteor launch)
+speffect:13917,third follow-up point of the gravity hold a3039 (glide)
+speffect:13918,3 s boost to his sight at the start of the fight
+speffect:13919,"sent by the side step a6002; observed, but no interrupt branch reads it"
+speffect:13920,"meteors gathered (a3031); replaces 13924"
+speffect:13924,"no meteors gathered: he starts with it, and the meteor launch a3027 and the falling star a3035 bring it back"
+speffect:13925,"on you during the fight: halves your priority as his target"
+speffect:13926,"35 s after the gravity stomp, the gathering or the gravity hold: holds back A14"
+speffect:13927,"35 s after the gathering or the meteor launch: holds back A12"
+speffect:13928,falling star a3035 used in the last 180 s
+speffect:13929,follow-up point of the side step a6003
+speffect:13936,follow-up point of a20010
+speffect:13937,follow-up point of the lunge after the step a20011
+speffect:13938,follow-up point of the gravity pull a20012
+speffect:13943,"7 s after the arrow rain a3101: his only shot at 40–120 m is the scattershot"
+speffect:473000_battle:5025,follow-up point of the leaping slash a3000
+speffect:473000_battle:5026,follow-up point of the lunging slash a3001
+speffect:473000_battle:5027,follow-up point of the lunging slash a3003
+speffect:473000_battle:5028,follow-up point of the two-sword slash a3005
+speffect:473000_battle:5029,follow-up point of the stepping slash a3008
+speffect:473000_battle:5030,follow-up point of the two slashes a3009
+speffect:473000_battle:5031,follow-up point of the stepping slash a3010
+speffect:473000_battle:5032,follow-up point of the two slashes a3011
+speffect:473000_battle:5033,follow-up point of the dashing slash a3014
+speffect:473000_battle:5034,follow-up point of the dashing slash a3015
+speffect:473000_battle:5035,follow-up point of the far lunge a3018
+speffect:473000_battle:5036,follow-up point of the far lunge a3019
+speffect:220000_battle:5033,"near the end of most attacks: he picks a new action at once"

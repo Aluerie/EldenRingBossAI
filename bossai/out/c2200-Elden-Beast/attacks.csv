@@ -1,0 +1,88 @@
+judge,behavior,kind,name,damage,type,stamina,poise,stagger,blockable,grab,hits,speffects,note
+100,222000100,bullet,Bullet - Hand Slam Explosion,260 holy,Standard,110,30,2,yes,,player,,
+110,222000110,attack,Sword,240 physical,Standard,110,30,2,yes,,player,,
+120,222000120,attack,Sword,240 physical,Standard,160,30,2,yes,,player,,
+130,222000130,attack,Sword,280 physical,Standard,160,50,3,yes,,player,,
+131,222000131,attack,Sword,280 physical,Standard,160,50,3,yes,,player,,
+140,222000140,attack,Sword,240 physical,Standard,100,30,2,yes,,player,,
+150,222000150,attack,Sword,240 physical,Standard,140,30,2,yes,,player,,
+160,222000160,attack,Sword,280 physical,Standard,160,30,2,yes,,player,,
+170,222000170,attack,Sword,280 physical,Standard,160,30,2,yes,,player,,
+190,222000190,bullet,Bullet,240 holy,Standard,60,1,11,yes,,player,,
+200,222000200,attack,Sword,260 physical,Standard,110,30,2,yes,,player,,
+210,222000210,attack,Sword,200 physical + 90 holy,Standard,100,30,6,yes,,player,,
+211,222000211,attack,Sword,200 physical + 90 holy,Standard,100,30,6,yes,,player,,
+212,222000212,bullet,Bullet,240 holy,Standard,80,10,7,yes,,player,,
+213,222000213,attack,Sword,200 physical + 150 holy,Standard,140,50,10,yes,,player,,
+214,222000214,bullet,Sword Slam,310 holy,Standard,140,10,10,yes,,player,,
+220,222000220,attack,Sword,200 physical + 180 holy,Standard,200,0,7,yes,,player,,
+221,222000221,bullet,Swipe Wave 1,105 holy,Standard,20,10,8,yes,,player,,
+222,222000222,bullet,Swipe Wave 1,105 holy,Standard,20,10,8,yes,,player,,
+223,222000223,bullet,Swipe Wave 2,260 holy,Standard,120,10,10,yes,,player,,
+224,222000224,bullet,Swipe Wave 2,260 holy,Standard,120,10,10,yes,,player,,
+225,222000225,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+230,222000230,bullet,Down Fire,260 holy,Standard,250,30,11,yes,,player,,
+231,222000231,bullet,Down Fire,260 holy,Standard,250,30,11,yes,,player,,
+250,222000250,attack,Grab,380 physical,Standard,250,1,9,yes,grab start,player,,
+251,222000251,attack,Grab,130 holy,Standard,0,1,0,yes,grab hit,player,,
+252,222000252,attack,Grab,30 holy,Standard,0,1,0,yes,grab hit,player,,
+253,222000253,attack,Grab,240 holy,Standard,0,1,0,yes,grab hit,player,,
+260,222000260,attack,Sword,250 physical,Standard,120,30,7,yes,,player,,
+270,222000270,attack,Sword,250 physical,Standard,120,30,7,yes,,player,,
+280,222000280,attack,Sword,250 physical,Standard,120,30,2,yes,,player,,
+281,222000281,attack,Sword,250 physical,Standard,120,30,7,yes,,player,,
+290,222000290,attack,Sword,200 physical + 100 holy,Standard,120,30,10,yes,,player,,
+291,222000291,attack,Sword,200 physical + 100 holy,Standard,120,30,10,yes,,player,,
+292,222000292,attack,Sword,200 physical + 100 holy,Standard,120,30,10,yes,,player,,
+293,222000293,attack,Sword,250 physical + 120 holy,Standard,140,30,10,yes,,player,,
+294,222000294,bullet,Sword Beam 1,240 holy,Standard,120,30,1,yes,,player,,
+295,222000295,bullet,Sword Beam 2,240 holy,Standard,120,30,2,yes,,player,,
+296,222000296,bullet,Sword Beam 3,240 holy,Standard,120,30,2,yes,,player,,
+297,222000297,bullet,Sword Beam 4,280 holy,Standard,140,30,3,yes,,player,,
+300,222000300,bullet,Bullet,70 holy,Standard,30,1,0,yes,,player,,
+310,222000310,bullet,Sword Stab,95 holy,Standard,30,30,1,yes,,player,,
+311,222000311,bullet,Sword Stab,260 holy,Standard,120,50,10,yes,,player,,
+330,222000330,bullet,Vertical Sword Beam,280 holy,Standard,140,30,10,yes,,player,,
+340,222000340,attack,,,,,,,,,,,deals no damage: only a visual or a carrier
+360,222000360,bullet,Bullet,180 holy,Standard,80,1,11,yes,,player,,
+365,222000365,bullet,,180 holy,Standard,80,1,11,yes,,player,,
+366,222000366,bullet,,180 holy,Standard,80,1,11,yes,,player,,
+367,222000367,bullet,,180 holy,Standard,80,1,11,yes,,player,,
+370,222000370,bullet,,380 holy,Standard,110,50,10,yes,,player,,
+373,222000373,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+376,222000376,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+380,222000380,attack,Sword,240 physical,Standard,90,30,7,yes,,player,,
+390,222000390,bullet,Elden Stars,50 holy / 240 holy,Standard,30,1 / 10,0 / 7,yes,,player,,
+400,222000400,attack,Sword,200 physical + 180 holy,Standard,140,50,10,yes,,player,,
+401,222000401,attack,,220 physical,Standard,140,50,10,yes,,player,,
+402,222000402,bullet,Bullet,340 holy,Standard,140,50,10,yes,,player,,
+410,222000410,bullet,Bullet,360 holy,Standard,140,50,10,no,,player,,
+415,222000415,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+420,222000420,bullet,Bullet - Ring Push,20 holy,Standard,40,50,2,yes,,player,,
+423,222000423,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+425,222000425,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+427,222000427,bullet,,360 holy,Standard,140,50,10,no,,player,,
+430,222000430,bullet,Bullet,70 physical,Standard,140,50,10,yes,,player,,
+440,222000440,attack,,280 physical,Standard,140,50,10,yes,,player,,
+450,222000450,bullet,Stationary Bombardment,70 holy,Standard,30,1,0,yes,,player,,
+460,222000460,bullet,,70 holy,Standard,30,1,0,yes,,player,,
+500,222000500,attack,,70 physical,Standard,80,1,4,yes,,player,,
+510,222000510,bullet,Bullet,70 physical,Standard,80,1,4,yes,,player,,
+520,222000520,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+521,222000521,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+522,222000522,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+523,222000523,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+524,222000524,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+525,222000525,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+526,222000526,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+527,222000527,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+528,222000528,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+529,222000529,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+530,222000530,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+531,222000531,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+600,222000600,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+610,222000610,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+620,222000620,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+630,222000630,bullet,,,,,,,,,,,deals no damage: only a visual or a carrier
+900,222000900,attack,,0,Standard,0,0,0,yes,,player,,
+999,222000999,bullet,Bullet,,,,,,,,,,deals no damage: only a visual or a carrier

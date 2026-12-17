@@ -1,0 +1,301 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  47300000: HP 2585 (2585 ×1), damage ×1, poise 200, radius 3 m
+  47300040: HP 9572 (2585 ×3.703), damage ×2.473, poise 200, radius 3 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  47300000:
+    5400
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    13924
+    13900
+    13905
+    5481
+  47300040:
+    5400
+    5360 No Stag
+    7100 Area Scaling - Tier 11 (Leyndell / SE Caelid)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    13924
+    13900
+    13905
+    5481
+
+Map events that name him (entity 1052380800), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m60_52_38_00 event 1252382800
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252380800
+    1  IF Character HP Value  Result Condition Group: 1; Target Entity ID: 1052380800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+    4  Play SE  Entity ID: 1052380800 (him); Sound Type: 5; Sound ID: 888880000
+    5  IF Character Dead/Alive  Result Condition Group: 2; Target Entity ID: 1052380800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Dead/Alive  Result Condition Group: 2; Target Entity ID: 10000; Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+    8  Clear SpEffect  Entity ID: 10000; SpEffect ID: 13925
+    9  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+   10  Set SpEffect  Entity ID: 10000; SpEffect ID: 4280
+   11  Set SpEffect  Entity ID: 10000; SpEffect ID: 4282 Disable Grace Warp
+   12  Set Network Update Rate  Entity ID: 1052380899; Use Fixed Frequency: 0; Update Frequency: 0
+   13  Set Network Update Rate  Entity ID: 1052380800 (him); Use Fixed Frequency: 0; Update Frequency: 0
+   14  Handle Boss Defeat and Display Banner  Entity ID: 1052380800 (him); Banner Type: 16
+   15  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   16  Trigger Multiplayer Event  Multiplayer Event ID: 0
+   17  Freeze Time  Should Freeze: 0
+   18  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252380800; Desired Flag State: 1
+   19  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9130; Desired Flag State: 1
+   20  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   21  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61130; Desired Flag State: 1
+   22  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9412; Desired Flag State: 1
+   23  Change Weather  Weather: 5; Lifespan (seconds): 300; Should Switch Immediately: 0
+
+== m60_52_38_00 event 1252382810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 1252380800
+    1  Change Character Enable State  Character Entity ID: 1052380800 (him); Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 1052380800 (him); Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 1052380800 (him); Should Receive Runes: 0
+    4  Change Character Enable State  Character Entity ID: 1052380899; Disabled/Enabled: 0
+    5  Change Character Collision State  Entity ID: 1052380899; Disabled/Enabled: 0
+    6  Force Character Death  Entity ID: 1052380899; Should Receive Runes: 0
+    7  Set Character Default Backread State  Entity ID: 1052380899; Disabled/Enabled: 0
+    8  Set Character Team Type  Entity ID: 1052380899; Team Type: 0
+    9  END Unconditionally  Execution End Type: 0
+   10  Label 0  
+   11  Change Character Collision State  Entity ID: 1052380899; Disabled/Enabled: 0
+   12  Set Character Gravity  Entity ID: 1052380899; Disabled/Enabled: 0
+   13  Set Lock On Point  Entity ID: 1052380899; Lock On Dummypoly ID: 220; Desired State: 0
+   14  Set Character Team Type  Entity ID: 1052380899; Team Type: 0
+   15  Set Character AI State  Entity ID: 1052380899; Disabled/Enabled: 0
+   16  Set Distance-based Network Update Authority  Character Entity ID: 1052380899; State: 1
+   17  Set Character AI State  Entity ID: 1052380800 (him); Disabled/Enabled: 0
+   18  Set Distance-based Network Update Authority  Character Entity ID: 1052380800 (him); State: 1
+   19  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+   20  IF Entity In/Outside Radius Of Entity  Result Condition Group: 1; Desired State: 1; Target Entity ID A: 10000; Target Entity ID B: 1052380800 (him); Target Distance: 220; Number of Target Characters: 1
+   21  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 1052380800 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   23  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252380801; Desired Flag State: 1
+   24  Set Character Default Backread State  Entity ID: 1052380899; Disabled/Enabled: 1
+   25  Set Character Default Backread State  Entity ID: 1052380800 (him); Disabled/Enabled: 1
+   26  Set Network Update Rate  Entity ID: 1052380899; Use Fixed Frequency: 1; Update Frequency: 0
+   27  Set Network Update Rate  Entity ID: 1052380800 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   28  Set Character AI State  Entity ID: 1052380800 (him); Disabled/Enabled: 1
+   29  Set SpEffect  Entity ID: 10000; SpEffect ID: 13925
+   30  Set SpEffect  Entity ID: 1052380800 (him); SpEffect ID: 13918
+   31  IF Character Dead/Alive  Result Condition Group: 5; Target Entity ID: 1052380800 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   32  IF Character Backread Status  Result Condition Group: 5; Target Entity ID: 1052380800 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   33  IF Character AI State  Result Condition Group: 5; Target Entity ID: 1052380800 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   34  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 5
+   35  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1052380800 (him); Slot Number: 0; Name ID: 904730000
+   36  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252382815; Desired Flag State: 1
+
+== m60_52_38_00 event 1252382820
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252380800
+    1  IF Player Is In World Type  Result Condition Group: 1; World Type: 0
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1052380800 (him); SpEffect ID: 13906; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Set Character AI State  Entity ID: 1052380800 (him); Disabled/Enabled: 0
+    5  Change Character Enable State  Character Entity ID: 1052380800 (him); Disabled/Enabled: 0
+    6  Change Character Collision State  Entity ID: 1052380800 (him); Disabled/Enabled: 0
+    7  Set SpEffect  Entity ID: 1052380800 (him); SpEffect ID: 13918
+    8  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252382890
+    9  Change Weather  Weather: 5; Lifespan (seconds): -1; Should Switch Immediately: 0
+   10  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252382895; Desired Flag State: 1
+   11  Label 0  
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 5
+   13  GOTO IF Multiplayer State  Label: 2; Desired Multiplayer State: 2
+   14  IF Entity In/Outside Radius Of Entity  Result Condition Group: 2; Desired State: 1; Target Entity ID A: 10000; Target Entity ID B: 1052380800 (him); Target Distance: 200; Number of Target Characters: 1
+   15  GOTO IF Condition Group State (Uncompiled)  Label: 2; Desired Condition Group State: 0; Target Condition Group: 2
+   16  Set Network Update Authority  Entity ID: 1052380800 (him); Authority Level: 8192
+   17  IF In/Outside Area  Result Condition Group: 3; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 1052382298; Number of Target Characters: 1
+   18  GOTO IF Condition Group State (Uncompiled)  Label: 1; Desired Condition Group State: 1; Target Condition Group: 3
+   19  Warp Character and Copy Floor  Entity ID: 1052380899; Warp Entity Type: 2; Warp Destination Entity ID: 10000; Dummypoly ID: 235; Entity ID to Copy Floor From: 10000
+   20  Rotate Character  Entity ID: 1052380899; Relative Entity ID: 1052382299; Animation ID: -1; Should Wait For Completion: 1
+   21  Rotate Character  Entity ID: 1052380899; Relative Entity ID: 1052382299; Animation ID: -1; Should Wait For Completion: 1
+   22  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   23  Warp Character and Copy Floor  Entity ID: 1052380800 (him); Warp Entity Type: 2; Warp Destination Entity ID: 1052380899; Dummypoly ID: 900; Entity ID to Copy Floor From: 1052380899
+   24  GOTO Unconditionally  Label: 2
+   25  Label 1  
+   26  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   27  Warp Character and Copy Floor  Entity ID: 1052380800 (him); Warp Entity Type: 2; Warp Destination Entity ID: 10000; Dummypoly ID: 235; Entity ID to Copy Floor From: 10000
+   28  Label 2  
+   29  Change Character Enable State  Character Entity ID: 1052380800 (him); Disabled/Enabled: 1
+   30  Change Character Collision State  Entity ID: 1052380800 (him); Disabled/Enabled: 1
+   31  Set Character AI State  Entity ID: 1052380800 (him); Disabled/Enabled: 1
+   32  Force Animation Playback  Entity ID: 1052380800 (him); Animation ID: 3037; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   33  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252382890
+   34  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252382890; Desired Flag State: 1
+   35  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   36  END Unconditionally  Execution End Type: 1
+
+== common_func template 1252382280, started by:
+     m60_52_38_00 event 200, given 1052380200 1252382890 1252382100 1252382180 1252382190 1052381500 63021 80800
+     m60_52_38_00 event 200, given 1052380200 1252382890 1252382108 1252382180 1252382190 1052381508 63021 80800
+     m60_52_38_00 event 200, given 1052380200 1252382890 1252382116 1252382180 1252382190 1052381516 63021 80800
+     m60_52_38_00 event 200, given 1052380200 1252382890 1252382124 1252382180 1252382190 1052381524 63021 80800
+     m60_52_38_00 event 200, given 1052380200 1252382890 1252382140 1252382180 1252382190 1052381540 63021 80800
+     m60_52_38_00 event 200, given 1052380200 1252382890 1252382148 1252382180 1252382190 1052381548 63021 80800
+     m60_52_38_00 event 200, given 1052380220 1051369359 1252382109 1252382181 1252382191 1052381509 20054 80810
+     m60_52_38_00 event 200, given 1052380220 1051369359 1252382117 1252382181 1252382191 1052381517 20054 80810
+     m60_52_38_00 event 200, given 1052380220 1051369359 1252382125 1252382181 1252382191 1052381525 20054 80810
+     m60_52_38_00 event 200, given 1052380220 1051369359 1252382141 1252382181 1252382191 1052381541 20054 80810
+     m60_52_38_00 event 200, given 1052380220 1051369359 1252382157 1252382181 1252382191 1052381557 20054 80810
+     m60_52_38_00 event 200, given 1052380220 1051369359 1252382173 1252382181 1252382191 1052381573 20054 80810
+     m60_52_38_00 event 200, given 1052380240 1051369259 1252382102 1252382182 1252382192 1052381502 20040 80820
+     m60_52_38_00 event 200, given 1052380240 1051369259 1252382118 1252382182 1252382192 1052381518 20040 80820
+     m60_52_38_00 event 200, given 1052380240 1051369259 1252382166 1252382182 1252382192 1052381566 20040 80820
+     m60_52_38_00 event 200, given 1052380260 1052389200 1252382119 1252382183 1252382193 1052381519 63021 80830
+     m60_52_38_00 event 200, given 1052380260 1052389200 1252382135 1252382183 1252382193 1052381535 63021 80830
+     m60_52_38_00 event 200, given 1052380260 1052389200 1252382143 1252382183 1252382193 1052381543 63021 80830
+     m60_52_38_00 event 200, given 1052380260 1052389200 1252382151 1252382183 1252382193 1052381551 63021 80830
+     m60_52_38_00 event 200, given 1052380260 1052389200 1252382159 1252382183 1252382193 1052381559 63021 80830
+     m60_52_38_00 event 200, given 1052380260 1052389200 1252382175 1252382183 1252382193 1052381575 63021 80830
+     m60_52_38_00 event 200, given 1052380280 0 1252382112 1252382184 1252382194 1052381512 63021 80840
+     m60_52_38_00 event 200, given 1052380280 0 1252382136 1252382184 1252382194 1052381536 63021 80840
+     m60_52_38_00 event 200, given 1052380280 0 1252382144 1252382184 1252382194 1052381544 63021 80840
+     m60_52_38_00 event 200, given 1052380280 0 1252382152 1252382184 1252382194 1052381552 63021 80840
+     m60_52_38_00 event 200, given 1052380280 0 1252382168 1252382184 1252382194 1052381568 63021 80840
+     m60_52_38_00 event 200, given 1052380300 0 1252382113 1252382185 1252382195 1052381513 63021 80850
+     m60_52_38_00 event 200, given 1052380300 0 1252382121 1252382185 1252382195 1052381521 63021 80850
+     m60_52_38_00 event 200, given 1052380300 0 1252382129 1252382185 1252382195 1052381529 63021 80850
+     m60_52_38_00 event 200, given 1052380300 0 1252382145 1252382185 1252382195 1052381545 63021 80850
+     m60_52_38_00 event 200, given 1052380300 0 1252382153 1252382185 1252382195 1052381553 63021 80850
+     m60_52_38_00 event 200, given 1052380320 0 1252382106 1252382186 1252382196 1052381506 63021 80860
+     m60_52_38_00 event 200, given 1052380320 0 1252382114 1252382186 1252382196 1052381514 63021 80860
+     m60_52_38_00 event 200, given 1052380320 0 1252382138 1252382186 1252382196 1052381538 63021 80860
+     m60_52_38_00 event 200, given 1052380320 0 1252382154 1252382186 1252382196 1052381554 63021 80860
+     m60_52_38_00 event 200, given 1052380320 0 1252382162 1252382186 1252382196 1052381562 63021 80860
+     m60_52_38_00 event 200, given 1052380320 0 1252382178 1252382186 1252382196 1052381578 63021 80860
+     m60_52_38_00 event 200, given 1052380340 1052389250 1252382123 1252382187 1252382197 1052381523 63021 80870
+     m60_52_38_00 event 200, given 1052380340 1052389250 1252382147 1252382187 1252382197 1052381547 63021 80870
+     m60_52_38_00 event 200, given 1052380340 1052389250 1252382155 1252382187 1252382197 1052381555 63021 80870
+     m60_52_38_00 event 200, given 1052380340 1052389250 1252382179 1252382187 1252382197 1052381579 63021 80870
+   as run by the first of them:
+    0  Change Character Enable State  Character Entity ID: 1052380200; Disabled/Enabled: 0
+    1  Change Character Collision State  Entity ID: 1052380200; Disabled/Enabled: 0
+    2  Set Character Gravity  Entity ID: 1052380200; Disabled/Enabled: 0
+    3  Set Character AI State  Entity ID: 1052380200; Disabled/Enabled: 0
+    4  Set Character Fade On Enable  Character Entity ID: 1052380200; State: 1
+    5  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+    6  Set Network Update Authority  Entity ID: 1052380200; Authority Level: 8192
+    7  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252380800
+    8  Change Character Enable State  Character Entity ID: 1052380200; Disabled/Enabled: 1
+    9  Set SpEffect  Entity ID: 1052380200; SpEffect ID: 18677
+   10  Change Character Collision State  Entity ID: 1052380200; Disabled/Enabled: 0
+   11  Set Character Gravity  Entity ID: 1052380200; Disabled/Enabled: 0
+   12  Set Character AI State  Entity ID: 1052380200; Disabled/Enabled: 0
+   13  Set Character Team Type  Entity ID: 1052380200; Team Type: 0
+   14  Set Character Immortality  Entity ID: 1052380200; Disabled/Enabled: 1
+   15  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252382100
+   16  SKIP IF Unsigned Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 1252382890; Right-hand Side: 0
+   17  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252382890
+   18  IF Character Backread Status  Result Condition Group: 1; Target Entity ID: 1052380200; Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   19  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   20  SKIP IF Event Flag  Number Of Skipped Lines: 6; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 1252380800
+   21  Change Character Enable State  Character Entity ID: 1052380200; Disabled/Enabled: 0
+   22  Change Character Collision State  Entity ID: 1052380200; Disabled/Enabled: 0
+   23  Set Character MapHit  Entity ID: 1052380200; Disabled: 0
+   24  Set Character Gravity  Entity ID: 1052380200; Disabled/Enabled: 0
+   25  Set Character AI State  Entity ID: 1052380200; Disabled/Enabled: 0
+   26  END Unconditionally  Execution End Type: 0
+   27  Set Network Update Rate  Entity ID: 1052380200; Use Fixed Frequency: 1; Update Frequency: 102
+   28  Set SpEffect  Entity ID: 1052380200; SpEffect ID: 110
+   29  Set SpEffect  Entity ID: 1052380200; SpEffect ID: 111
+   30  Create Asset-following SFX  Asset Entity ID: 1052381500; Dummypoly ID: 100; SFX ID: 30320
+   31  Clear SpEffect  Entity ID: 1052380200; SpEffect ID: 4380
+   32  Clear SpEffect  Entity ID: 1052380200; SpEffect ID: 18677
+   33  Change Character Enable State  Character Entity ID: 1052380200; Disabled/Enabled: 1
+   34  Set Character Invincibility  Entity ID: 1052380200; Disabled/Enabled: 1
+   35  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 63021; Right-hand Side: 0
+   36  Force Animation Playback  Entity ID: 1052380200; Animation ID: 63021; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   37  Change Character Collision State  Entity ID: 1052380200; Disabled/Enabled: 1
+   38  Set Character MapHit  Entity ID: 1052380200; Disabled: 1
+   39  Set Character Gravity  Entity ID: 1052380200; Disabled/Enabled: 1
+   40  Set Character Invincibility  Entity ID: 1052380200; Disabled/Enabled: 0
+   41  Set Character Immortality  Entity ID: 1052380200; Disabled/Enabled: 1
+   42  Set Character AI State  Entity ID: 1052380200; Disabled/Enabled: 1
+   43  Request Character AI Re-plan  Entity ID: 1052380200
+   44  Clear Character's AI Target  Entity ID: 1052380200
+   45  Set Character HP Bar Display  Entity ID: 1052380200; Disabled/Enabled: 1
+   46  Set Character Team Type  Entity ID: 1052380200; Team Type: 2
+   47  Set Character Event Target  Entity ID: 1052380200; Entity ID 2: 1052380800 (him)
+   48  Display Blinking Message  Message ID: 80800
+   49  Delete Asset-following SFX  Asset Entity ID: 1052381500; Should Delete Root: 1
+   50  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252382180; Desired Flag State: 0
+   51  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252382190; Desired Flag State: 1
+   52  END Unconditionally  Execution End Type: 0
+
+== common_func template 1252392280, started by:
+     m60_52_39_00 event 200, given 1052390200 6953 1252392100 1252392180 1252392190 1052391500 63021 80900
+     m60_52_39_00 event 200, given 1052390200 6953 1252392108 1252392180 1252392190 1052391508 63021 80900
+     m60_52_39_00 event 200, given 1052390200 6953 1252392116 1252392180 1252392190 1052391516 63021 80900
+     m60_52_39_00 event 200, given 1052390200 6953 1252392124 1252392180 1252392190 1052391524 63021 80900
+     m60_52_39_00 event 200, given 1052390200 6953 1252392140 1252392180 1252392190 1052391540 63021 80900
+     m60_52_39_00 event 200, given 1052390200 6953 1252392148 1252392180 1252392190 1052391548 63021 80900
+   as run by the first of them:
+    0  Change Character Enable State  Character Entity ID: 1052390200; Disabled/Enabled: 0
+    1  Change Character Collision State  Entity ID: 1052390200; Disabled/Enabled: 0
+    2  Set Character Gravity  Entity ID: 1052390200; Disabled/Enabled: 0
+    3  Set Character AI State  Entity ID: 1052390200; Disabled/Enabled: 0
+    4  Set Character Fade On Enable  Character Entity ID: 1052390200; State: 1
+    5  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+    6  Set Network Update Authority  Entity ID: 1052390200; Authority Level: 8192
+    7  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252380800
+    8  Change Character Enable State  Character Entity ID: 1052390200; Disabled/Enabled: 1
+    9  Set SpEffect  Entity ID: 1052390200; SpEffect ID: 18677
+   10  Change Character Collision State  Entity ID: 1052390200; Disabled/Enabled: 0
+   11  Set Character Gravity  Entity ID: 1052390200; Disabled/Enabled: 0
+   12  Set Character AI State  Entity ID: 1052390200; Disabled/Enabled: 0
+   13  Set Character Team Type  Entity ID: 1052390200; Team Type: 0
+   14  Set Character Immortality  Entity ID: 1052390200; Disabled/Enabled: 1
+   15  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252392100
+   16  SKIP IF Unsigned Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 6953; Right-hand Side: 0
+   17  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6953
+   18  IF Character Backread Status  Result Condition Group: 1; Target Entity ID: 1052390200; Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   19  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   20  SKIP IF Event Flag  Number Of Skipped Lines: 6; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 1252380800
+   21  Change Character Enable State  Character Entity ID: 1052390200; Disabled/Enabled: 0
+   22  Change Character Collision State  Entity ID: 1052390200; Disabled/Enabled: 0
+   23  Set Character MapHit  Entity ID: 1052390200; Disabled: 0
+   24  Set Character Gravity  Entity ID: 1052390200; Disabled/Enabled: 0
+   25  Set Character AI State  Entity ID: 1052390200; Disabled/Enabled: 0
+   26  END Unconditionally  Execution End Type: 0
+   27  Set Network Update Rate  Entity ID: 1052390200; Use Fixed Frequency: 1; Update Frequency: 102
+   28  Set SpEffect  Entity ID: 1052390200; SpEffect ID: 110
+   29  Set SpEffect  Entity ID: 1052390200; SpEffect ID: 111
+   30  Create Asset-following SFX  Asset Entity ID: 1052391500; Dummypoly ID: 100; SFX ID: 30320
+   31  Clear SpEffect  Entity ID: 1052390200; SpEffect ID: 4380
+   32  Clear SpEffect  Entity ID: 1052390200; SpEffect ID: 18677
+   33  Change Character Enable State  Character Entity ID: 1052390200; Disabled/Enabled: 1
+   34  Set Character Invincibility  Entity ID: 1052390200; Disabled/Enabled: 1
+   35  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 63021; Right-hand Side: 0
+   36  Force Animation Playback  Entity ID: 1052390200; Animation ID: 63021; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   37  Set SpEffect  Entity ID: 1052390200; SpEffect ID: 4071
+   38  Change Character Collision State  Entity ID: 1052390200; Disabled/Enabled: 1
+   39  Set Character MapHit  Entity ID: 1052390200; Disabled: 1
+   40  Set Character Gravity  Entity ID: 1052390200; Disabled/Enabled: 1
+   41  Set Character Invincibility  Entity ID: 1052390200; Disabled/Enabled: 0
+   42  Set Character Immortality  Entity ID: 1052390200; Disabled/Enabled: 1
+   43  Set Character AI State  Entity ID: 1052390200; Disabled/Enabled: 1
+   44  Request Character AI Re-plan  Entity ID: 1052390200
+   45  Clear Character's AI Target  Entity ID: 1052390200
+   46  Set Character HP Bar Display  Entity ID: 1052390200; Disabled/Enabled: 1
+   47  Set Character Team Type  Entity ID: 1052390200; Team Type: 2
+   48  Set Character Event Target  Entity ID: 1052390200; Entity ID 2: 1052380800 (him)
+   49  Display Blinking Message  Message ID: 80900
+   50  Delete Asset-following SFX  Asset Entity ID: 1052391500; Should Delete Root: 1
+   51  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252392180; Desired Flag State: 0
+   52  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252392190; Desired Flag State: 1
+   53  END Unconditionally  Execution End Type: 0
