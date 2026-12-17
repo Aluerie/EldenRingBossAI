@@ -131,7 +131,7 @@ Plays animation group `a000_`.
 | 5037 | him |  | follow-up point of the great stomp a3022 | interrupt Interrupt L2140 |
 | 5038 | him |  | follow-up point of the two blows a3024 | interrupt Interrupt L2165 |
 | 5039 | him |  | he is in an attack: no reactions to items, projectiles or hits | has Interrupt L1587, has Interrupt L1654, has Interrupt L1759, has Interrupt L1771 |
-| 5110 | him | PLAN_SP_EFFECT_ANIME_SLEEPING |  | has Interrupt L1584 |
+| 5110 | him | PLAN_SP_EFFECT_ANIME_SLEEPING | asleep: a sleep animation is playing | has Interrupt L1584 |
 | 12230 | him |  | follow-up point of the kick a3026 | interrupt Interrupt L2195 |
 | 12231 | him |  | follow-up point of the roar a3030: the whirlwind a3038 | interrupt Interrupt L2253 |
 | 12232 | him |  | follow-up point of the blow a3031 | interrupt Interrupt L2257 |

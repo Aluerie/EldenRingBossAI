@@ -241,33 +241,41 @@ class Reference:
     # Animations ---------------------------------------------------------------------------------------------
 
     def resolve(self, name, token, n):
-        """The animations an argument can stand for: a number, or every number a local may hold on line n, as an
-        if above it can set a different one in each branch."""
+        """The animations an argument can stand for on line n: a number, or every number a local may hold there.
+        The function runs forward to line n, keeping the values each branch of an if can leave: a default that
+        every branch below it overwrites drops out, one an if without else may keep stays."""
         if token.isdigit():
             return [int(token)]
-        out = []
-        level = indent(self.s.lines[n - 1])
-        skip = None  # indent of an if whose other branches, above the one holding line n, are being skipped
-        for i, line in reversed(self.s.body(name)):
-            if i >= n or not line.strip():
-                continue
-            ind, text = indent(line), line.strip()
-            if skip is not None:
-                if ind == skip and re.match(r"if\b", text):
-                    skip = None
-                continue
-            if ind < level:
-                level = ind
-                if re.match(r"(else|elseif)\b", text):
-                    skip = ind
-                continue
-            m = re.match(rf"(?:local )?{re.escape(token)} = (.+)$", text)
-            if m:
-                if m[1].isdigit():
-                    out.append(int(m[1]))
-                if ind == level:  # always runs, so nothing set before it counts
-                    break
-        return out[::-1]
+        assign = re.compile(rf"(?:local )?{re.escape(token)} = (.+)$")
+        cur: list[int] = []
+        # Open blocks: [kind, values on entering, values each finished branch left, whether there is an else].
+        stack: list[list] = []
+        for i, line in self.s.body(name)[1:]:
+            if i >= n:
+                break
+            text = line.strip()
+            if re.match(r"if\b.*\bthen$", text):
+                stack.append(["if", cur, [], False])
+            elif re.match(r"elseif\b.*\bthen$", text) or text == "else":
+                if stack and stack[-1][0] == "if":
+                    stack[-1][2].append(cur)
+                    stack[-1][3] |= text == "else"
+                    cur = stack[-1][1]
+            elif re.match(r"(for|while)\b.*\bdo$", text) or text == "do":
+                stack.append(["loop" if text != "do" else "do", cur, [], False])
+            elif text == "end" and stack:
+                kind, entry, done, has_else = stack.pop()
+                if kind == "if":
+                    # The value an if without else may leave untouched comes first: the default, then the swaps.
+                    branches = ([] if has_else else [entry]) + [*done, cur]
+                    cur = list(dict.fromkeys(v for b in branches for v in b))
+                elif kind == "loop":  # it may run no times
+                    cur = list(dict.fromkeys([*entry, *cur]))
+            elif text.startswith("return"):
+                cur = []  # this path never reaches line n
+            elif m := assign.match(text):
+                cur = [int(m[1])] if m[1].isdigit() else []
+        return cur
 
     def expr(self, name, token, n):
         """A local's value as written where it was set, for a cell (a random cooldown, say)."""

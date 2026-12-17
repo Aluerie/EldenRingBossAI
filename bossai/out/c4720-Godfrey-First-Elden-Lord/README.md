@@ -135,7 +135,7 @@ Plays animation group `a000_`.
 | 5037 | him |  | follow-up point of the swing a3012 | interrupt Interrupt L2427 |
 | 5038 | him |  |  | interrupt Interrupt L2435 |
 | 5039 | him |  | he is in an attack: no reactions to items, projectiles or hits | has Interrupt L1819, has Interrupt L1874, has Interrupt L1979, has Interrupt L2006 |
-| 5110 | him | PLAN_SP_EFFECT_ANIME_SLEEPING |  | has Interrupt L1816 |
+| 5110 | him | PLAN_SP_EFFECT_ANIME_SLEEPING | asleep: a sleep animation is playing | has Interrupt L1816 |
 | 12200 | him |  | follow-up point of the whirlwind a3014 | interrupt Interrupt L2470 |
 | 12201 | him |  | follow-up point of the lunging swing a3015 | interrupt Interrupt L2502 |
 | 12202 | him |  | follow-up point of the leaping slam a3016 | interrupt Interrupt L2510 |
