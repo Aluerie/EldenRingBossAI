@@ -2,8 +2,8 @@ nav:
   - "index.md"
   - "Guide":
     - "How to Read.md"
-  # In the order of the remembrance and legend routes; the "Other" sections go alphabetically.
-  - "Base Game Remembrances":
+  # In the order of the routes on the home page; "Base Game: Other Bosses" and "DLC: Other Bosses" go alphabetically.
+  - "Base Game Remembrances Route":
     - "Margit.md"
     - "Godrick.md"
     - "Rennala.md"
@@ -20,7 +20,7 @@ nav:
     - "Royal Knight Loretta.md"
   - "Base Game: Other Bosses":
     - "Red Wolf of Radagon.md"
-  - "DLC Legends":
+  - "DLC Legends Route":
     - "Rellana.md"
     - "Messmer.md"
     - "Midra.md"

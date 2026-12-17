@@ -14,35 +14,61 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 
 - [[How to Read|📖 How to read the charts]]
 
-## 🏆 Base Game Remembrances
+## 🏆 Base Game Remembrances Route
 
 - [[Margit|🦯 Margit, the Fell Omen]]
-- [[Godrick|🪓 Godrick the Grafted]]
-- [[Rennala|🌕 Rennala, Queen of the Full Moon]]
+- Godrick the Grafted
 - [[Starscourge Radahn|🌠 Starscourge Radahn]]
+- Red Wolf of Radagon
+- Rennala, Queen of the Full Moon
+- Draconic Tree Sentinel
+- [[Godfrey#🌳 The Golden Shade, and Godfrey above 80% HP|🦁 Godfrey, First Elden Lord (Golden Shade)]]
 - [[Morgott|👑 Morgott, the Omen King]]
-- [[Godskin Noble|🧵 Godskin Noble]]
-- [[Godskin Duo|👥 Godskin Duo and the Godskin Apostle]]
-- [[Godfrey|🦁 Godfrey, First Elden Lord, Hoarah Loux and the Golden Shade]]
-- [[Radagon|🔨 Radagon of the Golden Order and the Elden Beast]]
-- [[Mohg|🩸 Mohg, Lord of Blood and Mohg, the Omen]]
+- [[Godskin Noble|🧵 Godskin Noble (Volcano Manor)]]
+- Rykard, Lord of Blasphemy
+- Fire Giant
+- [[Godskin Duo|👥 Godskin Duo]]
+- Dragonlord Placidusax
+- Beast Clergyman/Maliketh, the Black Blade
+- Sir Gideon Ofnir, the All-Knowing
+- [[Godfrey|🦁 Godfrey, First Elden Lord/Hoarah Loux, Warrior]]
+- [[Radagon|🔨 Radagon of the Golden Order/Elden Beast]]
+- Commander Niall
+- [[Mohg|🩸 Mohg, Lord of Blood]]
 - [[Loretta|🐎 Loretta, Knight of the Haligtree]]
-- [[Malenia|🦋 Malenia, Blade of Miquella]]
-- [[Astel|🌌 Astel, Naturalborn of the Void and Stars of Darkness]]
+- [[Malenia|🦋 Malenia, Blade of Miquella/Malenia, Goddess of Rot]]
+- Mimic Tear
+- Regal Ancestor Spirit
+- Valiant Gargoyles
+- [[Mohg|🩸 Mohg, The Omen]]
+- [[Astel|🌌 Astel, Naturalborn of the Void]]
+- Fia’s Champions
 - [[Royal Knight Loretta|👻 Royal Knight Loretta]]
+- Lichdragon Fortissax
+
+## 🌳 DLC Legends Route
+
+- Divine Beast Dancing Lion
+- [[Rellana|🌙 Rellana, Twin Moon Knight]]
+- Putrescent Knight
+- Scadutree Avatar
+- Commander Gaius
+- [[Messmer|🐍 Messmer the Impaler]]
+- Romina, Saint of the Bud
+- Metyr, Mother of Fingers
+- Jori, Elder Inquisitor
+- [[Midra|🔥 Midra, Lord of Frenzied Flame]]
+- Ancient Dragon Man
+- Bayle the Dread
+- [[Radahn|☄️ Promised Consort Radahn]]
 
 ## ⚔️ Base Game: Other Bosses
 
-- [[Red Wolf of Radagon|🐺 Red Wolf of Radagon and the Red Wolf of the Champion]]
+%% Alphabetical, once a boss outside the routes has a page. %%
 
-## 🌳 DLC Legends
+## 🗡️ DLC: Other Bosses
 
-- [[Rellana|🌙 Rellana, Twin Moon Knight]]
-- [[Messmer|🐍 Messmer the Impaler]]
-- [[Midra|🔥 Midra, Lord of Frenzied Flame]]
-- [[Radahn|☄️ Promised Consort Radahn]]
-
-%% Remembrances and Legends follow the order of their routes; the "Other Bosses" sections go alphabetically. "## 🗡️ DLC: Other Bosses" goes here once it has a page. %%
+%% Alphabetical, once a boss outside the routes has a page. %%
 
 ## 🔗 See also
 
