@@ -608,3 +608,60 @@ named:203100_battle:ExistMeshOnLine_SELF_R,"how far the ground goes to her right
 named:203100_battle:ExistMeshOnLine_SELF_B,"how far the ground goes behind her, measured for the troll's warp but never read"
 named:203100_battle:ExistMeshOnLine_SELF_BL,"how far the ground goes behind-left of her, for the troll's warp"
 named:203100_battle:ExistMeshOnLine_SELF_BR,"how far the ground goes behind-right of her, for the troll's warp"
+speffect:325000_battle:5025,follow-up point of a3000
+speffect:325000_battle:5026,follow-up point of a3000
+speffect:325000_battle:5027,follow-up point of a3001
+speffect:325000_battle:5028,follow-up point of a3002
+speffect:325000_battle:5029,follow-up point of a3003
+speffect:325000_battle:5030,follow-up point of a3003
+speffect:325000_battle:5031,follow-up point of a3006
+speffect:325000_battle:5032,follow-up point of a3007
+speffect:325000_battle:5033,follow-up point of a3015
+speffect:325000_battle:5034,follow-up point of a3016
+speffect:325000_battle:5035,follow-up point of a3025
+speffect:325000_battle:5036,follow-up point of a3026
+speffect:325000_battle:5037,follow-up point of a3026
+speffect:325000_battle:5038,follow-up point of a3029
+speffect:325000_battle:13710,follow-up point of a3029
+speffect:325000_battle:13711,follow-up point of a3029
+speffect:325000_battle:13712,follow-up point of a3031
+speffect:325000_battle:13713,follow-up point of a3034
+speffect:325000_battle:13714,follow-up point of a3037
+speffect:325000_battle:13715,follow-up point of a3037
+speffect:325000_battle:13716,follow-up point of a001_3028
+speffect:325000_battle:13700,the first 35 s of the lightning infusion (a3027): animation group a001
+speffect:325000_battle:13702,more than 35 s into the lightning: the lightning slam (A19) joins his rolls
+speffect:325000_battle:13706,"the 25 s after the lightning burst (a001_3032), back on group a000"
+speffect:325000_battle:13707,he has played his opening (a3013)
+speffect:325000_battle:13708,"he has done the lightning infusion (a3027) once, below 60% HP"
+speffect:476000_battle:5025,follow-up point of a3001
+speffect:476000_battle:5026,follow-up point of a3003
+speffect:476000_battle:5027,follow-up point of a3011
+speffect:476000_battle:5028,follow-up point of a001_3002
+speffect:476000_battle:5029,follow-up point of a001_3005
+speffect:476000_battle:5030,follow-up point of a001_3015
+speffect:476000_battle:5031,follow-up point of a3020
+speffect:476000_battle:5032,"the end of a3012, a3014, a3016 and a3017: it clears what is queued and he picks a new action at once"
+speffect:476000_battle:5020,he has done the volcano (a001_3009)
+speffect:476000_battle:5400,phase 1 (group a000)
+speffect:476000_battle:12705,he has done the flare-up (a3020): second table of phase 1
+speffect:476000_battle:12752,a broken part (a20010): his next pick is the flare-up
+speffect:476000_battle:12760,"for 60 s after a fire stream, fire spray, crawling charge, volcano or fire pillars"
+speffect:476000_battle:12761,"for 30 s after a heavy strike, the heaviest strike or the two fell suns"
+speffect:471000_battle:5025,follow-up point of a001_3022 and a001_3030
+speffect:471000_battle:5026,"follow-up point of a000_3006, which the script never plays"
+speffect:471000_battle:5027,"follow-up point of a000_3008, which the script never plays"
+speffect:471000_battle:5029,follow-up point of a001_3021
+speffect:471000_battle:5030,nothing sends it
+speffect:471000_battle:5031,follow-up point of a001_3035
+speffect:471000_battle:5032,end of the strikes: answered only by the skull and slam cut-ins
+speffect:471000_battle:5033,follow-up point of a001_3036
+speffect:471000_battle:5035,follow-up point of the serpent's spit (a3014)
+speffect:471000_battle:11900,phase 1: the serpent
+speffect:471000_battle:11901,"phase 2: Rykard, HP above 50% (group a001)"
+speffect:471000_battle:11902,"phase 2: Rykard, HP at 50% or less (group a001)"
+speffect:471000_battle:11938,a000_9100's marker; answered by nothing
+speffect:471000_battle:11941,"the three skull charges are built: his next pick, or the next signal, is the great skull"
+speffect:471000_battle:11945,"25 s after the great skull: his next pick, or the next signal, is the great fiery slam"
+speffect:471000_battle:11947,"the great skull is out: the skull tables, for 25 s"
+number:471000_battle:1,"0 until his first pick of phase 2, a 3 s wait"

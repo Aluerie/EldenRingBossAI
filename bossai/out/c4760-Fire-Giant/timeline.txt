@@ -1,0 +1,429 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~6.93s
+      0.00- 0.20 SPFX 12766
+      2.83- 3.10 HIT j100 : 380 physical
+      6.33-99.00 CANCEL
+* a3001  ~4.93s
+      1.67- 2.33 HIT j110 : 320 physical
+      2.37- 2.57 SPFX 5025
+      2.37-99.00 CANCEL
+* a3002  ~4.43s
+      1.83- 2.83 HIT j120 : 300 physical
+      4.17-99.00 CANCEL
+* a3003  ~6.43s
+      1.73- 2.03 HIT j130 : 350 physical
+      3.87- 4.27 HIT j131 : 350 physical
+      4.70- 4.90 SPFX 5026
+      4.70-99.00 CANCEL
+* a3004  ~5.83s
+      1.90- 2.23 HIT j140 : 380 physical
+      5.33-99.00 CANCEL
+* a3005  ~4.57s
+      0.00- 0.20 SPFX 12765
+      1.70- 1.83 BULLET j151 Snow Pullup: 300 physical
+      1.83- 2.20 HIT j150 : 300 physical
+      4.17-99.00 CANCEL
+* a3006  ~6.77s
+      1.63- 1.77 HIT j160 Stomp: 320 physical
+      1.77- 1.90 BULLET j162 Stomp AoE: 200 physical
+      3.37- 3.53 HIT j161 Stomp: 320 physical
+      3.53- 3.67 BULLET j162 Stomp AoE: 200 physical
+      6.67-99.00 CANCEL
+* a3007  ~7.00s
+      0.00- 0.20 SPFX 12766
+      0.00- 2.43 HIT j900 : 0
+      0.00- 2.43 HIT j901 : 0
+      0.00- 2.43 HIT j902 : 0
+      0.00- 2.43 HIT j903 : 0
+      0.00- 2.43 HIT j904 : 0
+      2.47- 2.73 HIT j170 : 380 physical
+      6.50-99.00 CANCEL
+* a3008  ~4.57s
+      2.70- 2.80 BULLET j180 Fireball: 300 fire
+      5.00-99.00 CANCEL
+* a3009  ~2.43s
+      0.00- 0.20 SPFX 12766
+      2.00- 2.10 BULLET j190 Fell Sun: 350 fire / 50 fire
+      3.17-99.00 CANCEL
+* a3010  ~8.57s
+      0.00- 0.20 SPFX 12765
+      0.00- 3.23 HIT j900 : 0
+      0.00- 3.23 HIT j901 : 0
+      0.00- 3.23 HIT j902 : 0
+      0.00- 3.23 HIT j903 : 0
+      0.00- 3.23 HIT j904 : 0
+      3.27- 3.53 HIT j200 : 380 physical
+      7.83-99.00 CANCEL
+* a3011  ~8.17s
+      0.00- 2.50 HIT j900 : 0
+      0.00- 2.50 HIT j901 : 0
+      0.00- 2.50 HIT j902 : 0
+      0.00- 2.50 HIT j903 : 0
+      0.00- 2.50 HIT j904 : 0
+      2.53- 2.73 HIT j210 : 380 physical
+      3.27- 3.47 SPFX 5027
+      3.27-99.00 CANCEL
+* a3012  ~4.97s
+      0.00- 2.47 HIT j900 : 0
+      0.00- 2.47 HIT j901 : 0
+      0.00- 2.47 HIT j902 : 0
+      0.00- 2.47 HIT j903 : 0
+      0.00- 2.47 HIT j904 : 0
+      2.50- 3.33 HIT j220 : 250 physical
+      4.43- 4.53 SPFX 5032
+      4.50-99.00 CANCEL
+* a3013  ~7.20s
+      0.00- 0.20 SPFX 12765
+      2.33- 2.50 HIT j231 Fire Hand Crush: 280 physical
+      2.67- 5.33 BULLET j230 Fire Pillar Spawn: 400 fire
+      6.83-99.00 CANCEL
+* a3014  ~7.07s
+      0.00-99.00 SPFX 5843
+      2.47- 2.77 HIT j240 : 320 physical
+      2.47- 2.77 HIT j241 : 350 physical
+      3.17- 3.67 HIT j242 Head: 280 physical
+      3.43- 3.97 HIT j243 Body: 280 physical
+      3.67- 3.97 HIT j244 Body: 320 physical
+      4.00- 4.33 HIT j245 : 320 physical
+      4.33- 4.57 HIT j246 : 280 physical
+      4.57- 4.87 HIT j247 : 280 physical
+      5.77- 5.87 SPFX 5032
+      5.83-99.00 CANCEL
+* a3015  ~5.37s
+      1.83- 2.57 HIT j250 : 320 physical
+      5.00-99.00 CANCEL
+* a3016  ~4.83s
+      0.00- 1.97 HIT j900 : 0
+      0.00- 1.97 HIT j901 : 0
+      0.00- 1.97 HIT j902 : 0
+      0.00- 1.97 HIT j903 : 0
+      0.00- 1.97 HIT j904 : 0
+      2.00- 2.60 HIT j260 : 320 physical
+      4.63- 4.73 SPFX 5032
+      4.67-99.00 CANCEL
+* a3017  ~5.37s
+      0.00-99.00 SPFX 5843
+      1.17- 1.30 HIT j280 : 280 physical
+      1.60- 1.90 HIT j281 : 280 physical
+      1.90- 2.17 HIT j282 : 320 physical
+      2.17- 2.83 HIT j283 : 320 physical
+      2.50- 2.83 HIT j284 : 280 physical
+      2.83- 3.10 HIT j285 : 280 physical
+      2.87- 3.07 HIT j286 : 280 physical
+      3.13- 3.27 HIT j287 : 280 physical
+      3.27- 3.40 HIT j280 : 280 physical
+      4.10- 4.20 SPFX 5032
+      4.17-99.00 CANCEL
+* a3018  ~4.83s
+      1.97- 2.10 HIT j270 Stomp: 320 physical
+      2.10- 2.20 BULLET j271 Bullet: 200 physical
+      3.83-99.00 CANCEL
+* a3019  ~9.17s
+      0.00- 0.20 SPFX 12766
+      4.70- 4.87 HIT j290 : 380 physical
+      8.83-99.00 CANCEL
+* a3020  ~6.90s
+      2.77- 3.10 SPFX 12700
+      2.77- 3.10 SPFX 12705
+      2.77- 3.10 SPFX 12720
+      5.67- 5.87 SPFX 5031
+      5.67-99.00 CANCEL
+  a5000  ~5.67s
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      2.00-99.00 CANCEL
+  a5001  ~5.67s
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      2.00-99.00 CANCEL
+  a5002  ~5.67s
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      3.50-99.00 CANCEL
+  a5003  ~5.67s
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      3.50-99.00 CANCEL
+  a5010  ~5.67s
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      3.33-99.00 CANCEL
+  a5011  ~5.67s
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      3.33-99.00 CANCEL
+  a5012  ~5.67s
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      4.00-99.00 CANCEL
+  a5013  ~5.67s
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      4.00-99.00 CANCEL
+  a8700  ~7.33s
+      0.00- 7.33 HIT j900 : 0
+      0.00- 7.33 HIT j901 : 0
+      0.00- 7.33 HIT j902 : 0
+      0.00- 7.33 HIT j903 : 0
+      0.00- 7.33 HIT j904 : 0
+      0.00-99.00 SPFX 50
+      6.67-99.00 CANCEL
+  a9100  ~0.00s
+  a9110  ~0.00s
+  a9120  ~0.00s
+  a9130  ~0.00s
+  a9140  ~0.00s
+  a9150  ~0.00s
+  a9160  ~0.10s
+  a9170  ~0.10s
+  a9171  ~0.10s
+  a9500  ~0.00s
+* a10000  ~8.40s
+  a10001  ~1.67s
+  a12020  ~9.43s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00-99.00 SPFX 54
+      9.33-99.00 CANCEL
+  a20000  ~7.13s
+      0.00- 1.00 SPFX 12775
+      8.00-99.00 CANCEL
+  a20010  ~6.90s
+      0.00- 0.33 SPFX 12751
+      0.00- 0.33 SPFX 12752
+      5.50-99.00 CANCEL
+  a20020  ~6.90s
+      0.00- 1.00 SPFX 12775
+  a20021  ~5.67s
+      0.00- 1.00 SPFX 12775
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      5.27-99.00 CANCEL
+  a20022  ~5.67s
+      0.00- 1.00 SPFX 12776
+      0.00- 5.67 HIT j900 : 0
+      0.00- 5.67 HIT j901 : 0
+      0.00- 5.67 HIT j902 : 0
+      0.00- 5.67 HIT j903 : 0
+      0.00- 5.67 HIT j904 : 0
+      1.67-99.00 CANCEL
+  a30000  ~1.00s
+      0.00- 1.00 SPFX 12775
+      0.00-99.00 SPFX 5080
+  a40000  ~0.10s
+* a001_3000  ~9.00s
+      0.00- 0.20 SPFX 12760
+      3.50- 7.00 BULLET j300 Bullet: 350 fire
+      8.67-99.00 CANCEL
+* a001_3001  ~7.50s
+      0.00- 0.20 SPFX 12760
+      3.67- 3.77 BULLET j310 Bullet: 350 fire
+      3.93- 4.03 BULLET j310 Bullet: 350 fire
+      4.20- 4.30 BULLET j310 Bullet: 350 fire
+      4.47- 4.57 BULLET j310 Bullet: 350 fire
+      4.73- 4.83 BULLET j310 Bullet: 350 fire
+      5.00- 5.10 BULLET j310 Bullet: 350 fire
+      5.30- 5.40 BULLET j310 Bullet: 350 fire
+      5.53- 5.63 BULLET j310 Bullet: 350 fire
+      5.77- 5.87 BULLET j310 Bullet: 350 fire
+      5.93- 6.03 BULLET j311 Bullet: no damage
+      6.10- 6.20 BULLET j311 Bullet: no damage
+      6.83-99.00 CANCEL
+* a001_3002  ~5.40s
+      1.63- 1.90 HIT j320 : 350 physical
+      2.50- 2.70 SPFX 5028
+      2.50-99.00 CANCEL
+* a001_3003  ~4.00s
+      1.47- 1.97 HIT j330 : 380 physical
+      3.67-99.00 CANCEL
+* a001_3004  ~7.13s
+      0.00- 0.20 SPFX 12761
+      2.63- 2.80 HIT j341 : 380 physical
+      2.63- 2.87 HIT j340 : 380 physical
+      6.83-99.00 CANCEL
+* a001_3005  ~7.57s
+      0.00- 0.20 SPFX 12761
+      2.23- 2.47 HIT j350 : 420 physical
+      2.33- 2.57 HIT j351 : 420 physical
+      3.67- 3.87 SPFX 5029
+      3.67-99.00 CANCEL
+* a001_3006  ~9.10s
+      0.00- 0.20 SPFX 12760
+      1.50- 1.67 HIT j360 : 300 physical
+      2.10- 2.37 HIT j361 : 320 physical
+      3.90- 4.17 HIT j362 : 350 physical
+      5.30- 5.57 HIT j363 : 350 physical
+      5.53- 5.73 HIT j364 : 350 physical
+      9.00-99.00 CANCEL
+* a001_3007  ~4.67s
+      1.83- 1.93 BULLET j370 Fireball 2: 300 fire
+      2.50- 2.60 BULLET j370 Fireball 2: 300 fire
+      4.50-99.00 CANCEL
+* a001_3008  ~6.90s
+      0.00- 0.20 SPFX 12761
+      3.67- 3.77 BULLET j380 Fell Sun 2: 350 fire / 50 fire
+      4.17- 4.27 BULLET j380 Fell Sun 2: 350 fire / 50 fire
+      6.67-99.00 CANCEL
+* a001_3009  ~12.93s
+      0.00- 0.20 SPFX 12760
+      0.00- 0.20 SPFX 5020 PLAN_SP_EFFECT_PATROL_ANIME
+      0.00-99.00 SPFX 5843
+      1.73- 2.17 BULLET j390 Volcano: 400 fire
+      3.33- 4.00 BULLET j390 Volcano: 400 fire
+      5.87- 8.00 BULLET j390 Volcano: 400 fire
+     12.17-99.00 CANCEL
+* a001_3010  ~8.93s
+      0.00- 0.20 SPFX 12760
+      0.00-99.00 SPFX 5843
+      2.67- 2.80 HIT j401 : 280 physical
+      2.70- 2.87 HIT j402 : 280 physical
+      3.33- 7.33 BULLET j400 Fire Pillar Spawn: 400 fire
+      3.33- 7.33 BULLET j400 Fire Pillar Spawn: 400 fire
+      8.67-99.00 CANCEL
+* a001_3011  ~7.57s
+      0.00-99.00 SPFX 5843
+      1.50- 1.70 HIT j410 : 280 physical
+      1.70- 2.60 HIT j411 : 320 physical
+      2.33- 2.67 HIT j412 : 280 physical
+      2.47- 2.77 HIT j413 : 280 physical
+      2.83- 2.97 HIT j414 : 280 physical
+      2.83- 3.17 HIT j415 : 280 physical
+      3.77- 3.87 SPFX 5032
+      3.83-99.00 CANCEL
+* a001_3012  ~11.30s
+      1.33- 1.83 HIT j420 : 320 physical
+      4.00-99.00 CANCEL
+* a001_3013  ~5.33s
+      1.57- 1.80 HIT j430 : 320 physical
+      5.17-99.00 CANCEL
+* a001_3014  ~8.87s
+      5.17- 5.27 BULLET j440 Bullet: 300 fire
+      8.67-99.00 CANCEL
+* a001_3015  ~4.03s
+      1.40- 1.67 HIT j450 : 350 physical
+      2.00- 2.20 SPFX 5030
+      2.00-99.00 CANCEL
+* a001_3016  ~4.57s
+      1.30- 1.47 HIT j460 : 350 physical
+      1.43- 1.63 HIT j461 : 350 physical
+      4.33-99.00 CANCEL
+* a001_3017  ~7.57s
+      0.00-99.00 SPFX 5843
+      1.50- 1.83 HIT j470 : 280 physical
+      1.70- 2.53 HIT j471 : 320 physical
+      2.37- 2.80 HIT j472 : 280 physical
+      2.83- 2.97 HIT j473 : 280 physical
+      2.83- 3.07 HIT j474 : 280 physical
+      3.77- 3.87 SPFX 5032
+      3.83-99.00 CANCEL
+  a001_5000  ~4.53s
+      0.00- 4.53 HIT j900 : 0
+      0.00- 4.53 HIT j901 : 0
+      0.00- 4.53 HIT j902 : 0
+      2.83-99.00 CANCEL
+  a001_5001  ~4.53s
+      0.00- 4.53 HIT j900 : 0
+      0.00- 4.53 HIT j901 : 0
+      0.00- 4.53 HIT j902 : 0
+      2.83-99.00 CANCEL
+  a001_5002  ~4.53s
+      0.00- 4.53 HIT j900 : 0
+      0.00- 4.53 HIT j901 : 0
+      0.00- 4.53 HIT j902 : 0
+      4.17-99.00 CANCEL
+  a001_5003  ~4.53s
+      0.00- 4.53 HIT j900 : 0
+      0.00- 4.53 HIT j901 : 0
+      0.00- 4.53 HIT j902 : 0
+      4.17-99.00 CANCEL
+  a001_5010  ~2.93s  (events imported from a001_5000)
+  a001_5011  ~2.87s  (events imported from a001_5001)
+  a001_5012  ~4.07s  (events imported from a001_5002)
+  a001_5013  ~4.20s  (events imported from a001_5003)
+  a001_7000  ~4.53s
+      0.00- 4.53 HIT j900 : 0
+      0.00- 4.53 HIT j901 : 0
+      0.00- 4.53 HIT j902 : 0
+  a001_7400  ~3.37s
+      0.03- 0.37 HIT j900 : 0
+      0.03- 0.37 HIT j901 : 0
+      0.03- 0.37 HIT j902 : 0
+      3.17-99.00 CANCEL
+  a001_7600  ~8.07s
+      0.00- 5.00 HIT j900 : 0
+      0.00- 5.00 HIT j901 : 0
+      0.00- 5.00 HIT j902 : 0
+  a001_8700  ~8.60s
+      0.00- 8.60 HIT j900 : 0
+      0.00- 8.60 HIT j901 : 0
+      0.00- 8.60 HIT j902 : 0
+      0.00-99.00 SPFX 50
+      1.17- 5.67 SPFX 36
+      7.67-99.00 CANCEL
+  a001_9120  ~0.00s
+  a001_9130  ~0.00s
+  a001_9500  ~0.00s
+* a001_10000  ~8.73s
+      0.00- 6.17 HIT j900 : 0
+      0.00- 6.17 HIT j901 : 0
+      0.00- 6.17 HIT j902 : 0
+  a001_10001  ~1.67s
+  a001_11060  ~7.33s
+      0.00- 3.17 SPFX 441
+      0.00- 7.03 HIT j900 : 0
+      0.00- 7.03 HIT j901 : 0
+      0.00- 7.03 HIT j902 : 0
+      6.67-99.00 CANCEL
+  a001_11061  ~6.57s
+      0.00- 3.33 HIT j900 : 0
+      0.00- 3.33 HIT j901 : 0
+      0.00- 3.33 HIT j902 : 0
+  a001_11062  ~1.67s
+  a001_12020  ~8.70s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 0.03 SPFX 5855
+      0.00-99.00 SPFX 54
+      8.67-99.00 CANCEL
+  a001_20000  ~12.27s
+      0.00- 1.00 SPFX 12776
+      6.07- 6.17 HIT j401 : 280 physical
+      6.07- 6.23 HIT j402 : 280 physical
+      6.47-10.47 BULLET j400 Fire Pillar Spawn: 400 fire
+      6.47-10.47 BULLET j400 Fire Pillar Spawn: 400 fire
+     11.80-99.00 CANCEL
+  a001_20021  ~1.00s
+      0.00- 1.00 SPFX 12775
+      0.00-99.00 CANCEL
+  a001_20022  ~1.00s
+      0.00- 1.00 SPFX 12776
+      0.00-99.00 CANCEL

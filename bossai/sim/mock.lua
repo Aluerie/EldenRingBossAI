@@ -15,6 +15,14 @@ out = {}; weights = {}; vars = {}; obs = {}; verbose = false
 local function add(s) out[#out+1] = s end
 function Common_Battle_Activate(ai, goal, p, acts) weights = {}; for i=1,100 do if p[i] and p[i] ~= 0 then weights[i]=p[i] end end; allacts = acts end
 function Approach_Act_Flex(ai, goal, stop) add("walk<"..string.format("%g", stop)) end
+-- common_func_plan.lua's cone check: angle (0 in front, 90 right, 270 left), its full width, and a distance range
+function InsideRange(ai, goal, angle, width, lo, hi)
+  local d = ai:GetDist(TARGET_ENE_0)
+  if d < lo or d > hi then return false end
+  local a, s = ai:GetToTargetAngle(TARGET_ENE_0), angle < 0 and -1 or 1
+  return (angle - width / 2 <= a and a <= angle + width / 2) or (angle - width / 2 <= a + 360 * s and a + 360 * s <= angle + width / 2)
+end
+function InsideDir(ai, goal, angle, width) return InsideRange(ai, goal, angle, width, -999, 999) end
 -- rng: the k-th of n stratified draws, a different permutation per call
 K, NN, calls = 0, 400, 0
 local mult = {1,3,7,9,11,13,17,19,21,23,27,29,31,33,37,39}

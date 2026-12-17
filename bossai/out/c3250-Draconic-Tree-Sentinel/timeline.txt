@@ -1,0 +1,466 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~4.33s
+      0.00- 3.00 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.67- 1.07 SPFX 46
+      1.13- 1.17 PARRY
+      1.13- 1.30 HIT j100 Axe: 310 physical
+      1.20- 1.30 SPFX 5025
+      1.30- 4.33 CANCEL
+      2.13- 2.23 SPFX 5026
+* a3001  ~4.00s
+      0.00- 2.50 SPFX 5039
+      0.00- 4.00 SPFX 5843
+      0.50- 0.70 SPFX 46
+      0.77- 0.80 PARRY
+      0.77- 0.90 HIT j110 Axe: 280 physical
+      1.13- 1.23 SPFX 5027
+      1.23- 4.00 CANCEL
+* a3002  ~3.83s
+      0.00- 2.17 SPFX 5039
+      0.00- 3.83 SPFX 5843
+      0.67- 0.97 SPFX 46
+      1.07- 1.10 PARRY
+      1.07- 1.20 HIT j120 Axe: 310 physical
+      2.07- 2.17 SPFX 5028
+      2.17- 3.83 CANCEL
+* a3003  ~3.17s
+      0.00- 1.83 SPFX 5039
+      0.00- 3.17 SPFX 5843
+      0.67- 0.77 SPFX 46
+      0.83- 0.87 PARRY
+      0.83- 0.97 HIT j130 Axe: 310 physical
+      0.93- 1.03 SPFX 5029
+      1.03- 3.17 CANCEL
+      1.50- 1.60 SPFX 5030
+* a3004  ~4.33s
+      0.00- 3.33 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.83- 1.40 SPFX 46
+      1.47- 1.50 PARRY
+      1.47- 1.57 HIT j140 Axe: 360 physical
+      1.53- 1.63 BULLET j141 Slam AoE: 180 physical
+      3.67- 4.33 CANCEL
+* a3005  ~3.33s
+      0.00- 2.00 SPFX 5039
+      0.00- 3.33 SPFX 5843
+      0.67- 1.17 SPFX 46
+      1.23- 1.47 HIT j150 Shield: 260 physical
+      2.33- 3.33 CANCEL
+* a3006  ~5.50s
+      0.00- 4.50 SPFX 5039
+      0.00- 5.50 SPFX 5843
+      0.67- 2.80 SPFX 46
+      2.80- 2.83 PARRY
+      2.80- 2.90 HIT j160 Axe: 430 physical
+      2.87- 2.97 BULLET j161 Slam AoE: 310 physical
+      4.07- 4.17 SPFX 5031
+      4.17- 5.50 CANCEL
+* a3007  ~3.17s
+      0.00- 2.33 SPFX 5039
+      0.00- 3.17 SPFX 5843
+      0.50- 1.97 SPFX 46
+      2.03- 2.17 HIT j170 Horse: 270 physical
+      2.23- 2.33 SPFX 5032
+      2.33- 3.17 CANCEL
+  a3008  ~2.97s
+  a3009  ~3.57s
+* a3010  ~5.17s
+      0.00- 3.67 SPFX 5039
+      0.00- 5.17 SPFX 5843
+      1.17- 1.63 SPFX 46
+      1.73- 1.77 PARRY
+      1.73- 1.83 HIT j180 Axe: 360 physical
+      1.80- 1.90 BULLET j181 Slam AoE: 180 physical
+      4.00- 5.17 CANCEL
+* a3013  ~7.83s
+      0.00- 0.10 SPFX 13707
+      0.00- 6.83 SPFX 5039
+      0.00- 7.83 SPFX 5843
+      6.10- 6.23 HIT j190 Intro Horse: 270 physical
+      7.17- 7.83 CANCEL
+* a3015  ~3.50s
+      0.00- 2.17 SPFX 5039
+      0.00- 3.50 SPFX 5843
+      0.67- 1.17 SPFX 46
+      1.23- 1.33 BULLET j200 Fireball: 270 fire / 210 fire
+      1.77- 1.87 SPFX 5033
+      1.87- 3.50 CANCEL
+* a3016  ~3.67s
+      0.00- 2.50 SPFX 5039
+      0.00- 3.67 SPFX 5843
+      0.83- 1.27 SPFX 46
+      1.33- 1.43 BULLET j210 Down Fireball: 250 fire / 210 fire
+      2.23- 2.33 SPFX 5034
+      2.33- 3.67 CANCEL
+* a3017  ~3.00s
+      0.00- 2.00 SPFX 5039
+      0.00- 3.00 SPFX 5843
+      0.83- 1.30 SPFX 46
+      1.40- 1.53 HIT j220 Shield: 260 physical
+      2.33- 3.00 CANCEL
+* a3018  ~2.83s
+      0.00- 1.83 SPFX 5039
+      0.00- 2.83 SPFX 5843
+      0.67- 1.17 SPFX 46
+      1.23- 1.37 HIT j230 Shield: 260 physical
+      2.17- 2.83 CANCEL
+* a3019  ~3.67s
+      0.00- 2.67 SPFX 5039
+      0.00- 3.67 SPFX 5843
+      0.67- 0.93 SPFX 46
+      1.00- 1.10 HIT j240 Shield: 220 physical
+      1.50- 1.77 SPFX 46
+      1.83- 1.93 HIT j241 Shield: 220 physical
+      3.00- 3.67 CANCEL
+* a3020  ~2.50s
+      0.00- 1.83 SPFX 5039
+      0.00- 2.50 SPFX 5843
+      0.83- 1.17 SPFX 46
+      1.20- 1.33 HIT j250 Shield: 250 physical
+      2.17- 2.50 CANCEL
+* a3021  ~3.10s
+      0.00- 1.83 SPFX 5039
+      0.00- 3.00 SPFX 5843
+      0.67- 1.07 SPFX 46
+      1.13- 1.30 HIT j260 Shield: 260 physical
+      2.17- 3.00 CANCEL
+* a3022  ~5.00s
+      0.00- 3.17 SPFX 5039
+      0.00- 5.00 SPFX 5843
+      1.00- 1.73 SPFX 46
+      1.70- 1.83 HIT j270 Shield: 260 physical
+      3.50- 5.00 CANCEL
+* a3023  ~4.17s
+      0.00- 2.67 SPFX 5039
+      0.00- 4.17 SPFX 5843
+      1.00- 1.40 SPFX 46
+      1.43- 1.60 HIT j280 Shield: 260 physical
+      3.00- 4.17 CANCEL
+* a3025  ~3.50s
+      0.00- 2.50 SPFX 5039
+      0.00- 3.50 SPFX 5843
+      0.33- 0.63 SPFX 46
+      0.70- 0.73 PARRY
+      0.70- 0.80 HIT j290 Axe: 340 physical
+      0.77- 0.87 BULLET j291 Slam AoE: 180 physical
+      2.07- 2.17 SPFX 5035
+      2.17- 3.50 CANCEL
+* a3026  ~4.33s
+      0.00- 2.83 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.83- 1.20 SPFX 46
+      1.27- 1.30 PARRY
+      1.27- 1.37 HIT j300 Axe: 340 physical
+      1.33- 1.43 BULLET j301 Slam AoE: 180 physical
+      2.07- 2.17 SPFX 5036
+      2.17- 4.33 CANCEL
+      2.47- 2.57 SPFX 5037
+* a3027  ~3.50s
+      0.00- 2.17 SPFX 5039
+      0.00- 3.50 SPFX 5843
+      1.00- 1.10 SPFX 5401 Animation Offset +1m - Generic
+      1.00- 1.10 SPFX 13700
+      1.00- 1.10 SPFX 13701
+      1.00- 1.10 SPFX 13708
+      2.50- 3.50 CANCEL
+* a3028  ~3.87s
+* a3029  ~4.00s
+      0.00- 3.00 SPFX 5039
+      0.00- 4.00 SPFX 5843
+      0.83- 1.20 SPFX 46
+      1.27- 1.30 PARRY
+      1.27- 1.40 HIT j310 Axe: 310 physical
+      1.37- 1.47 BULLET j311 Bullet: 180 physical
+      2.33- 2.43 SPFX 5038
+      2.43- 4.00 CANCEL
+      2.60- 2.70 SPFX 13710
+      2.77- 2.87 SPFX 13711
+* a3030  ~5.00s
+      0.00- 3.50 SPFX 5039
+      0.00- 5.00 SPFX 5843
+      0.33- 2.10 SPFX 46
+      2.17- 2.27 BULLET j510 Homing Lightning: 260 lightning
+      2.27- 2.37 BULLET j514 Homing Lightning: 260 lightning
+      2.37- 2.47 BULLET j515 Homing Lightning: 260 lightning
+      3.83- 5.00 CANCEL
+* a3031  ~3.50s
+      0.00- 2.17 SPFX 5039
+      0.00- 3.50 SPFX 5843
+      0.67- 1.17 SPFX 46
+      1.23- 1.33 BULLET j320 Bullet: 270 fire / 210 fire
+      1.90- 2.00 SPFX 13712
+      2.00- 3.50 CANCEL
+* a3032  ~5.77s
+* a3033  ~4.17s
+      0.00- 2.83 SPFX 5039
+      0.00- 4.17 SPFX 5843
+      0.50- 1.33 SPFX 46
+      1.40- 1.57 HIT j330 Shield: 260 physical
+      1.83- 2.67 HIT j905 : 0
+      3.17- 4.17 CANCEL
+* a3034  ~3.33s
+      0.00- 1.17 HIT j905 : 0
+      0.00- 2.17 SPFX 5039
+      0.00- 3.33 SPFX 5843
+      0.67- 1.13 SPFX 46
+      1.20- 1.23 PARRY
+      1.20- 1.30 HIT j340 Axe: 340 physical
+      1.27- 1.37 BULLET j341 Bullet: 180 physical
+      2.03- 2.13 SPFX 13713
+      2.13- 3.33 CANCEL
+  a3035  ~2.67s
+      0.00- 1.17 SPFX 5039
+      0.00- 2.67 SPFX 5843
+      0.50- 1.27 HIT j905 : 0
+      1.50- 2.67 CANCEL
+  a3036  ~2.67s
+      0.00- 1.17 SPFX 5039
+      0.00- 2.67 SPFX 5843
+      0.50- 1.27 HIT j905 : 0
+      1.50- 2.67 CANCEL
+* a3037  ~4.67s
+      0.00- 2.83 SPFX 5039
+      0.00- 4.67 SPFX 5843
+      0.67- 1.83 SPFX 46
+      1.90- 1.93 PARRY
+      1.90- 2.03 HIT j350 Axe: 310 physical
+      2.07- 2.17 SPFX 13714
+      2.17- 4.67 CANCEL
+      2.50- 2.60 SPFX 13715
+* a3038  ~4.67s
+      0.00- 3.67 SPFX 5039
+      0.00- 4.67 SPFX 5843
+      0.67- 1.80 SPFX 46
+      1.87- 1.97 BULLET j550 Spread Lightning x35: 300 lightning
+      4.00- 4.67 CANCEL
+  a5000  ~1.67s
+      0.83- 1.67 CANCEL
+  a5001  ~1.67s
+      0.83- 1.67 CANCEL
+  a5002  ~2.00s
+      1.33- 2.00 CANCEL
+  a5003  ~2.00s
+      1.33- 2.00 CANCEL
+  a5020  ~1.33s
+      0.83- 1.33 CANCEL
+  a5021  ~1.33s
+      0.83- 1.33 CANCEL
+  a5022  ~1.67s
+      1.33- 1.67 CANCEL
+  a5023  ~1.67s
+      1.33- 1.67 CANCEL
+* a6002  ~2.67s
+      0.00- 1.17 SPFX 5039
+      0.00- 2.67 SPFX 5843
+      0.50- 1.27 HIT j905 : 0
+      1.50- 2.67 CANCEL
+* a6003  ~2.67s
+      0.00- 1.17 SPFX 5039
+      0.00- 2.67 SPFX 5843
+      0.50- 1.27 HIT j905 : 0
+      1.50- 2.67 CANCEL
+  a6100  ~1.83s
+      0.33- 1.03 SPFX 89 HKS - Unk Toughness Increase
+      0.67- 1.20 HIT j905 : 0
+      1.50- 1.83 CANCEL
+  a7000  ~1.17s
+      0.00- 0.50 HIT j905 : 0
+      0.50- 1.17 HIT j905 : 0
+  a7100  ~0.83s
+  a7400  ~1.83s
+      0.07- 0.23 HIT j905 : 0
+      0.67- 1.83 CANCEL
+  a7600  ~2.57s
+  a8030  ~1.17s
+      0.40- 1.17 CANCEL
+  a8040  ~1.60s
+      0.80- 1.60 CANCEL
+  a8050  ~1.83s
+      1.17- 1.83 CANCEL
+  a8100  ~2.83s
+      2.33- 2.83 CANCEL
+  a8140  ~1.83s
+      1.17- 1.83 CANCEL
+  a8200  ~3.50s
+      0.60- 3.50 CANCEL
+  a8220  ~3.50s
+      0.60- 3.50 CANCEL
+  a8500  ~2.83s
+      0.00- 2.83 SPFX 52
+      1.00- 2.00 SPFX 13703
+      2.33- 2.83 CANCEL
+  a8700  ~4.83s
+      0.00- 4.83 SPFX 50
+      1.00- 3.33 SPFX 13703
+      4.33- 4.83 CANCEL
+  a9000  ~0.10s
+  a9200  ~0.00s
+  a9210  ~0.00s
+  a9500  ~0.00s
+  a10000  ~6.20s
+  a10001  ~1.00s
+  a12020  ~3.97s
+      0.00- 0.03 SPFX 5855
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 3.83 SPFX 54
+      3.33- 3.83 CANCEL
+  a20000  ~3.33s
+      2.67- 3.33 CANCEL
+  a20001  ~3.33s
+      2.67- 3.33 CANCEL
+  a20002  ~3.33s
+      2.67- 3.33 CANCEL
+  a20003  ~3.33s
+      2.67- 3.33 CANCEL
+  a40100  ~0.00s
+  a40101  ~0.00s
+* a001_3000  ~4.33s
+      0.00- 3.00 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.67- 1.07 SPFX 46
+      1.13- 1.17 PARRY
+      1.13- 1.30 HIT j400 Lightning Axe: 310 physical + 75 lightning
+      1.20- 1.30 SPFX 5025
+      1.30- 4.33 CANCEL
+      2.13- 2.23 SPFX 5026
+* a001_3001  ~4.00s
+      0.00- 2.50 SPFX 5039
+      0.00- 4.00 SPFX 5843
+      0.50- 0.70 SPFX 46
+      0.77- 0.80 PARRY
+      0.77- 0.90 HIT j410 Axe: 280 physical + 75 lightning
+      1.13- 1.23 SPFX 5027
+      1.23- 4.00 CANCEL
+* a001_3002  ~3.83s
+      0.00- 2.17 SPFX 5039
+      0.00- 3.83 SPFX 5843
+      0.67- 0.97 SPFX 46
+      1.07- 1.10 PARRY
+      1.07- 1.20 HIT j420 Axe: 310 physical + 75 lightning
+      2.07- 2.17 SPFX 5028
+      2.17- 3.83 CANCEL
+* a001_3003  ~3.17s
+      0.00- 1.83 SPFX 5039
+      0.00- 3.17 SPFX 5843
+      0.67- 0.77 SPFX 46
+      0.83- 0.87 PARRY
+      0.83- 0.97 HIT j430 Axe: 310 physical + 75 lightning
+      0.93- 1.03 SPFX 5029
+      1.03- 3.17 CANCEL
+      1.50- 1.60 SPFX 5030
+* a001_3004  ~4.33s
+      0.00- 3.33 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.83- 1.40 SPFX 46
+      1.47- 1.50 PARRY
+      1.47- 1.57 HIT j440 Axe: 360 physical + 75 lightning
+      1.53- 1.63 BULLET j441 Bullet: 180 physical + 75 lightning
+      3.67- 4.33 CANCEL
+* a001_3006  ~5.50s
+      0.00- 4.50 SPFX 5039
+      0.00- 5.50 SPFX 5843
+      0.67- 2.80 SPFX 46
+      2.80- 2.83 PARRY
+      2.80- 2.90 HIT j450 Axe: 430 physical + 75 lightning
+      2.87- 2.97 BULLET j451 Bullet: 310 physical + 75 lightning
+      4.07- 4.17 SPFX 5031
+      4.17- 5.50 CANCEL
+* a001_3010  ~5.17s
+      0.00- 3.67 SPFX 5039
+      0.00- 5.17 SPFX 5843
+      1.17- 1.63 SPFX 46
+      1.73- 1.77 PARRY
+      1.73- 1.83 HIT j460 Axe: 360 physical + 75 lightning
+      1.80- 1.90 BULLET j461 Bullet: 180 physical + 75 lightning
+      4.00- 5.17 CANCEL
+* a001_3025  ~3.50s
+      0.00- 2.50 SPFX 5039
+      0.00- 3.50 SPFX 5843
+      0.33- 0.63 SPFX 46
+      0.70- 0.73 PARRY
+      0.70- 0.80 HIT j470 Axe: 340 physical + 75 lightning
+      0.77- 0.87 BULLET j471 Bullet: 180 physical + 75 lightning
+      2.07- 2.17 SPFX 5035
+      2.17- 3.50 CANCEL
+* a001_3026  ~4.33s
+      0.00- 2.83 SPFX 5039
+      0.00- 4.33 SPFX 5843
+      0.83- 1.20 SPFX 46
+      1.27- 1.30 PARRY
+      1.27- 1.37 HIT j480 Axe: 340 physical + 75 lightning
+      1.33- 1.43 BULLET j481 Bullet: 180 physical + 75 lightning
+      2.07- 2.17 SPFX 5036
+      2.17- 4.33 CANCEL
+      2.47- 2.57 SPFX 5037
+* a001_3028  ~4.17s
+      0.00- 2.83 SPFX 5039
+      0.00- 4.17 SPFX 5843
+      1.20- 1.60 SPFX 46
+      1.73- 1.93 HIT j490 Axe: 360 physical + 75 lightning
+      1.80- 1.83 PARRY
+      1.80- 1.90 BULLET j491 Bullet: 300 lightning
+      2.00- 2.10 SPFX 13716
+      2.10- 4.17 CANCEL
+* a001_3029  ~4.00s
+      0.00- 3.00 SPFX 5039
+      0.00- 4.00 SPFX 5843
+      0.83- 1.20 SPFX 46
+      1.27- 1.30 PARRY
+      1.27- 1.40 HIT j500 Axe: 310 physical + 75 lightning
+      1.37- 1.47 BULLET j501 Bullet: 180 physical + 75 lightning
+      2.33- 2.43 SPFX 5037
+      2.43- 4.00 CANCEL
+      2.60- 2.70 SPFX 13710
+      2.77- 2.87 SPFX 13711
+* a001_3030  ~5.00s
+      0.00- 3.50 SPFX 5039
+      0.00- 5.00 SPFX 5843
+      0.33- 2.10 SPFX 46
+      2.17- 2.27 BULLET j510 Homing Lightning: 260 lightning
+      2.27- 2.37 BULLET j514 Homing Lightning: 260 lightning
+      2.37- 2.47 BULLET j515 Homing Lightning: 260 lightning
+      3.83- 5.00 CANCEL
+* a001_3032  ~6.00s
+      0.00- 5.00 SPFX 5039
+      0.00- 6.00 SPFX 5843
+      1.00- 2.70 SPFX 46
+      2.67- 2.70 PARRY
+      2.67- 2.80 HIT j520 Axe: 430 physical + 75 lightning
+      2.77- 2.87 BULLET j521 Big AoE: 300 lightning
+      2.77- 2.87 SPFX 5400
+      2.77- 2.87 SPFX 13704
+      2.77- 2.87 SPFX 13705
+      2.77- 2.87 SPFX 13706
+      5.33- 6.00 CANCEL
+* a001_3034  ~3.33s
+      0.00- 1.17 HIT j905 : 0
+      0.00- 2.17 SPFX 5039
+      0.00- 3.33 SPFX 5843
+      0.67- 1.13 SPFX 46
+      1.20- 1.23 PARRY
+      1.20- 1.30 HIT j530 Axe: 340 physical + 75 lightning
+      1.27- 1.37 BULLET j531 Bullet: 180 physical + 75 lightning
+      2.03- 2.13 SPFX 13713
+      2.13- 3.33 CANCEL
+* a001_3037  ~4.67s
+      0.00- 2.83 SPFX 5039
+      0.00- 4.67 SPFX 5843
+      0.67- 1.83 SPFX 46
+      1.90- 1.93 PARRY
+      1.90- 2.03 HIT j540 Axe: 310 physical + 75 lightning
+      2.07- 2.17 SPFX 13714
+      2.17- 4.67 CANCEL
+      2.50- 2.60 SPFX 13715
+* a001_3038  ~4.67s
+      0.00- 3.67 SPFX 5039
+      0.00- 4.67 SPFX 5843
+      0.67- 1.80 SPFX 46
+      1.87- 1.97 BULLET j550 Spread Lightning x35: 300 lightning
+      4.00- 4.67 CANCEL
+
+Animation ids in the AI scripts that this character does not have: 3011 3012 3024

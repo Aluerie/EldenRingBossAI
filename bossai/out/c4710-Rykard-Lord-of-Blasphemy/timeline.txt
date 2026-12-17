@@ -1,0 +1,406 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~8.97s
+      1.10- 1.47 HIT j100 : 260 physical
+      1.67-99.00 CANCEL
+* a3001  ~8.97s
+      0.43- 0.87 HIT j101 : 260 physical
+      1.00-99.00 CANCEL
+* a3002  ~8.97s
+      1.13- 1.40 HIT j102 : 280 physical
+      4.63-99.00 CANCEL
+* a3003  ~9.83s
+      1.13- 2.43 HIT j730 ?: no damage
+      3.53- 5.00 HIT j700 Ultimate Slam 1: 70 physical + 150 fire
+      3.93- 4.87 HIT j120 : 270 physical
+      4.87- 5.37 HIT j730 ?: no damage
+      5.33-99.00 CANCEL
+* a3004  ~13.20s
+      4.13- 4.67 HIT j131 : 260 physical
+      4.30- 5.17 HIT j132 : 280 physical
+      4.40- 5.03 HIT j130 : 0
+      5.37- 7.70 BULLET j570 Fire Blobs: 120 fire
+      5.90- 6.03 HIT j131 : 260 physical
+      5.90- 7.50 HIT j130 : 0
+      6.27- 7.93 HIT j132 : 280 physical
+      7.03- 8.23 HIT j131 : 260 physical
+     11.50-99.00 CANCEL
+  a3006  ~8.97s
+      1.87- 2.83 HIT j730 ?: no damage
+      2.13- 2.23 HIT j140 : 190 physical
+      2.23- 2.67 HIT j141 : 170 physical
+      2.60- 3.87 SPFX 5026
+      3.07- 3.87 CANCEL
+* a3007  ~8.97s
+      1.00- 1.13 HIT j142 : 260 physical
+      1.13- 1.67 HIT j143 : 260 physical
+      3.90-99.00 CANCEL
+  a3008  ~8.97s
+      1.80- 2.77 HIT j730 ?: no damage
+      2.13- 2.23 HIT j150 : 190 physical
+      2.23- 2.67 HIT j151 : 190 physical
+      2.63- 3.90 SPFX 5027
+      3.07-99.00 CANCEL
+* a3009  ~8.97s
+      1.00- 1.13 HIT j152 : 260 physical
+      1.13- 1.70 HIT j153 : 260 physical
+      3.90-99.00 CANCEL
+* a3010  ~9.00s
+      1.10- 1.33 HIT j160 : 260 physical
+      1.10- 5.00 HIT j700 Ultimate Slam 1: 70 physical + 150 fire
+      2.00- 2.10 HIT j160 : 260 physical
+      2.63- 2.73 HIT j160 : 260 physical
+      3.07- 3.17 HIT j160 : 260 physical
+      3.50- 3.60 HIT j160 : 260 physical
+      4.50- 4.73 HIT j160 : 260 physical
+      4.53- 4.57 BULLET j591 Fire Blobs 2: 120 fire
+      4.57- 4.60 BULLET j592 Fire Blobs 2: 120 fire
+      4.60- 4.63 BULLET j593 Fire Blobs 2: 120 fire
+      7.40-99.00 CANCEL
+* a3011  ~8.97s
+      1.23- 2.20 HIT j170 : 260 physical
+      3.20- 4.50 HIT j730 ?: no damage
+      4.77-99.00 CANCEL
+* a3012  ~8.97s
+      1.57- 2.20 HIT j170 : 260 physical
+      3.80- 4.50 HIT j730 ?: no damage
+      4.70-99.00 CANCEL
+* a3013  ~8.97s
+      2.07- 2.33 HIT j180 Grab: 80 physical
+      5.13-99.00 CANCEL
+* a3014  ~8.97s
+      2.00- 2.17 BULLET j540 Spit: 200 physical / 60 physical
+      2.00- 2.17 BULLET j545 Spit: 200 physical / 60 physical
+      3.30- 3.33 SPFX 5035
+      3.33- 3.37 SPFX 5035
+      3.37- 3.40 SPFX 5035
+      3.40- 3.43 SPFX 5035
+      3.43- 3.47 SPFX 5035
+      3.67-99.00 CANCEL
+* a3015  ~8.97s
+      1.80- 2.37 HIT j190 : 280 physical
+      4.60-99.00 CANCEL
+* a3016  ~8.97s
+      3.07- 3.30 BULLET j555 Ground Pullup Close AoE: 220 physical
+      3.07- 4.20 BULLET j550 Ground Pullup: 160 physical + 120 fire
+      3.07- 4.20 BULLET j551 Ground Pullup: 160 physical + 120 fire
+      5.90-99.00 CANCEL
+* a3017  ~8.97s
+      2.90- 3.23 HIT j200 : 300 physical
+      3.03- 3.27 BULLET j555 Ground Pullup Close AoE: 220 physical
+      3.07- 3.40 BULLET j571 Fire Blobs: 120 fire
+      3.07- 3.40 BULLET j572 Fire Blobs: 120 fire
+      7.27-99.00 CANCEL
+* a3018  ~8.97s
+      2.90- 3.23 HIT j200 : 300 physical
+      3.03- 3.27 BULLET j555 Ground Pullup Close AoE: 220 physical
+      3.07- 3.40 BULLET j571 Fire Blobs: 120 fire
+      3.07- 3.40 BULLET j572 Fire Blobs: 120 fire
+      6.87-99.00 CANCEL
+  a4100  ~10.47s
+      0.00-99.00 SPFX 11951
+      0.00-99.00 SPFX 11952
+      0.00-99.00 SPFX 11955
+      9.43-99.00 CANCEL
+  a4101  ~10.47s
+      0.00-99.00 SPFX 11951
+      0.00-99.00 SPFX 11952
+      0.00-99.00 SPFX 11955
+  a5000  ~8.97s
+      2.10-99.00 CANCEL
+  a5001  ~8.97s
+      2.10-99.00 CANCEL
+  a5002  ~8.97s
+      2.53-99.00 CANCEL
+  a5003  ~8.97s
+      2.53-99.00 CANCEL
+  a6001  ~8.97s
+      2.57-99.00 CANCEL
+  a7000  ~8.97s
+  a7400  ~2.90s
+      0.90-99.00 CANCEL
+  a8700  ~10.87s
+      0.00-99.00 SPFX 50
+      9.90-99.00 CANCEL
+  a9100  ~1.67s
+      0.00- 1.67 SPFX 11938
+  a9120  ~1.67s
+      0.00- 1.67 SPFX 11935
+  a9130  ~1.67s
+      0.00- 1.67 SPFX 11936
+  a9160  ~0.10s
+  a9170  ~0.10s
+  a9171  ~0.10s
+  a9172  ~0.10s
+  a9173  ~0.10s
+  a9174  ~0.10s
+  a9175  ~0.10s
+  a9176  ~0.10s
+  a9500  ~0.00s
+  a10000  ~6.27s
+      0.00-99.00 SPFX 35
+  a10001  ~26.47s
+      0.00-26.47 SPFX 35
+  a12020  ~10.00s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 0.03 SPFX 5855
+      0.00-99.00 SPFX 54
+      4.67-99.00 CANCEL
+  a20000  ~17.30s
+      1.00-99.00 SPFX 11901 Rykard Phase 2/3 - Animation Offset +1m
+  a20001  ~14.83s
+      0.00-99.00 SPFX 35
+     10.17-10.23 BULLET j900 : no damage
+     10.23-10.33 SPFX 11920
+  a20002  ~8.97s
+      5.13-99.00 CANCEL
+  a20005  ~5.37s
+      0.00-99.00 SPFX 11951
+      0.00-99.00 SPFX 11953
+      1.73- 2.07 SPFX 11950
+  a20006  ~5.70s
+      0.00-99.00 SPFX 11952
+      0.00-99.00 SPFX 11953
+  a30001  ~8.97s
+      0.00-99.00 SPFX 5080
+  a30002  ~8.97s
+      0.00- 0.10 SPFX 5080
+  a40000  ~0.00s
+  a40001  ~0.00s
+  a41000  ~0.00s
+  a41001  ~0.00s
+  a41002  ~0.00s
+* a001_3000  ~5.47s
+      1.00- 1.37 HIT j100 : 260 physical
+      1.83-99.00 CANCEL
+      3.30- 3.33 SPFX 5032
+      3.33- 3.37 SPFX 5032
+      3.37- 3.40 SPFX 5032
+      3.40- 3.43 SPFX 5032
+      3.43- 3.47 SPFX 5032
+* a001_3001  ~8.97s
+      0.50- 0.90 HIT j101 : 260 physical
+      1.00-99.00 CANCEL
+      3.10- 3.13 SPFX 5032
+      3.13- 3.17 SPFX 5032
+      3.17- 3.20 SPFX 5032
+      3.20- 3.23 SPFX 5032
+      3.23- 3.27 SPFX 5032
+* a001_3002  ~8.97s
+      1.10- 1.40 HIT j102 : 280 physical
+      3.50- 3.53 SPFX 5032
+      3.50-99.00 CANCEL
+      3.53- 3.57 SPFX 5032
+      3.57- 3.60 SPFX 5032
+      3.60- 3.63 SPFX 5032
+      3.63- 3.67 SPFX 5032
+* a001_3003  ~8.97s
+      1.13- 2.43 HIT j730 ?: no damage
+      3.53- 5.00 HIT j700 Ultimate Slam 1: 70 physical + 150 fire
+      3.93- 4.87 HIT j120 : 270 physical
+      4.87- 5.37 HIT j730 ?: no damage
+      6.17-99.00 CANCEL
+* a001_3011  ~11.30s
+      1.43- 2.20 HIT j170 : 260 physical
+      1.70- 2.37 BULLET j590 : no damage
+      3.20- 4.50 HIT j730 ?: no damage
+      4.77-99.00 CANCEL
+* a001_3012  ~8.97s
+      1.37- 2.17 HIT j170 : 260 physical
+      1.70- 2.37 BULLET j590 : no damage
+      3.80- 4.50 HIT j730 ?: no damage
+      4.83-99.00 CANCEL
+* a001_3013  ~12.80s
+      2.07- 2.37 HIT j180 Grab: 80 physical
+      5.13-99.00 CANCEL
+* a001_3021  ~9.00s
+      2.53- 2.77 HIT j300 Sword: 260 physical
+      2.70- 2.73 SPFX 5029
+      2.70-99.00 CANCEL
+      2.73- 2.77 SPFX 5029
+      2.77- 2.80 SPFX 5029
+      2.80- 2.83 SPFX 5029
+      2.83- 2.87 SPFX 5029
+      2.87- 2.90 SPFX 5029
+      2.90- 2.93 SPFX 5029
+* a001_3022  ~9.00s
+      2.10- 2.27 HIT j301 Sword: 140 physical
+      2.60- 2.90 HIT j301 Sword: 140 physical
+      3.10- 3.57 SPFX 11940
+      3.13- 3.17 SPFX 5025
+      3.13-99.00 CANCEL
+      3.17- 3.20 SPFX 5025
+      3.20- 3.23 SPFX 5025
+      3.23- 3.27 SPFX 5025
+      3.27- 3.30 SPFX 5025
+      3.30- 3.33 SPFX 5025
+      3.33- 3.37 SPFX 5025
+* a001_3023  ~10.70s
+      2.43- 2.60 HIT j302 Sword: 280 physical
+      5.23- 5.50 SPFX 11940
+      5.60- 5.70 HIT j303 Sword: 180 physical
+      5.63- 5.83 BULLET j311 Sword Pullup: 200 physical
+      9.07-99.00 CANCEL
+* a001_3024  ~8.97s
+      2.13- 2.30 HIT j310 Sword: 280 physical
+      2.20- 2.37 BULLET j311 Sword Pullup: 200 physical
+      2.93- 3.03 HIT j310 Sword: 280 physical
+      3.03- 3.20 BULLET j311 Sword Pullup: 200 physical
+      4.00- 4.23 HIT j310 Sword: 280 physical
+      4.17- 4.33 BULLET j311 Sword Pullup: 200 physical
+      7.27- 7.67 CANCEL
+* a001_3025  ~13.37s
+      3.13- 3.17 BULLET j591 Fire Blobs 2: 120 fire
+      3.13- 3.23 HIT j320 : 300 physical
+      3.17- 3.20 BULLET j592 Fire Blobs 2: 120 fire
+      3.20- 3.23 BULLET j593 Fire Blobs 2: 120 fire
+      4.30- 5.23 CANCEL
+* a001_3026  ~9.00s
+      5.00- 5.20 HIT j320 : 300 physical
+      5.03- 5.07 BULLET j591 Fire Blobs 2: 120 fire
+      5.07- 5.10 BULLET j592 Fire Blobs 2: 120 fire
+      5.10- 5.13 BULLET j593 Fire Blobs 2: 120 fire
+      5.33-99.00 CANCEL
+* a001_3027  ~12.93s
+      2.00- 2.03 BULLET j591 Fire Blobs 2: 120 fire
+      2.00- 2.13 HIT j320 : 300 physical
+      2.03- 2.07 BULLET j592 Fire Blobs 2: 120 fire
+      2.07- 2.10 BULLET j593 Fire Blobs 2: 120 fire
+      3.03- 4.07 CANCEL
+* a001_3028  ~10.67s
+      1.67- 1.77 HIT j340 : 160 physical
+      2.33- 2.43 HIT j340 : 160 physical
+      3.80- 3.90 HIT j341 : 180 physical
+      4.60- 6.00 SPFX 5029
+      5.00- 6.00 CANCEL
+* a001_3029  ~8.97s
+      2.03- 2.13 HIT j350 : 190 physical
+      2.57- 2.67 HIT j350 : 190 physical
+      3.40- 3.50 HIT j350 : 190 physical
+      4.33- 5.20 SPFX 5029
+      4.77- 5.20 CANCEL
+* a001_3030  ~8.97s
+      4.10- 4.47 HIT j370 Sword: 180 physical
+      4.20- 4.47 SPFX 11940
+      4.87- 4.90 SPFX 5025
+      4.87-99.00 CANCEL
+      4.90- 4.93 SPFX 5025
+      4.93- 4.97 SPFX 5025
+      4.97- 5.00 SPFX 5025
+      5.00- 5.03 SPFX 5025
+      5.03- 5.07 SPFX 5025
+      5.07- 5.10 SPFX 5025
+* a001_3031  ~10.67s
+      4.13- 5.87 BULLET j620 Long Exploding Skull 1: 160 fire + 120 holy
+      5.00-99.00 CANCEL
+* a001_3032  ~10.67s
+      3.80- 5.53 BULLET j620 Long Exploding Skull 1: 160 fire + 120 holy
+      6.60-99.00 CANCEL
+* a001_3033  ~14.37s
+      0.00-99.00 SPFX 11951
+      0.00-99.00 SPFX 11952
+      2.57- 4.93 BULLET j635 : 200 fire
+      6.00- 6.03 SPFX 11942
+      6.17- 8.13 BULLET j630 : 200 fire
+     10.33-99.00 CANCEL
+* a001_3034  ~9.00s
+      3.40- 3.83 HIT j380 Sword: 230 physical
+      3.60- 3.87 SPFX 11940
+      7.70-99.00 CANCEL
+* a001_3035  ~8.97s
+      0.83- 1.20 HIT j100 : 260 physical
+      1.43- 1.47 SPFX 5031
+      1.43-99.00 CANCEL
+      1.47- 1.50 SPFX 5031
+      1.50- 1.53 SPFX 5031
+      1.53- 1.57 SPFX 5031
+      1.57- 1.60 SPFX 5031
+      2.40- 2.43 SPFX 5032
+      2.43- 2.47 SPFX 5032
+      2.47- 2.50 SPFX 5032
+      2.50- 2.53 SPFX 5032
+      2.53- 2.57 SPFX 5032
+* a001_3036  ~8.97s
+      0.93- 1.23 HIT j100 : 260 physical
+      1.53- 1.57 SPFX 5033
+      1.53-99.00 CANCEL
+      1.57- 1.60 SPFX 5033
+      1.60- 1.63 SPFX 5033
+      1.63- 1.67 SPFX 5033
+      1.67- 1.70 SPFX 5033
+      2.20- 2.23 SPFX 5034
+      2.23- 2.27 SPFX 5034
+      2.27- 2.30 SPFX 5034
+      2.30- 2.33 SPFX 5034
+      2.33- 2.37 SPFX 5034
+* a001_3037  ~8.97s
+      0.87- 1.20 HIT j360 Sword: 240 physical
+      1.47-99.00 CANCEL
+* a001_3038  ~8.97s
+      0.90- 1.27 HIT j360 Sword: 240 physical
+      3.30-99.00 CANCEL
+* a001_3039  ~14.23s
+      4.60- 4.93 SPFX 11946
+      7.83- 8.13 HIT j390 Ultimate Slam Sword: 120 physical + 300 fire
+      7.97- 8.30 BULLET j700 Ultimate Slam 1: 70 physical + 150 fire
+      7.97- 8.30 BULLET j701 Ultimate Slam 1: 70 physical + 150 fire
+      8.00- 8.33 BULLET j750 Ultimate Slam 2: 70 physical + 150 fire
+      8.00- 8.33 BULLET j751 Ultimate Slam 2: 70 physical + 150 fire
+     12.63-99.00 CANCEL
+  a001_4100  ~10.47s
+      0.00-99.00 SPFX 11951
+      0.00-99.00 SPFX 11952
+      9.43-99.00 CANCEL
+  a001_4101  ~10.67s
+      0.00-99.00 SPFX 11951
+      0.00-99.00 SPFX 11952
+  a001_5000  ~8.97s
+      2.90-99.00 CANCEL
+  a001_5001  ~8.97s
+      2.90-99.00 CANCEL
+  a001_5002  ~8.97s
+      2.90-99.00 CANCEL
+  a001_5003  ~8.97s
+      2.90-99.00 CANCEL
+  a001_7000  ~8.97s
+  a001_7400  ~8.97s
+      0.90-99.00 CANCEL
+  a001_8700  ~12.63s
+      0.00-99.00 SPFX 50
+      8.70-99.00 CANCEL
+  a001_9110  ~0.10s
+  a001_9140  ~0.10s
+  a001_9150  ~1.67s
+      0.00- 1.67 SPFX 11932
+  a001_9500  ~0.00s
+  a001_10000  ~5.87s
+      0.00-99.00 SPFX 35
+      0.73- 0.77 BULLET j900 : no damage
+  a001_10001  ~26.47s
+      0.00-26.47 SPFX 35
+  a001_12020  ~10.00s
+      0.00- 0.03 SPFX 30050 NPC: Cure Sleep
+      0.00- 0.03 SPFX 5855
+      0.00-99.00 SPFX 54
+      5.20-99.00 CANCEL
+  a001_20002  ~10.70s
+      0.00-10.70 SPFX 11943
+      0.00-10.70 SPFX 11948
+      3.67-99.00 CANCEL
+  a001_20005  ~5.37s
+      0.00-99.00 SPFX 11951
+      0.00-99.00 SPFX 11953
+      1.73- 2.07 SPFX 11950
+  a001_20006  ~5.70s
+      0.00-99.00 SPFX 11952
+      0.00-99.00 SPFX 11953
+  a001_20011  ~14.33s
+      3.00-99.00 SPFX 11902 Rykard Phase 2/3 - Animation Offset +1m
+  a001_20012  ~14.33s
+      3.00-99.00 SPFX 11902 Rykard Phase 2/3 - Animation Offset +1m
+  a001_20013  ~12.63s  (events imported from a001_8700)
+  a001_40001  ~0.00s
+  a001_40002  ~0.00s

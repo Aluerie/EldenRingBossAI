@@ -1,0 +1,403 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  47600000: HP 3489 (3489 ×1), damage ×1, poise 120, radius 10 m
+  47600050: HP 22898 (3489 ×6.563), damage ×3.53, poise 120, radius 10 m
+  47600900: HP 3489 (3489 ×1), damage ×1, poise 120, radius 10 m
+  47601000: HP 6592 (6592 ×1), damage ×1, poise 120, radius 7 m
+  47601050: HP 43263 (6592 ×6.563), damage ×3.53, poise 120, radius 7 m
+  47601900: HP 2521 (2521 ×1), damage ×1, poise 120, radius 7 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  47600000:
+    5400
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5890
+    12770
+    12775
+    5815
+  47600050:
+    5400
+    5300 No Stag
+    5360 No Stag
+    7140 Area Scaling - Tier 15 (Farum Azula)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5890
+    12770
+    12775
+    5815
+    5481
+  47600900:
+    5400
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5890
+    12700
+    12705
+    12720
+    12770
+    12775
+    5815
+  47601000:
+    5401 Animation Offset +1m - Generic
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5890
+    12700
+    12710
+    12720
+    12770
+    12775
+    5815
+  47601050:
+    5401 Animation Offset +1m - Generic
+    5300 No Stag
+    5360 No Stag
+    7140 Area Scaling - Tier 15 (Farum Azula)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5890
+    12700
+    12710
+    12720
+    12770
+    12775
+    5815
+    5481
+  47601900:
+    5401 Animation Offset +1m - Generic
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    5890
+    12700
+    12710
+    12720
+    12770
+    12775
+    5815
+
+Map events that name him (entity 1052520800, 1052520801), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m60_52_52_00 event 1052520800
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252520800
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 1052520800 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+    3  Play SE  Entity ID: 1052520800 (him); Sound Type: 5; Sound ID: 888880000
+    4  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 1052520800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+    6  Handle Boss Defeat and Display Banner  Entity ID: 1052520800 (him); Banner Type: 15
+    7  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252520800; Desired Flag State: 1
+    8  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9131; Desired Flag State: 1
+    9  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   10  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61131; Desired Flag State: 1
+
+== m60_52_52_00 event 1052522810
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 1252520800
+    1  Change Character Enable State  Character Entity ID: 1052525800; Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 1052525800; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 1052525800; Should Receive Runes: 1
+    4  END Unconditionally  Execution End Type: 0
+    5  Label 0  
+    6  Set Character Gravity  Entity ID: 1052520800 (him); Disabled/Enabled: 0
+    7  Change Character Collision State  Entity ID: 1052520800 (him); Disabled/Enabled: 0
+    8  Set Character AI State  Entity ID: 1052520800 (him); Disabled/Enabled: 0
+    9  Set Character AI State  Entity ID: 1052520801 (him); Disabled/Enabled: 0
+   10  Set Lock On Point  Entity ID: 1052520800 (him); Lock On Dummypoly ID: 221; Desired State: 0
+   11  Set Lock On Point  Entity ID: 1052520800 (him); Lock On Dummypoly ID: 222; Desired State: 0
+   12  Set Lock On Point  Entity ID: 1052520800 (him); Lock On Dummypoly ID: 225; Desired State: 0
+   13  Set Lock On Point  Entity ID: 1052520800 (him); Lock On Dummypoly ID: 226; Desired State: 0
+   14  Set Lock On Point  Entity ID: 1052520800 (him); Lock On Dummypoly ID: 227; Desired State: 0
+   15  Set Lock On Point  Entity ID: 1052520801 (him); Lock On Dummypoly ID: 221; Desired State: 0
+   16  Set Lock On Point  Entity ID: 1052520801 (him); Lock On Dummypoly ID: 223; Desired State: 0
+   17  Set Lock On Point  Entity ID: 1052520801 (him); Lock On Dummypoly ID: 224; Desired State: 0
+   18  Set Lock On Point  Entity ID: 1052520801 (him); Lock On Dummypoly ID: 225; Desired State: 0
+   19  Set Lock On Point  Entity ID: 1052520801 (him); Lock On Dummypoly ID: 226; Desired State: 0
+   20  Set Lock On Point  Entity ID: 1052520801 (him); Lock On Dummypoly ID: 227; Desired State: 0
+   21  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252520801
+   22  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   23  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252520804; Desired Flag State: 0
+   24  IF Damage Type  Result Condition Group: -1; Target Entity ID: 1052520801 (him); Attacker Entity ID: 0; Damage Type: 0
+   25  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity ID A: 1052520801 (him); Target Entity ID B: 10000; Target Distance: 120; Number of Target Characters: 1
+   26  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity ID A: 1052520801 (him); Target Entity ID B: 1052530700; Target Distance: 120; Number of Target Characters: 1
+   27  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity ID A: 1052520801 (him); Target Entity ID B: 1052530701; Target Distance: 120; Number of Target Characters: 1
+   28  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   29  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252520801; Desired Flag State: 1
+   30  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   31  Send Invading Phantoms Home  Unknown: 0
+   32  GOTO Unconditionally  Label: 2
+   33  Label 1  
+   34  IF Damage Type  Result Condition Group: -1; Target Entity ID: 1052520801 (him); Attacker Entity ID: 0; Damage Type: 0
+   35  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 436; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   36  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 2; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   37  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 5; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   38  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 6; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   39  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 260; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   40  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity ID A: 1052520801 (him); Target Entity ID B: 10000; Target Distance: 120; Number of Target Characters: 1
+   41  IF In/Outside Area  Result Condition Group: -2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1052532800; Number of Target Characters: 1
+   42  IF In/Outside Area  Result Condition Group: -2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1052532801; Number of Target Characters: 1
+   43  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -2
+   44  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252522805
+   45  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+   46  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   47  Label 2  
+   48  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252520804; Desired Flag State: 1
+   49  Create Referred Damage Pair  Source Entity ID: 1052520801 (him); Target Entity ID: 1052520800 (him)
+   50  Set Character AI State  Entity ID: 1052520801 (him); Disabled/Enabled: 1
+   51  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1052520800 (him); Slot Number: 0; Name ID: 904760000
+   52  Set Character HP Bar Display  Entity ID: 1052520801 (him); Disabled/Enabled: 0
+   53  Set Network Update Rate  Entity ID: 1052520801 (him); Use Fixed Frequency: 1; Update Frequency: 0
+
+== m60_52_52_00 event 1052522811
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252520800
+    1  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 1052520801 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
+    2  Set Character Team Type  Entity ID: 1052520801 (him); Team Type: 30
+    3  SKIP IF Player Is In World Type  Number Of Skipped Lines: 2; World Type: 1
+    4  Play Cutscene to Player and Warp with Stable Position Update  Cutscene ID: 60520010; Playback Method: 0; Area Entity ID: 1052522810; Map ID: 60525200; Player Entity ID: 10000; Unknown14: 65001; Unknown18: 0; Should Update Stable Position: 0
+    5  SKIP Unconditionally  Number Of Skipped Lines: 1
+    6  Play Cutscene to Player  Cutscene ID: 60520010; Playback Method: 0; Player Entity ID: 10000
+    7  WAIT Fixed Time (Real Frames)  Number of Frames: 1
+    8  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+    9  Set Camera Angle  X Angle: -32.53; Y Angle: -43.56
+   10  Change Character Enable State  Character Entity ID: 1052520800 (him); Disabled/Enabled: 1
+   11  WAIT Fixed Time (Frames)  Time (Frames): 1
+   12  Force Animation Playback  Entity ID: 1052520800 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   13  Warp Character and Copy Floor  Entity ID: 1052520800 (him); Warp Entity Type: 1; Warp Destination Entity ID: 1052522815; Dummypoly ID: -1; Entity ID to Copy Floor From: 1052520801 (him)
+   14  Set Character Gravity  Entity ID: 1052520800 (him); Disabled/Enabled: 1
+   15  WAIT Fixed Time (Frames)  Time (Frames): 1
+   16  Change Character Enable State  Character Entity ID: 1052520801 (him); Disabled/Enabled: 0
+   17  Change Character Collision State  Entity ID: 1052520801 (him); Disabled/Enabled: 0
+   18  WAIT Fixed Time (Frames)  Time (Frames): 1
+   19  Change Character Collision State  Entity ID: 1052520800 (him); Disabled/Enabled: 1
+   20  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1252522802; Desired Flag State: 1
+
+== m60_52_52_00 event 1052522812
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252520800
+    1  IF Damage Type  Result Condition Group: -1; Target Entity ID: 1052520800 (him); Attacker Entity ID: 0; Damage Type: 0
+    2  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity ID A: 1052520800 (him); Target Entity ID B: 10000; Target Distance: 70; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    4  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252522802
+    5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    6  Set Character AI State  Entity ID: 1052520800 (him); Disabled/Enabled: 1
+    7  Set Network Update Rate  Entity ID: 1052520800 (him); Use Fixed Frequency: 1; Update Frequency: 0
+    8  WAIT Fixed Time (Frames)  Time (Frames): 1
+    9  Set SpEffect  Entity ID: 1052520800 (him); SpEffect ID: 12780
+
+== m60_52_52_00 event 1052522817
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252520800
+    1  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1052520801 (him); SpEffect ID: 12752; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    3  Set NPC Part HP  Entity ID: 1052520801 (him); NPC Part ID: 8; Desired HP: 0; Should Allow HP Above Max HP: 0
+    4  Set NPC Part HP  Entity ID: 1052520801 (him); NPC Part ID: 9; Desired HP: 0; Should Allow HP Above Max HP: 0
+    5  WAIT Fixed Time (Frames)  Time (Frames): 1
+    6  Create NPC Part  Entity ID: 1052520801 (him); NPC Part ID: 8; NPC Part Group IDx: 8; NPC Part HP: 99999; Damage Correction: 1; Body Damage Compensation: 2; Is Invincible: 0; Start In Stopped State: 0
+    7  Create NPC Part  Entity ID: 1052520801 (him); NPC Part ID: 9; NPC Part Group IDx: 9; NPC Part HP: 99999; Damage Correction: 1; Body Damage Compensation: 2; Is Invincible: 0; Start In Stopped State: 0
+
+== m60_52_53_00 event 1052532500
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 1252520800
+    1  END Unconditionally  Execution End Type: 0
+    2  Label 0  
+    3  Set SpEffect  Entity ID: 1052530100; SpEffect ID: 9531
+    4  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252520801
+    5  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252520801
+    6  GOTO IF Condition Group State (Uncompiled)  Label: 2; Desired Condition Group State: 1; Target Condition Group: 0
+    7  Label 1  
+    8  IF Damage Type  Result Condition Group: -1; Target Entity ID: 1052520801 (him); Attacker Entity ID: 0; Damage Type: 0
+    9  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 436; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 2; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 5; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   12  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 6; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 1052520801 (him); State Info: 260; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   14  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity ID A: 1052520801 (him); Target Entity ID B: 10000; Target Distance: 120; Number of Target Characters: 1
+   15  IF In/Outside Area  Result Condition Group: -2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1052532800; Number of Target Characters: 1
+   16  IF In/Outside Area  Result Condition Group: -2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1052532801; Number of Target Characters: 1
+   17  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -2
+   18  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252522805
+   19  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+   20  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   21  Label 2  
+   22  Set SpEffect  Entity ID: 1052530100; SpEffect ID: 9532
+   23  END Unconditionally  Execution End Type: 0
+
+== common_func template 1052522815, started by:
+     m60_52_52_00 event 200, given 225 200 175 150 125 100 75 50 25 0
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252520800
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    2  IF Character Backread Status  Result Condition Group: 1; Target Entity ID: 1052520801 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Create NPC Part  Entity ID: 1052520801 (him); NPC Part ID: 9; NPC Part Group IDx: 9; NPC Part HP: 225; Damage Correction: 1; Body Damage Compensation: 1.5; Is Invincible: 0; Start In Stopped State: 0
+    5  GOTO IF Event Flag  Label: 18; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522828
+    6  GOTO IF Event Flag  Label: 17; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522827
+    7  GOTO IF Event Flag  Label: 16; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522826
+    8  GOTO IF Event Flag  Label: 15; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522825
+    9  GOTO IF Event Flag  Label: 14; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522824
+   10  GOTO IF Event Flag  Label: 13; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522823
+   11  GOTO IF Event Flag  Label: 12; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522822
+   12  GOTO IF Event Flag  Label: 11; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522821
+   13  GOTO IF Event Flag  Label: 10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522820
+   14  IF NPC Part HP  Result Condition Group: -10; Target Entity ID: 1052520801 (him); NPC Part ID: 9; HP Threshold: 200; Comparison Type: 5
+   15  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -10
+   16  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522820; Desired Flag State: 1
+   17  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 110; SFX ID: 647605
+   18  Label 10  
+   19  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12730
+   20  IF NPC Part HP  Result Condition Group: -11; Target Entity ID: 1052520801 (him); NPC Part ID: 9; HP Threshold: 175; Comparison Type: 5
+   21  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -11
+   22  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522820; Desired Flag State: 1
+   23  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 110; SFX ID: 647605
+   24  Label 11  
+   25  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12731
+   26  IF NPC Part HP  Result Condition Group: -12; Target Entity ID: 1052520801 (him); NPC Part ID: 9; HP Threshold: 150; Comparison Type: 5
+   27  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -12
+   28  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522822; Desired Flag State: 1
+   29  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 110; SFX ID: 647605
+   30  Label 12  
+   31  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12732
+   32  IF NPC Part HP  Result Condition Group: -13; Target Entity ID: 1052520801 (him); NPC Part ID: 9; HP Threshold: 125; Comparison Type: 5
+   33  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -13
+   34  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522823; Desired Flag State: 1
+   35  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 110; SFX ID: 647605
+   36  Label 13  
+   37  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12733
+   38  IF NPC Part HP  Result Condition Group: -14; Target Entity ID: 1052520801 (him); NPC Part ID: 9; HP Threshold: 100; Comparison Type: 5
+   39  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -14
+   40  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522824; Desired Flag State: 1
+   41  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 110; SFX ID: 647605
+   42  Label 14  
+   43  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12734
+   44  IF NPC Part HP  Result Condition Group: -15; Target Entity ID: 1052520801 (him); NPC Part ID: 9; HP Threshold: 75; Comparison Type: 5
+   45  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -15
+   46  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522825; Desired Flag State: 1
+   47  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 110; SFX ID: 647605
+   48  Label 15  
+   49  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12735
+   50  IF NPC Part HP  Result Condition Group: 10; Target Entity ID: 1052520801 (him); NPC Part ID: 9; HP Threshold: 50; Comparison Type: 5
+   51  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 10
+   52  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522826; Desired Flag State: 1
+   53  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 110; SFX ID: 647605
+   54  Label 16  
+   55  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12736
+   56  IF NPC Part HP  Result Condition Group: 11; Target Entity ID: 1052520801 (him); NPC Part ID: 9; HP Threshold: 25; Comparison Type: 5
+   57  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 11
+   58  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522827; Desired Flag State: 1
+   59  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 110; SFX ID: 647605
+   60  Label 17  
+   61  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12737
+   62  IF NPC Part HP  Result Condition Group: 12; Target Entity ID: 1052520801 (him); NPC Part ID: 9; HP Threshold: 0; Comparison Type: 5
+   63  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 12
+   64  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522828; Desired Flag State: 1
+   65  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 110; SFX ID: 647605
+   66  Label 18  
+   67  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12738
+   68  Set Network-Connected Event Flag  Target Event Flag Type: 2; Target Event Flag ID: 0; Desired Flag State: 1
+   69  END IF Character Has SpEffect  Execution End Type: 0; Target Entity ID: 1052520801 (him); SpEffect ID: 12752; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   70  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12750
+
+== common_func template 1052522816, started by:
+     m60_52_52_00 event 200, given 225 200 175 150 125 100 75 50 25 0
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1252520800
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    2  IF Character Backread Status  Result Condition Group: 1; Target Entity ID: 1052520801 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Create NPC Part  Entity ID: 1052520801 (him); NPC Part ID: 8; NPC Part Group IDx: 8; NPC Part HP: 225; Damage Correction: 1; Body Damage Compensation: 1.5; Is Invincible: 0; Start In Stopped State: 0
+    5  GOTO IF Event Flag  Label: 18; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522838
+    6  GOTO IF Event Flag  Label: 17; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522837
+    7  GOTO IF Event Flag  Label: 16; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522836
+    8  GOTO IF Event Flag  Label: 15; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522835
+    9  GOTO IF Event Flag  Label: 14; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522834
+   10  GOTO IF Event Flag  Label: 13; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522833
+   11  GOTO IF Event Flag  Label: 12; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522832
+   12  GOTO IF Event Flag  Label: 11; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522831
+   13  GOTO IF Event Flag  Label: 10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1052522830
+   14  IF NPC Part HP  Result Condition Group: -10; Target Entity ID: 1052520801 (him); NPC Part ID: 8; HP Threshold: 200; Comparison Type: 5
+   15  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -10
+   16  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522830; Desired Flag State: 1
+   17  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 111; SFX ID: 647605
+   18  Label 10  
+   19  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12740
+   20  IF NPC Part HP  Result Condition Group: -11; Target Entity ID: 1052520801 (him); NPC Part ID: 8; HP Threshold: 175; Comparison Type: 5
+   21  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -11
+   22  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522831; Desired Flag State: 1
+   23  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 111; SFX ID: 647605
+   24  Label 11  
+   25  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12741
+   26  IF NPC Part HP  Result Condition Group: -12; Target Entity ID: 1052520801 (him); NPC Part ID: 8; HP Threshold: 150; Comparison Type: 5
+   27  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -12
+   28  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522832; Desired Flag State: 1
+   29  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 111; SFX ID: 647605
+   30  Label 12  
+   31  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12742
+   32  IF NPC Part HP  Result Condition Group: -13; Target Entity ID: 1052520801 (him); NPC Part ID: 8; HP Threshold: 125; Comparison Type: 5
+   33  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -13
+   34  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522833; Desired Flag State: 1
+   35  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 111; SFX ID: 647605
+   36  Label 13  
+   37  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12743
+   38  IF NPC Part HP  Result Condition Group: -14; Target Entity ID: 1052520801 (him); NPC Part ID: 8; HP Threshold: 100; Comparison Type: 5
+   39  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -14
+   40  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522834; Desired Flag State: 1
+   41  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 111; SFX ID: 647605
+   42  Label 14  
+   43  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12744
+   44  IF NPC Part HP  Result Condition Group: -15; Target Entity ID: 1052520801 (him); NPC Part ID: 8; HP Threshold: 75; Comparison Type: 5
+   45  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -15
+   46  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522835; Desired Flag State: 1
+   47  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 111; SFX ID: 647605
+   48  Label 15  
+   49  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12745
+   50  IF NPC Part HP  Result Condition Group: 10; Target Entity ID: 1052520801 (him); NPC Part ID: 8; HP Threshold: 50; Comparison Type: 5
+   51  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 10
+   52  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522836; Desired Flag State: 1
+   53  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 111; SFX ID: 647605
+   54  Label 16  
+   55  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12746
+   56  IF NPC Part HP  Result Condition Group: 11; Target Entity ID: 1052520801 (him); NPC Part ID: 8; HP Threshold: 25; Comparison Type: 5
+   57  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 11
+   58  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522837; Desired Flag State: 1
+   59  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 111; SFX ID: 647605
+   60  Label 17  
+   61  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12747
+   62  IF NPC Part HP  Result Condition Group: 12; Target Entity ID: 1052520801 (him); NPC Part ID: 8; HP Threshold: 0; Comparison Type: 5
+   63  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 12
+   64  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 1052522838; Desired Flag State: 1
+   65  Spawn Oneshot SFX  Target Entity Type: 2; Entity ID: 1052520801 (him); Dummypoly ID: 111; SFX ID: 647605
+   66  Label 18  
+   67  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12748
+   68  Set Network-Connected Event Flag  Target Event Flag Type: 2; Target Event Flag ID: 0; Desired Flag State: 1
+   69  END IF Character Has SpEffect  Execution End Type: 0; Target Entity ID: 1052520801 (him); SpEffect ID: 12752; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   70  Set SpEffect  Entity ID: 1052520801 (him); SpEffect ID: 12750

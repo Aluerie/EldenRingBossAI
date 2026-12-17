@@ -1,0 +1,63 @@
+id	name
+31	Behavior - Counter Frames
+46
+50
+52
+54
+89	HKS - Unk Toughness Increase
+1000
+3000	[Item] Full Heal
+4301	Enemy: Fade After Death (Boss)
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5033
+5034
+5035
+5036
+5037
+5038
+5039
+5110	PLAN_SP_EFFECT_ANIME_SLEEPING
+5324	NPC: Damage Level Override
+5364	Light Stag 4 XL Hits
+5400
+5401	Animation Offset +1m - Generic
+5800
+5843
+5851
+5855
+5980
+6002
+6003
+7110	Area Scaling - Tier 12 (Volcano Manor / Deeproot Depths / Nokstella)
+7140	Area Scaling - Tier 15 (Farum Azula)
+7150	Area Scaling - Tier 16 (Dragonbarrow / Ashen Capital)
+13700
+13701
+13702
+13703
+13704
+13705
+13706
+13707
+13708
+13710
+13711
+13712
+13713
+13714
+13715
+13716
+30050	NPC: Cure Sleep
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90400
+95000
+95010

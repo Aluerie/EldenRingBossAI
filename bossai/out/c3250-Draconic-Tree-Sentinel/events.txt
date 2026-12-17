@@ -1,0 +1,54 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  32500000: HP 2036 (2036 ×1), damage ×1, poise 80, radius 1.1 m
+  32500033: HP 8398 (2036 ×4.125), damage ×2.673, poise 80, radius 1.1 m
+  32500070: HP 13617 (2036 ×6.688), damage ×3.585, poise 80, radius 1.1 m
+  32500072: HP 13362 (2036 ×6.563), damage ×3.53, poise 80, radius 1.1 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  32500000:
+    5400
+    5324 NPC: Damage Level Override
+    5364 Light Stag 4 XL Hits
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+  32500033:
+    5400
+    5324 NPC: Damage Level Override
+    5364 Light Stag 4 XL Hits
+    7110 Area Scaling - Tier 12 (Volcano Manor / Deeproot Depths / Nokstella)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+    4301 Enemy: Fade After Death (Boss)
+  32500070:
+    5400
+    5324 NPC: Damage Level Override
+    5364 Light Stag 4 XL Hits
+    7150 Area Scaling - Tier 16 (Dragonbarrow / Ashen Capital)
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+  32500072:
+    5400
+    5324 NPC: Damage Level Override
+    5364 Light Stag 4 XL Hits
+    7140 Area Scaling - Tier 15 (Farum Azula)
+    90030 NPC: Disable Death Blight
+    5851
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5800
+
+Map events that name him (entity 13000496, 1045520800), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.

@@ -1,0 +1,53 @@
+id	name
+31	Behavior - Counter Frames
+36
+50
+54
+441
+1000
+3000	[Item] Full Heal
+5020	PLAN_SP_EFFECT_PATROL_ANIME
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5080
+5110	PLAN_SP_EFFECT_ANIME_SLEEPING
+5300	No Stag
+5360	No Stag
+5400
+5401	Animation Offset +1m - Generic
+5481
+5800
+5815
+5843
+5851
+5855
+5890
+5980
+7140	Area Scaling - Tier 15 (Farum Azula)
+10000	Exile Soldier - Bullet
+12700
+12705
+12710
+12720
+12751
+12752
+12760
+12761
+12765
+12766
+12770
+12775
+12776
+30050	NPC: Cure Sleep
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90400
+95000
+95010

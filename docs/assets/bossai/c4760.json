@@ -1,0 +1,2771 @@
+{
+ "boss": "Fire Giant",
+ "chr": "c4760",
+ "scripts": {
+  "": "c4760/476000"
+ },
+ "tags": {
+  "hp": "HP ≤ 60%",
+  "p2": "Phase 2",
+  "fire": "After the flare-up"
+ },
+ "acts": {
+  "A1": {
+   "n": "Strike",
+   "m": "a3000",
+   "d": "Walks to 6 m, for at most 2 s. A heavy strike."
+  },
+  "A2": {
+   "n": "Strike and follow-up",
+   "m": "a3001 → follow-up",
+   "d": "Walks to 16 m, for at most 2 s. A strike; its follow-up is a second strike (a3002)."
+  },
+  "A3": {
+   "n": "Two slashes, backing off",
+   "m": "a3003 → follow-up",
+   "d": "Walks to 6 m, for at most 2 s. Two slashes while he backs off 15 m; its follow-up is a slash that brings him 7 m back in (a3004)."
+  },
+  "A4": {
+   "n": "Snow sweep",
+   "m": "a3005",
+   "cd": "45 s",
+   "d": "Walks to 60 m, for at most 2 s. Sweeps up the snow 9 m in front of him, throwing it ahead (the game files call it \"Snow Pullup\")."
+  },
+  "A5": {
+   "n": "Two stomps",
+   "m": "a3006",
+   "cd": "10 s",
+   "d": "Walks to 0 m, for at most 2 s. Two stomps, each with a shockwave."
+  },
+  "A6": {
+   "n": "Lunging strike",
+   "m": "a3007",
+   "cd": "30 s",
+   "d": "Walks to 25 m, for at most 2 s. Lunges 16 m forward into a strike."
+  },
+  "A7": {
+   "n": "Fireball",
+   "m": "a3008",
+   "cd": "10 s",
+   "t": [
+    "fire"
+   ],
+   "d": "Walks to 65 m, for at most 2 s. Throws a fireball."
+  },
+  "A8": {
+   "n": "Fell sun",
+   "m": "a3009",
+   "cd": "30 s",
+   "t": [
+    "fire"
+   ],
+   "d": "Walks to 65 m, for at most 2 s. Throws a large ball of fire that explodes (\"Fell Sun\" in the game files)."
+  },
+  "A9": {
+   "n": "Body roll and flare-up",
+   "m": "a3014 → a3020 → follow-up",
+   "t": [
+    "hp"
+   ],
+   "d": "No approach. Within 20 m, a3014 first: he rolls 60 m forward, hitting all along. Then a3020, no attack: it puts SpEffect 12705 on him for good, which switches him to the second table of phase 1. Its follow-up, 2 m+ away in front of him (240°), is the fell sun (a3009)."
+  },
+  "A10": {
+   "n": "Charging strike",
+   "m": "a3010",
+   "cd": "10 s",
+   "d": "Walks to 50 m, for at most 2 s. Charges 30 m forward into a strike."
+  },
+  "A11": {
+   "n": "Leap back and slash",
+   "m": "a3011 → follow-up",
+   "cd": "30 s",
+   "d": "No approach. A strike as he goes 29 m back; its follow-up, 6–30 m away in front of him, is a slash 5 m forward (a3015)."
+  },
+  "A12": {
+   "n": "Lunge",
+   "m": "a3012",
+   "cd": "30 s",
+   "d": "No approach. Lunges 32 m forward with a strike. A signal (5032) at its end cuts it short: he picks a new action at once."
+  },
+  "A13": {
+   "n": "Fire hand crush",
+   "m": "a3013",
+   "cd": "20 s",
+   "t": [
+    "fire"
+   ],
+   "d": "No approach. Slams his hand down, and pillars of fire rise from the ground."
+  },
+  "A14": {
+   "n": "Body roll",
+   "m": "a3014",
+   "cd": "90 s; 45 s after a3017",
+   "d": "No approach. Rolls 60 m forward, hitting all along. A signal (5032) at its end cuts it short."
+  },
+  "A15": {
+   "n": "Sideways sweep",
+   "m": "a3016",
+   "cd": "30 s",
+   "d": "Walks to 10 m, for at most 2 s; runs from 60 m. Moves 37 m sideways with one hit. A signal (5032) at its end cuts it short."
+  },
+  "A16": {
+   "n": "Sideways roll",
+   "m": "a3017",
+   "cd": "90 s; 45 s after a3014",
+   "d": "No approach. Rolls 50 m sideways, hitting all along. A signal (5032) at its end cuts it short."
+  },
+  "A17": {
+   "n": "Side stomp",
+   "m": "a3018",
+   "cd": "10 s",
+   "d": "Walks until you are under him (−5 m), for at most 2 s. A stomp with a shockwave, stepping 5 m sideways."
+  },
+  "A18": {
+   "n": "Slow strike",
+   "m": "a3019",
+   "cd": "20 s",
+   "d": "No approach. A long wind-up, then a strike as he moves 8 m back."
+  },
+  "a3002": {
+   "n": "Second strike",
+   "m": "a3002",
+   "d": "A strike, stepping sideways."
+  },
+  "a3004": {
+   "n": "Slash, coming back in",
+   "m": "a3004",
+   "d": "A slash as he moves 7 m forward."
+  },
+  "a3009": {
+   "n": "Fell sun",
+   "m": "a3009",
+   "t": [
+    "fire"
+   ],
+   "d": "Throws a large ball of fire that explodes, as A8."
+  },
+  "a3015": {
+   "n": "Forward slash",
+   "m": "a3015",
+   "d": "A slash, moving 5 m forward."
+  },
+  "A20": {
+   "n": "Fire stream",
+   "m": "a001_3000",
+   "cd": "30 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 68 m, for at most 2 s. A long stream of fire as he moves 16 m forward."
+  },
+  "A21": {
+   "n": "Fire spray",
+   "m": "a001_3001",
+   "cd": "30 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 68 m, for at most 2 s. Nine bursts of fire in quick succession."
+  },
+  "A22": {
+   "n": "Strike and follow-up",
+   "m": "a001_3002 → follow-up",
+   "cd": "15 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 10 m, for at most 2 s. A strike; its follow-up, within 10 m in front of him, is another strike (a001_3003)."
+  },
+  "A23": {
+   "n": "Heavy strike",
+   "m": "a001_3004",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 13 m, for at most 2 s. A heavy strike, moving 3.5 m forward."
+  },
+  "A24": {
+   "n": "Heaviest strike",
+   "m": "a001_3005 → follow-up",
+   "cd": "80 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 12.5 m, for at most 1 s. His heaviest strike, moving 8.5 m forward; its follow-up, close on his right, is a shot of fire (a001_3014)."
+  },
+  "A25": {
+   "n": "Crawling charge",
+   "m": "a001_3006",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 48 m, for at most 2 s. Charges 38 m forward with five hits."
+  },
+  "A26": {
+   "n": "Two fireballs",
+   "m": "a001_3007",
+   "cd": "10 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 68 m, for at most 2 s. Throws two fireballs."
+  },
+  "A27": {
+   "n": "Two fell suns",
+   "m": "a001_3008",
+   "cd": "50 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 68 m, for at most 2 s. Throws two large balls of fire that explode."
+  },
+  "A28": {
+   "n": "Volcano",
+   "m": "a001_3009",
+   "cd": "90 s",
+   "t": [
+    "p2"
+   ],
+   "d": "No approach. Three eruptions of fire around him, in a 12 s animation. It puts SpEffect 5020 on him, which ends the check that forces it below 60% HP."
+  },
+  "A29": {
+   "n": "Strike and fire pillars",
+   "m": "a001_3010",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "No approach. A strike, then pillars of fire rise from the ground."
+  },
+  "A30": {
+   "n": "Sideways roll",
+   "m": "a001_3011",
+   "cd": "10 s; also after a001_3017",
+   "t": [
+    "p2"
+   ],
+   "d": "No approach. Rolls 39 m sideways, hitting on the way. A signal (5032) at its end cuts it short."
+  },
+  "A31": {
+   "n": "Strike",
+   "m": "a001_3012",
+   "cd": "10 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 8.5 m, for at most 1 s; runs from 58.5 m. A strike."
+  },
+  "A32": {
+   "n": "Close strike",
+   "m": "a001_3013",
+   "cd": "10 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 4.5 m, for at most 1 s; runs from 54.5 m. A strike."
+  },
+  "A33": {
+   "n": "Lunge and follow-up",
+   "m": "a001_3015 → follow-up",
+   "cd": "10 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to 23.5 m, for at most 2 s. Lunges 11 m forward with a strike; its follow-up, 2–18 m away in front of him, is two quick hits 6 m on (a001_3016)."
+  },
+  "A34": {
+   "n": "Sideways roll, other way",
+   "m": "a001_3017",
+   "cd": "10 s; also after a001_3011",
+   "t": [
+    "p2"
+   ],
+   "d": "No approach. Rolls 39 m sideways, the other way from A30, hitting on the way. A signal (5032) at its end cuts it short."
+  },
+  "A40": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "a001_3003": {
+   "n": "Second strike",
+   "m": "a001_3003",
+   "t": [
+    "p2"
+   ],
+   "d": "A strike, stepping 3 m sideways."
+  },
+  "a001_3014": {
+   "n": "Fire shot",
+   "m": "a001_3014",
+   "t": [
+    "p2"
+   ],
+   "d": "Fires a shot of fire."
+  },
+  "a001_3016": {
+   "n": "Two quick hits",
+   "m": "a001_3016",
+   "t": [
+    "p2"
+   ],
+   "d": "Two hits as he moves 6 m forward."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "You 10 m+ above him, within 15 m across?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Some weights below are multiplied: see the footnote."
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP ≤ 60%, or a broken part (12752)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A9",
+          "p": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "40 m+?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front (120°) or at his side",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 60
+         },
+         {
+          "a": "A10",
+          "w": 35
+         },
+         {
+          "a": "A2",
+          "w": 5
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "20–40 m?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front (120°) or at his side",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 40
+         },
+         {
+          "a": "A6",
+          "w": 25
+         },
+         {
+          "a": "A1",
+          "w": 15
+         },
+         {
+          "a": "A2",
+          "w": 15
+         },
+         {
+          "a": "A3",
+          "w": 5
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "5–20 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 40
+         },
+         {
+          "a": "A1",
+          "w": 15
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A6",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 7
+         },
+         {
+          "a": "A16",
+          "w": 7
+         },
+         {
+          "a": "A2",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "on his left (110°)",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 40
+         },
+         {
+          "a": "A15",
+          "w": 25
+         },
+         {
+          "a": "A6",
+          "w": 10
+         },
+         {
+          "a": "A12",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "on his right (110°)",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 40
+         },
+         {
+          "a": "A16",
+          "w": 15
+         },
+         {
+          "a": "A6",
+          "w": 10
+         },
+         {
+          "a": "A12",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 70°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 80
+         },
+         {
+          "a": "A12",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Under 5 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 30
+         },
+         {
+          "a": "A18",
+          "w": 30
+         },
+         {
+          "a": "A5",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 10
+         },
+         {
+          "a": "A17",
+          "w": 10
+         },
+         {
+          "a": "A16",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "on his left (110°)",
+       {
+        "pick": [
+         {
+          "a": "A15",
+          "w": 30
+         },
+         {
+          "a": "A18",
+          "w": 30
+         },
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A14",
+          "w": 7
+         },
+         {
+          "a": "A11",
+          "w": 5
+         },
+         {
+          "a": "A12",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "on his right (110°)",
+       {
+        "pick": [
+         {
+          "a": "A18",
+          "w": 25
+         },
+         {
+          "a": "A16",
+          "w": 20
+         },
+         {
+          "a": "A17",
+          "w": 15
+         },
+         {
+          "a": "A5",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 7
+         },
+         {
+          "a": "A11",
+          "w": 5
+         },
+         {
+          "a": "A12",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 70°)",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 30
+         },
+         {
+          "a": "A18",
+          "w": 25
+         },
+         {
+          "a": "A14",
+          "w": 16
+         },
+         {
+          "a": "A5",
+          "w": 15
+         },
+         {
+          "a": "A16",
+          "w": 7
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "fire": {
+   "start": "After the flare-up (12705)",
+   "ladder": [
+    {
+     "if": "You 10 m+ above him, within 15 m across?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Some weights below are multiplied: see the footnote."
+       }
+      ]
+     ]
+    },
+    {
+     "if": "40 m+?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 35
+         },
+         {
+          "a": "A8",
+          "w": 35
+         },
+         {
+          "a": "A10",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 5
+         },
+         {
+          "a": "A4",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "at his side",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 40
+         },
+         {
+          "a": "A8",
+          "w": 30
+         },
+         {
+          "a": "A7",
+          "w": 20
+         },
+         {
+          "a": "A2",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "20–40 m?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 40
+         },
+         {
+          "a": "A8",
+          "w": 25
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A6",
+          "w": 10
+         },
+         {
+          "a": "A1",
+          "w": 5
+         },
+         {
+          "a": "A3",
+          "w": 5
+         },
+         {
+          "a": "A4",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "at his side",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "w": 60
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A6",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "5–20 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "w": 30
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 10
+         },
+         {
+          "a": "A16",
+          "w": 7
+         },
+         {
+          "a": "A1",
+          "w": 5
+         },
+         {
+          "a": "A2",
+          "w": 5
+         },
+         {
+          "a": "A6",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "on his left (110°)",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "w": 40
+         },
+         {
+          "a": "A15",
+          "w": 25
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A6",
+          "w": 10
+         },
+         {
+          "a": "A12",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "on his right (110°)",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "w": 40
+         },
+         {
+          "a": "A16",
+          "w": 16
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A6",
+          "w": 10
+         },
+         {
+          "a": "A12",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 70°)",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "w": 50
+         },
+         {
+          "a": "A40",
+          "w": 30
+         },
+         {
+          "a": "A12",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Under 5 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 20
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 15
+         },
+         {
+          "a": "A18",
+          "w": 15
+         },
+         {
+          "a": "A5",
+          "w": 10
+         },
+         {
+          "a": "A17",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 5
+         },
+         {
+          "a": "A16",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "on his left (110°)",
+       {
+        "pick": [
+         {
+          "a": "A15",
+          "w": 25
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A8",
+          "w": 15
+         },
+         {
+          "a": "A5",
+          "w": 10
+         },
+         {
+          "a": "A18",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 7
+         },
+         {
+          "a": "A11",
+          "w": 5
+         },
+         {
+          "a": "A12",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "on his right (110°)",
+       {
+        "pick": [
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A16",
+          "w": 17
+         },
+         {
+          "a": "A8",
+          "w": 15
+         },
+         {
+          "a": "A17",
+          "w": 10
+         },
+         {
+          "a": "A18",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 5
+         },
+         {
+          "a": "A11",
+          "w": 5
+         },
+         {
+          "a": "A12",
+          "w": 5
+         },
+         {
+          "a": "A14",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 70°)",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 25
+         },
+         {
+          "a": "A13",
+          "w": 20
+         },
+         {
+          "a": "A5",
+          "w": 15
+         },
+         {
+          "a": "A18",
+          "w": 15
+         },
+         {
+          "a": "A8",
+          "w": 10
+         },
+         {
+          "a": "A14",
+          "w": 7
+         },
+         {
+          "a": "A16",
+          "w": 5
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "phase2": {
+   "start": "Phase 2: he picks a new action",
+   "ladder": [
+    {
+     "if": "You 10 m+ above him, within 15 m across?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Some weights below are multiplied: see the footnote."
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP ≤ 60%, the volcano not yet used, and 6 m+ away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "p": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "50 m+?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front or at his side",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 60
+         },
+         {
+          "a": "A20",
+          "w": 20
+         },
+         {
+          "a": "A27",
+          "w": 10
+         },
+         {
+          "a": "A26",
+          "w": 5
+         },
+         {
+          "a": "A33",
+          "w": 5
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "25–50 m?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front or at his side",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 30
+         },
+         {
+          "a": "A20",
+          "w": 25
+         },
+         {
+          "a": "A28",
+          "w": 25
+         },
+         {
+          "a": "A27",
+          "w": 10
+         },
+         {
+          "a": "A26",
+          "w": 5
+         },
+         {
+          "a": "A33",
+          "w": 5
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "15–25 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 30
+         },
+         {
+          "a": "A33",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 10
+         },
+         {
+          "a": "A26",
+          "w": 10
+         },
+         {
+          "a": "A27",
+          "w": 10
+         },
+         {
+          "a": "A28",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 30
+         },
+         {
+          "a": "A27",
+          "w": 30
+         },
+         {
+          "a": "A23",
+          "w": 10
+         },
+         {
+          "a": "A28",
+          "w": 10
+         },
+         {
+          "a": "A33",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 30
+         },
+         {
+          "a": "A28",
+          "w": 30
+         },
+         {
+          "a": "A30",
+          "w": 10
+         },
+         {
+          "a": "A34",
+          "w": 10
+         },
+         {
+          "a": "A40",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "6–15 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 25
+         },
+         {
+          "a": "A20",
+          "w": 10
+         },
+         {
+          "a": "A27",
+          "w": 10
+         },
+         {
+          "a": "A28",
+          "w": 10
+         },
+         {
+          "a": "A31",
+          "w": 10
+         },
+         {
+          "a": "A32",
+          "w": 10
+         },
+         {
+          "a": "A21",
+          "w": 5
+         },
+         {
+          "a": "A23",
+          "w": 5
+         },
+         {
+          "a": "A24",
+          "w": 5
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 25
+         },
+         {
+          "a": "A27",
+          "w": 20
+         },
+         {
+          "a": "A21",
+          "w": 10
+         },
+         {
+          "a": "A24",
+          "w": 10
+         },
+         {
+          "a": "A28",
+          "w": 10
+         },
+         {
+          "a": "A23",
+          "w": 5
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A31",
+          "w": 5
+         },
+         {
+          "a": "A32",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 20
+         },
+         {
+          "a": "A28",
+          "w": 20
+         },
+         {
+          "a": "A29",
+          "w": 20
+         },
+         {
+          "a": "A30",
+          "w": 10
+         },
+         {
+          "a": "A34",
+          "w": 10
+         },
+         {
+          "a": "A40",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Under 6 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 30
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A27",
+          "w": 10
+         },
+         {
+          "a": "A28",
+          "w": 10
+         },
+         {
+          "a": "A29",
+          "w": 10
+         },
+         {
+          "a": "A32",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 30
+         },
+         {
+          "a": "A28",
+          "w": 20
+         },
+         {
+          "a": "A29",
+          "w": 20
+         },
+         {
+          "a": "A24",
+          "w": 10
+         },
+         {
+          "a": "A27",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A29",
+          "w": 40
+         },
+         {
+          "a": "A27",
+          "w": 20
+         },
+         {
+          "a": "A28",
+          "w": 20
+         },
+         {
+          "a": "A30",
+          "w": 7
+         },
+         {
+          "a": "A34",
+          "w": 7
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "p2a": {
+   "start": "Within 60 s of a 12760 move",
+   "ladder": [
+    {
+     "if": "You 10 m+ above him, within 15 m across?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Some weights below are multiplied: see the footnote."
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP ≤ 60%, the volcano not yet used, and 6 m+ away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "p": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "50 m+?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front or at his side",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 80
+         },
+         {
+          "a": "A26",
+          "w": 15
+         },
+         {
+          "a": "A33",
+          "w": 5
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "25–50 m?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front or at his side",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 80
+         },
+         {
+          "a": "A26",
+          "w": 10
+         },
+         {
+          "a": "A33",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "15–25 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 30
+         },
+         {
+          "a": "A33",
+          "w": 30
+         },
+         {
+          "a": "A23",
+          "w": 20
+         },
+         {
+          "a": "A26",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 60
+         },
+         {
+          "a": "A33",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 50
+         },
+         {
+          "a": "A30",
+          "w": 15
+         },
+         {
+          "a": "A34",
+          "w": 15
+         },
+         {
+          "a": "A40",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "6–15 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A23",
+          "w": 30
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A27",
+          "w": 20
+         },
+         {
+          "a": "A22",
+          "w": 15
+         },
+         {
+          "a": "A31",
+          "w": 5
+         },
+         {
+          "a": "A32",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 3
+         },
+         {
+          "a": "A30",
+          "w": 2
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 40
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A22",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 7
+         },
+         {
+          "a": "A34",
+          "w": 7
+         },
+         {
+          "a": "A31",
+          "w": 5
+         },
+         {
+          "a": "A32",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 30
+         },
+         {
+          "a": "A30",
+          "w": 20
+         },
+         {
+          "a": "A34",
+          "w": 20
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Under 6 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A24",
+          "w": 40
+         },
+         {
+          "a": "A27",
+          "w": 20
+         },
+         {
+          "a": "A32",
+          "w": 20
+         },
+         {
+          "a": "A30",
+          "w": 7
+         },
+         {
+          "a": "A34",
+          "w": 7
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 40
+         },
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A30",
+          "w": 15
+         },
+         {
+          "a": "A34",
+          "w": 15
+         },
+         {
+          "a": "A32",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 50
+         },
+         {
+          "a": "A30",
+          "w": 20
+         },
+         {
+          "a": "A34",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "p2b": {
+   "start": "Within 30 s of a 12761 move",
+   "ladder": [
+    {
+     "if": "You 10 m+ above him, within 15 m across?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Some weights below are multiplied: see the footnote."
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP ≤ 60%, the volcano not yet used, and 6 m+ away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "p": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "50 m+?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front or at his side",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 60
+         },
+         {
+          "a": "A20",
+          "w": 20
+         },
+         {
+          "a": "A26",
+          "w": 10
+         },
+         {
+          "a": "A33",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "25–50 m?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front or at his side",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 30
+         },
+         {
+          "a": "A25",
+          "w": 30
+         },
+         {
+          "a": "A28",
+          "w": 30
+         },
+         {
+          "a": "A26",
+          "w": 5
+         },
+         {
+          "a": "A33",
+          "w": 5
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "15–25 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 40
+         },
+         {
+          "a": "A28",
+          "w": 20
+         },
+         {
+          "a": "A33",
+          "w": 20
+         },
+         {
+          "a": "A26",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 50
+         },
+         {
+          "a": "A28",
+          "w": 30
+         },
+         {
+          "a": "A33",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "w": 60
+         },
+         {
+          "a": "A30",
+          "w": 10
+         },
+         {
+          "a": "A34",
+          "w": 10
+         },
+         {
+          "a": "A40",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "6–15 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 30
+         },
+         {
+          "a": "A28",
+          "w": 30
+         },
+         {
+          "a": "A21",
+          "w": 10
+         },
+         {
+          "a": "A22",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A31",
+          "w": 5
+         },
+         {
+          "a": "A32",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "w": 40
+         },
+         {
+          "a": "A20",
+          "w": 20
+         },
+         {
+          "a": "A21",
+          "w": 20
+         },
+         {
+          "a": "A22",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A31",
+          "w": 5
+         },
+         {
+          "a": "A32",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A29",
+          "w": 50
+         },
+         {
+          "a": "A28",
+          "w": 30
+         },
+         {
+          "a": "A40",
+          "w": 10
+         },
+         {
+          "a": "A30",
+          "w": 7
+         },
+         {
+          "a": "A34",
+          "w": 7
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Under 6 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 50
+         },
+         {
+          "a": "A28",
+          "w": 20
+         },
+         {
+          "a": "A29",
+          "w": 20
+         },
+         {
+          "a": "A32",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 3
+         },
+         {
+          "a": "A30",
+          "w": 2
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A29",
+          "w": 40
+         },
+         {
+          "a": "A21",
+          "w": 20
+         },
+         {
+          "a": "A28",
+          "w": 20
+         },
+         {
+          "a": "A30",
+          "w": 7
+         },
+         {
+          "a": "A34",
+          "w": 7
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "w": 40
+         },
+         {
+          "a": "A29",
+          "w": 40
+         },
+         {
+          "a": "A30",
+          "w": 7
+         },
+         {
+          "a": "A34",
+          "w": 7
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "p2ab": {
+   "start": "Within both",
+   "ladder": [
+    {
+     "if": "You 10 m+ above him, within 15 m across?*",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Some weights below are multiplied: see the footnote."
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP ≤ 60%, the volcano not yet used, and 6 m+ away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "p": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "50 m+?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front or at his side",
+       {
+        "pick": [
+         {
+          "a": "A26",
+          "w": 80
+         },
+         {
+          "a": "A33",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "25–50 m?",
+     "kids": [
+      [
+       "behind (150°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "in front or at his side",
+       {
+        "pick": [
+         {
+          "a": "A26",
+          "w": 60
+         },
+         {
+          "a": "A33",
+          "w": 40
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "15–25 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 50
+         },
+         {
+          "a": "A26",
+          "w": 40
+         },
+         {
+          "a": "A30",
+          "w": 5
+         },
+         {
+          "a": "A34",
+          "w": 5
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 60
+         },
+         {
+          "a": "A30",
+          "w": 14
+         },
+         {
+          "a": "A34",
+          "w": 14
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 30
+         },
+         {
+          "a": "A34",
+          "w": 30
+         },
+         {
+          "a": "A40",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "6–15 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 40
+         },
+         {
+          "a": "A31",
+          "w": 15
+         },
+         {
+          "a": "A32",
+          "w": 15
+         },
+         {
+          "a": "A30",
+          "w": 10
+         },
+         {
+          "a": "A34",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 30
+         },
+         {
+          "a": "A30",
+          "w": 16
+         },
+         {
+          "a": "A34",
+          "w": 16
+         },
+         {
+          "a": "A31",
+          "w": 10
+         },
+         {
+          "a": "A32",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 30
+         },
+         {
+          "a": "A30",
+          "w": 25
+         },
+         {
+          "a": "A34",
+          "w": 25
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Under 6 m?",
+     "kids": [
+      [
+       "in front (120°)",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 50
+         },
+         {
+          "a": "A30",
+          "w": 18
+         },
+         {
+          "a": "A34",
+          "w": 18
+         }
+        ]
+       }
+      ],
+      [
+       "at his side (to 130°)",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 40
+         },
+         {
+          "a": "A30",
+          "w": 23
+         },
+         {
+          "a": "A34",
+          "w": 23
+         }
+        ]
+       }
+      ],
+      [
+       "behind (the back 100°)",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 35
+         },
+         {
+          "a": "A34",
+          "w": 35
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "follow": {
+   "start": "An attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After the strike (A2)",
+      "kids": [
+       [
+        "3–23 m, in front (200°)",
+        {
+         "pick": [
+          {
+           "a": "a3002",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the two slashes (A3)",
+      "kids": [
+       [
+        "4–23 m, in front (200°)",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the leap back (A11)",
+      "kids": [
+       [
+        "6–30 m, in front (200°)",
+        {
+         "pick": [
+          {
+           "a": "a3015",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the flare-up (A9)",
+      "kids": [
+       [
+        "2 m+, in front (240°)",
+        {
+         "pick": [
+          {
+           "a": "a3009",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the strike (A22)",
+      "kids": [
+       [
+        "−2–10 m, in front (200°)",
+        {
+         "pick": [
+          {
+           "a": "a001_3003",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the heaviest strike (A24)",
+      "kids": [
+       [
+        "−10–2 m, on his right (120°)",
+        {
+         "pick": [
+          {
+           "a": "a001_3014",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the lunge (A33)",
+      "kids": [
+       [
+        "2–18 m, in front (200°)",
+        {
+         "pick": [
+          {
+           "a": "a001_3016",
+           "p": 100
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

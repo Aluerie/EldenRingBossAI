@@ -22,7 +22,7 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 4. - [x] Royal Knight Loretta and Loretta, Knight of the Haligtree (c3252)
 5. - [x] Elden Beast (on the Radagon page); Starscourge Radahn
 6. - [x] Godrick the Grafted (c4750); Red Wolf of Radagon; Rennala, Queen of the Full Moon
-7. - [ ] Draconic Tree Sentinel; Fire Giant; Rykard, Lord of Blasphemy
+7. - [x] Draconic Tree Sentinel; Fire Giant; Rykard, Lord of Blasphemy
 8. - [ ] Dragonlord Placidusax; Lichdragon Fortissax; Regal Ancestor Spirit
 9. - [ ] Beast Clergyman and Maliketh; Commander Niall; Valiant Gargoyles (c4770)
 10. - [ ] Sir Gideon Ofnir; Fia's Champions; Mimic Tear. All run the shared `029999_battle.lua` on `c0000`, which reads each NPC's move chances (`GetNPCActProb`) from a param: the extractor needs an option to name their NpcParam rows, and a way to read those chances and their equipment. Mimic Tear copies your equipment, so only how it chooses can be charted.
@@ -104,6 +104,21 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 - [ ] Find what a3010 looks like: no hits, no movement, and the follow-up the script waits for after it never comes.
 - [ ] Check in game that he never howls (a3018): nothing gives him 16904, 16940 or 16941.
 - [ ] Check in game whether a3005 and a3023 send their follow-up (5029) when the sword combo stops there.
+
+## 🛡️ Draconic Tree Sentinel
+
+- [ ] Find what a20000 to a20003 look like: a hit while 13703 is on (after a parry or a poise break) plays them, by the side it comes from.
+
+## ⛰️ Fire Giant
+
+- [ ] Check in game whether the flare-up (A9) within 20 m ever reaches a3020: the body roll's 5032 clears it from the queue.
+- [ ] Check in game how much of the bar is left when phase 2 starts, and what SpEffect 12780 does to phase 2's HP.
+
+## 💀 Rykard
+
+- [ ] Check in game that the great skull (a001_3033) cuts into his strikes at their 5032 once 11941 is on.
+- [ ] Find what a4100 and a4101 are: while their 11955 is on, the serpent at 1% HP doesn't go down.
+- [ ] Find what behaviours 1070 and 1071 do: SpEffects 11943 and 11948 trigger them from the serpent's body every 1 s and 2 s.
 
 ## 📊 Stats
 

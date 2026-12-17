@@ -9,8 +9,13 @@ from gamedata.msb import placements
 from gamedata.params import names
 
 BAR = "Display Boss Health Bar"
-# Models whose health bar names share no words: c2130 is both Margit and Morgott.
-OVERRIDES = {"c2130": "Margit and Morgott", "c4721": "Hoarah Loux", "c3181": "Red Wolf of Radagon"}
+# Models whose health bar names share no words (c2130 is both Margit and Morgott), or that have none (c3250).
+OVERRIDES = {
+    "c2130": "Margit and Morgott",
+    "c4721": "Hoarah Loux",
+    "c3181": "Red Wolf of Radagon",
+    "c3250": "Draconic Tree Sentinel",
+}
 
 
 @cache

@@ -21,12 +21,12 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - [[Starscourge Radahn|🌠 Starscourge Radahn]]
 - Red Wolf of Radagon
 - Rennala, Queen of the Full Moon
-- Draconic Tree Sentinel
+- [[Draconic Tree Sentinel|🛡️ Draconic Tree Sentinel]]
 - [[Godfrey#🌳 The Golden Shade, and Godfrey above 80% HP|🦁 Godfrey, First Elden Lord (Golden Shade)]]
 - [[Morgott|👑 Morgott, the Omen King]]
 - [[Godskin Noble|🧵 Godskin Noble (Volcano Manor)]]
-- Rykard, Lord of Blasphemy
-- Fire Giant
+- [[Rykard|💀 Rykard, Lord of Blasphemy]]
+- [[Fire Giant|⛰️ Fire Giant]]
 - [[Godskin Duo|👥 Godskin Duo]]
 - Dragonlord Placidusax
 - Beast Clergyman/Maliketh, the Black Blade

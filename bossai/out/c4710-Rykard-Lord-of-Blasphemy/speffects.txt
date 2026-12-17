@@ -1,0 +1,55 @@
+id	name
+31	Behavior - Counter Frames
+35
+50
+54
+1000
+3000	[Item] Full Heal
+3039
+5025
+5026
+5027
+5028
+5029
+5030
+5031
+5032
+5033
+5034
+5035
+5080
+5333	NPC: Damage Level Override
+5360	No Stag
+5851
+5855
+7120	Area Scaling - Tier 13 (Mountaintops)
+9910
+11900
+11901	Rykard Phase 2/3 - Animation Offset +1m
+11902	Rykard Phase 2/3 - Animation Offset +1m
+11920
+11932
+11935
+11936
+11937
+11938
+11940
+11941
+11942
+11943
+11945
+11946
+11947
+11948
+11950
+11951
+11952
+11953
+11955
+30050	NPC: Cure Sleep
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90400
+95000
+95010
