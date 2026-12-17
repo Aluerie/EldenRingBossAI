@@ -14,7 +14,20 @@ end
 out = {}; weights = {}; vars = {}; obs = {}; verbose = false
 local function add(s) out[#out+1] = s end
 function Common_Battle_Activate(ai, goal, p, acts) weights = {}; for i=1,100 do if p[i] and p[i] ~= 0 then weights[i]=p[i] end end; allacts = acts end
-function Approach_Act_Flex(ai, goal, stop) add("walk<"..string.format("%g", stop)) end
+-- common_func_plan.lua's Approach_Act_Flex, same rolls in the same order: it runs from alwaysRun on, or from runDist on
+-- by a chance in percent, and walks otherwise. It adds nothing when you are already within stop. The approach lasts
+-- at most walkLife or runLife seconds: "walk<5 3s".
+function Approach_Act_Flex(ai, goal, stop, runDist, alwaysRun, runPct, guardPct, walkLife, runLife)
+  local d = ai:GetDist(TARGET_ENE_0)
+  local roll = ai:GetRandam_Int(1, 100)
+  local walk = not (alwaysRun <= d or (runDist <= d and roll <= runPct))
+  ai:GetRandam_Int(1, 100)  -- whether he guards on the way
+  if stop <= d then
+    stop = stop + ai:GetStringIndexedNumber(walk and "AddDistWalk" or "AddDistRun")
+    local life = walk and (walkLife or 3) or (runLife or 8)
+    add((walk and "walk" or "run") .. "<" .. string.format("%g", stop) .. " " .. string.format("%g", life) .. "s")
+  end
+end
 -- common_func_plan.lua's cone check: angle (0 in front, 90 right, 270 left), its full width, and a distance range
 function InsideRange(ai, goal, angle, width, lo, hi)
   local d = ai:GetDist(TARGET_ENE_0)

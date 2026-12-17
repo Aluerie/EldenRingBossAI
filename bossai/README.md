@@ -46,7 +46,7 @@ It also writes the website's `cXXXX.names.json`, `cXXXX.hits.json` and `cXXXX.co
 
 - `ai:GetDist(TARGET_ENE_0)` is the distance to you, from the edge of his collision circle (NpcParam `hitRadius`) to the edge of yours, so it goes below 0 when you stand under a big boss. `IsInsideTargetCustom(TARGET_SELF, TARGET_ENE_0, AI_DIR_TYPE_F, 120, -1, 7)` is a cone in front of him, 120° wide in full, 7 m long.
 - `SetCoolTime(ai, goal, anim, seconds, weight, cooldownWeight)` replaces the weight while the animation is on cooldown: `1` is a soft cooldown (still in the roll at weight 1), `0` a hard one. A weight of 0 stays 0.
-- `Approach_Act_Flex` walks up to a distance before the attack for a limited time, or runs, by a chance in percent.
+- `Approach_Act_Flex` walks up to a distance before the attack, or runs, by a chance in percent. It adds nothing when you are already that close, and the approach lasts at most its `walkLife` or `runLife` seconds; the simulator shows both: `walk<5.6 2s`. What he does when that time runs out is not settled (see `TODO.md`).
 - `random < 40` is 39%: the roll is 1 to 100.
 - State lives in numbered slots (`SetNumber`), timers (`SetTimer`) and named slots (`SetStringIndexedNumber`).
 

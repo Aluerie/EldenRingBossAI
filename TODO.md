@@ -120,6 +120,10 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 - [ ] Find what a4100 and a4101 are: while their 11955 is on, the serpent at 1% HP doesn't go down.
 - [ ] Find what behaviours 1070 and 1071 do: SpEffects 11943 and 11948 trigger them from the serpent's body every 1 s and 2 s.
 
+## ⏱️ Engine
+
+- [ ] Check in game what happens when an approach runs out of time before he is in range: does he still attack, or pick again? `Approach_Act_Flex` gives it a time limit (2 s for Margit's walk), no boss script calls `SetLifeEndSuccess(true)`, and by ERAiAPI a goal fails when its time runs out. Margit is an easy test: walk away from him in phase 1.
+
 ## 📊 Stats
 
 - [ ] A stats box like Sekiro's, with NG+ scaling, instead of the hand-written table.
