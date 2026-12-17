@@ -323,16 +323,19 @@ SQUEEZE = [
     (r"ai:HasSpecialEffectId\(TARGET_SELF, (\d+)\) == false", r"!S\1"),
     (r"ai:HasSpecialEffectId\(TARGET_SELF, (\d+)\)( == true)?", r"S\1"),
     (r"ai:HasSpecialEffectId\(TARGET_ENE_0, (\d+)\)", r"YOU\1"),
+    (r"ai:GetSpecialEffectActivateInterruptType\(0\) == (\d+)", r"SIG==\1"),
+    (r"ai:GetSpecialEffectInactivateInterruptType\(0\) == (\d+)", r"OFF==\1"),
     (r"ai:IsInsideTarget(?:Custom)?\((?:TARGET_SELF, )?TARGET_ENE_0, AI_DIR_TYPE_(\w+), ", r"IN(\1, "),
     (r"ai:IsInterupt\(INTERUPT_(\w+)\)", r"INT_\1"),
     (r"ai:AddObserveSpecialEffectAttribute\(TARGET_SELF, (\d+)\)", r"obs+\1"),
     (r"ai:DeleteObserveSpecialEffectAttribute\(TARGET_SELF, (\d+)\)", r"obs-\1"),
-    (r"goal:AddSubGoal\(GOAL_COMMON_(\w+), goalLife, ", r"GO(\1, "),
+    (r"goal:AddSubGoal\(GOAL_COMMON_(\w+), [\w.]+, ", r"GO(\1, "),
     (r"probabilities\[(\d+)\] = ", r"A\1="),
 ]
 DROP = re.compile(
-    r"^\s*(end|)$|ClearSubGoal|local target = TARGET_ENE_0|f\d+_local\d+ = 0$|local goalLife(_\d+)? = |GetWellSpace|"
-    r"local distanceEnemy(_\d+)? = ai:GetDist\(TARGET_ENE_0\)|return true"
+    r"^\s*(end|)$|ClearSubGoal|DeleteObserve\(\d+\)|local target = TARGET_ENE_0|f\d+_local\d+ = 0$|"
+    r"local goalLife(_\d+)? = |GetWellSpace|local distanceEnemy(_\d+)? = ai:GetDist\(TARGET_ENE_0\)|return true|"
+    r"^\s*do$|^\s*if false then$"
 )
 
 
@@ -359,7 +362,8 @@ def squeeze(script: Path, first: int, last: int) -> None:
 @click.option("--out", type=click.Path(file_okay=False, path_type=Path), required=True, help="Folder for the images.")
 @click.option("--port", default=8123)
 def shots(pages: tuple[str, ...], out: Path, port: int) -> None:
-    """Build the site, serve it and screenshot every chart of PAGES (Messmer, Midra...), with the console's errors.
+    """Build the site, serve it and screenshot every chart of PAGES (messmer, godskin-duo...), with the console's
+    errors. A page is its URL path, the name of its folder in .site/.
 
     Needs Playwright and Edge: uv run --with playwright python -m bossai.tools shots ...
     """
@@ -391,18 +395,20 @@ def shots(pages: tuple[str, ...], out: Path, port: int) -> None:
                 ),
             )
             page.on("pageerror", lambda e: click.echo(f"  page error: {e}"))
-            for name in pages:
-                page.goto(f"http://127.0.0.1:{port}/{name}/")
+            for page_name in pages:
+                slug = page_name.strip("/")
+                page.goto(f"http://127.0.0.1:{port}/{slug}/")
                 page.wait_for_timeout(2500)
                 charts = page.query_selector_all(".bossai")
                 click.echo(
-                    f"{name}: {page.title()}, {len(charts)} charts,"
+                    f"{slug}: {page.title()}, {len(charts)} charts,"
                     f" overflow {page.evaluate('document.documentElement.scrollWidth - innerWidth')} px"
                 )
+                file = slug.replace("/", "_")
                 for i, c in enumerate(charts):
-                    c.screenshot(path=str(out / f"{name}{i}.png"))
+                    c.screenshot(path=str(out / f"{file}{i}.png"))
                 page.evaluate("scrollTo(0, 0)")
-                page.screenshot(path=str(out / f"{name}-top.png"))
+                page.screenshot(path=str(out / f"{file}-top.png"))
             browser.close()
     finally:
         server.terminate()
