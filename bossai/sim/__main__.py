@@ -1,6 +1,6 @@
 """Ask a battle script what it does: uv run --no-project --python 3.13 --with lupa --with click python -m bossai.sim
 
-SCRIPT is a cXXXX id (its script in bossai/out/) or a path to a decompiled *_battle.lua.
+SCRIPT is a cXXXX id (its script in bossai/out/), a script id (203000) or a path to a decompiled *_battle.lua.
 """
 
 import click
@@ -84,14 +84,15 @@ def weights(script: str, dists: str, runs: int, **kw) -> None:
 @click.option("--d", "dists", default="3,12", help="Distances to try, comma-separated.")
 @state
 def act_(script: str, acts: str, dists: str, runs: int, **kw) -> None:
-    """What each act queues (all of 1-60 by default), and the follow-up signals it switches on."""
+    """What each act queues (every registered one by default), and the follow-up signals it switches on."""
     sim, cfg = setup(script, runs, **kw)
-    for i in ints(acts) or range(1, 61):
+    registered = sim.registered(d=floats(dists)[0], **cfg)
+    for i in ints(acts) or sorted(registered):
+        if i not in registered:
+            click.echo(f"A{i}: not registered")
+            continue
         for d in floats(dists):
-            try:
-                out = sim.act(i, d=d, **cfg)
-            except Exception:
-                break  # no such act
+            out = sim.act(i, d=d, **cfg)
             seen = sorted(set().union(*sim.observed.values())) if sim.observed else []
             click.echo(f"A{i} at {d:g} m: {show(out)}" + (f"  observes {seen}" if seen else ""))
             report(sim)

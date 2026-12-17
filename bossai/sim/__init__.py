@@ -20,11 +20,11 @@ OUT = Path(__file__).parent.parent / "out"
 
 
 def find_script(chr_or_path: str) -> Path:
-    """A battle script by path, or the one in bossai/out/cXXXX-*/ (the first, if there are several)."""
+    """A battle script by path, by id (203000), or the one in bossai/out/cXXXX-*/ (the first, if there are several)."""
     path = Path(chr_or_path)
     if path.is_file():
         return path
-    found = sorted(OUT.glob(f"{chr_or_path}-*/*_battle.lua"))
+    found = sorted(OUT.glob(f"c*/{chr_or_path}_battle.lua")) or sorted(OUT.glob(f"{chr_or_path}-*/*_battle.lua"))
     if not found:
         raise FileNotFoundError(f"no battle script for {chr_or_path}: run python -m bossai {chr_or_path} first")
     return found[0]
@@ -67,6 +67,13 @@ class Sim:
         """The weights `Activate` hands to `Common_Battle_Activate`, after cooldowns."""
         self._go("activate", runs=1, **cfg)
         return dict(self.g.weights)
+
+    def registered(self, **cfg: Any) -> set[int]:
+        """The act numbers `Activate` registers, leaving out those registered with a function the script never
+        defines."""
+        self._go("activate", runs=1, **cfg)
+        acts = self.g.allacts
+        return {int(k) for k, v in acts.items() if v.f is not None} if acts else set()
 
     @property
     def undefined(self) -> set[str]:

@@ -38,7 +38,10 @@ M.GetDistXZ = M.GetDist; M.GetDistAtoB = M.GetDist
 -- group fights: thinkAttr_doAdmirer is on whenever a role is given
 function M.GetTeamOrder() return cfg.role or "ROLE_TYPE_None" end
 function M.GetExcelParam(_, k) if k == "AI_EXCEL_THINK_PARAM_TYPE__thinkAttr_doAdmirer" and cfg.role then return 1 end; return 0 end
-function M.GetDistYSigned() return 0 end
+function M.GetDistYSigned() return cfg.dy or 0 end
+M.GetDistY = M.GetDistYSigned
+function M.GetMovePointNumber() return cfg.mp or 0 end
+function M.GetRemainingAttackCoolTime() return 0 end
 function M.GetRandam_Int(_, a, b) return rint(a, b) end
 function M.GetRandam_Float(_, a, b) return a + (b - a) * u() end
 function M.GetHpRate() return cfg.hp or 1 end
@@ -57,6 +60,9 @@ function M.SetStringIndexedNumber(_, k, v) vars[k] = v end
 function M.SetTimer(_, i, v) if verbose then add("[timer"..i.."="..v.."]") end end
 function M.AddObserveSpecialEffectAttribute(_, t, i) if t == "TARGET_SELF" then obs[i] = true end end
 function M.Replaning() add("REPLAN") end
+M.Replanning = M.Replaning
+function M.DeleteObserveSpecialEffectAttribute(_, t, i) if t == "TARGET_SELF" then obs[i] = nil end end
+function M.DeleteObserve() end
 function M.GetMapHitRadius() return cfg.r or 0.4 end
 for _, k in ipairs{"GetExistMeshOnLineDistEx","GetExistMeshOnLineDistSpecifyAngleEx","GetExistMeshOnLineDistSpecifyAngle"} do M[k] = function() return 99 end end
 function M.IsExistMeshOnLine() return true end  -- open ground all round, like the distances above
@@ -70,6 +76,8 @@ function M.CheckDoesExistPath() return true end
 function M.IsLookToTarget() return true end
 unknown = {}
 ai = setmetatable({}, {__index = function(t, k) if M[k] then return M[k] end; unknown[k] = true; return function() return false end end})
+-- What AddSubGoal returns: chained setters (TimingSetNumber, SetTargetRange) change nothing counted.
+local subgoal = setmetatable({}, {__index = function() return function(self) return self end end})
 local dirs = {"F","B","L","R"}
 goal = setmetatable({}, {__index = function(t, k)
   if k == "AddSubGoal" then return function(_, kind, ...)
@@ -78,6 +86,7 @@ goal = setmetatable({}, {__index = function(t, k)
     elseif (string.find(kind, "Attack") or string.find(kind, "Combo") or string.find(kind, "Guard")) and type(a[2]) == "number" then
       add("a" .. a[2] .. ((verbose and type(a[4])=="number") and ("(<=" .. string.format("%g", a[4]) .. ")") or ""))
     else add(kind .. (verbose and "(" .. tostring(a[1]) .. "," .. tostring(a[2]) .. "," .. tostring(a[3]) .. ")" or "")) end
+    return subgoal
   end end
   return function() return 0 end end})
 setmetatable(_G, {__index = function(t, k)
