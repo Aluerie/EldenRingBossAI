@@ -67,7 +67,7 @@
    "n": "Long dive",
    "m": "a3015",
    "cd": "30 s",
-   "d": "He leaps and crosses 25 m. A very heavy hit, half of it magic, and a magic shockwave."
+   "d": "He leaps and crosses 25 m. A very heavy hit and a magic shockwave."
   },
   "A11": {
    "n": "Backing cut",
@@ -88,7 +88,7 @@
    "n": "Gravity pull and boulders",
    "m": "a3017 → a3028",
    "cd": "50 s, hard",
-   "d": "A stab, a blast around him, and a few seconds later eight heavy boulders, half of each magic. In phase 2 a3028 always follows."
+   "d": "A stab, a blast around him, and a few seconds later eight heavy boulders. In phase 2 a3028 always follows."
   },
   "A14": {
    "n": "Light explosion",
@@ -134,7 +134,7 @@
    "t": [
     "p2"
    ],
-   "d": "Four clones rush through one after another (holy), then he crosses 50 m himself. In phase 2 a burst of holy light follows."
+   "d": "Four clones rush through one after another, then he crosses 50 m himself. In phase 2 a burst of holy light follows."
   },
   "A19": {
    "n": "Three clones, then him",
@@ -143,7 +143,7 @@
    "t": [
     "p2"
    ],
-   "d": "Three clones at almost the same moment (holy), then he crosses 48 m himself. In phase 2 pillars of holy light follow the blade."
+   "d": "Three clones at almost the same moment, then he crosses 48 m himself. In phase 2 pillars of holy light follow the blade."
   },
   "A20": {
    "n": "Flying combo",
@@ -268,7 +268,7 @@
   "a3015": {
    "n": "Long dive",
    "m": "a3015",
-   "d": "A very heavy hit, half of it magic, and a magic shockwave."
+   "d": "A very heavy hit and a magic shockwave."
   },
   "a3016": {
    "n": "Gravity stab",
@@ -311,7 +311,7 @@
    "t": [
     "p2"
    ],
-   "d": "Four clones (holy), then he crosses 47 m into two heavy slams with shockwaves and bursts of light."
+   "d": "Four clones, then he crosses 47 m into two heavy slams with shockwaves and bursts of light."
   },
   "a3030": {
    "n": "Clones, then a gravity stab",
@@ -319,7 +319,7 @@
    "t": [
     "p2"
    ],
-   "d": "Four clones (holy), then he crosses 49 m into a very heavy stab with three magic bursts."
+   "d": "Four clones, then he crosses 49 m into a very heavy stab with three magic bursts."
   },
   "a3031": {
    "n": "Four clones, then him",
@@ -327,7 +327,7 @@
    "t": [
     "p2"
    ],
-   "d": "Four clones (holy), then he crosses 50 m himself."
+   "d": "Four clones, then he crosses 50 m himself."
   },
   "a3032": {
    "n": "Three clones, then him",
@@ -335,7 +335,7 @@
    "t": [
     "p2"
    ],
-   "d": "Three clones (holy), then he crosses 48 m himself."
+   "d": "Three clones, then he crosses 48 m himself."
   },
   "walk": {
    "n": "Walk up",

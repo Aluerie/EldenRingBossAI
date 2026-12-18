@@ -30,7 +30,7 @@
    "n": "Holy slam",
    "m": "a3009 → follow-up",
    "cd": "10 s",
-   "d": "Walks to about 5 m, for at most 3 s. A slam, half of it holy, and a shockwave of light."
+   "d": "Walks to about 5 m, for at most 3 s. A slam and a shockwave of light."
   },
   "A5": {
    "n": "Far swing",
@@ -69,7 +69,7 @@
    "n": "Slam with waves",
    "m": "a3019",
    "cd": "10 s",
-   "d": "A slam, half of it holy, and two waves of light."
+   "d": "A slam and two waves of light."
   },
   "A14": {
    "n": "Leaping slam",
@@ -81,7 +81,7 @@
    "n": "Planted spear",
    "m": "a3022",
    "cd": "10 s",
-   "d": "Walks to 2 m, for at most 3 s. A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
+   "d": "Walks to 2 m, for at most 3 s. A spear of holy light driven into the ground, a burst, and the spot bursts again a moment later, weaker."
   },
   "A16": {
    "n": "Three shatters",
@@ -99,7 +99,7 @@
    "n": "Small spears",
    "m": "a3020 → follow-up",
    "cd": "10 s, but only after a3024",
-   "d": "Small spears of light (holy), one and then a spread of up to four."
+   "d": "Small spears of holy light, one and then a spread of up to four."
   },
   "A19": {
    "n": "Flying spears",
@@ -117,7 +117,7 @@
    "t": [
     "p2"
    ],
-   "d": "A slam, half of it holy, then light spreads over the ground. Only plays if you are to his right."
+   "d": "A slam, then light spreads over the ground. Only plays if you are to his right."
   },
   "A21": {
    "n": "Ground of light, left",
@@ -126,7 +126,7 @@
    "t": [
     "p2"
    ],
-   "d": "A slam, half of it holy, then light spreads over the ground. Only plays if you are to his left."
+   "d": "A slam, then light spreads over the ground. Only plays if you are to his left."
   },
   "A22": {
    "n": "Spear throw, right",
@@ -143,7 +143,7 @@
    "t": [
     "p2"
    ],
-   "d": "The warp itself hits (holy). He attacks as he appears if you are within 5 m."
+   "d": "The warp itself hits. He attacks as he appears if you are within 5 m."
   },
   "A24": {
    "n": "Warp away",
@@ -151,7 +151,7 @@
    "t": [
     "p2"
    ],
-   "d": "The warp itself hits (holy)."
+   "d": "The warp itself hits."
   },
   "A30": {
    "n": "Walk up",
@@ -185,12 +185,12 @@
   "a3002": {
    "n": "Slam",
    "m": "a3002",
-   "d": "A slam and a shockwave; from phase 2 on harder, half of it holy."
+   "d": "A slam and a shockwave; from phase 2 on harder."
   },
   "a3003": {
    "n": "Delayed slam",
    "m": "a3003",
-   "d": "A delayed slam and a shockwave; from phase 2 on harder, half of it holy."
+   "d": "A delayed slam and a shockwave; from phase 2 on harder."
   },
   "a3005": {
    "n": "Follow-up swing",
@@ -200,22 +200,22 @@
   "a3006": {
    "n": "Holy slam finisher",
    "m": "a3006",
-   "d": "A slam, half of it holy, and a blast."
+   "d": "A slam and a blast."
   },
   "a3008": {
    "n": "Slam after the heavy swing",
    "m": "a3008",
-   "d": "A slam and a shockwave; from phase 2 on harder, half of it holy."
+   "d": "A slam and a shockwave; from phase 2 on harder."
   },
   "a3009": {
    "n": "Holy slam",
    "m": "a3009",
-   "d": "A slam, half of it holy, and a shockwave of light."
+   "d": "A slam and a shockwave of light."
   },
   "a3010": {
    "n": "Slam with a ground wave",
    "m": "a3010",
-   "d": "A slam, half of it holy, then light runs along the ground."
+   "d": "A slam, then light runs along the ground."
   },
   "a3014": {
    "n": "Leaping grab",
@@ -259,17 +259,17 @@
   "a3022": {
    "n": "Planted spear",
    "m": "a3022",
-   "d": "A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
+   "d": "A spear of holy light driven into the ground, a burst, and the spot bursts again a moment later, weaker."
   },
   "a3024": {
    "n": "Small spears",
    "m": "a3024",
-   "d": "Small spears of light (holy), one and then a spread of up to four."
+   "d": "Small spears of holy light, one and then a spread of up to four."
   },
   "a3025": {
    "n": "More small spears",
    "m": "a3025",
-   "d": "Small spears of light (holy), one and then a spread of up to four."
+   "d": "Small spears of holy light, one and then a spread of up to four."
   },
   "a3026": {
    "n": "Fast strike",
@@ -290,7 +290,7 @@
    "t": [
     "p2"
    ],
-   "d": "A slam, half of it holy, then light spreads over the ground."
+   "d": "A slam, then light spreads over the ground."
   },
   "a3029": {
    "n": "Ground of light, left",
@@ -298,7 +298,7 @@
    "t": [
     "p2"
    ],
-   "d": "A slam, half of it holy, then light spreads over the ground."
+   "d": "A slam, then light spreads over the ground."
   },
   "a3030": {
    "n": "Spear throw, right",
@@ -324,7 +324,7 @@
   "a3034": {
    "n": "Planted spear after a parry",
    "m": "a3034",
-   "d": "A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
+   "d": "A spear of holy light driven into the ground, a burst, and the spot bursts again a moment later, weaker."
   },
   "a3035": {
    "n": "Second spear throw",
@@ -337,7 +337,7 @@
    "t": [
     "p3"
    ],
-   "d": "A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
+   "d": "A spear of holy light driven into the ground, a burst, and the spot bursts again a moment later, weaker."
   },
   "a20001": {
    "n": "Warp in",
@@ -345,7 +345,7 @@
    "t": [
     "p2"
    ],
-   "d": "The warp itself hits (holy)."
+   "d": "The warp itself hits."
   },
   "a20006": {
    "n": "Warp away",
@@ -353,7 +353,7 @@
    "t": [
     "p2"
    ],
-   "d": "The warp itself hits (holy)."
+   "d": "The warp itself hits."
   },
   "a20003": {
    "n": "Swing out of the warp",
@@ -369,7 +369,7 @@
    "t": [
     "p2"
    ],
-   "d": "A slam, half of it holy, and a shockwave. Goes on like the slam (a3002)."
+   "d": "A slam and a shockwave. Goes on like the slam (a3002)."
   },
   "a20005": {
    "n": "Planted spear out of the warp",
@@ -377,7 +377,7 @@
    "t": [
     "p2"
    ],
-   "d": "A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
+   "d": "A spear of holy light driven into the ground, a burst, and the spot bursts again a moment later, weaker."
   }
  },
  "charts": {

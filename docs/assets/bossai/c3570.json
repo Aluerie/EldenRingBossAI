@@ -49,7 +49,7 @@
    "n": "Tail swipe",
    "m": "a3007 / a3008",
    "cd": "10 s",
-   "d": "a3007 if you are on his right half, a3008 on his left. A swipe of his tail behind him (strike)."
+   "d": "a3007 if you are on his right half, a3008 on his left. A swipe of his tail behind him."
   },
   "A9": {
    "n": "Two slams",
@@ -82,7 +82,7 @@
    "t": [
     "p2"
    ],
-   "d": "A slam (strike), then he rolls 16 m: three hits (strike). As the roll begins SpEffect 15517 starts the roll proper: for 9 s his next actions roll on (A23), then he ends it (A24)."
+   "d": "A slam, then he rolls 16 m: three hits. As the roll begins SpEffect 15517 starts the roll proper: for 9 s his next actions roll on (A23), then he ends it (A24)."
   },
   "A13": {
    "n": "Fire pillars",
@@ -121,7 +121,7 @@
    "n": "Slap",
    "m": "a3035",
    "cd": "10 s; also after a3037",
-   "d": "A slap (strike)."
+   "d": "A slap."
   },
   "A19": {
    "n": "Belly bump",
@@ -156,7 +156,7 @@
    "t": [
     "p2"
    ],
-   "d": "Picked while SpEffects 15517 and 15518 are on him, 9 s from the roll's start. Rolls 20.7 m in 1.5 s: four hits (strike)."
+   "d": "Picked while SpEffects 15517 and 15518 are on him, 9 s from the roll's start. Rolls 20.7 m in 1.5 s: four hits."
   },
   "A24": {
    "n": "End of the roll",
@@ -164,7 +164,7 @@
    "t": [
     "p2"
    ],
-   "d": "Picked in the last 1.5 s of SpEffect 15517. Rolls on 12.6 m and stops: two hits (strike). It also cuts into the roll at once when you are getting up, knocked down or thrown (SpEffect 90) within 5 m in front of him (150°)."
+   "d": "Picked in the last 1.5 s of SpEffect 15517. Rolls on 12.6 m and stops: two hits. It also cuts into the roll at once when you are getting up, knocked down or thrown (SpEffect 90) within 5 m in front of him (150°)."
   },
   "A30": {
    "n": "Strafe",
@@ -260,7 +260,7 @@
   "a3020": {
    "n": "Roll",
    "m": "a3020",
-   "d": "A slam (strike), then a 16 m roll: three hits (strike). It starts the roll proper (SpEffect 15517), as A12 does."
+   "d": "A slam, then a 16 m roll: three hits. It starts the roll proper (SpEffect 15517), as A12 does."
   },
   "a3027": {
    "n": "Fireball",
@@ -285,7 +285,7 @@
   "a3035": {
    "n": "Slap",
    "m": "a3035",
-   "d": "A slap (strike)."
+   "d": "A slap."
   },
   "a3036": {
    "n": "Two backstepping thrusts",

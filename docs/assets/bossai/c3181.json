@@ -43,7 +43,7 @@
    "n": "Glintblade dash",
    "m": "a3015 / a3016 → follow-up",
    "cd": "10–15 s",
-   "d": "No approach. a3015 if you are ahead to his left, a3016 ahead to his right, either one otherwise. Dashes 17 m sideways and fires three glintblades (magic)."
+   "d": "No approach. a3015 if you are ahead to his left, a3016 ahead to his right, either one otherwise. Dashes 17 m sideways and fires three glintblades."
   },
   "A7": {
    "n": "Comet",
@@ -52,7 +52,7 @@
    "t": [
     "hp"
    ],
-   "d": "Runs to 30 m, for at most 3 s. Moves 14 m forward and fires a comet (magic). Only from follow-ups, at 70% HP or less."
+   "d": "Runs to 30 m, for at most 3 s. Moves 14 m forward and fires a comet. Only from follow-ups, at 70% HP or less."
   },
   "A9": {
    "n": "Two dashes and a high jump",
@@ -110,7 +110,7 @@
    "m": "a6002 / a6003 → follow-up",
    "cd": "8–13 s",
    "mv": 1,
-   "d": "a6003 if you are on his left half, a6002 on his right. Leaps 8 m sideways and fires a glintblade (magic)."
+   "d": "a6003 if you are on his left half, a6002 on his right. Leaps 8 m sideways and fires a glintblade."
   },
   "A27": {
    "n": "Leap forward",

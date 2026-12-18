@@ -13,7 +13,7 @@
    "n": "Blood bullet",
    "m": "a3001",
    "cd": "1 for 8 s after a3017; otherwise A6's weight",
-   "d": "Approaches to 18.7 m for at most 1 s, running from 21.7 m away (runs in phase 2 at any distance). Throws a ball of blood (fire), leaving a small burning pool. Its weight is always the weight of A6 (the leaping slash), cooldown included: the script's cooldown lines overwrite it, so its own weights and its 15 s cooldown never count, and it stays in phase 2, where the script meant to take it out."
+   "d": "Approaches to 18.7 m for at most 1 s, running from 21.7 m away (runs in phase 2 at any distance). Throws a ball of blood, leaving a small burning pool. Its weight is always the weight of A6 (the leaping slash), cooldown included: the script's cooldown lines overwrite it, so its own weights and its 15 s cooldown never count, and it stays in phase 2, where the script meant to take it out."
   },
   "A4": {
    "n": "Quick slash",
@@ -37,7 +37,7 @@
    "n": "Body slam and thrust",
    "m": "a3009 → a3025",
    "cd": "15 s",
-   "d": "Approaches to 7.2 m for at most 1 s, running from 17.2 m away (runs in phase 2 at any distance). A body slam (strike) and a thrust, covering 7 m. Phase 1 ends there. In phase 2 (a001_3009) the thrust is harder, with a burst of fire, and a slash (a001_3025, with a burst of fire) follows if the thrust hit or you are within 13.2 m in front of him; the 7.2 m check is phase 1's, where nothing follows."
+   "d": "Approaches to 7.2 m for at most 1 s, running from 17.2 m away (runs in phase 2 at any distance). A body slam and a thrust, covering 7 m. Phase 1 ends there. In phase 2 (a001_3009) the thrust is harder, with a burst of fire, and a slash (a001_3025, with a burst of fire) follows if the thrust hit or you are within 13.2 m in front of him; the 7.2 m check is phase 1's, where nothing follows."
   },
   "A8": {
    "n": "Leaping slam",
@@ -55,7 +55,7 @@
    "t": [
     "p2"
    ],
-   "d": "Leaps 13.6 m back and throws a ball of blood (fire), leaving a burning pool. Within 30 m the long rush (a3034) comes after it."
+   "d": "Leaps 13.6 m back and throws a ball of blood, leaving a burning pool. Within 30 m the long rush (a3034) comes after it."
   },
   "A10": {
    "n": "Hand explosion",
@@ -82,7 +82,7 @@
    "n": "Blood pool",
    "m": "a3016",
    "cd": "hard 15 s, also after a3017",
-   "d": "Where he stands, spills blood (fire), 3.5 m around him, then a burning pool for 2.5 s."
+   "d": "Where he stands, spills blood, 3.5 m around him, then a burning pool for 2.5 s."
   },
   "A16": {
    "n": "Charging thrust",
@@ -142,7 +142,7 @@
   "a3001": {
    "n": "Blood bullet",
    "m": "a3001",
-   "d": "A ball of blood (fire), leaving a small burning pool."
+   "d": "A ball of blood, leaving a small burning pool."
   },
   "a3008": {
    "n": "Leaping slash",
@@ -152,7 +152,7 @@
   "a3009": {
    "n": "Body slam and thrust",
    "m": "a3009",
-   "d": "A body slam (strike) and a thrust, covering 7 m. It plays once the hand explosion ends."
+   "d": "A body slam and a thrust, covering 7 m. It plays once the hand explosion ends."
   },
   "a3011": {
    "n": "Hand explosion",
@@ -172,17 +172,17 @@
   "a3014": {
    "n": "Blood launch",
    "m": "a3014",
-   "d": "Stepping 3.7 m in, flings blood forward (fire), leaving a small burning pool."
+   "d": "Stepping 3.7 m in, flings blood forward, leaving a small burning pool."
   },
   "a3015": {
    "n": "Blood launch, close",
    "m": "a3015",
-   "d": "Stepping 2.4 m in, flings blood forward (fire), leaving a small burning pool."
+   "d": "Stepping 2.4 m in, flings blood forward, leaving a small burning pool."
   },
   "a3017": {
    "n": "Blood pool, stepping in",
    "m": "a3017 → follow-up",
-   "d": "Steps 2 m in and spills blood (fire), 3.5 m around him, then a burning pool for 2.5 s."
+   "d": "Steps 2 m in and spills blood, 3.5 m around him, then a burning pool for 2.5 s."
   },
   "a3020": {
    "n": "Charging thrust",
@@ -192,7 +192,7 @@
   "a3022": {
    "n": "Leap back, blood bullet",
    "m": "a3022 → a3034",
-   "d": "Leaps 12 m back and throws a ball of blood (fire), leaving a burning pool. Within 30 m the long rush (a3034) comes after it."
+   "d": "Leaps 12 m back and throws a ball of blood, leaving a burning pool. Within 30 m the long rush (a3034) comes after it."
   },
   "a3024": {
    "n": "Two thrusts",
@@ -222,7 +222,7 @@
   "a3031": {
    "n": "Body charge",
    "m": "a3031 → follow-up",
-   "d": "Charges 17.6 m: a body slam (strike), four quick light hits, then a heavier one, leaving fire along the way."
+   "d": "Charges 17.6 m: a body slam, four quick light hits, then a heavier one, leaving fire along the way."
   },
   "a3034": {
    "n": "Long rush",

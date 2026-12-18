@@ -66,7 +66,7 @@
    "t": [
     "p2"
    ],
-   "d": "A slam, half of it magic, and five orbs, one big and four small. Picked on its own, nothing follows it."
+   "d": "A slam and five orbs, one big and four small. Picked on its own, nothing follows it."
   },
   "A10": {
    "n": "Gravity stomp",
@@ -74,7 +74,7 @@
    "t": [
     "hp"
    ],
-   "d": "A stomp, half of it magic, and two magic shockwaves. Starts phase 2: every sword attack after it uses its phase 2 version."
+   "d": "A stomp and two magic shockwaves. Starts phase 2: every sword attack after it uses its phase 2 version."
   },
   "A11": {
    "n": "Sword dance",
@@ -114,7 +114,7 @@
    "t": [
     "p2"
    ],
-   "d": "Pulls you in from every side (magic), then a slam if you are within 20 m in front."
+   "d": "Pulls you in from every side, then a slam if you are within 20 m in front."
   },
   "A16": {
    "n": "Whirling charge",
@@ -147,7 +147,7 @@
    "n": "Fast bolt",
    "m": "a3102",
    "cd": "5 s",
-   "d": "One bolt, half of it magic."
+   "d": "One bolt."
   },
   "A30": {
    "n": "Walk up",
@@ -284,7 +284,7 @@
   "a3025": {
    "n": "Slam with orbs",
    "m": "a3025 → follow-up",
-   "d": "A slam, half of it magic, and five orbs, one big and four small."
+   "d": "A slam and five orbs, one big and four small."
   },
   "a3026": {
    "n": "Lift-off",
@@ -321,7 +321,7 @@
   "a20012": {
    "n": "Gravity pull",
    "m": "a20012 → follow-up",
-   "d": "Pulls you in from every side (magic)."
+   "d": "Pulls you in from every side."
   },
   "a20013": {
    "n": "Gravity slam",

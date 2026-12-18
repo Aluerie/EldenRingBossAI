@@ -118,7 +118,7 @@
    "t": [
     "hp"
    ],
-   "d": "No attack. Puts lightning on his weapon: SpEffect 5401 moves him onto animation group a001, whose weapon attacks add lightning damage. It also puts on 13708 for good (phase 2), 13700 (the lightning tables) and 13701, which turns into 13702 after 35 s."
+   "d": "No attack. Puts lightning on his weapon: SpEffect 5401 moves him onto animation group a001, whose weapon attacks carry lightning. It also puts on 13708 for good (phase 2), 13700 (the lightning tables) and 13701, which turns into 13702 after 35 s."
   },
   "A19": {
    "n": "Lightning slam",

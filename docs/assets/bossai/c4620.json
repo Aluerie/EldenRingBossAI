@@ -18,41 +18,41 @@
    "n": "Hand slam",
    "m": "a3001",
    "cd": "hard 15–25 s",
-   "d": "Comes to 2.5 m, for at most 1.5 s. A hand slam, half of it magic, then three pulses of gravity (magic)."
+   "d": "Comes to 2.5 m, for at most 1.5 s. A hand slam, then three pulses of gravity."
   },
   "A3": {
    "n": "Hand slam, other hand",
    "m": "a3002",
    "cd": "hard 15–25 s",
-   "d": "A slam of the other hand, half of it magic, then three pulses of gravity (magic)."
+   "d": "A slam of the other hand, then three pulses of gravity."
   },
   "A4": {
    "n": "Two-hand slam",
    "m": "a3024",
    "cd": "hard 20–30 s",
-   "d": "Comes to 6 m, for at most 1.5 s. A slam of both hands, half of it magic, then four pulses of gravity (magic)."
+   "d": "Comes to 6 m, for at most 1.5 s. A slam of both hands, then four pulses of gravity."
   },
   "A5": {
    "n": "Hand swipe → follow-up",
    "m": "a3004 → a3009 / a3006",
-   "d": "A hand swipe, half of it magic, that leaves stars that burst (magic)."
+   "d": "A hand swipe that leaves stars that burst."
   },
   "A6": {
    "n": "Swipes with both hands",
    "m": "a3005 → a3006",
-   "d": "Two swipes, half of each magic, that leave stars that burst (magic)."
+   "d": "Two swipes that leave stars that burst."
   },
   "A9": {
    "n": "Swipe → slam",
    "m": "a3014 → a3023",
    "cd": "hard 10–20 s",
-   "d": "A swipe, half of it magic, that leaves stars that burst (magic)."
+   "d": "A swipe that leaves stars that burst."
   },
   "A10": {
    "n": "Hand swipe",
    "m": "a3019",
    "cd": "hard 10–20 s",
-   "d": "A hand swipe, half of it magic, that leaves stars that burst (magic)."
+   "d": "A hand swipe that leaves stars that burst."
   },
   "A11": {
    "n": "Meteors",
@@ -73,7 +73,7 @@
    "n": "Far swipe",
    "m": "a3026",
    "cd": "hard 15–20 s",
-   "d": "Comes to 30 m, for at most 1.5 s. A swipe, half of it magic, that leaves stars that burst (magic)."
+   "d": "Comes to 30 m, for at most 1.5 s. A swipe that leaves stars that burst."
   },
   "A15": {
    "n": "Pincer bite",
@@ -158,17 +158,17 @@
   "a3004": {
    "n": "Hand swipe",
    "m": "a3004",
-   "d": "A hand swipe, half of it magic, that leaves stars that burst (magic)."
+   "d": "A hand swipe that leaves stars that burst."
   },
   "a3005": {
    "n": "Swipes with both hands",
    "m": "a3005",
-   "d": "Two swipes, half of each magic."
+   "d": "Two swipes."
   },
   "a3006": {
    "n": "Double swipe",
    "m": "a3006",
-   "d": "Both hands at once, half of it magic, leaving stars that burst (magic)."
+   "d": "Both hands at once, leaving stars that burst."
   },
   "a3008": {
    "n": "Pincer bite",
@@ -178,7 +178,7 @@
   "a3009": {
    "n": "Quick double swipe",
    "m": "a3009",
-   "d": "Replaces the end of the swipe. Both hands at once, half of it magic, leaving stars that burst (magic)."
+   "d": "Replaces the end of the swipe. Both hands at once, leaving stars that burst."
   },
   "a3010": {
    "n": "Three stinger stabs",
@@ -220,27 +220,27 @@
    "t": [
     "grab"
    ],
-   "d": "A hit as the hand closes, half of it magic, then a heavy throw. Afterwards he teleports far away."
+   "d": "A hit as the hand closes, then a heavy throw. Afterwards he teleports far away."
   },
   "a3023": {
    "n": "Slam after the swipe",
    "m": "a3023",
-   "d": "A slam after the swipe, half of it magic, leaving stars that burst (magic)."
+   "d": "A slam after the swipe, leaving stars that burst."
   },
   "a3024": {
    "n": "Two-hand slam",
    "m": "a3024",
-   "d": "A slam of both hands, half of it magic, then four pulses of gravity (magic)."
+   "d": "A slam of both hands, then four pulses of gravity."
   },
   "a3025": {
    "n": "Very far swipe",
    "m": "a3025",
-   "d": "A very far swipe, half of it magic, leaving stars that burst (magic)."
+   "d": "A very far swipe, leaving stars that burst."
   },
   "a3026": {
    "n": "Far swipe",
    "m": "a3026",
-   "d": "A far swipe, half of it magic, leaving stars that burst (magic)."
+   "d": "A far swipe, leaving stars that burst."
   },
   "a3027": {
    "n": "Second tail slam",
