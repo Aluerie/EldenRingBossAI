@@ -1,9 +1,10 @@
 /* Boss stats tables.
    A page places <div class="bossai-stats" data-chr="c2130" data-rows="21300014 21300033" data-labels="Stormveil
    Castle|Capital Outskirts"></div> (data-rows: which NpcParam rows, in order, default those with a health bar;
-   data-labels: a heading for each). This script loads assets/bossai/cXXXX.stats.json, written by
-   `python -m bossai.stats`, and draws one box per fight: HP, poise, damage, defence and status resistances from NG to
-   NG+7, alone or with 1 to 3 summons, and for DLC bosses with or without the DLC beaten. */
+   data-labels: a column heading for each). This script loads assets/bossai/cXXXX.stats.json, written by
+   `python -m bossai.stats`, and draws one table: a row for each stat, a column for each fight. Buttons pick the
+   playthrough (NG to NG+7); fights with NPC summon signs get summon buttons, and Shadow of the Erdtree bosses a box
+   for the NG+ bonus once the DLC has been beaten. */
 (() => {
   const BASE = new URL(".", document.currentScript.src).href;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
@@ -11,69 +12,99 @@
   const CYCLES = ["NG", "NG+1", "NG+2", "NG+3", "NG+4", "NG+5", "NG+6", "NG+7"];
   const SUMMONS = ["Alone", "1 summon", "2 summons", "3 summons"];
   const STATUSES = ["Poison", "Scarlet rot", "Blood loss", "Frostbite", "Sleep", "Madness", "Death blight"];
+  const PHYSICAL = ["Standard", "Slash", "Strike", "Pierce"];
   const lower = s => s.charAt(0).toLowerCase() + s.slice(1);
-  const list = xs => xs.map((x, i) => i ? lower(x) : x).join(", ");
+  const upper = s => s.charAt(0).toUpperCase() + s.slice(1);
   const pct = x => `${x > 1 ? "+" : "−"}${Math.round(Math.abs(x - 1) * 100)}%`;
+  // "a, b and c"
+  const and = xs => xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}` : xs.join("");
+  // The game's icon in front of a status or damage type (eldenring.css; Standard damage has the physical icon).
+  const slug = s => s.toLowerCase().replace(/ /g, "-");
+  const status = (s, text = s) => `<span class="er-status er-${slug(s)}">${esc(text)}</span>`;
+  const damage = (type, text = type) => `<span class="er-damage er-${type === "Standard" ? "physical" : slug(type)}">${esc(text)}</span>`;
+  // The first word of a cell keeps its capital, inside its icon span.
+  const capital = html => html.replace(/^((?:<[^>]+>)*)(.)/, (_, tags, c) => tags + c.toUpperCase());
 
-  function table(v, f) {
-    const rows = [
-      ["HP", v.hp.map(num)],
-      ["Poise", v.poise.map(p => p === null ? "–" : Number.isInteger(p) ? num(p) : p.toFixed(1))],
-      ["Damage ×", v.damage.map(x => x.toFixed(2))],
-      ["Defence", v.defence.map(num)],
+  // Damage types grouped by the share they take: "Holy (−40%), magic and lightning (−20%), physical (−10%)".
+  // The four physical types together are "physical".
+  function cutText(cuts, keep) {
+    const by = {};
+    for (const [type, x] of Object.entries(cuts)) if (keep(x)) (by[x] ||= []).push(type);
+    const parts = Object.entries(by).sort(([a], [b]) => Math.abs(b - 1) - Math.abs(a - 1)).map(([x, types]) => {
+      const names = PHYSICAL.every(t => types.includes(t))
+        ? [damage("Standard", "physical"), ...types.filter(t => !PHYSICAL.includes(t)).map(t => damage(t, lower(t)))]
+        : types.map(t => damage(t, lower(t)));
+      return +x === 1 ? and(names) : `${and(names)} (${pct(+x)})`;
+    });
+    return parts.length ? capital(parts.join(", ")) : "";
+  }
+
+  function immuneText(immune) {
+    const left = STATUSES.filter(s => !immune.includes(s));
+    if (!left.length) return "Every status";
+    if (left.length === 1 && immune.length > 4) return `Every status but ${status(left[0], lower(left[0]))}`;
+    return capital(immune.map(s => status(s, lower(s))).join(", "));
+  }
+
+  // The table's rows for the picked playthrough: [label, [cell per fight], is a number row].
+  function rows(fights, cycle, summons, dlc) {
+    const v = fights.map(f => {
+      const table = dlc && f.afterDlc ? f.afterDlc : f.summons;
+      return table[Math.min(summons, Object.keys(table).length - 1)];
+    });
+    const out = [
+      ["HP", v.map(x => num(x.hp[cycle])), true],
+      ["Poise", v.map(x => x.poise[cycle] === null ? "None to break" : num(x.poise[cycle])), true],
+      ["Damage multiplier", v.map(x => `×${+x.damage[cycle].toFixed(3)}`), true],
+      ["Defence", v.map(x => num(x.defence[cycle])), true],
+      ["Parries before a riposte", fights.map(f => f.parries === null ? "None: no animation has a parry window" : String(f.parries))],
     ];
-    // Statuses with the same resistance share a row: "Poison, scarlet rot, blood loss".
+    if (fights.some(f => f.barriers.length))
+      out.push(["Starts with", fights.map(f => f.barriers.map(b => b.rate === 0
+        ? `SpEffect ${b.id}, which keeps all damage out; the rows below are without it`
+        : `SpEffect ${b.id}: ×${b.rate} damage of every type; the rows below are without it`).join("; ") || "–")]);
+    const more = fights.map(f => cutText(f.cuts, x => x > 1));
+    const less = fights.map(f => cutText(f.cuts, x => x < 1));
+    // Full damage is worth saying only for one or two types among ones that take less: "Takes full damage from fire".
+    const full = fights.map((f, i) => {
+      const n = Object.values(f.cuts).filter(x => x === 1).length;
+      return less[i] && n && n <= 2 ? cutText(f.cuts, x => x === 1) : "";
+    });
+    if (more.some(Boolean)) out.push(["Takes more damage from", more.map(x => x || "Nothing")]);
+    if (less.some(Boolean)) out.push(["Takes less damage from", less.map(x => x || "Nothing")]);
+    if (full.some(Boolean)) out.push(["Takes full damage from", full.map(x => x || "–")]);
+    // Statuses whose cells match in every fight share a row: "Resistance to poison, scarlet rot".
+    const cell = (f, x, s) => {
+      if (f.immune.includes(s)) return "Immune";
+      const proc = f.procs[s];
+      return num(x.resist[s][cycle]) + (proc ? ` (a proc deals ${proc}% of its usual damage)` : "");
+    };
     const groups = [];
     for (const s of STATUSES) {
-      if (f.immune.includes(s)) continue;
-      const same = groups.find(g => g.values.join() === v.resist[s].join());
+      if (fights.every(f => f.immune.includes(s))) continue;
+      const cells = fights.map((f, i) => cell(f, v[i], s));
+      const same = groups.find(g => g.cells.join("|") === cells.join("|"));
       if (same) same.names.push(s);
-      else groups.push({names: [s], values: v.resist[s]});
+      else groups.push({names: [s], cells});
     }
-    for (const g of groups) rows.push([`Resistance: ${list(g.names)}`, g.values.map(num), "bs-status"]);
-    const head = `<tr><th></th>${CYCLES.map(c => `<th>${c}</th>`).join("")}</tr>`;
-    const body = rows.map(([label, cells, cls]) => `<tr${cls ? ` class="${cls}"` : ""}><th>${esc(label)}</th>${cells.map(x => `<td>${x}</td>`).join("")}</tr>`).join("");
-    return `<table class="bs-table">${head}${body}</table>`;
+    for (const g of groups) out.push([`Resistance to ${and(g.names.map(s => status(s, lower(s))))}`, g.cells]);
+    if (fights.some(f => f.immune.length)) out.push(["Immune to", fights.map(f => f.immune.length ? immuneText(f.immune) : "Nothing")]);
+    if (fights.some(f => f.summonSigns.length))
+      out.push(["NPC summon signs", fights.map(f => f.summonSigns.length ? f.summonSigns.map(esc).join("<br>") : "None")]);
+    return out;
   }
 
-  // What stays the same on every cycle: damage taken by type, immunities, parries, weaker procs.
-  function notes(f) {
-    const out = [];
-    // A starting SpEffect cutting every damage type alike (Rennala's barrier): the fight takes it away.
-    for (const b of f.barriers)
-      out.push(b.rate === 0 ? `<b>Starts with SpEffect ${b.id}</b>, which keeps all damage out; the rest is without it`
-        : `<b>Starts with SpEffect ${b.id}</b>: ×${b.rate} damage of every type; the rest is without it`);
-    const by = {};
-    for (const [type, x] of Object.entries(f.cuts)) if (Math.abs(x - 1) > 1e-6) (by[x] ||= []).push(type);
-    const part = xs => Object.entries(by).filter(([x]) => xs(+x)).sort(([a], [b]) => Math.abs(b - 1) - Math.abs(a - 1))
-      .map(([x, types]) => `${types.map(lower).join(", ")} (${pct(+x)})`).join(", ").replace(/^./, c => c.toUpperCase());
-    const more = part(x => x > 1), less = part(x => x < 1);
-    if (more) out.push(`<b>Takes more damage from</b> ${more}`);
-    if (less) out.push(`<b>Takes less damage from</b> ${less}`);
-    if (f.immune.length) {
-      const left = STATUSES.filter(s => !f.immune.includes(s));
-      const text = !left.length ? "every status" : left.length === 1 && f.immune.length > 4 ? `every status but ${lower(left[0])}` : list(f.immune);
-      out.push(`<b>Immune to</b> ${text}`);
-    }
-    if (f.summons["0"].poise[0] === null) out.push("<b>Poise</b> none to break");
-    out.push(f.parries === null ? "<b>Parries</b> none: no animation has a parry window" : `<b>Parries before a riposte</b> ${f.parries}`);
-    for (const [status, x] of Object.entries(f.procs))
-      if (!f.immune.includes(status)) out.push(`<b>${esc(status)}</b> deals ${x}% of its usual damage`);
-    return `<div class="bs-res">${out.join(" · ")}</div>`;
-  }
-
-  function fight(f, label) {
-    const counts = Object.keys(f.summons).map(Number);
-    const buttons = counts.length > 1
-      ? `<div class="bs-steps" role="group" aria-label="Summons">${counts.map(n => `<button type="button" data-n="${n}"${n ? "" : ' class="bs-on"'}>${SUMMONS[n]}</button>`).join("")}</div>`
-      : "";
-    const dlc = f.afterDlc
-      ? `<label class="bs-charm" title="Smithbox describes this SpEffect as applied on NG+ once the DLC has been beaten"><input type="checkbox"> DLC beaten</label>`
-      : "";
-    const area = f.areaScaling.replace(/^(SOTE - )?Area Scaling[:\s-]*/, "");
-    return `<div class="bs-fight"><div class="bs-head"><b>${esc(label)}</b>`
-      + (area ? `<span title="The area scaling its NpcParam row uses: not always where the fight is">scales as ${esc(area)}</span>` : "")
-      + `</div><div class="bs-ctl">${buttons}${dlc}</div><div class="bs-tw bs-main"></div>${notes(f)}</div>`;
+  function draw(box, fights, labels, state) {
+    const head = `<tr><th>Stat</th>${labels.map(l => `<th>${esc(l)}</th>`).join("")}</tr>`;
+    const body = rows(fights, state.cycle, state.summons, state.dlc).map(([label, cells, isNum]) => {
+      // A text cell like the one to its left says "The same", as the hand-written tables did.
+      const shown = cells.map((c, i) => !isNum && i && c === cells[i - 1] && c.length > 12 ? "The same" : c);
+      return `<tr><td>${label}</td>${shown.map(c => `<td${isNum ? ' class="bs-num"' : ""}>${c}</td>`).join("")}</tr>`;
+    }).join("");
+    // No class: Material styles it like the page's own Markdown tables.
+    box.querySelector(".bs-tw").innerHTML = `<table>${head}${body}</table>`;
+    box.querySelectorAll(".bs-steps button").forEach(b =>
+      b.classList.toggle("bs-on", +b.dataset.v === state[b.parentElement.dataset.k]));
   }
 
   async function render() {
@@ -88,24 +119,24 @@
       }
       if (el.dataset.rows) fights = el.dataset.rows.split(/\s+/).map(Number).map(r => fights.find(f => f.row === r)).filter(Boolean);
       else fights = fights.filter(f => f.name);
-      const labels = el.dataset.labels ? el.dataset.labels.split("|") : [];
-      el.innerHTML = fights.map((f, i) => fight(f, labels[i] || f.name || f.rowName)).join("");
-      el.querySelectorAll(".bs-fight").forEach((box, i) => {
-        const f = fights[i];
-        let summons = 0;
-        const dlc = box.querySelector(".bs-charm input");
-        const redraw = () => {
-          const v = (dlc && dlc.checked ? f.afterDlc : f.summons)[summons];
-          box.querySelector(".bs-main").innerHTML = table(v, f);
-          box.querySelectorAll(".bs-steps button").forEach(b => b.classList.toggle("bs-on", +b.dataset.n === summons));
-        };
-        box.addEventListener("click", e => {
-          const b = e.target.closest(".bs-steps button");
-          if (b) { summons = +b.dataset.n; redraw(); }
-        });
-        if (dlc) dlc.addEventListener("change", redraw);
-        redraw();
+      const given = el.dataset.labels ? el.dataset.labels.split("|") : [];
+      const labels = fights.map((f, i) => given[i] || f.name || f.rowName);
+      const most = Math.max(...fights.map(f => Object.keys(f.summons).length - 1));
+      const buttons = (k, names) => `<div class="bs-steps" role="group" data-k="${k}">${names.map((n, i) => `<button type="button" data-v="${i}">${n}</button>`).join("")}</div>`;
+      el.innerHTML = `<div class="bs-ctl">${buttons("cycle", CYCLES)}`
+        + (most > 0 ? buttons("summons", SUMMONS.slice(0, most + 1)) : "")
+        + (fights.some(f => f.afterDlc) ? `<label class="bs-charm"><input type="checkbox"> DLC beaten</label>` : "")
+        + `</div><div class="bs-tw"></div>`;
+      const state = {cycle: 0, summons: 0, dlc: false};
+      el.addEventListener("click", e => {
+        const b = e.target.closest(".bs-steps button");
+        if (!b) return;
+        state[b.parentElement.dataset.k] = +b.dataset.v;
+        draw(el, fights, labels, state);
       });
+      const dlc = el.querySelector(".bs-charm input");
+      if (dlc) dlc.addEventListener("change", () => { state.dlc = dlc.checked; draw(el, fights, labels, state); });
+      draw(el, fights, labels, state);
     }
   }
 

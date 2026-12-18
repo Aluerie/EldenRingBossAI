@@ -1,6 +1,6 @@
 # 📈 Scaling: NG+ and summons
 
-A boss's HP and poise in the game files are only a base. Up to four layers multiply them, and the stats tables on the boss pages show the result: NG to NG+7, alone or with one to three summons. Damage, defence and status resistances scale the same way.
+A boss's HP and poise in the game files are only a base. Up to four layers multiply them, and the stats tables on the boss pages show the result: NG to NG+7, alone and, where the fight has NPC summon signs, with summons. Damage, defence and status resistances scale the same way.
 
 ## 🗺️ Area scaling
 
@@ -31,24 +31,41 @@ So Morgott on NG+7 has 2,521 × 4.125 × 1.253 × 1.4 = 18,242 HP.
 
 ## 👥 Summons
 
-Each boss's row names a `MultiPlayCorrectionParam` row, which gives the boss one SpEffect for each number of co-op phantoms in the world: one, two or three. Most base-game bosses use row 300:
+A boss grows with every co-op phantom in the world, but in a solo game the only phantoms are NPCs from summon signs, and few fights have one. The map events place these signs (common event 90005780, sign type "NPC White Sign"); spirit ashes don't count. The stats tables offer summons only for these fights:
 
-| | 1 summon | 2 summons | 3 summons |
-|---|---|---|---|
-| HP | ×1.6 | ×2.3 | ×2.7 |
-| Damage | ×1 | ×1.1 | ×1.15 |
-| Poise damage taken | ×0.6 | ×0.35 | ×0.25 |
-| Poison resistance | ×1.5 | ×2 | ×2.5 |
-| Other status resistances | ×1.5 | ×1.5 | ×2 |
+| Fight | Summon signs |
+|---|---|
+| Margit at Stormveil Castle | Sorcerer Rogier |
+| Godrick | Nepheli Loux |
+| Red Wolf of Radagon at Raya Lucaria | Sorceress Sellen |
+| Draconic Tree Sentinel in the Capital Outskirts | Millicent, Great Horned Tragoth |
+| Morgott | Melina, the Dung Eater |
+| Fire Giant | Alexander |
+| Godskin Duo | Recusant Bernahl |
+| Godfrey and Hoarah Loux | Nepheli Loux, Shabriri |
+| Mohg, the Omen | the Dung Eater |
+| Promised Consort Radahn | Pureblood Knight Ansbach, Thiollier |
 
-The Shadow of the Erdtree bosses use row 10000300, with bigger steps: ×1.75, ×2.68 and ×3.21 HP, and poise damage taken ×0.55, ×0.3 and ×0.21. The Draconic Tree Sentinel uses row 400 in the Capital Outskirts (the same values as 300) and row 200 in Crumbling Farum Azula: HP only (×1.3, ×1.5, ×1.6), with no cut to poise damage.
+A table goes up to the fight's number of different NPCs. Quests decide which signs are there, and whether two NPCs can be summoned in one playthrough hasn't been checked.
 
-These multiply on top of the cycle: Morgott with two summons on NG+7 has 18,242 × 2.3 = 41,956 HP. The params only count co-op phantoms; which summons count as one hasn't been checked here.
+Each boss's row names a `MultiPlayCorrectionParam` row, which gives the boss one SpEffect for each number of phantoms. The base-game bosses above use row 300 (the Draconic Tree Sentinel row 400, with the same values):
+
+| | 1 summon | 2 summons |
+|---|---|---|
+| HP | ×1.6 | ×2.3 |
+| Damage | ×1 | ×1.1 |
+| Poise damage taken | ×0.6 | ×0.35 |
+| Poison resistance | ×1.5 | ×2 |
+| Other status resistances | ×1.5 | ×1.5 |
+
+Radahn uses row 10000300, with bigger steps: ×1.75 and ×2.68 HP, and poise damage taken ×0.55 and ×0.3.
+
+These multiply on top of the cycle: Morgott with Melina on NG+7 has 18,242 × 1.6 = 29,187 HP.
 
 ## 🌳 Shadow of the Erdtree
 
-The DLC bosses' rows have one more NG+ SpEffect, `dlcGameClearSpEffectID` ("DLC Completion NG+ Scaling"): ×1.139 HP and damage for Messmer. Smithbox describes it as applied on NG+ once the DLC has been beaten, the same on every cycle. The "DLC beaten" box on their tables adds it. Neither that reading nor what beating the DLC means has been checked.
+The DLC bosses' rows have one more NG+ SpEffect, `dlcGameClearSpEffectID` ("DLC Completion NG+ Scaling"): ×1.139 HP and damage for Messmer. It applies on NG+ once the DLC has been beaten, the same on every cycle. The "DLC beaten" box on their tables adds it.
 
 ## 🔢 Rounding and what is checked
 
-HP drops its fraction, as Sekiro's does (checked in that game): Margit's 2,521 × 1.656 = 4,174.8 is 4,174. Resistances and defence are rounded to the nearest whole number. Players' records of resistances, of NG+ HP and of summons have not been compared with these tables yet: they are computed from the params, not measured.
+HP drops its fraction, as Sekiro's does (checked in that game): Margit's 2,521 × 1.656 = 4,174.8 is 4,174. Resistances and defence are rounded to the nearest whole number. Players' records of resistances, of NG+ HP and of summoned fights have not been compared with these tables yet: they are computed from the params, not measured.

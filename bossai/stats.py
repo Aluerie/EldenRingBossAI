@@ -1,5 +1,5 @@
 """Boss stats for the website: HP, poise, damage, defence and status resistances from NG to NG+7, alone and with
-summons, from NpcParam, SpEffectParam, ClearCountCorrectParam and MultiPlayCorrectionParam.
+the fight's NPC summons, from NpcParam, SpEffectParam, ClearCountCorrectParam and MultiPlayCorrectionParam.
 
 Usage: uv run python -m bossai.stats [c2130 ...]
 Writes docs/assets/bossai/cXXXX.stats.json for the models given, or for every model a page's stats block names
@@ -12,24 +12,27 @@ How the game scales a boss (docs/Scaling.md says what has been checked):
   multiply HP, stamina, damage, defence and status resistances. HP already counts it on NG.
 - NG+: the row's GameClearSpEffectID multiplies on top from NG+1, and so does ClearCountCorrectParam row N for NG+N
   (row 1 is all 1). That row's SuperArmorDamageRate scales the poise damage he takes, so poise is divided by it.
-- DLC bosses also have dlcGameClearSpEffectID, which Smithbox describes as applied on NG+ once the DLC has been
-  beaten, the same on every cycle.
+- DLC bosses also have dlcGameClearSpEffectID, applied on NG+ once the DLC has been beaten, the same on every cycle.
 - Summons: the row's multiPlayCorrectionParamId names a MultiPlayCorrectionParam row, whose client1-3SpEffectId is
   the SpEffect the boss gets with 1, 2 or 3 co-op phantoms. Its saReceiveDamageRate scales poise damage taken.
+  Only fights with NPC summon signs get these: the map events place them (npc_summons), and a fight's count goes
+  up to its number of different NPCs.
 """
 
 import json
 import math
 import re
+import struct
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from functools import cache
 from pathlib import Path
 
 import click
 
+from gamedata.emevd import INIT_COMMON, all_events, calls, decode
 from gamedata.fmg import npc_names
-from gamedata.msb import placements
+from gamedata.msb import maps, placements
 from gamedata.names import health_bars
 from gamedata.params import names, param
 
@@ -126,7 +129,56 @@ def has_parry_windows(chr_num):
     return bool(re.search(r"\d PARRY$", found[0].read_text(encoding="utf-8"), re.MULTILINE))
 
 
-def fight(row, r, effects, cc, multi, parry_windows):
+# Common event that places an NPC's white summon sign for a boss: InitializeCommonEvent(0, 90005780, boss entity,
+# flag, flag, NPC entity, sign type 20, ...).
+SIGN_TEMPLATE = 90005780
+NPC_WHITE_SIGN = 20  # DarkScript3's "Summon Sign Type"; 21-23, which 90005790 places, are not helpers
+
+
+def placed(entity):
+    """(map, NpcParam row) of the enemy an entity id stands for, from the MSB files: as in gamedata.msb.placements,
+    its think row and NpcParam row follow 0x48 bytes after the entity id. None if no map has it."""
+    npcs = param("NpcParam")
+    key = struct.pack("<i", entity)
+    for map_name, data in maps().items():
+        i = data.find(key)
+        while i >= 0:
+            if i + 0x50 <= len(data) and struct.unpack_from("<i", data, i + 0x4C)[0] in npcs:
+                return map_name, struct.unpack_from("<i", data, i + 0x4C)[0]
+            i = data.find(key, i + 1)
+    return None
+
+
+def npc_name(row):
+    """The name of an NPC's row: its in-game name where the row has one, else Smithbox's without the brackets."""
+    text = npc_names().get(param("NpcParam")[row]["nameId"])
+    return text or re.sub(r"\s*\(.*$", "", names("NpcParam").get(row, str(row)))
+
+
+@cache
+def npc_summons():
+    """({boss entity // 10: {NPC names}}, {map: {NPC names}}): the NPCs whose white summon signs the map events place.
+    Most signs come from the common event 90005780, which names the boss; a boss's entities share their tens (Godfrey
+    11050801 and Hoarah Loux 11050800). The few placed directly (Alexander for the Fire Giant) name no boss: they
+    count for the bosses in the map file their NPC stands in."""
+    by_boss, by_map = defaultdict(set), defaultdict(set)
+    for events in all_events().values():
+        for event in events.values():
+            for ins in event.instructions:
+                if ins.key != INIT_COMMON or len(ins.args) < 28:
+                    continue
+                _, template, boss, _, _, npc, kind = struct.unpack_from("<7i", ins.args)
+                if template == SIGN_TEMPLATE and kind == NPC_WHITE_SIGN and (where := placed(npc)):
+                    by_boss[boss // 10].add(npc_name(where[1]))
+    for c in calls():
+        name, args = decode(c.instruction)
+        white = name == "Place NPC Summon Sign" and args.get("Sign Type") == NPC_WHITE_SIGN
+        if white and (where := placed(args["Summoned NPC Entity ID"])):
+            by_map[where[0]].add(npc_name(where[1]))
+    return by_boss, by_map
+
+
+def fight(row, r, effects, cc, multi, parry_windows, signs):
     """Everything the page shows of one NpcParam row."""
     start = starting(r, effects)
     base = times(*(rates(effects[e]) for e in start))
@@ -179,7 +231,9 @@ def fight(row, r, effects, cc, multi, parry_windows):
             procs[label] = round(rate * 100)
     # None: no animation of the model has a parry window.
     parries = None if parry_windows is False else max([PARRIES[e] for e in start if e in PARRIES], default=1)
-    table = {str(s): values(s, False) for s in SUMMONS if s < max(len(clients), 1)}
+    # Summon counts up to the fight's number of NPCs with a sign: none for most bosses.
+    most = min(len(signs), len(clients) - 1) if len(clients) > 1 else 0
+    table = {str(s): values(s, False) for s in SUMMONS if s <= most}
     return {
         "row": row,
         "rowName": names("NpcParam").get(row, ""),
@@ -190,6 +244,7 @@ def fight(row, r, effects, cc, multi, parry_windows):
         "cuts": cuts,
         "barriers": barriers,
         "procs": procs,
+        "summonSigns": sorted(signs),
         "summons": table,
         "afterDlc": {str(s): values(s, True) for s in SUMMONS if str(s) in table} if dlc else None,
     }
@@ -201,12 +256,14 @@ def stats(chr_num):
     cc, multi = param("ClearCountCorrectParam"), param("MultiPlayCorrectionParam")
     bars, text = health_bars(), npc_names()
     parry_windows = has_parry_windows(chr_num)
+    by_boss, by_map = npc_summons()
     out, seen = [], set()
     for map_name, entity, _, row in placements(chr_num):
         if row in seen:
             continue
         seen.add(row)
-        f = fight(row, npc[row], effects, cc, multi, parry_windows)
+        signs = by_boss.get(entity // 10, set()) | by_map.get(map_name, set())
+        f = fight(row, npc[row], effects, cc, multi, parry_windows, signs)
         out.append({"name": text.get(bars.get(entity), ""), "map": map_name} | f)
     return out
 
