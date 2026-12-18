@@ -1,0 +1,439 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~7.83s
+      1.67- 2.00 HIT j100 : 200 physical + 150 lightning
+      2.13- 2.20 SPFX 16853
+      2.23-99.00 CANCEL
+      3.40- 3.77 HIT j101 : 200 physical + 150 lightning
+* a3001  ~6.13s
+      1.90- 2.03 HIT j110 : 200 physical + 150 lightning
+      1.97- 2.07 BULLET j960 ?: no damage
+      1.97- 2.07 BULLET j950 Bullet: 50 physical + 200 lightning
+      3.37- 3.60 HIT j111 : 200 physical + 150 lightning
+      6.10-99.00 CANCEL
+* a3002  ~6.53s
+      1.47- 2.03 HIT j120 : 200 physical + 150 lightning
+      3.17- 3.27 SPFX 16851
+      3.23-99.00 CANCEL
+* a3003  ~6.20s
+      1.93- 2.17 HIT j130 : 200 physical + 150 lightning
+      2.27- 2.33 SPFX 16852
+      2.33-99.00 CANCEL
+* a3004  ~5.13s
+      1.07- 3.03 BULLET j510 Fire: 270 fire
+      2.50- 2.60 SPFX 16857
+      2.57-99.00 CANCEL
+* a3005  ~5.87s
+      0.23- 3.00 BULLET j505 : 270 fire
+      6.10-99.00 CANCEL
+* a3006  ~6.27s
+      1.80- 2.03 HIT j160 : 210 physical + 160 lightning
+      1.90- 2.00 BULLET j950 Bullet: 50 physical + 200 lightning
+      4.57-99.00 CANCEL
+* a3007  ~6.43s
+      2.53- 2.70 HIT j171 : 220 physical + 170 lightning
+      2.63- 2.80 HIT j170 : 220 physical + 170 lightning
+      2.67- 2.77 BULLET j960 ?: no damage
+      2.67- 2.77 BULLET j950 Bullet: 50 physical + 200 lightning
+      2.77- 2.87 BULLET j960 ?: no damage
+      2.77- 2.87 BULLET j950 Bullet: 50 physical + 200 lightning
+      6.53-99.00 CANCEL
+* a3008  ~5.10s
+      1.23- 1.67 HIT j181 : 270 physical
+      1.70- 2.10 HIT j180 : 270 physical
+      5.13-99.00 CANCEL
+* a3009  ~5.77s
+      1.57- 2.00 HIT j190 : 270 physical
+      1.73- 2.37 HIT j191 : 270 physical
+      5.17-99.00 CANCEL
+* a3010  ~5.70s
+      1.67- 1.97 HIT j201 : 270 physical
+      1.73- 2.33 HIT j200 : 270 physical
+      2.33-99.00 CANCEL
+* a3011  ~5.03s
+      1.77- 2.23 HIT j210 : 200 physical + 150 lightning
+      2.57- 2.63 SPFX 16860
+      2.67-99.00 CANCEL
+* a3012  ~4.80s
+      1.83- 2.23 HIT j220 : 200 physical + 150 lightning
+      2.70-99.00 CANCEL
+      2.73- 2.97 SPFX 16860
+  a3013  ~9.10s
+      1.50- 4.30 BULLET j515 : 270 fire
+      1.73- 6.20 BULLET j505 : 270 fire
+      8.27-99.00 CANCEL
+* a3014  ~7.70s
+      2.20- 2.53 HIT j240 : 200 physical + 150 lightning
+      2.87- 2.93 SPFX 16853
+      2.93-99.00 CANCEL
+      3.93- 4.37 HIT j241 : 200 physical + 150 lightning
+      4.33- 4.43 BULLET j960 ?: no damage
+      4.33- 4.43 BULLET j950 Bullet: 50 physical + 200 lightning
+* a3015  ~6.40s
+      2.87- 3.07 HIT j250 : 210 physical + 160 lightning
+      2.97- 3.07 BULLET j960 ?: no damage
+      2.97- 3.07 BULLET j950 Bullet: 50 physical + 200 lightning
+      6.37-99.00 CANCEL
+* a3016  ~6.77s
+      2.43- 2.63 HIT j260 : 400 physical
+      4.13- 4.57 HIT j261 : 400 physical
+      4.67- 5.20 SPFX 16853
+      4.80-99.00 CANCEL
+* a3017  ~5.77s
+      1.93- 2.40 HIT j270 : 270 physical
+      2.33- 2.40 BULLET j275 Bullet: 270 physical
+      6.10-99.00 CANCEL
+* a3018  ~6.43s
+      2.50- 3.27 HIT j280 : 270 physical + 120 lightning
+      2.50- 3.27 HIT j281 : 270 physical + 120 lightning
+      6.40-99.00 CANCEL
+* a3019  ~6.07s
+      2.37- 2.97 HIT j290 : 270 physical + 120 lightning
+      2.37- 2.97 HIT j291 : 270 physical + 120 lightning
+      3.00- 3.47 BULLET j135 ?: no damage
+      5.93-99.00 CANCEL
+* a3020  ~8.97s
+      3.13- 6.07 BULLET j500 Fire: 270 fire
+      3.40- 5.83 BULLET j510 Fire: 270 fire
+      5.87- 6.87 BULLET j515 : 270 fire
+      6.10- 7.20 BULLET j505 : 270 fire
+      8.90- 8.97 SPFX 16867
+      8.93-99.00 CANCEL
+* a3021  ~8.97s
+      2.57- 5.13 BULLET j510 Fire: 270 fire
+      3.70- 5.90 BULLET j500 Fire: 270 fire
+      5.17- 7.37 BULLET j515 : 270 fire
+      5.93- 7.20 BULLET j505 : 270 fire
+      8.90- 8.97 SPFX 16867
+      8.97-99.00 CANCEL
+* a3022  ~16.00s
+      3.47- 3.57 BULLET j320 Bullet: 200 physical + 150 lightning
+      3.50- 3.53 HIT j323 ?: no damage
+      3.57- 3.67 BULLET j330 Bullet: 30 lightning
+      8.37- 8.47 BULLET j325 Giant Explosion: 200 fire + 200 lightning
+     16.03-99.00 CANCEL
+* a3023  ~16.00s
+      3.47- 3.57 BULLET j320 Bullet: 200 physical + 150 lightning
+      3.50- 3.53 HIT j324 ?: no damage
+      3.57- 3.67 BULLET j330 Bullet: 30 lightning
+      8.37- 8.47 BULLET j325 Giant Explosion: 200 fire + 200 lightning
+     16.03-99.00 CANCEL
+* a3024  ~13.77s
+      3.63- 3.73 BULLET j340 Lightning On Target: 300 lightning
+      3.63- 3.73 BULLET j345 : 300 lightning
+      3.63- 3.73 BULLET j920 Lightning Random Far: 300 lightning
+      6.63- 6.73 BULLET j345 : 300 lightning
+      6.63- 6.73 BULLET j920 Lightning Random Far: 300 lightning
+      8.13- 8.23 BULLET j340 Lightning On Target: 300 lightning
+      9.63- 9.73 BULLET j345 : 300 lightning
+      9.63- 9.73 BULLET j920 Lightning Random Far: 300 lightning
+     12.63-12.73 BULLET j340 Lightning On Target: 300 lightning
+     12.63-12.73 BULLET j345 : 300 lightning
+     12.63-12.73 BULLET j920 Lightning Random Far: 300 lightning
+     13.83-99.00 CANCEL
+* a3025  ~4.97s
+      1.67- 2.07 HIT j350 : 270 physical
+      2.07- 3.17 HIT j351 : 220 physical
+      4.77- 4.83 SPFX 16867
+      4.80-99.00 CANCEL
+* a3026  ~4.60s
+      2.20- 2.67 HIT j360 : 270 physical
+      2.67- 3.70 HIT j361 : 220 physical
+      4.40- 4.47 SPFX 16867
+      4.43-99.00 CANCEL
+* a3027  ~5.60s
+      1.77- 2.73 HIT j401 : 250 physical
+      3.07- 3.80 BULLET j510 Fire: 270 fire
+      3.90- 4.67 BULLET j500 Fire: 270 fire
+      5.37-99.00 CANCEL
+* a3028  ~5.60s
+      1.87- 2.77 HIT j411 : 250 physical
+      3.60- 4.37 BULLET j510 Fire: 270 fire
+      4.27- 5.03 BULLET j500 Fire: 270 fire
+      5.57-99.00 CANCEL
+* a3029  ~3.97s
+      3.40- 3.73 CANCEL
+* a3030  ~5.03s
+      1.57- 2.90 HIT j401 : 250 physical
+      3.00-99.00 CANCEL
+  a3031  ~5.00s
+      1.57- 2.57 HIT j411 : 250 physical
+      3.00-99.00 CANCEL
+* a3032  ~7.97s
+      0.00-99.00 SPFX 5029
+      2.33-99.00 SPFX 5025
+      5.13-99.00 SPFX 16890
+      5.13-99.00 SPFX 5401 Animation Offset +1m - Generic
+      5.50- 5.60 SPFX 16885
+      5.60- 7.00 SPFX 16880
+      5.80- 6.10 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      7.80- 7.97 SPFX 5030
+      7.87-99.00 CANCEL
+* a3033  ~10.10s
+      0.00- 6.67 SPFX 5025
+      0.00-99.00 SPFX 5400
+      2.77-99.00 SPFX 5401 Animation Offset +1m - Generic
+      3.43- 3.50 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      4.87- 5.17 SPFX 16881
+      5.23- 5.53 SPFX 16881
+      5.40- 7.80 HIT j430 : 300 physical + 150 lightning
+      5.40- 7.80 HIT j431 : 300 physical + 150 lightning
+      6.83- 8.50 SPFX 16880
+      7.03- 7.13 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      8.30- 8.47 SPFX 5031
+      8.37-99.00 CANCEL
+* a3034  ~8.37s
+      2.73-99.00 SPFX 16891
+      3.20- 3.30 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      3.20- 3.30 SPFX 16880
+      3.30- 3.40 SPFX 16880
+      3.40- 3.50 SPFX 16880
+      3.50- 3.60 SPFX 16880
+      3.60- 3.70 SPFX 16880
+      3.70- 3.80 SPFX 16880
+      3.80- 3.90 SPFX 16880
+      3.90- 4.00 SPFX 16880
+      4.00- 4.10 SPFX 16880
+      4.10- 4.20 SPFX 16880
+      4.20- 4.73 SPFX 16880
+      4.27- 4.43 SPFX 5032
+      4.33-99.00 CANCEL
+* a3035  ~13.03s
+      0.00-99.00 SPFX 5400
+      4.87- 5.17 SPFX 16881
+      5.23- 5.53 SPFX 16881
+      5.60- 5.90 SPFX 16881
+      5.70- 5.77 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      5.97- 6.27 SPFX 16881
+      6.33- 8.43 HIT j450 : 300 physical + 150 lightning
+      6.33- 8.43 HIT j451 : 300 physical + 150 lightning
+      7.53- 7.57 BULLET j950 Bullet: 50 physical + 200 lightning
+      7.53- 7.60 BULLET j960 ?: no damage
+      7.63- 7.70 BULLET j960 ?: no damage
+      7.63- 7.70 BULLET j950 Bullet: 50 physical + 200 lightning
+      7.80- 7.87 BULLET j960 ?: no damage
+      7.80- 7.87 BULLET j950 Bullet: 50 physical + 200 lightning
+      7.97- 8.03 BULLET j960 ?: no damage
+      7.97- 8.03 BULLET j950 Bullet: 50 physical + 200 lightning
+      8.13- 8.20 BULLET j960 ?: no damage
+      8.13- 8.20 BULLET j950 Bullet: 50 physical + 200 lightning
+      8.30- 8.37 BULLET j960 ?: no damage
+      8.30- 8.37 BULLET j950 Bullet: 50 physical + 200 lightning
+      8.47- 8.53 BULLET j960 ?: no damage
+      8.47- 8.53 BULLET j950 Bullet: 50 physical + 200 lightning
+     12.67-99.00 CANCEL
+  a3036  ~18.33s
+* a3038  ~2.37s
+      0.00-99.00 SPFX 5401 Animation Offset +1m - Generic
+      1.00-99.00 SPFX 16880
+      1.20- 1.30 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      2.20- 2.37 SPFX 5031
+      2.27-99.00 CANCEL
+* a3039  ~5.60s
+      0.00-99.00 SPFX 5401 Animation Offset +1m - Generic
+      2.27- 3.93 SPFX 16880
+      2.47- 2.57 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      3.60- 3.77 SPFX 5031
+      3.67-99.00 CANCEL
+  a5000  ~2.57s
+      1.90- 2.57 CANCEL
+  a5001  ~2.57s
+      1.90- 2.57 CANCEL
+  a5002  ~4.23s
+      3.47- 4.23 CANCEL
+  a5003  ~4.23s
+      3.47- 4.23 CANCEL
+  a7000  ~3.50s
+      0.00- 0.50 HIT j990 : 0
+      0.00-99.00 SPFX 5400
+      0.50- 1.00 HIT j990 : 0
+      1.00- 1.50 HIT j990 : 0
+      1.50- 2.00 HIT j990 : 0
+      2.00- 2.50 HIT j990 : 0
+      2.50- 3.00 HIT j990 : 0
+      3.00- 3.50 HIT j990 : 0
+  a7400  ~3.57s
+      0.00-99.00 SPFX 5400
+      0.07- 0.27 HIT j990 : 0
+  a8700  ~11.73s
+      0.00-99.00 SPFX 50
+      0.00-99.00 SPFX 5400
+      2.23- 7.30 SPFX 36
+      9.63-11.73 CANCEL
+  a9100  ~0.10s
+  a9110  ~0.10s
+  a9120  ~0.10s
+  a9130  ~0.10s
+  a9140  ~0.10s
+  a9150  ~0.10s
+  a9160  ~0.10s
+  a9170  ~0.10s
+  a9171  ~0.10s
+  a9172  ~0.10s
+  a9173  ~0.10s
+  a9174  ~0.10s
+  a9175  ~0.10s
+  a9176  ~0.10s
+  a9177  ~0.10s
+  a9500  ~0.00s
+  a10000  ~7.90s
+  a10001  ~0.00s
+  a11060  ~8.83s
+      0.00- 3.17 SPFX 441
+      2.90- 3.40 HIT j990 : 0
+      7.60- 8.80 CANCEL
+  a11061  ~5.63s
+  a11062  ~0.00s
+  a20000  ~10.97s
+      5.70- 5.80 BULLET j340 Lightning On Target: 300 lightning
+      5.70- 5.80 BULLET j345 : 300 lightning
+      5.70- 5.80 BULLET j920 Lightning Random Far: 300 lightning
+     10.30-10.80 CANCEL
+  a20010  ~3.40s
+      0.23- 0.33 SPFX 17500
+  a20011  ~3.47s
+      0.23- 0.33 SPFX 17501
+  a20012  ~3.53s
+  a20013  ~3.17s
+      0.23- 0.33 SPFX 17503
+* a20015  ~13.60s
+      3.63- 3.73 BULLET j340 Lightning On Target: 300 lightning
+      3.63- 3.73 BULLET j345 : 300 lightning
+      3.63- 3.73 BULLET j920 Lightning Random Far: 300 lightning
+      5.67- 7.33 SPFX 16880
+      5.87- 5.97 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      6.27-99.00 SPFX 16892
+      6.63- 6.73 BULLET j345 : 300 lightning
+      6.63- 6.73 BULLET j920 Lightning Random Far: 300 lightning
+      7.87- 7.97 BULLET j340 Lightning On Target: 300 lightning
+      7.97- 8.13 SPFX 5033
+      8.03-99.00 CANCEL
+      9.63- 9.73 BULLET j345 : 300 lightning
+      9.63- 9.73 BULLET j920 Lightning Random Far: 300 lightning
+     12.63-12.73 BULLET j340 Lightning On Target: 300 lightning
+     12.63-12.73 BULLET j345 : 300 lightning
+     12.63-12.73 BULLET j920 Lightning Random Far: 300 lightning
+* a20016  ~12.73s
+      0.00- 6.67 SPFX 5025
+      0.00-99.00 SPFX 5400
+      0.00-99.00 SPFX 16892
+      1.47- 1.57 BULLET j345 : 300 lightning
+      1.47- 1.57 BULLET j920 Lightning Random Far: 300 lightning
+      3.43- 3.50 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      4.47- 4.57 BULLET j345 : 300 lightning
+      4.47- 4.57 BULLET j920 Lightning Random Far: 300 lightning
+      4.87- 5.17 SPFX 16881
+      5.23- 5.53 SPFX 16881
+      5.40- 7.80 HIT j430 : 300 physical + 150 lightning
+      5.40- 7.80 HIT j431 : 300 physical + 150 lightning
+      7.00- 7.13 SPFX 16859
+      7.03-99.00 CANCEL
+      7.47- 7.57 BULLET j345 : 300 lightning
+      7.47- 7.57 BULLET j920 Lightning Random Far: 300 lightning
+     12.63-12.73 BULLET j920 Lightning Random Far: 300 lightning
+* a20017  ~18.30s
+      0.00- 0.10 BULLET j345 : 300 lightning
+      0.00- 0.10 BULLET j920 Lightning Random Far: 300 lightning
+      0.63- 3.63 BULLET j515 : 270 fire
+      1.07- 3.63 BULLET j505 : 270 fire
+      3.00- 3.10 BULLET j345 : 300 lightning
+      3.00- 3.10 BULLET j920 Lightning Random Far: 300 lightning
+      3.70-11.73 BULLET j460 Bullet - Laser Explosion: 600 fire
+      3.70-12.17 HIT j469 Laser: 600 fire
+      3.70-12.33 BULLET j460 Bullet - Laser Explosion: 600 fire
+      3.70-13.17 HIT j468 Laser: 600 fire
+      6.00- 6.10 BULLET j345 : 300 lightning
+      6.00- 6.10 BULLET j920 Lightning Random Far: 300 lightning
+      9.00- 9.10 BULLET j345 : 300 lightning
+      9.00- 9.10 BULLET j920 Lightning Random Far: 300 lightning
+      9.17- 9.23 BULLET j465 : 600 fire
+      9.27- 9.33 BULLET j465 : 600 fire
+      9.37- 9.43 BULLET j465 : 600 fire
+      9.50- 9.57 BULLET j465 : 600 fire
+     10.37-10.43 BULLET j465 : 600 fire
+     10.47-10.53 BULLET j465 : 600 fire
+     10.57-10.63 BULLET j465 : 600 fire
+     11.63-12.30 BULLET j810 : 600 fire
+     12.43-13.10 BULLET j800 : 600 fire
+     18.10-99.00 CANCEL
+  a20018  ~6.90s
+      0.00- 0.07 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      0.03- 1.47 SPFX 16881
+* a20019  ~17.63s
+      2.97- 3.40 HIT j550 : 250 physical + 150 lightning
+      4.70- 9.90 BULLET j505 : 270 fire
+      5.73-10.40 BULLET j515 : 270 fire
+     12.27-12.53 HIT j555 : 150 physical
+     15.23-99.00 CANCEL
+* a20020  ~2.37s
+      0.00- 0.67 HIT j990 : 0
+      0.83- 1.50 HIT j990 : 0
+      1.67- 2.33 HIT j990 : 0
+      2.77-99.00 CANCEL
+  a20028  ~10.23s
+  a20029  ~9.23s
+      0.00-99.00 SPFX 5400
+      2.77-99.00 SPFX 5401 Animation Offset +1m - Generic
+      3.43- 3.50 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      4.87- 5.17 SPFX 16881
+      5.23- 5.53 SPFX 16881
+      5.40- 7.80 HIT j430 : 300 physical + 150 lightning
+      5.40- 7.80 HIT j431 : 300 physical + 150 lightning
+      6.83- 8.50 SPFX 16880
+      7.03- 7.13 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      8.37- 8.53 SPFX 5031
+      8.43-99.00 CANCEL
+  a30000  ~1.67s
+      0.00-99.00 SPFX 5080
+* a001_3000  ~5.17s
+      0.00- 0.07 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      0.03- 1.47 SPFX 16881
+      1.43- 1.77 HIT j100 : 200 physical + 150 lightning
+      3.13- 3.50 HIT j101 : 200 physical + 150 lightning
+      3.50- 5.17 SPFX 16880
+      3.70- 3.80 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      4.97- 5.13 SPFX 5031
+      5.03-99.00 CANCEL
+* a001_3001  ~5.90s
+      0.00- 0.07 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      0.03- 1.47 SPFX 16881
+      1.47- 1.80 HIT j110 : 200 physical + 150 lightning
+      1.77- 1.87 BULLET j960 ?: no damage
+      1.77- 1.87 BULLET j950 Bullet: 50 physical + 200 lightning
+      3.23- 3.60 HIT j111 : 200 physical + 150 lightning
+      3.50- 5.17 SPFX 16880
+      3.70- 3.80 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      4.97- 5.13 SPFX 5031
+      5.03-99.00 CANCEL
+* a001_3002  ~5.03s
+      0.00- 0.07 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      0.03- 1.47 SPFX 16881
+      1.47- 2.03 HIT j120 : 200 physical + 150 lightning
+      2.23- 3.90 SPFX 16880
+      2.43- 2.53 SPFX 16871 [Dragonlord Placidusax] Disable RTAO on fade out
+      3.70- 3.87 SPFX 5031
+      3.77-99.00 CANCEL
+* a001_3003  ~6.20s
+      0.00- 0.07 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      0.00-99.00 SPFX 5400
+      0.03- 1.47 SPFX 16881
+      1.93- 2.17 HIT j130 : 200 physical + 150 lightning
+      2.27- 2.33 SPFX 16852
+      2.33-99.00 CANCEL
+* a001_3006  ~4.57s
+      0.00- 0.07 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      0.00-99.00 SPFX 5400
+      0.03- 1.47 SPFX 16881
+      1.80- 2.03 HIT j160 : 210 physical + 160 lightning
+      1.93- 2.03 BULLET j960 ?: no damage
+      1.93- 2.03 BULLET j950 Bullet: 50 physical + 200 lightning
+      4.43-99.00 CANCEL
+* a001_3018  ~6.33s
+      0.00- 0.07 SPFX 16876 [Dragonlord Placidusax] Enable RTAO on fade in
+      0.00-99.00 SPFX 5400
+      2.50- 3.27 HIT j280 : 270 physical + 120 lightning
+      2.50- 3.27 HIT j281 : 270 physical + 120 lightning
+      5.80-99.00 CANCEL

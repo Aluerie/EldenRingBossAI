@@ -1,0 +1,52 @@
+id	name
+31	Behavior - Counter Frames
+36
+50
+441
+1000
+3000	[Item] Full Heal
+3039
+5025
+5029
+5030
+5031
+5032
+5033
+5080
+5300	No Stag
+5360	No Stag
+5400
+5401	Animation Offset +1m - Generic
+5481
+5980
+7170	Area Scaling - Tier 18 (Mohgwyn Palace)
+16851
+16852
+16853
+16857
+16858
+16859
+16860
+16866
+16867
+16868
+16870
+16871	[Dragonlord Placidusax] Disable RTAO on fade out
+16876	[Dragonlord Placidusax] Enable RTAO on fade in
+16880
+16881
+16885
+16890
+16891
+16892
+20015	NPC: Poison
+20016	NPC: Poison
+20017	NPC: Poison
+20019	NPC: Poison
+90030	NPC: Disable Death Blight
+90060	NPC: Disable Madness
+90100	NPC: Ignore Fake Targets - All
+90300
+90400
+95000
+95010

@@ -1,0 +1,1095 @@
+{
+ "boss": "Lichdragon Fortissax",
+ "chr": "c4511",
+ "scripts": {
+  "": "c4511/451000"
+ },
+ "tags": {
+  "hp": "HP < 60%"
+ },
+ "acts": {
+  "A20": {
+   "n": "Death lightning, to open",
+   "m": "a3038",
+   "d": "No approach. His first move, before any roll: he spreads death lightning around him. It wreathes his arms in red lightning (SpEffect 14854) and puts an aura on him (14896) and SpEffect 14897 on him, all of them for good by their params. See \"Death lightning\" below the chart."
+  },
+  "A1": {
+   "n": "Two swipes",
+   "m": "a3000 → follow-up",
+   "cd": "5 s",
+   "d": "Walks to 7 m, for at most 3 s. Two swipes of a lightning-wreathed arm: the first throws a bolt, the second sets off bursts of lightning around it."
+  },
+  "A2": {
+   "n": "Swipe from under him",
+   "m": "a3002 → follow-up",
+   "cd": "5 s",
+   "d": "Walks to 5 m, for at most 3 s. One swipe with bursts of lightning around it."
+  },
+  "A3": {
+   "n": "Wing flaps",
+   "m": "a3009",
+   "cd": "60–65 s, hard",
+   "d": "No approach. Four gusts from his wings that deal no damage."
+  },
+  "A4": {
+   "n": "Fire breath",
+   "m": "a3010",
+   "cd": "60–65 s, hard",
+   "d": "No approach. Breathes fire. Puts SpEffect 18936 on him for 35 s."
+  },
+  "A5": {
+   "n": "Flying slam",
+   "m": "a3011",
+   "cd": "120–125 s, hard",
+   "d": "No approach. Rises and slams down onto the ground. Puts SpEffect 18935 on him for 30 s."
+  },
+  "A6": {
+   "n": "Bite",
+   "m": "a3014 → follow-up",
+   "cd": "5 s",
+   "d": "Walks to 5 m, for at most 3 s. A bite."
+  },
+  "A7": {
+   "n": "Two bites",
+   "m": "a3015 → follow-up",
+   "cd": "5 s",
+   "d": "Walks to 6 m, for at most 3 s. Two bites. Its follow-up only comes below 60% HP."
+  },
+  "A8": {
+   "n": "Lightning stake",
+   "m": "a3016",
+   "cd": "hard 15 s after a3019",
+   "d": "Walks to 10 m, for at most 3 s. Drives a stake of red lightning into the ground; it bursts, and four waves run out from it along the ground. Puts SpEffect 18937 on him for 55 s, which keeps it out of his rolls."
+  },
+  "A11": {
+   "n": "Two lightning stakes",
+   "m": "a3019 → follow-up",
+   "cd": "hard 15 s after a3016",
+   "t": [
+    "hp"
+   ],
+   "d": "No approach. A lightning stake as A8's; its follow-up is a second one, toward you (a3025 to a3027), which puts SpEffect 18938 on him for 85 s and keeps this move out of his rolls."
+  },
+  "A14": {
+   "n": "Fire breath ahead",
+   "m": "a3022",
+   "cd": "60–65 s, hard",
+   "d": "No approach. Turns toward you and breathes fire ahead (\"Fire Forward\" in the game files). Puts SpEffect 18936 on him for 35 s."
+  },
+  "A15": {
+   "n": "Fire from above",
+   "m": "a3028",
+   "cd": "60–65 s",
+   "d": "No approach. Takes off and breathes fire down at the ground (\"Fire Breath Down\"). Puts SpEffects 18935 (30 s) and 18936 (35 s) on him."
+  },
+  "A16": {
+   "n": "Swipe to the right",
+   "m": "a3031 → follow-up",
+   "d": "No approach. A swipe to his right, throwing a bolt."
+  },
+  "A17": {
+   "n": "Swipe to the left",
+   "m": "a3033 → follow-up",
+   "d": "No approach. A swipe to his left with bursts of lightning around it."
+  },
+  "A21": {
+   "n": "Tail sweep",
+   "m": "a3036",
+   "d": "No approach. Sweeps his tail."
+  },
+  "A22": {
+   "n": "Flying slam and a stake or fire",
+   "m": "a3012 → a3016 or a3022",
+   "cd": "90–95 s, hard",
+   "d": "No approach. A flying slam (it puts SpEffect 18935 on him for 30 s); then a lightning stake (a3016) unless one came in the last 55 s (SpEffect 18937). Otherwise fire breath ahead (a3022): always if no fire move came in the last 35 s (SpEffect 18936), else 59% of the time, and the rest nothing."
+  },
+  "A23": {
+   "n": "Flying slam from afar",
+   "m": "a3013",
+   "cd": "20–25 s, hard",
+   "d": "Walks to 20 m, for at most 1.5 s. Flies up and slams down at you. Puts SpEffect 18935 on him for 30 s."
+  },
+  "A24": {
+   "n": "Swipe",
+   "m": "a3034 → follow-up",
+   "cd": "5 s",
+   "d": "Walks to 7 m, for at most 3.5 s. One swipe with bursts of lightning around it."
+  },
+  "A25": {
+   "n": "Heavy swipe",
+   "m": "a3001",
+   "cd": "20 s, hard",
+   "d": "No approach. A heavy swipe that throws a bolt."
+  },
+  "A26": {
+   "n": "Swipe and bolt",
+   "m": "a3004 → follow-up",
+   "cd": "20 s, hard",
+   "d": "Walks to 7 m, for at most 3.5 s. A swipe that throws a bolt. Its follow-up only comes below 60% HP."
+  },
+  "A27": {
+   "n": "Glaive of death lightning",
+   "m": "a3037",
+   "cd": "40 s, hard",
+   "t": [
+    "hp"
+   ],
+   "d": "Walks to 20 m, for at most 3.5 s. Flies up and comes down with a great blade of death lightning (\"Flying Glaive Killer\" in the game files)."
+  },
+  "A28": {
+   "n": "Death lightning",
+   "m": "a3038",
+   "cd": "60 s, hard",
+   "d": "No approach. Spreads death lightning around him, as at the start."
+  },
+  "A42": {
+   "n": "Walk in",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks up to 3 m from you."
+  },
+  "A44": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A45": {
+   "n": "Circle left",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles 10 m around you toward your back-left, for 8 s at most."
+  },
+  "A46": {
+   "n": "Circle right",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles 10 m around you toward your back-right, for 8 s at most."
+  },
+  "a3001": {
+   "n": "Heavy swipe",
+   "m": "a3001",
+   "d": "A heavy swipe that throws a bolt."
+  },
+  "a3002": {
+   "n": "Swipe",
+   "m": "a3002 → follow-up",
+   "d": "One swipe with bursts of lightning around it."
+  },
+  "a3003": {
+   "n": "Swipe",
+   "m": "a3003",
+   "d": "A swipe with bursts of lightning around it. No follow-up."
+  },
+  "a3004": {
+   "n": "Swipe and bolt",
+   "m": "a3004 → follow-up",
+   "d": "A swipe that throws a bolt."
+  },
+  "a3010": {
+   "n": "Fire breath",
+   "m": "a3010",
+   "d": "Breathes fire, as A4. Puts SpEffect 18936 on him for 35 s."
+  },
+  "a3012": {
+   "n": "Flying slam",
+   "m": "a3012",
+   "d": "Rises and slams down. Puts SpEffect 18935 on him for 30 s."
+  },
+  "a3013": {
+   "n": "Flying slam",
+   "m": "a3013",
+   "d": "Flies up and slams down at you. Puts SpEffect 18935 on him for 30 s."
+  },
+  "a3015": {
+   "n": "Two bites",
+   "m": "a3015 → follow-up",
+   "d": "Two bites."
+  },
+  "a3016": {
+   "n": "Lightning stake",
+   "m": "a3016",
+   "d": "A lightning stake, as A8. Puts SpEffect 18937 on him for 55 s."
+  },
+  "a3025": {
+   "n": "Lightning stake ahead",
+   "m": "a3025",
+   "d": "A second lightning stake, ahead of him. Puts SpEffect 18938 on him for 85 s."
+  },
+  "a3026": {
+   "n": "Lightning stake to the left",
+   "m": "a3026",
+   "d": "A second lightning stake, to his left. Puts SpEffect 18938 on him for 85 s."
+  },
+  "a3027": {
+   "n": "Lightning stake to the right",
+   "m": "a3027",
+   "d": "A second lightning stake, to his right. Puts SpEffect 18938 on him for 85 s."
+  },
+  "a3031": {
+   "n": "Swipe to the right",
+   "m": "a3031 → follow-up",
+   "d": "A swipe to his right, throwing a bolt."
+  },
+  "a3032": {
+   "n": "Swipe",
+   "m": "a3032 → follow-up",
+   "d": "A swipe with bursts of lightning around it."
+  },
+  "a3033": {
+   "n": "Swipe to the left",
+   "m": "a3033 → follow-up",
+   "d": "A swipe to his left with bursts of lightning around it."
+  },
+  "a3034": {
+   "n": "Swipe",
+   "m": "a3034 → follow-up",
+   "d": "A swipe with bursts of lightning around it."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Start of the fight?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A20"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Under him (below 0 m)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 999999,
+          "only": "HP below 60%; within 20 m, his front half; no 18938",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A8",
+          "w": 10000,
+          "only": "within 20 m, his front half; no 18937",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A27",
+          "w": 1000,
+          "only": "HP below 60%; within 35 m in front (90°)",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A28",
+          "w": 1000,
+          "also": "nearly always*"
+         },
+         {
+          "a": "A16",
+          "w": 40,
+          "only": "you on his right half"
+         },
+         {
+          "a": "A17",
+          "w": 40,
+          "only": "you on his left half"
+         },
+         {
+          "a": "A2",
+          "w": 30,
+          "only": "in front (60°)"
+         },
+         {
+          "a": "A25",
+          "w": 30
+         },
+         {
+          "a": "A3",
+          "w": 15
+         },
+         {
+          "a": "A4",
+          "w": 10,
+          "only": "his front half; no 18936"
+         },
+         {
+          "a": "A15",
+          "w": 10
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "only": "no 18935"
+         },
+         {
+          "a": "A23",
+          "w": 10,
+          "only": "in front (120°); no 18935"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "0–5 m?",
+     "kids": [
+      [
+       "in front (130°)",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 999999,
+          "only": "HP below 60%; within 20 m, his front half; no 18938",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A8",
+          "w": 10000,
+          "only": "within 20 m, his front half; no 18937",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A27",
+          "w": 1000,
+          "only": "HP below 60%; within 35 m in front (90°)",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A28",
+          "w": 1000,
+          "also": "nearly always*"
+         },
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A24",
+          "w": 30,
+          "only": "in front (60°)"
+         },
+         {
+          "a": "A6",
+          "w": 20,
+          "only": "in front (60°)"
+         },
+         {
+          "a": "A7",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 10,
+          "only": "no 18936"
+         }
+        ]
+       }
+      ],
+      [
+       "elsewhere",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 999999,
+          "only": "HP below 60%; within 20 m, his front half; no 18938",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A8",
+          "w": 10000,
+          "only": "within 20 m, his front half; no 18937",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A28",
+          "w": 1000,
+          "also": "nearly always*"
+         },
+         {
+          "a": "A16",
+          "w": 40,
+          "only": "you on his right half"
+         },
+         {
+          "a": "A17",
+          "w": 40,
+          "only": "you on his left half"
+         },
+         {
+          "a": "A21",
+          "w": 40,
+          "only": "behind him on the right (110°)"
+         },
+         {
+          "a": "A5",
+          "w": 20,
+          "only": "his back half; no 18935"
+         },
+         {
+          "a": "A22",
+          "w": 15,
+          "only": "no 18935"
+         },
+         {
+          "a": "A15",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "5–15 m?",
+     "kids": [
+      [
+       "in front (130°)",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 999999,
+          "only": "HP below 60%; within 20 m, his front half; no 18938",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A8",
+          "w": 10000,
+          "only": "within 20 m, his front half; no 18937",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A27",
+          "w": 1000,
+          "only": "HP below 60%; within 35 m in front (90°)",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A28",
+          "w": 1000,
+          "also": "nearly always*"
+         },
+         {
+          "a": "A26",
+          "w": 50,
+          "only": "under 11 m"
+         },
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A24",
+          "w": 30,
+          "only": "in front (60°)"
+         },
+         {
+          "a": "A6",
+          "w": 20,
+          "only": "in front (60°)"
+         },
+         {
+          "a": "A7",
+          "w": 20
+         },
+         {
+          "a": "A23",
+          "w": 20,
+          "only": "in front (120°); no 18935"
+         },
+         {
+          "a": "A4",
+          "w": 10,
+          "only": "no 18936"
+         }
+        ]
+       }
+      ],
+      [
+       "elsewhere",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 999999,
+          "only": "HP below 60%; within 20 m, his front half; no 18938",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A8",
+          "w": 10000,
+          "only": "within 20 m, his front half; no 18937",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A28",
+          "w": 1000,
+          "also": "nearly always*"
+         },
+         {
+          "a": "A44",
+          "w": 50
+         },
+         {
+          "a": "A21",
+          "w": 40,
+          "only": "under 10 m, behind him on the right (110°)"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "15 m+: in front (90°), within 40 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 999999,
+          "only": "HP below 60%; 15–20 m, his front half; no 18938",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A8",
+          "w": 10000,
+          "only": "15–20 m, his front half; no 18937",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A27",
+          "w": 1000,
+          "only": "HP below 60%; within 35 m in front (90°)",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A28",
+          "w": 1000,
+          "also": "nearly always*"
+         },
+         {
+          "a": "A14",
+          "w": 50,
+          "only": "no 18936"
+         },
+         {
+          "a": "A45",
+          "w": 25
+         },
+         {
+          "a": "A46",
+          "w": 25
+         }
+        ]
+       }
+      ],
+      [
+       "no",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 999999,
+          "only": "HP below 60%; 15–20 m, his front half; no 18938",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A8",
+          "w": 10000,
+          "only": "15–20 m, his front half; no 18937",
+          "also": "nearly always*"
+         },
+         {
+          "a": "A28",
+          "w": 1000,
+          "also": "nearly always*"
+         },
+         {
+          "a": "A42",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "pre": {
+   "start": "An arm attack or bite reaches its follow-up point",
+   "ladder": [
+    {
+     "if": "No fire move in the last 35 s (18936), no a3010 in the last 10 s, you close?†",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "a3010",
+          "p": 40,
+          "also": "60%: on to the next check"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP below 60%, no flying slam in the last 30 s (18935), no a3013 in the last 20 s, within 27 m in front (120°)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "a3013",
+          "p": 10,
+          "also": "50% when the fire breath had no chance; otherwise on to the next check"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "HP below 60%, no flying slam in the last 30 s, within 12 m?‡",
+     "kids": [
+      [
+       "after two bites (A7, a3015)",
+       {
+        "pick": [
+         {
+          "a": "a3012",
+          "p": 10,
+          "also": "up to 60% when the checks above had no chance; otherwise on"
+         }
+        ]
+       }
+      ],
+      [
+       "after the others, but for the swipe to the right (A16, a3031) and the swipe and bolt (A26, a3004)",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "p": 10,
+          "also": "up to 60% when the checks above had no chance; otherwise on"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Then",
+     "kids": [
+      [
+       "",
+       {
+        "note": "the attack's own follow-ups, below"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "follow": {
+   "start": "Then the attack's own follow-ups",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After two swipes (A1)",
+      "kids": [
+       [
+        "within 7 m in front (120°), or 4 m elsewhere, no a3001 in the last 30 s",
+        {
+         "pick": [
+          {
+           "a": "a3001"
+          }
+         ]
+        }
+       ],
+       [
+        "within 5 m, his right half, no a3031 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3031"
+          }
+         ]
+        }
+       ],
+       [
+        "within 5 m, his left half, no a3033 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ],
+       [
+        "within 16 m, in front (60°)",
+        {
+         "pick": [
+          {
+           "a": "a3034"
+          }
+         ]
+        }
+       ],
+       [
+        "within 8 m, in front (90°)",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a swipe (A2, A24, a3002, a3032, a3034)",
+      "kids": [
+       [
+        "within 5 m, his left half, no a3033 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ],
+       [
+        "within 8 m, in front (90°)",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ],
+       [
+        "within 22 m, in front (120°), no 18937",
+        {
+         "pick": [
+          {
+           "a": "a3016"
+          }
+         ]
+        }
+       ],
+       [
+        "within 18 m, in front (90°), no a3004 in the last 15 s",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the swipe to the right (A16, a3031)",
+      "kids": [
+       [
+        "within 5 m, his left half, no a3033 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ],
+       [
+        "within 16 m, in front (60°)",
+        {
+         "pick": [
+          {
+           "a": "a3032"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the swipe to the left (A17, a3033)",
+      "kids": [
+       [
+        "within 7 m in front (120°), or 4 m elsewhere, no a3001 in the last 30 s",
+        {
+         "pick": [
+          {
+           "a": "a3001"
+          }
+         ]
+        }
+       ],
+       [
+        "within 16 m, in front (60°)",
+        {
+         "pick": [
+          {
+           "a": "a3034"
+          }
+         ]
+        }
+       ],
+       [
+        "within 13 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3015"
+          }
+         ]
+        }
+       ],
+       [
+        "within 18 m, in front (90°), no a3004 in the last 15 s",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the bite (A6)",
+      "kids": [
+       [
+        "within 5 m, his right half, no a3031 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3031"
+          }
+         ]
+        }
+       ],
+       [
+        "within 5 m, his left half, no a3033 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ],
+       [
+        "within 16 m, in front (60°)",
+        {
+         "pick": [
+          {
+           "a": "a3034"
+          }
+         ]
+        }
+       ],
+       [
+        "within 13 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3015"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After two bites (A7, a3015), HP below 60%",
+      "kids": [
+       [
+        "within 7 m in front (120°), or 4 m elsewhere, no a3001 in the last 30 s",
+        {
+         "pick": [
+          {
+           "a": "a3001"
+          }
+         ]
+        }
+       ],
+       [
+        "within 5 m, his right half, no a3031 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3031"
+          }
+         ]
+        }
+       ],
+       [
+        "within 5 m, his left half, no a3033 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ],
+       [
+        "within 16 m, in front (60°)",
+        {
+         "pick": [
+          {
+           "a": "a3034"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the swipe and bolt (A26, a3004), HP below 60%",
+      "kids": [
+       [
+        "within 8 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3002"
+          }
+         ]
+        }
+       ],
+       [
+        "within 5 m, his right half, no a3031 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3031"
+          }
+         ]
+        }
+       ],
+       [
+        "within 5 m, his left half, no a3033 in the last 10 s",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ],
+       [
+        "within 13 m, in front (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3015"
+          }
+         ]
+        }
+       ],
+       [
+        "within 16 m, in front (60°)",
+        {
+         "pick": [
+          {
+           "a": "a3034"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the first lightning stake (A11)",
+      "kids": [
+       [
+        "within 50 m, on his left (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3026"
+          }
+         ]
+        }
+       ],
+       [
+        "within 50 m, on his right (120°)",
+        {
+         "pick": [
+          {
+           "a": "a3027"
+          }
+         ]
+        }
+       ],
+       [
+        "elsewhere",
+        {
+         "pick": [
+          {
+           "a": "a3025"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,835 @@
+{
+ "boss": "Dragonlord Placidusax",
+ "chr": "c4520",
+ "scripts": {
+  "": "c4520/452000"
+ },
+ "tags": {
+  "p2": "Phase 2",
+  "hp": "HP < 45%",
+  "low": "HP < 30%"
+ },
+ "acts": {
+  "A1": {
+   "n": "Two bites",
+   "m": "a3000 → follow-up",
+   "cd": "20 s",
+   "d": "Walks to 10 m, for at most 3 s. Two bites as he lunges 12 m forward; its follow-up is two more bites (a3001)."
+  },
+  "A2": {
+   "n": "Lunging bite",
+   "m": "a3002 → follow-up",
+   "cd": "20 s",
+   "d": "Walks to 18 m, for at most 3 s. A bite as he lunges 11 m forward; its follow-up is another bite (a3003) or a bite with sparks (a3007)."
+  },
+  "A3": {
+   "n": "Two bites with sparks",
+   "m": "a3014 → follow-up",
+   "cd": "20 s",
+   "d": "Walks to 7 m, for at most 3 s. Two bites, the second with a burst of red lightning; its follow-up is two more bites (a3001)."
+  },
+  "A4": {
+   "n": "Bite, backing off",
+   "m": "a3015",
+   "cd": "20 s",
+   "d": "No approach. A bite with a burst of red lightning as he moves 12 m back."
+  },
+  "A5": {
+   "n": "Lunging bite, to a side",
+   "m": "a3011 or a3012 → follow-up",
+   "cd": "30 s",
+   "d": "No approach. A bite as he lunges 15 m forward and to one side: a3011 when you are to his front-left (150°), a3012 to his front-right, within 40 m. Its follow-up is a strike that throws a projectile (a3017)."
+  },
+  "A6": {
+   "n": "Two heavy strikes",
+   "m": "a3016 → follow-up",
+   "cd": "30 s",
+   "d": "No approach. Two heavy strikes as he moves 6 m sideways; its follow-up is two bites (a3001)."
+  },
+  "A7": {
+   "n": "Foreleg strike",
+   "m": "a3009 or a3010",
+   "cd": "20 s, hard",
+   "d": "No approach. A strike with two hitboxes at once, hardly moving: a3009 when you are to his front-left (110°), a3010 to his front-right, within 15 m."
+  },
+  "A8": {
+   "n": "Fire breath",
+   "m": "a3020 or a3021 → follow-up",
+   "cd": "50 s",
+   "d": "No approach. Both heads breathe fire, sweeping across: a3020 when you are on his left half, a3021 on his right, within 30 m. Farther, the act queues nothing and he picks again. Its follow-up is a bite and fire breath (a20019) or a short move with no damage (a20020)."
+  },
+  "A9": {
+   "n": "Tail sweep",
+   "m": "a3025 or a3026 → follow-up",
+   "cd": "20 s",
+   "d": "No approach. Turns as far as it takes and sweeps his tail with two hits: a3025 when you are on his left half, a3026 on his right. Its follow-up is the same as the fire breath's."
+  },
+  "A13": {
+   "n": "Flying charge",
+   "m": "a3019",
+   "cd": "50 s",
+   "d": "No approach. Flies 70 m forward, hitting on the way."
+  },
+  "A14": {
+   "n": "Charge",
+   "m": "a3030",
+   "cd": "20 s; hard 50 s after a3028",
+   "d": "No approach. Charges 58 m forward, hitting on the way."
+  },
+  "A15": {
+   "n": "Strike, then fire from afar",
+   "m": "a3027 or a3028",
+   "cd": "40 s, hard",
+   "d": "No approach. A strike, then he goes 40 m off to one side and breathes fire twice: a3027 when you are on his right half, a3028 on his left, within 30 m."
+  },
+  "A17": {
+   "n": "Lightning ball",
+   "m": "a3022",
+   "cd": "60 s, hard",
+   "d": "No approach. Spits a ball of red lightning that later bursts into a large explosion."
+  },
+  "A18": {
+   "n": "Lightning storm",
+   "m": "a3024",
+   "cd": "50 s, hard",
+   "d": "No approach. Calls down red lightning in four waves: strikes on you and strikes scattered around the arena."
+  },
+  "A19": {
+   "n": "Lightning storm, from afar",
+   "m": "a3024",
+   "d": "No approach. The same storm as A18, but with no cooldown of its own."
+  },
+  "A30": {
+   "n": "Roar and vanish",
+   "m": "a3032 → a3033 → warps",
+   "d": "No approach. Starts phase 2: he roars, the map event changes the weather, and SpEffect 16890 goes on him for good. He vanishes, warps in 5 m from you and comes back charging from far off, hitting all along (a3033). Then up to three attacks, each out of a warp: see the warps chart."
+  },
+  "A31": {
+   "n": "Vanish",
+   "m": "a3038 → warps",
+   "cd": "45 s",
+   "t": [
+    "p2"
+   ],
+   "d": "No approach. He vanishes; up to three attacks follow, each out of a warp: see the warps chart."
+  },
+  "A32": {
+   "n": "Vanish, then a charge across the arena",
+   "m": "a3034 → a3035",
+   "cd": "60 s; hard after its first use",
+   "t": [
+    "p2",
+    "hp"
+   ],
+   "d": "No approach. He vanishes and warps to a fixed point of the arena (entity 13000840, set by the map event), then charges across, hitting on the way and leaving red lightning behind him. Its first use puts SpEffect 16891 on him for good."
+  },
+  "A33": {
+   "n": "Storm and fire beams",
+   "m": "a20015 → a20016 → a20017",
+   "cd": "120 s after a20017; hard after its first use",
+   "t": [
+    "p2",
+    "low"
+   ],
+   "d": "No approach. Calls down red lightning (a20015), vanishes and warps in 5 m from you, charging in with more lightning around him (a20016). Then his longest move (a20017): fire falls, and two beams of fire sweep the ground, exploding where they pass, while the lightning goes on. Its first use puts SpEffect 16892 on him for good, which takes the lightning storm (A18) out of his rolls."
+  },
+  "a3001": {
+   "n": "Two bites",
+   "m": "a3001",
+   "d": "Two bites, each with a burst of red lightning, as he moves 10 m forward and to the side."
+  },
+  "a3003": {
+   "n": "Bite",
+   "m": "a3003 → follow-up",
+   "d": "A bite, lunging 10 m forward. Its follow-up is fire breath (a3004) or a bite with sparks (a3006)."
+  },
+  "a3004": {
+   "n": "Fire breath",
+   "m": "a3004 → follow-up",
+   "d": "Breathes fire ahead. Its follow-up, wherever you are, is a second breath (a3005)."
+  },
+  "a3005": {
+   "n": "Fire breath, on",
+   "m": "a3005",
+   "d": "Breathes fire again, without moving."
+  },
+  "a3006": {
+   "n": "Bite with sparks",
+   "m": "a3006",
+   "d": "A bite with a burst of red lightning."
+  },
+  "a3007": {
+   "n": "Two bites with sparks",
+   "m": "a3007",
+   "d": "Two bites at once, both heads, each with a burst of red lightning."
+  },
+  "a3017": {
+   "n": "Strike and projectile",
+   "m": "a3017",
+   "d": "A strike that throws a projectile ahead."
+  },
+  "a20019": {
+   "n": "Bite and fire breath",
+   "m": "a20019",
+   "d": "A bite, a long breath of fire, then a last strike."
+  },
+  "a20020": {
+   "n": "No damage",
+   "m": "a20020",
+   "d": "A short move. Its three hitboxes deal no damage."
+  },
+  "a001_3000": {
+   "n": "Two bites out of a warp",
+   "m": "a001_3000",
+   "d": "Warps in 20 m from you, then two bites as he lunges 13 m forward."
+  },
+  "a001_3001": {
+   "n": "Two bites out of a warp",
+   "m": "a001_3001",
+   "d": "Warps in 20 m from you, then two bites, the first with a burst of red lightning, as he moves 10 m forward and to the side."
+  },
+  "a001_3002": {
+   "n": "Lunging bite out of a warp",
+   "m": "a001_3002",
+   "d": "Warps in 20 m from you, then a lunging bite."
+  },
+  "a001_3003": {
+   "n": "Bite out of a warp",
+   "m": "a001_3003 → follow-up",
+   "d": "Warps in 20 m from you, then a bite. It ends the warps; its follow-up is fire breath (a3004) or a bite with sparks (a3006), as after A2's second bite."
+  },
+  "a001_3006": {
+   "n": "Bite with sparks out of a warp",
+   "m": "a001_3006",
+   "d": "Warps in 15 m from you, then a bite with a burst of red lightning. It ends the warps."
+  },
+  "a001_3018": {
+   "n": "Flying charge out of a warp",
+   "m": "a001_3018",
+   "d": "Warps in 40 m from you, then flies forward through you, hitting on the way. It ends the warps."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Phase 1, HP below 65%?",
+     "kids": [
+      [
+       "under 30 m",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ],
+      [
+       "30 m+",
+       {
+        "pick": [
+         {
+          "a": "A19",
+          "w": 30,
+          "also": "50 m+: nearly always*"
+         },
+         {
+          "a": "A30",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, HP below 45%, no A32 yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A32"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Phase 2, HP below 30%, no A33 yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A33"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "On his left (100°), within 16 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A31",
+          "w": 60,
+          "only": "phase 2"
+         },
+         {
+          "a": "A33",
+          "w": 60,
+          "only": "HP below 30%, after its first use"
+         },
+         {
+          "a": "A32",
+          "w": 40,
+          "only": "HP below 45%, after its first use"
+         },
+         {
+          "a": "A8",
+          "w": 35
+         },
+         {
+          "a": "A6",
+          "w": 25
+         },
+         {
+          "a": "A7",
+          "w": 25,
+          "only": "phase 1; within 15 m and 100° of his front"
+         },
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A17",
+          "w": 20,
+          "only": "within 15 m"
+         },
+         {
+          "a": "A18",
+          "w": 20,
+          "only": "no A33 yet"
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A9",
+          "w": 10
+         },
+         {
+          "a": "A15",
+          "w": 10,
+          "only": "under 5 m"
+         },
+         {
+          "a": "A3",
+          "w": 5
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "On his right (100°), within 16 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A31",
+          "w": 60,
+          "only": "phase 2"
+         },
+         {
+          "a": "A33",
+          "w": 60,
+          "only": "HP below 30%, after its first use"
+         },
+         {
+          "a": "A32",
+          "w": 40,
+          "only": "HP below 45%, after its first use"
+         },
+         {
+          "a": "A8",
+          "w": 35
+         },
+         {
+          "a": "A7",
+          "w": 25,
+          "only": "phase 1; within 15 m and 100° of his front"
+         },
+         {
+          "a": "A5",
+          "w": 20
+         },
+         {
+          "a": "A17",
+          "w": 20,
+          "only": "within 15 m"
+         },
+         {
+          "a": "A18",
+          "w": 20,
+          "only": "no A33 yet"
+         },
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A9",
+          "w": 10
+         },
+         {
+          "a": "A15",
+          "w": 10,
+          "only": "under 5 m"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Behind him (130°)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 60,
+          "only": "HP below 30%, after its first use"
+         },
+         {
+          "a": "A18",
+          "w": 40,
+          "only": "no A33 yet"
+         },
+         {
+          "a": "A31",
+          "w": 40,
+          "only": "phase 2"
+         },
+         {
+          "a": "A32",
+          "w": 40,
+          "only": "HP below 45%, after its first use"
+         },
+         {
+          "a": "A9",
+          "w": 30
+         },
+         {
+          "a": "A8",
+          "w": 25,
+          "also": "past 30 m: nothing, he picks again"
+         },
+         {
+          "a": "A19",
+          "w": 30,
+          "only": "phase 1, 30 m+",
+          "also": "50 m+: nearly always*"
+         },
+         {
+          "a": "A15",
+          "w": 10,
+          "only": "under 5 m"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "In front, or at his side past 16 m: distance?",
+     "kids": [
+      [
+       "20 m+",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 60,
+          "only": "HP below 30%, after its first use"
+         },
+         {
+          "a": "A18",
+          "w": 40,
+          "only": "no A33 yet"
+         },
+         {
+          "a": "A31",
+          "w": 40,
+          "only": "phase 2"
+         },
+         {
+          "a": "A32",
+          "w": 40,
+          "only": "HP below 45%, after its first use"
+         },
+         {
+          "a": "A14",
+          "w": 30,
+          "only": "phase 1"
+         },
+         {
+          "a": "A13",
+          "w": 20,
+          "only": "phase 1"
+         },
+         {
+          "a": "A19",
+          "w": 30,
+          "only": "phase 1, 30 m+",
+          "also": "50 m+: nearly always*"
+         }
+        ]
+       }
+      ],
+      [
+       "5–20 m",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 60,
+          "only": "HP below 30%, after its first use"
+         },
+         {
+          "a": "A18",
+          "w": 40,
+          "only": "no A33 yet"
+         },
+         {
+          "a": "A31",
+          "w": 40,
+          "only": "phase 2"
+         },
+         {
+          "a": "A32",
+          "w": 40,
+          "only": "HP below 45%, after its first use"
+         },
+         {
+          "a": "A17",
+          "w": 30,
+          "only": "within 15 m"
+         },
+         {
+          "a": "A1",
+          "w": 20,
+          "only": "within 8 m"
+         },
+         {
+          "a": "A2",
+          "w": 20
+         }
+        ]
+       }
+      ],
+      [
+       "under 5 m",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 60,
+          "only": "HP below 30%, after its first use"
+         },
+         {
+          "a": "A18",
+          "w": 40,
+          "only": "no A33 yet"
+         },
+         {
+          "a": "A31",
+          "w": 40,
+          "only": "phase 2"
+         },
+         {
+          "a": "A32",
+          "w": 40,
+          "only": "HP below 45%, after its first use"
+         },
+         {
+          "a": "A6",
+          "w": 30
+         },
+         {
+          "a": "A15",
+          "w": 30
+         },
+         {
+          "a": "A17",
+          "w": 30
+         },
+         {
+          "a": "A7",
+          "w": 25,
+          "only": "phase 1"
+         },
+         {
+          "a": "A3",
+          "w": 20
+         },
+         {
+          "a": "A4",
+          "w": 20
+         },
+         {
+          "a": "A5",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "follow": {
+   "start": "An attack reaches its follow-up point",
+   "kids": [
+    [
+     "",
+     {
+      "if": "After two bites (A1), two bites with sparks (A3) or two heavy strikes (A6)",
+      "kids": [
+       [
+        "1 m+, in front (90°)",
+        {
+         "pick": [
+          {
+           "a": "a3001"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the lunging bite (A2)",
+      "kids": [
+       [
+        "1–8 m, to his front-left (180°)",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ],
+       [
+        "under 8 m, in front (240°)",
+        {
+         "pick": [
+          {
+           "a": "a3007"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a bite (a3003, a001_3003)",
+      "kids": [
+       [
+        "under 15 m, front half (180°)",
+        {
+         "pick": [
+          {
+           "a": "a3004",
+           "p": 70
+          },
+          {
+           "a": "a3006",
+           "p": 30
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the fire breath (a3004)",
+      "kids": [
+       [
+        "any distance",
+        {
+         "pick": [
+          {
+           "a": "a3005"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the lunging bite to a side (A5)",
+      "kids": [
+       [
+        "within 40 m, front half (180°)",
+        {
+         "pick": [
+          {
+           "a": "a3017"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After the fire breath (A8) or the tail sweep (A9)",
+      "kids": [
+       [
+        "under 15 m, to his front-left (180°), no a20019 in the last 40 s",
+        {
+         "pick": [
+          {
+           "a": "a20019"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "a20020"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "warps": {
+   "start": "He comes out of a vanish (a3033 or A31)",
+   "kids": [
+    [
+     "",
+     {
+      "if": "First attack",
+      "kids": [
+       [
+        "any distance",
+        {
+         "pick": [
+          {
+           "a": "a001_3002",
+           "p": 50
+          },
+          {
+           "a": "a001_3000",
+           "p": 35
+          },
+          {
+           "a": "a001_3006",
+           "p": 15
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Second attack, after a001_3000 or a001_3002",
+      "kids": [
+       [
+        "any distance",
+        {
+         "pick": [
+          {
+           "a": "a001_3003",
+           "p": 40
+          },
+          {
+           "a": "a001_3006",
+           "p": 35
+          },
+          {
+           "a": "a001_3001",
+           "p": 25
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Third attack, after a001_3001",
+      "kids": [
+       [
+        "any distance",
+        {
+         "pick": [
+          {
+           "a": "a001_3003",
+           "p": 40
+          },
+          {
+           "a": "a001_3018",
+           "p": 40
+          },
+          {
+           "a": "a001_3006",
+           "p": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

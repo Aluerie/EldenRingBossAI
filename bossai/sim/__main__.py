@@ -32,6 +32,8 @@ def state(f):
         click.option("--num", default="", help="His numbered slots: 0=1,2=1."),
         click.option("--role", default="", help="His team role: Kankyaku (watching), Torimaki (surrounding)."),
         click.option("--fd", default=-1.0, help="Distance to his partner (TARGET_FRI_0); below 0: the same as to you."),
+        click.option("--r", default=0.4, help="His collision radius (NpcParam hitRadius), for GetMapHitRadius."),
+        click.option("--passed", default="", help="Seconds since he last played these animations: 3001=10,3010=5."),
         click.option("--runs", default=1000, help="Runs per answer."),
     ]):
         f = opt(f)
@@ -39,10 +41,22 @@ def state(f):
 
 
 def setup(
-    script: str, runs: int, me: str, you: str, hp: float, ang: float, num: str, role: str, fd: float
+    script: str,
+    runs: int,
+    me: str,
+    you: str,
+    hp: float,
+    ang: float,
+    num: str,
+    role: str,
+    fd: float,
+    r: float,
+    passed: str,
 ) -> tuple[Sim, dict]:
     sim = Sim(find_script(script), runs)
-    cfg = {"me": ints(me), "you": ints(you), "hp": hp, "ang": ang, "num": slots(num)}
+    cfg = {"me": ints(me), "you": ints(you), "hp": hp, "ang": ang, "num": slots(num), "r": r}
+    if passed:
+        cfg["passed"] = slots(passed)
     if role:
         cfg["role"] = f"ROLE_TYPE_{role}"
     if fd >= 0:

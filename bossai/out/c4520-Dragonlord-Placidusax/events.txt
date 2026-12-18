@@ -1,0 +1,116 @@
+Stats (NpcParam, multiplied by his starting SpEffects):
+  45200000: HP 3782 (3782 ×1), damage ×1, poise 160, radius 10 m
+  45200072: HP 26652 (3782 ×7.047), damage ×3.745, poise 160, radius 10 m
+  45200100: HP 3782 (3782 ×1), damage ×1, poise 160, radius 10 m
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  45200000:
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5481
+  45200072:
+    5300 No Stag
+    5360 No Stag
+    7170 Area Scaling - Tier 18 (Mohgwyn Palace)
+    90400
+    95000
+    90030 NPC: Disable Death Blight
+    95010
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    5481
+  45200100:
+    5401 Animation Offset +1m - Generic
+    5300 No Stag
+    5360 No Stag
+    90030 NPC: Disable Death Blight
+    90300
+    90060 NPC: Disable Madness
+    90100 NPC: Ignore Fake Targets - All
+    16885
+    16890
+    5481
+
+Map events that name him (entity 13000830), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m13_00_00_00 event 13002830
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000830
+    1  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 13000830 (him); Comparison Type: 5; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
+    2  Force Character Death  Entity ID: 13000830 (him); Should Receive Runes: 0
+    3  WAIT Fixed Time (Seconds)  Time (Seconds): 4
+    4  Play SE  Entity ID: 13008000; Sound Type: 5; Sound ID: 888880000
+    5  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 13000830 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  Handle Boss Defeat and Display Banner  Entity ID: 13000830 (him); Banner Type: 15
+    7  Change Weather  Weather: 0; Lifespan (seconds): -1; Should Switch Immediately: 0
+    8  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13000830; Desired Flag State: 1
+    9  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 9115; Desired Flag State: 1
+   10  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   11  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 61115; Desired Flag State: 1
+   12  SKIP IF Player Is In World Type  Number Of Skipped Lines: 1; World Type: 1
+   13  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 71301; Desired Flag State: 1
+
+== m13_00_00_00 event 13002835
+    0  GOTO IF Event Flag  Label: 3; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 13000830
+    1  Change Character Enable State  Character Entity ID: 13005830; Disabled/Enabled: 0
+    2  Change Character Collision State  Entity ID: 13005830; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 13005830; Should Receive Runes: 0
+    4  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 71301; Desired Flag State: 1
+    5  END Unconditionally  Execution End Type: 0
+    6  Label 3  
+    7  Set Character AI State  Entity ID: 13000830 (him); Disabled/Enabled: 0
+    8  Create NPC Part  Entity ID: 13000830 (him); NPC Part ID: 0; NPC Part Group IDx: 1; NPC Part HP: 9999; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
+    9  Create NPC Part  Entity ID: 13000830 (him); NPC Part ID: 1; NPC Part Group IDx: 2; NPC Part HP: 9999; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
+   10  Set NPC Part SE and SFX  Entity ID: 13000830 (him); NPC Part ID: 0; Defense Material SE ID: 173; Defense Material SFX ID: 173; UnknownA: 139; UnknownB: 139; UnknownC: 0
+   11  Set NPC Part SE and SFX  Entity ID: 13000830 (him); NPC Part ID: 1; Defense Material SE ID: 173; Defense Material SFX ID: 173; UnknownA: 139; UnknownB: 139; UnknownC: 0
+   12  Set Lock On Point  Entity ID: 13000830 (him); Lock On Dummypoly ID: 222; Desired State: 0
+   13  Set Lock On Point  Entity ID: 13000830 (him); Lock On Dummypoly ID: 223; Desired State: 0
+   14  Set Lock On Point  Entity ID: 13000830 (him); Lock On Dummypoly ID: 224; Desired State: 0
+   15  Set Lock On Point  Entity ID: 13000830 (him); Lock On Dummypoly ID: 225; Desired State: 0
+   16  Set Character Event Target  Entity ID: 13000830 (him); Entity ID 2: 13000840
+   17  Set Character Default Backread State  Entity ID: 13000830 (him); Disabled/Enabled: 1
+   18  Force Animation Playback  Entity ID: 13000830 (him); Animation ID: 30000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   19  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 13002831; Number of Target Characters: 1
+   20  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+   21  IF Damage Type  Result Condition Group: -1; Target Entity ID: 13000830 (him); Attacker Entity ID: 0; Damage Type: 0
+   22  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 13000830 (him); State Info: 436; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   23  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 13000830 (him); State Info: 2; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   24  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 13000830 (him); State Info: 5; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   25  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 13000830 (him); State Info: 6; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   26  IF Character Has State Info  Result Condition Group: -1; Target Entity ID: 13000830 (him); State Info: 260; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   27  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   28  Force Animation Playback  Entity ID: 13000830 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Comparison Type: 0; Number of Target Characters: 1
+   29  Set Character AI State  Entity ID: 13000830 (him); Disabled/Enabled: 1
+   30  Set Network Update Rate  Entity ID: 13000830 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   31  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 13000830 (him); Slot Number: 0; Name ID: 904520000
+   32  Activate Multiplayer-dependant Buffs  Entity ID: 13005830
+   33  END IF Player Is In World Type  Execution End Type: 0; World Type: 1
+   34  Set Network-Connected Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002835; Desired Flag State: 1
+   35  Set Network Update Authority  Entity ID: 13005830; Authority Level: 8192
+   36  Issue Boss Room Entry Notification  Dummy: 0
+
+== m13_00_00_00 event 13002840
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000830
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 13000830 (him); SpEffect ID: 5029; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Change Weather  Weather: 3; Lifespan (seconds): -1; Should Switch Immediately: 0
+    4  Set Event Flag  Target Event Flag Type: 0; Target Event Flag ID: 13002832; Desired Flag State: 1
+
+== m13_00_00_00 event 13002841
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 13000830
+    1  Set Network Sync State  Disabled/Enabled: 0
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 13000830 (him); SpEffect ID: 5025; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Change Camera  Normal Camera ID: 4525; Locked Camera ID: 4521
+    5  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    6  IF Character Has SpEffect  Result Condition Group: 2; Target Entity ID: 13000830 (him); SpEffect ID: 5025; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+    8  Change Camera  Normal Camera ID: 4525; Locked Camera ID: 4520
+    9  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   10  END Unconditionally  Execution End Type: 1

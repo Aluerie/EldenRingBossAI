@@ -1,0 +1,387 @@
+Times are seconds into the animation. * = the AI scripts mention this animation id.
+a001_3007 is animation 3007 of group a001: a SpEffect with animIdOffset 1000000 swaps a whole group in
+(e.g. a later phase), and the scripts then name the same numbers.
+PARRY: a parry catches the attack. CANCEL: from here his next queued attack can start.
+
+* a3000  ~7.00s
+      0.00-99.00 HIT j992 : 0
+      1.63- 1.73 HIT j100 Arm: 320 physical  (only with SpEffect 14870)
+      1.63- 1.73 HIT j400 Lightning Arm: 205 physical + 150 lightning  (only with SpEffect 14854)
+      1.70- 1.80 BULLET j920 Bullet: 270 physical  (only with SpEffect 14870)
+      1.70- 1.80 BULLET j922 Bullet: 145 physical + 150 lightning  (only with SpEffect 14854)
+      1.70- 1.80 BULLET j940 : 180 lightning  (only with SpEffect 14854)
+      3.10- 3.13 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      3.10- 3.37 HIT j101 Arm: 270 physical  (only with SpEffect 14870)
+      3.10- 3.37 HIT j401 Lightning Arm: 145 physical + 150 lightning  (only with SpEffect 14854)
+      3.13- 3.17 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      3.17- 3.20 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      3.20- 3.23 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      3.97- 4.07 SPFX 14860
+      4.00-99.00 CANCEL
+* a3001  ~8.83s
+      0.00-99.00 HIT j992 : 0
+      2.13- 2.23 HIT j110 Arm: 345 physical  (only with SpEffect 14870)
+      2.13- 2.23 HIT j410 Lightning Arm: 225 physical + 150 lightning  (only with SpEffect 14854)
+      2.20- 2.30 BULLET j921 Bullet: 340 physical  (only with SpEffect 14870)
+      2.20- 2.30 BULLET j923 Bullet: 225 physical + 150 lightning  (only with SpEffect 14854)
+      2.20- 2.30 BULLET j950 : 180 lightning  (only with SpEffect 14854)
+      6.17- 8.83 CANCEL
+* a3002  ~6.73s
+      0.00-99.00 HIT j992 : 0
+      1.90- 1.93 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.90- 2.03 HIT j120 Arm: 230 physical  (only with SpEffect 14870)
+      1.90- 2.03 HIT j420 Lightning Arm: 125 physical + 150 lightning  (only with SpEffect 14854)
+      1.93- 1.97 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.97- 2.00 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      2.00- 2.03 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      2.73- 2.83 SPFX 14861
+      2.77- 6.73 CANCEL
+* a3003  ~6.33s
+      0.00-99.00 HIT j992 : 0
+      1.30- 1.33 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.30- 1.47 HIT j130 Arm: 230 physical  (only with SpEffect 14870)
+      1.30- 1.47 HIT j430 Lightning Arm: 125 physical + 150 lightning  (only with SpEffect 14854)
+      1.33- 1.37 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.37- 1.40 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.40- 1.43 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.43- 1.47 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.47- 1.50 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      3.30- 3.40 SPFX 14862
+      3.33- 6.33 CANCEL
+* a3004  ~7.17s
+      0.00-99.00 HIT j992 : 0
+      1.80- 1.90 HIT j140 Arm: 320 physical  (only with SpEffect 14870)
+      1.80- 1.90 HIT j440 Lightning Arm: 205 physical + 150 lightning  (only with SpEffect 14854)
+      1.90- 2.00 BULLET j920 Bullet: 270 physical  (only with SpEffect 14870)
+      1.90- 2.00 BULLET j922 Bullet: 145 physical + 150 lightning  (only with SpEffect 14854)
+      1.90- 2.00 BULLET j940 : 180 lightning  (only with SpEffect 14854)
+      2.80- 2.90 SPFX 18923
+      2.83- 7.17 CANCEL
+* a3005  ~7.33s
+      0.00-99.00 HIT j992 : 0
+      0.87- 0.90 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      0.87- 1.23 HIT j150 Lightning Arm: 145 physical + 150 lightning
+      0.93- 0.97 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      0.97- 1.00 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      1.00- 1.03 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      1.03- 1.07 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      4.67- 7.33 CANCEL
+* a3006  ~10.33s
+      0.00-99.00 HIT j992 : 0
+      1.83- 1.90 HIT j160 Lightning Arm: 145 physical + 150 lightning
+      1.90- 2.00 BULLET j922 Bullet: 145 physical + 150 lightning
+      1.90- 2.00 BULLET j940 : 180 lightning
+      4.07- 4.30 HIT j161 Lightning Arm: 125 physical + 150 lightning
+      4.10- 4.13 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      4.13- 4.17 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      4.17- 4.20 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      4.20- 4.23 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      4.23- 4.27 BULLET j910 Bullet - Close Shock Explode: 180 lightning
+      7.67-10.33 CANCEL
+  a3007  ~10.00s
+      0.00-99.00 HIT j992 : 0
+      1.20- 5.83 SPFX 14868
+      4.63- 4.77 HIT j270 Lightning Stake: 340 lightning
+      4.77- 4.87 BULLET j800 Stake Slame AoE: 340 lightning
+      4.77- 4.87 BULLET j801 Stake Slam Wave Direction 1: 325 lightning
+      4.77- 4.87 BULLET j802 Stake Slam Wave Direction 2: 325 lightning
+      4.77- 4.87 BULLET j803 Stake Slam Wave Direction 3: 325 lightning
+      4.77- 4.87 BULLET j804 Stake Slam Wave Direction 4: 325 lightning
+      7.33-10.00 CANCEL
+  a3008  ~7.00s
+      0.00-99.00 HIT j992 : 0
+      4.30- 4.40 SPFX 14864
+      4.33- 7.00 CANCEL
+* a3009  ~8.20s
+      0.00-99.00 HIT j992 : 0
+      2.33- 2.50 HIT j190 Wing Flap: 0
+      2.93- 3.03 SPFX 14863
+      3.80- 3.90 HIT j191 Wing Flap: 0
+      4.87- 4.97 HIT j191 Wing Flap: 0
+      5.97- 6.07 HIT j192 Wing Flap: 0
+      7.33-99.00 CANCEL
+* a3010  ~11.43s
+      0.00-99.00 HIT j992 : 0
+      3.73- 7.67 BULLET j200 Bullet: 320 fire
+      6.43- 7.67 BULLET j205 : 320 fire
+      8.47-99.00 SPFX 18936
+      9.67-99.00 CANCEL
+* a3011  ~8.83s
+      0.00-99.00 HIT j992 : 0
+      0.00-99.00 SPFX 14877
+      1.83- 4.90 SPFX 14895
+      4.90- 5.00 HIT j901 Flying Slam: 320 physical
+      5.73-99.00 SPFX 18935
+      6.17- 8.83 CANCEL
+* a3012  ~7.00s
+      0.00-99.00 HIT j992 : 0
+      0.00-99.00 SPFX 14877
+      0.67- 2.67 SPFX 14895
+      2.80- 3.00 HIT j901 Flying Slam: 320 physical
+      3.13-99.00 SPFX 18935
+      3.53- 7.00 CANCEL
+* a3013  ~8.50s
+      0.00-99.00 HIT j992 : 0
+      0.00-99.00 SPFX 14877
+      0.83- 3.90 SPFX 14895
+      3.13-99.00 SPFX 18935
+      3.77- 4.00 HIT j901 Flying Slam: 320 physical
+      5.83- 8.50 CANCEL
+* a3014  ~5.83s
+      0.00-99.00 HIT j992 : 0
+      1.10- 1.33 HIT j240 Head: 230 physical
+      1.63- 1.73 SPFX 18920
+      1.67- 5.83 CANCEL
+* a3015  ~7.67s
+      0.00-99.00 HIT j992 : 0
+      1.90- 2.00 HIT j250 Head: 230 physical
+      3.03- 3.17 HIT j251 Head: 230 physical
+      3.77- 3.87 SPFX 18921
+      3.80- 7.67 CANCEL
+* a3016  ~10.17s
+      0.00-99.00 HIT j992 : 0
+      4.83- 5.10 HIT j270 Lightning Stake: 340 lightning
+      5.10- 5.20 BULLET j800 Stake Slame AoE: 340 lightning
+      5.10- 5.20 BULLET j801 Stake Slam Wave Direction 1: 325 lightning
+      5.10- 5.20 BULLET j802 Stake Slam Wave Direction 2: 325 lightning
+      5.10- 5.20 BULLET j803 Stake Slam Wave Direction 3: 325 lightning
+      5.10- 5.20 BULLET j804 Stake Slam Wave Direction 4: 325 lightning
+      5.37-99.00 SPFX 18937
+      7.50-10.17 CANCEL
+* a3017  ~7.17s
+      0.00-99.00 HIT j992 : 0
+      4.47- 4.57 SPFX 14864
+      4.50- 7.17 CANCEL
+* a3019  ~8.30s
+      0.00- 0.10 SPFX 14881
+      0.00-99.00 HIT j992 : 0
+      5.40- 5.47 HIT j270 Lightning Stake: 340 lightning
+      5.47- 5.57 BULLET j800 Stake Slame AoE: 340 lightning
+      5.47- 5.57 BULLET j801 Stake Slam Wave Direction 1: 325 lightning
+      5.47- 5.57 BULLET j802 Stake Slam Wave Direction 2: 325 lightning
+      5.47- 5.57 BULLET j803 Stake Slam Wave Direction 3: 325 lightning
+      5.47- 5.57 BULLET j804 Stake Slam Wave Direction 4: 325 lightning
+      5.60- 5.70 SPFX 14865
+      5.63- 8.30 CANCEL
+* a3021  ~17.00s
+      0.00- 0.10 SPFX 14881
+      0.00-99.00 HIT j992 : 0
+      0.00-99.00 SPFX 14877
+      2.33- 5.33 SPFX 14895
+      5.97- 6.07 BULLET j820 Bullet: 340 lightning
+      5.97- 6.30 HIT j280 Lightning Stake Curvedsword: 360 lightning
+      7.40-99.00 SPFX 18938
+      9.67-12.33 CANCEL
+* a3022  ~9.00s
+      0.00-99.00 HIT j992 : 0
+      3.23- 5.87 BULLET j290 Fire Forward: 320 fire
+      5.70-99.00 SPFX 18936
+      6.33- 9.00 CANCEL
+* a3023  ~7.33s
+      0.00-99.00 HIT j992 : 0
+      0.00-99.00 SPFX 14877
+      0.50- 1.50 SPFX 14895
+      1.17- 1.27 BULLET j830 : 325 lightning
+      1.17- 1.37 HIT j300 Lightning Stake Curvedsword: 340 lightning
+      2.20-99.00 SPFX 18937
+      4.67- 7.33 CANCEL
+* a3024  ~6.50s
+      0.00-99.00 HIT j992 : 0
+      1.50- 1.67 HIT j310 Lightning Stake Curvedsword: 340 lightning
+      1.53- 1.57 BULLET j810 Bullet: 325 lightning
+      2.20-99.00 SPFX 18937
+      3.83- 6.50 CANCEL
+* a3025  ~8.83s
+      0.00-99.00 HIT j992 : 0
+      1.83- 2.07 HIT j320 Lightning Stake: 340 lightning
+      2.07- 2.17 BULLET j800 Stake Slame AoE: 340 lightning
+      2.07- 2.17 BULLET j801 Stake Slam Wave Direction 1: 325 lightning
+      2.07- 2.17 BULLET j802 Stake Slam Wave Direction 2: 325 lightning
+      2.07- 2.17 BULLET j803 Stake Slam Wave Direction 3: 325 lightning
+      2.07- 2.17 BULLET j804 Stake Slam Wave Direction 4: 325 lightning
+      4.17-99.00 SPFX 18938
+      6.17- 8.83 CANCEL
+* a3026  ~8.67s
+      0.00-99.00 HIT j992 : 0
+      1.60- 1.73 HIT j320 Lightning Stake: 340 lightning
+      1.73- 1.83 BULLET j800 Stake Slame AoE: 340 lightning
+      1.73- 1.83 BULLET j801 Stake Slam Wave Direction 1: 325 lightning
+      1.73- 1.83 BULLET j802 Stake Slam Wave Direction 2: 325 lightning
+      1.73- 1.83 BULLET j803 Stake Slam Wave Direction 3: 325 lightning
+      1.73- 1.83 BULLET j804 Stake Slam Wave Direction 4: 325 lightning
+      4.17-99.00 SPFX 18938
+      6.00- 8.67 CANCEL
+* a3027  ~9.17s
+      0.00-99.00 HIT j992 : 0
+      2.40- 2.57 HIT j320 Lightning Stake: 340 lightning
+      2.57- 2.67 BULLET j800 Stake Slame AoE: 340 lightning
+      2.57- 2.67 BULLET j801 Stake Slam Wave Direction 1: 325 lightning
+      2.57- 2.67 BULLET j802 Stake Slam Wave Direction 2: 325 lightning
+      2.57- 2.67 BULLET j803 Stake Slam Wave Direction 3: 325 lightning
+      2.57- 2.67 BULLET j804 Stake Slam Wave Direction 4: 325 lightning
+      4.17-99.00 SPFX 18938
+      6.50- 9.17 CANCEL
+* a3028  ~12.00s
+      0.00-99.00 HIT j992 : 0
+      0.00-99.00 SPFX 14877
+      1.67- 6.33 SPFX 14895
+      4.97- 6.67 BULLET j330 Fire Breath Down: 320 fire
+      4.97- 6.67 BULLET j340 Fire Breath Down: 320 fire
+      8.53-99.00 SPFX 18936
+      8.53-99.00 SPFX 18935
+      9.33-12.00 CANCEL
+* a3029  ~7.17s
+      0.00- 0.10 SPFX 14854
+      0.00- 0.10 SPFX 14888
+      0.00-99.00 HIT j992 : 0
+      1.67- 2.13 BULLET j935 : 180 lightning
+      1.67- 3.67 BULLET j930 : 180 lightning
+      3.17- 3.63 BULLET j935 : 180 lightning
+      4.10- 7.17 CANCEL
+* a3030  ~7.17s
+      0.00- 0.10 SPFX 14854
+      0.00- 0.10 SPFX 14888
+      0.00-99.00 HIT j992 : 0
+      1.67- 2.13 BULLET j935 : 180 lightning
+      1.67- 3.67 BULLET j930 : 180 lightning
+      3.17- 3.63 BULLET j935 : 180 lightning
+      4.10- 7.17 CANCEL
+* a3031  ~6.83s
+      0.00-99.00 HIT j992 : 0
+      1.93- 2.03 HIT j350 Arm: 270 physical  (only with SpEffect 14870)
+      1.93- 2.03 HIT j650 Lightning Arm: 145 physical + 150 lightning  (only with SpEffect 14854)
+      2.00- 2.10 BULLET j920 Bullet: 270 physical  (only with SpEffect 14870)
+      2.00- 2.10 BULLET j922 Bullet: 145 physical + 150 lightning  (only with SpEffect 14854)
+      2.00- 2.10 BULLET j940 : 180 lightning  (only with SpEffect 14854)
+      2.47- 2.57 SPFX 14866
+      2.50- 6.83 CANCEL
+* a3032  ~6.10s
+      0.00-99.00 HIT j992 : 0
+      1.27- 1.30 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.27- 1.40 HIT j120 Arm: 230 physical  (only with SpEffect 14870)
+      1.27- 1.40 HIT j420 Lightning Arm: 125 physical + 150 lightning  (only with SpEffect 14854)
+      1.30- 1.33 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.33- 1.37 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.37- 1.40 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      2.10- 2.20 SPFX 14861
+      2.13- 6.10 CANCEL
+* a3033  ~6.83s
+      0.00-99.00 HIT j992 : 0
+      1.73- 1.77 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.73- 1.93 HIT j360 Arm: 270 physical  (only with SpEffect 14870)
+      1.73- 1.93 HIT j660 Lightning Arm: 145 physical + 150 lightning  (only with SpEffect 14854)
+      1.77- 1.80 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.80- 1.83 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.83- 1.87 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.87- 1.90 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      2.63- 2.73 SPFX 14867
+      2.67- 6.83 CANCEL
+* a3034  ~6.10s
+      0.00-99.00 HIT j992 : 0
+      1.27- 1.30 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.27- 1.40 HIT j120 Arm: 230 physical  (only with SpEffect 14870)
+      1.27- 1.40 HIT j420 Lightning Arm: 125 physical + 150 lightning  (only with SpEffect 14854)
+      1.30- 1.33 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.33- 1.37 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      1.37- 1.40 BULLET j910 Bullet - Close Shock Explode: 180 lightning  (only with SpEffect 14854)
+      2.10- 2.20 SPFX 14861
+      2.13- 6.10 CANCEL
+* a3036  ~7.33s
+      0.00-99.00 HIT j992 : 0
+      2.00- 2.50 HIT j370 Tail: 270 physical
+      3.00- 7.33 CANCEL
+* a3037  ~10.23s
+      0.00-99.00 SPFX 14877
+      1.03- 1.13 SPFX 14875
+      1.50- 6.77 SPFX 14895
+      5.93- 6.77 HIT j380 Flying Glaive Killer: 360 lightning
+      9.90-99.00 CANCEL
+* a3038  ~12.87s
+      0.00- 0.10 SPFX 14854
+      0.00- 0.10 SPFX 14888
+      0.00-99.00 HIT j992 : 0
+      1.80- 1.90 SPFX 14897
+      1.80- 1.90 SPFX 14896
+      2.87- 2.97 BULLET j399 Bullet: no damage
+      2.87- 8.03 BULLET j390 Death Lightning Spread: 180 lightning
+      9.80-12.87 CANCEL
+  a5000  ~5.00s
+      0.00-99.00 HIT j992 : 0
+      2.33- 5.00 CANCEL
+  a5001  ~5.00s
+      0.00-99.00 HIT j992 : 0
+      2.33- 5.00 CANCEL
+  a5002  ~5.00s
+      0.00-99.00 HIT j992 : 0
+      2.33- 5.00 CANCEL
+  a5003  ~5.00s
+      0.00-99.00 HIT j992 : 0
+      2.33- 5.00 CANCEL
+  a7000  ~0.33s
+      0.00-99.00 HIT j992 : 0
+      0.00-99.00 SPFX 14895
+  a7400  ~4.83s
+      0.00-99.00 HIT j992 : 0
+      2.17- 4.83 CANCEL
+  a8700  ~9.73s
+      0.00- 7.67 SPFX 14895
+      0.00-99.00 SPFX 50
+      0.00-99.00 HIT j992 : 0
+      2.67- 7.67 SPFX 36
+      8.83- 9.73 CANCEL
+  a9090  ~0.10s  (events imported from a9100)
+  a9100  ~0.10s
+  a9110  ~0.10s
+  a9120  ~0.10s
+  a9130  ~0.10s
+  a9140  ~0.10s
+  a9150  ~0.10s
+  a9160  ~0.10s
+  a9170  ~0.10s
+  a9171  ~0.10s
+  a9172  ~0.10s
+  a9173  ~0.10s
+  a9174  ~0.10s
+  a9500  ~0.00s
+* a10000  ~7.67s
+      0.00- 7.67 SPFX 14895
+  a10001  ~7.67s
+      0.00- 7.67 SPFX 14895
+  a11060  ~9.40s
+      0.00- 3.33 SPFX 441
+      0.00- 5.67 SPFX 14895
+      0.00-99.00 SPFX 14893
+      0.00-99.00 HIT j992 : 0
+      6.17- 7.43 CANCEL
+  a11061  ~5.10s
+      0.00-99.00 SPFX 14895
+  a20000  ~4.40s
+      0.00- 0.03 SPFX 14855
+      0.00-99.00 HIT j992 : 0
+      3.17- 3.27 SPFX 14880
+      3.17- 4.40 CANCEL
+* a20001  ~8.33s
+      4.60- 4.70 SPFX 14889
+      5.73-99.00 SPFX 14887
+  a20002  ~7.17s
+      4.10- 7.17 CANCEL
+  a20010  ~5.03s
+      3.67-99.00 CANCEL
+  a20019  ~10.23s
+      0.00- 5.10 SPFX 14895
+      7.57-10.23 CANCEL
+  a20020  ~4.73s
+  a30000  ~6.43s
+      0.00-99.00 SPFX 14895
+      0.00-99.00 SPFX 5080
+  a30005  ~3.27s
+  a30010  ~3.27s
+      0.00-99.00 SPFX 5150
+      0.00-99.00 SPFX 54
+      0.00-99.00 SPFX 5080
+      0.17-99.00 CANCEL
+  a30019  ~6.43s
+      0.00-99.00 SPFX 14895
+      0.00-99.00 SPFX 5080
+
+Animation ids in the AI scripts that this character does not have: 3018 3020 3035

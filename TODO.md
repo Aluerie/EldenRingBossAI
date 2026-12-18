@@ -23,7 +23,8 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 5. - [x] Elden Beast (on the Radagon page); Starscourge Radahn
 6. - [x] Godrick the Grafted (c4750); Red Wolf of Radagon; Rennala, Queen of the Full Moon
 7. - [x] Draconic Tree Sentinel; Fire Giant; Rykard, Lord of Blasphemy
-8. - [ ] Dragonlord Placidusax; Lichdragon Fortissax; Regal Ancestor Spirit
+8. - [x] Dragonlord Placidusax; Lichdragon Fortissax
+   - [ ] Regal Ancestor Spirit (c4670, NpcParam 46700065 in Nokron). The map events drive most of him: they spawn up to 28 animal spirits (12090200–12090266), warp him to them and hand him their kind (13613–13616, 13618–13621), which his tables read, and his drain (13624) kills them for 13632–13634 and 13646/13647. Chart those events with his script.
 9. - [ ] Beast Clergyman and Maliketh; Commander Niall; Valiant Gargoyles (c4770)
 10. - [ ] Sir Gideon Ofnir; Fia's Champions; Mimic Tear. All run the shared `029999_battle.lua` on `c0000`, which reads each NPC's move chances (`GetNPCActProb`) from a param: the extractor needs an option to name their NpcParam rows, and a way to read those chances and their equipment. Mimic Tear copies your equipment, so only how it chooses can be charted.
 
@@ -123,6 +124,15 @@ Grouped by session; bosses on one line share a model or a script. `bossai.tools 
 ## ⏱️ Engine
 
 - [ ] Check in game what happens when an approach runs out of time before he is in range: does he still attack, or pick again? `Approach_Act_Flex` gives it a time limit (2 s for Margit's walk), no boss script calls `SetLifeEndSuccess(true)`, and by ERAiAPI a goal fails when its time runs out. Margit is an easy test: walk away from him in phase 1.
+
+## 🐉 Placidusax
+
+- [ ] Check in game where the warps put him: the script picks a side of you with 25 m of ground (`GetExistMeshOnLineDistEx`), but which side `ToB`, `ToBL` and the rest name is a guess.
+- [ ] Check in game that the attacks out of a warp play their `a001_` versions: nothing in the script switches the group on, only the vanish animations' SpEffect 5401.
+
+## 🐲 Fortissax
+
+- [ ] Check in game whether SpEffects 14896 (the aura) and 14897 (50% more damage taken, twice the poise damage) stay on him for good after his opening (A20), as their params say.
 
 ## 📊 Stats
 

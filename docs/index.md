@@ -28,7 +28,7 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - [[Rykard|💀 Rykard, Lord of Blasphemy]]
 - [[Fire Giant|⛰️ Fire Giant]]
 - [[Godskin Duo|👥 Godskin Duo]]
-- Dragonlord Placidusax
+- [[Placidusax|🐉 Dragonlord Placidusax]]
 - Beast Clergyman/Maliketh, the Black Blade
 - Sir Gideon Ofnir, the All-Knowing
 - [[Godfrey|🦁 Godfrey, First Elden Lord/Hoarah Loux, Warrior]]
@@ -44,7 +44,7 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - [[Astel|🌌 Astel, Naturalborn of the Void]]
 - Fia’s Champions
 - [[Royal Knight Loretta|👻 Royal Knight Loretta]]
-- Lichdragon Fortissax
+- [[Fortissax|🐲 Lichdragon Fortissax]]
 
 ## 🌳 DLC Legends Route
 
