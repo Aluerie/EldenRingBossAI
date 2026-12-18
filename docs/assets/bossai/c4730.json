@@ -996,6 +996,10 @@
      "",
      {
       "if": "After a leaping slash (a3000) or a two-sword slash (a3005)",
+      "at": [
+       "a3000",
+       "a3005"
+      ],
       "kids": [
        [
         "≤ 10 m, in front (100°)",
@@ -1040,6 +1044,9 @@
      "",
      {
       "if": "After a lunging slash, right (a3001)",
+      "at": [
+       "a3001"
+      ],
       "kids": [
        [
         "≤ 5 m, to his right (120°)",
@@ -1090,6 +1097,9 @@
      "",
      {
       "if": "After a lunging slash, left (a3003)",
+      "at": [
+       "a3003"
+      ],
       "kids": [
        [
         "≤ 5 m, to his left (120°)",
@@ -1140,6 +1150,9 @@
      "",
      {
       "if": "After a stepping slash, right (a3008)",
+      "at": [
+       "a3008"
+      ],
       "kids": [
        [
         "≤ 5 m, to his right (120°)",
@@ -1186,6 +1199,9 @@
      "",
      {
       "if": "After a stepping slash, left (a3010)",
+      "at": [
+       "a3010"
+      ],
       "kids": [
        [
         "≤ 5 m, to his left (120°)",
@@ -1232,6 +1248,9 @@
      "",
      {
       "if": "After two slashes, leaping back (a3009)",
+      "at": [
+       "a3009"
+      ],
       "kids": [
        [
         "≤ 10 m, in front (120°)",
@@ -1256,6 +1275,9 @@
      "",
      {
       "if": "After two slashes, leaping back, left (a3011)",
+      "at": [
+       "a3011"
+      ],
       "kids": [
        [
         "≤ 10 m, in front (120°)",
@@ -1280,6 +1302,9 @@
      "",
      {
       "if": "After a dashing slash, right (a3014)",
+      "at": [
+       "a3014"
+      ],
       "kids": [
        [
         "≤ 10 m, to his right (120°)",
@@ -1303,6 +1328,9 @@
      "",
      {
       "if": "After a dashing slash, left (a3015)",
+      "at": [
+       "a3015"
+      ],
       "kids": [
        [
         "≤ 10 m, to his left (120°)",
@@ -1326,6 +1354,9 @@
      "",
      {
       "if": "After a far lunge, right (a3018)",
+      "at": [
+       "a3018"
+      ],
       "kids": [
        [
         "≤ 10 m, to his right (120°)",
@@ -1346,6 +1377,9 @@
      "",
      {
       "if": "After a far lunge, left (a3019)",
+      "at": [
+       "a3019"
+      ],
       "kids": [
        [
         "≤ 10 m, to his left (120°)",
@@ -1366,6 +1400,9 @@
      "",
      {
       "if": "After the two slashes (a3022)",
+      "at": [
+       "a3022"
+      ],
       "kids": [
        [
         "phase 2+, ≤ 10 m, in front (120°)",
@@ -1396,6 +1433,9 @@
      "",
      {
       "if": "After the side step, left (a6003)",
+      "at": [
+       "a6003"
+      ],
       "kids": [
        [
         "≤ 12.5 m, in front (140°)",
@@ -1416,6 +1456,9 @@
      "",
      {
       "if": "After the lunge after the step (a20011)",
+      "at": [
+       "a20011"
+      ],
       "kids": [
        [
         "≤ 5 m, to his left (120°)",
@@ -1470,6 +1513,9 @@
      "",
      {
       "if": "After the gravity stomp (a3029)",
+      "at": [
+       "a3029"
+      ],
       "kids": [
        [
         "≤ 30 m, any side",
@@ -1488,6 +1534,9 @@
      "",
      {
       "if": "After the gravity pull (a20012)",
+      "at": [
+       "a20012"
+      ],
       "kids": [
        [
         "≤ 20 m, in front (240°)",
@@ -1506,6 +1555,9 @@
      "",
      {
       "if": "Gravity hold (a3039): within 100 m, checked three times",
+      "at": [
+       "a3039"
+      ],
       "kids": [
        [
         "3.1 s, no meteors around him",
@@ -1546,6 +1598,9 @@
      "",
      {
       "if": "After the lift-off (a3026), you in his front half?",
+      "at": [
+       "a3026"
+      ],
       "kids": [
        [
         "yes",
@@ -1564,6 +1619,9 @@
      "",
      {
       "if": "After the slam with orbs (a3025)*, you in his front half?",
+      "at": [
+       "a3025"
+      ],
       "kids": [
        [
         "yes",
@@ -1582,6 +1640,9 @@
      "",
      {
       "if": "Gliding (a3038), you in his front half?",
+      "at": [
+       "a3038"
+      ],
       "kids": [
        [
         "≤ 30 m",
@@ -1611,6 +1672,9 @@
      "",
      {
       "if": "After the meteor launch (a3027), you in his front half?",
+      "at": [
+       "a3027"
+      ],
       "kids": [
        [
         "yes",
@@ -1630,6 +1694,9 @@
      "",
      {
       "if": "Gliding (a3023), you in his front half?",
+      "at": [
+       "a3023"
+      ],
       "kids": [
        [
         "≤ 25 m",

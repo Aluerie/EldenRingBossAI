@@ -362,6 +362,9 @@
      "",
      {
       "if": "After the three-hit combo (a3000)",
+      "at": [
+       "a3000"
+      ],
       "kids": [
        [
         "behind him (back half), within 6 m",
@@ -417,6 +420,9 @@
      "",
      {
       "if": "After the charge (a3002)",
+      "at": [
+       "a3002"
+      ],
       "kids": [
        [
         "HP ≤ 30%, 7 m+, the first time",
@@ -477,6 +483,12 @@
      "",
      {
       "if": "After the two sword slashes (a3003), the slash and dash (a3008) or a leap (a6000, a6001)",
+      "at": [
+       "a3003",
+       "a3008",
+       "a6000",
+       "a6001"
+      ],
       "kids": [
        [
         "HP ≤ 30%, the first time",
@@ -532,6 +544,10 @@
      "",
      {
       "if": "After the glintblade dash (a3015, a3016)",
+      "at": [
+       "a3015",
+       "a3016"
+      ],
       "kids": [
        [
         "HP ≤ 70%, 15 m+",
@@ -606,6 +622,10 @@
      "",
      {
       "if": "After the lunge (a3005) or a3023, where the sword combo stops",
+      "at": [
+       "a3005",
+       "a3023"
+      ],
       "kids": [
        [
         "within 5 m",
@@ -643,6 +663,10 @@
      "",
      {
       "if": "After the side leap (a6002, a6003)",
+      "at": [
+       "a6002",
+       "a6003"
+      ],
       "kids": [
        [
         "within 7.5 m, in front (120°)",
@@ -675,6 +699,10 @@
      "",
      {
       "if": "After a side dash (a3013, a3014)",
+      "at": [
+       "a3013",
+       "a3014"
+      ],
       "kids": [
        [
         "under 12 m",

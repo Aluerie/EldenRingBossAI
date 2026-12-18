@@ -1923,6 +1923,9 @@
      "",
      {
       "if": "After the spit (A6)",
+      "at": [
+       "A6"
+      ],
       "kids": [
        [
         "13–25 m, no grab in 15 s",
@@ -1980,6 +1983,9 @@
      "",
      {
       "if": "After the sword swing (SA11)",
+      "at": [
+       "SA11"
+      ],
       "kids": [
        [
         "HP ≤ 50%, within 16 m, no a001_3035 in 15 s",
@@ -2014,6 +2020,10 @@
      "",
      {
       "if": "After the second swing (a001_3022) or the slow sword strike (SA17)",
+      "at": [
+       "a001_3022",
+       "SA17"
+      ],
       "kids": [
        [
         "Under 15 m, HP above 50%",
@@ -2082,6 +2092,9 @@
      "",
      {
       "if": "After the strike (a001_3035)",
+      "at": [
+       "a001_3035"
+      ],
       "kids": [
        [
         "",
@@ -2101,6 +2114,9 @@
      "",
      {
       "if": "After the strike (a001_3036)",
+      "at": [
+       "a001_3036"
+      ],
       "kids": [
        [
         "",

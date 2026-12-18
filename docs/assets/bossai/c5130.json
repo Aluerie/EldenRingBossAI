@@ -1257,6 +1257,9 @@
      "",
      {
       "if": "After two thrusts (A1)",
+      "at": [
+       "A1"
+      ],
       "kids": [
        [
         "3–5 m, in front (120°)",
@@ -1285,6 +1288,11 @@
      "",
      {
       "if": "After a fan of fire (a3004, A9, A10), phase 1",
+      "at": [
+       "a3004",
+       "A9",
+       "A10"
+      ],
       "kids": [
        [
         "3 m+, in front (120°)",
@@ -1324,6 +1332,11 @@
      "",
      {
       "if": "After a fan of fire (a3004, A9, A10), phase 2",
+      "at": [
+       "a3004",
+       "A9",
+       "A10"
+      ],
       "kids": [
        [
         "3 m+, in front (120°)",
@@ -1354,6 +1367,9 @@
      "",
      {
       "if": "After the side step and strike (a3015), phase 1",
+      "at": [
+       "a3015"
+      ],
       "kids": [
        [
         "3 m+, in front (120°)",
@@ -1422,6 +1438,10 @@
      "",
      {
       "if": "After a3023 or a3024 out of a fan of fire, phase 2",
+      "at": [
+       "a3023",
+       "a3024"
+      ],
       "kids": [
        [
         "under 4 m",
@@ -1452,6 +1472,10 @@
      "",
      {
       "if": "After two fast strikes (A2, a3029)",
+      "at": [
+       "A2",
+       "a3029"
+      ],
       "kids": [
        [
         "under 1.5 m",
@@ -1491,6 +1515,9 @@
      "",
      {
       "if": "After a burning strike (a3007)",
+      "at": [
+       "a3007"
+      ],
       "kids": [
        [
         "under 2 m",
@@ -1519,6 +1546,11 @@
      "",
      {
       "if": "After a burning charge (a3011), a3019 or a20043",
+      "at": [
+       "a3011",
+       "a3019",
+       "a20043"
+      ],
       "kids": [
        [
         "under 1 m",
@@ -1547,6 +1579,9 @@
      "",
      {
       "if": "After the leap back (A4)",
+      "at": [
+       "A4"
+      ],
       "kids": [
        [
         "under 6.5 m",
@@ -1607,6 +1642,10 @@
      "",
      {
       "if": "The serpent's one sweep (a20001, a20042) ends and he comes back",
+      "at": [
+       "a20001",
+       "a20042"
+      ],
       "kids": [
        [
         "under 4 m",
@@ -1640,6 +1679,10 @@
      "",
      {
       "if": "After a jab and leap (A16) or a backing strike and lunge (A34), and no sweep in the last 20 s",
+      "at": [
+       "A16",
+       "A34"
+      ],
       "kids": [
        [
         "he is outside the marked area",
@@ -1664,6 +1707,9 @@
      "",
      {
       "if": "After a strike and retreat (a3035)",
+      "at": [
+       "a3035"
+      ],
       "kids": [
        [
         "from A36",
@@ -1692,6 +1738,10 @@
      "",
      {
       "if": "After five snakes (A33, A37)",
+      "at": [
+       "A33",
+       "A37"
+      ],
       "kids": [
        [
         "outside the marked area, no burning dive in the last 60 s",

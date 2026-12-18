@@ -614,6 +614,11 @@
      "",
      {
       "if": "After two bites (A1), two bites with sparks (A3) or two heavy strikes (A6)",
+      "at": [
+       "A1",
+       "A3",
+       "A6"
+      ],
       "kids": [
        [
         "1 m+, in front (90°)",
@@ -632,6 +637,9 @@
      "",
      {
       "if": "After the lunging bite (A2)",
+      "at": [
+       "A2"
+      ],
       "kids": [
        [
         "1–8 m, to his front-left (180°)",
@@ -660,6 +668,10 @@
      "",
      {
       "if": "After a bite (a3003, a001_3003)",
+      "at": [
+       "a3003",
+       "a001_3003"
+      ],
       "kids": [
        [
         "under 15 m, front half (180°)",
@@ -683,6 +695,9 @@
      "",
      {
       "if": "After the fire breath (a3004)",
+      "at": [
+       "a3004"
+      ],
       "kids": [
        [
         "any distance",
@@ -701,6 +716,9 @@
      "",
      {
       "if": "After the lunging bite to a side (A5)",
+      "at": [
+       "A5"
+      ],
       "kids": [
        [
         "within 40 m, front half (180°)",
@@ -719,6 +737,10 @@
      "",
      {
       "if": "After the fire breath (A8) or the tail sweep (A9)",
+      "at": [
+       "A8",
+       "A9"
+      ],
       "kids": [
        [
         "under 15 m, to his front-left (180°), no a20019 in the last 40 s",
@@ -779,6 +801,10 @@
      "",
      {
       "if": "Second attack, after a001_3000 or a001_3002",
+      "at": [
+       "a001_3000",
+       "a001_3002"
+      ],
       "kids": [
        [
         "any distance",
@@ -806,6 +832,9 @@
      "",
      {
       "if": "Third attack, after a001_3001",
+      "at": [
+       "a001_3001"
+      ],
       "kids": [
        [
         "any distance",

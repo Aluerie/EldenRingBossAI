@@ -1159,6 +1159,9 @@
      "",
      {
       "if": "After the quick blow (a3000)",
+      "at": [
+       "a3000"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1193,6 +1196,9 @@
      "",
      {
       "if": "After the two stepping blows (a3002)",
+      "at": [
+       "a3002"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1262,6 +1268,9 @@
      "",
      {
       "if": "After the heavy blow (a3004)",
+      "at": [
+       "a3004"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1315,6 +1324,9 @@
      "",
      {
       "if": "After the lunging blow with a burst (a3005)",
+      "at": [
+       "a3005"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1403,6 +1415,10 @@
      "",
      {
       "if": "After the lunging blow (a3007) or the blow (a3011)",
+      "at": [
+       "a3007",
+       "a3011"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1460,6 +1476,9 @@
      "",
      {
       "if": "After the blow (a3008)",
+      "at": [
+       "a3008"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1536,6 +1555,9 @@
      "",
      {
       "if": "After the rushing flurry (a3010)",
+      "at": [
+       "a3010"
+      ],
       "kids": [
        [
         "≤ 6 m, in front (240°)",
@@ -1555,6 +1577,9 @@
      "",
      {
       "if": "After the leaping blow (a3012)",
+      "at": [
+       "a3012"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1597,6 +1622,9 @@
      "",
      {
       "if": "After the long lunging blow (a3013)",
+      "at": [
+       "a3013"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1705,6 +1733,9 @@
      "",
      {
       "if": "After the quick blow with a burst (a3018)",
+      "at": [
+       "a3018"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1809,6 +1840,9 @@
      "",
      {
       "if": "After the great stomp (a3022)",
+      "at": [
+       "a3022"
+      ],
       "kids": [
        [
         "≤ 4.5 m",
@@ -1862,6 +1896,9 @@
      "",
      {
       "if": "After the two blows (a3024)",
+      "at": [
+       "a3024"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -1924,6 +1961,9 @@
      "",
      {
       "if": "After the kick (a3026)",
+      "at": [
+       "a3026"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2020,6 +2060,9 @@
      "",
      {
       "if": "After the roar (a3030)",
+      "at": [
+       "a3030"
+      ],
       "kids": [
        [
         "≤ 20 m, in front (240°), no whirlwind in the last 25 s",
@@ -2039,6 +2082,10 @@
      "",
      {
       "if": "After the blow with a burst (a3031) or the lunging blow with a burst (a3036)",
+      "at": [
+       "a3031",
+       "a3036"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2091,6 +2138,9 @@
      "",
      {
       "if": "After the turning blows (a3032)",
+      "at": [
+       "a3032"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2187,6 +2237,9 @@
      "",
      {
       "if": "After the blow with a burst (a3037)",
+      "at": [
+       "a3037"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2295,6 +2348,9 @@
      "",
      {
       "if": "After the blow with a burst, close (a3034)",
+      "at": [
+       "a3034"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2403,6 +2459,9 @@
      "",
      {
       "if": "After the burst, then blow (a3035), first check",
+      "at": [
+       "a3035"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you) (70%: nothing)",
@@ -2479,6 +2538,9 @@
      "",
      {
       "if": "After a3035, second check",
+      "at": [
+       "a3035"
+      ],
       "kids": [
        [
         "≤ 4.5 m, you down (SpEffect 51 or 90 on you)",
@@ -2498,6 +2560,9 @@
      "",
      {
       "if": "After the whirlwind (a3038)",
+      "at": [
+       "a3038"
+      ],
       "kids": [
        [
         "≤ 4.5 m, in front (240°)",

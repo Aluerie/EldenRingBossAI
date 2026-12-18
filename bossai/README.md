@@ -72,13 +72,13 @@ A boss's flowchart is data in `docs/assets/bossai/cXXXX.json`, drawn by `bossai.
 - `acts`: every move, keyed by act (`A14`) or, for a follow-up, by animation (`a3012`). `n` name, `m` animations, `cd` cooldown (the card shows a soft part with ⏳ and a part that says `hard` with 🔒, in red), `d` description, `t` tags (`grab`, `p2`, `p3`, `hp`, `low`), `mv: 1` for movement. A top-level `tags` renames them: `{"hp": "HP ≤ 80%"}`.
 - `scripts`: the battle script each card prefix comes from: `{"": "c2130/213005"}`. A second script's cards are `SA1`, a partner's `BA1`, a third's `LA1`.
 - `prefixes`: how the clip cutter tells which script chose an act: `[{"p": "S", "group": 1}]` or `[{"p": "B", "npc": [21300014]}]`.
-- `charts`: a ladder (`start` plus `ladder`) is a column of checks, the first match wins. Other nodes are `{"if": question, "kids": [[label, node], ...]}`, `{"pick": [{"a": "A14", "w": 100, "only": "...", "also": "..."}]}` (`w` a weight, or `p` a fixed chance in percent; the card shows its share of the roll, ⚖️ 24%, with the weight on hover) and `{"note": "html"}`.
+- `charts`: a ladder (`start` plus `ladder`) is a column of checks, the first match wins. Other nodes are `{"if": question, "at": ["a3007", "A3"], "kids": [[label, node], ...]}` (`at` only on a follow-up check: the acts and animations whose follow-up point it is, which gives their cards a "↪ follow-ups" button to it; not on a pick chart's cooldown checks), `{"pick": [{"a": "A14", "w": 100, "only": "...", "also": "..."}]}` (`w` a weight, or `p` a fixed chance in percent; the card shows its share of the roll, ⚖️ 24%, with the weight on hover) and `{"note": "html"}`.
 
 The page goes in `docs/` and in `docs/.nav.yml`: copy `Morgott.md`. `data-tldr` on a chart's div draws it at a glance, with chips for cards.
 
 A page's `## 📊 Stats` is a `<div class="bossai-stats" data-chr="c2130" data-rows="21300534" data-labels="Morgott, the Omen King"></div>`, drawn by `stats.js` from `cXXXX.stats.json`. `uv run python -m bossai.stats` writes that file for every model a page's stats block names (or for the models given): each placed NpcParam row's HP, poise, damage, defence and status resistances from NG to NG+7, alone and with 1 to 3 summons, and its damage cuts, immunities and parries. `bossai/stats.py`'s docstring says which params it reads; the website's Scaling page explains the numbers. `data-rows` picks the rows in order (by default those with a health bar), `data-labels` names them, split by `|`.
 
-Before publishing a chart, `uv run python -m bossai.tools check cXXXX` lists the cards a chart names that `acts` lacks, and the cards in `acts` no chart uses: both should be `-`.
+Before publishing a chart, `uv run python -m bossai.tools check cXXXX` lists the cards a chart names that `acts` lacks, the cards in `acts` no chart uses, and the moves an `at` names that are neither a card nor in a card's animations: all three should be `-`.
 
 ## 🔬 Analysing a new boss
 

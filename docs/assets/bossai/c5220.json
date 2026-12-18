@@ -870,6 +870,10 @@
      "",
      {
       "if": "After the second cut (a3001) or two heavy cuts (A8)",
+      "at": [
+       "a3001",
+       "A8"
+      ],
       "kids": [
        [
         "under 8 m",
@@ -894,6 +898,9 @@
      "",
      {
       "if": "After the leaping cut (A2)",
+      "at": [
+       "A2"
+      ],
       "kids": [
        [
         "under 8 m",
@@ -918,6 +925,9 @@
      "",
      {
       "if": "After two wide cuts (A3)",
+      "at": [
+       "A3"
+      ],
       "kids": [
        [
         "under 12 m",
@@ -936,6 +946,9 @@
      "",
      {
       "if": "After the ground slam (A4)",
+      "at": [
+       "A4"
+      ],
       "kids": [
        [
         "under 10 m",
@@ -955,6 +968,9 @@
      "",
      {
       "if": "After the charging strikes (A5)",
+      "at": [
+       "A5"
+      ],
       "kids": [
        [
         "under 12 m",
@@ -1008,6 +1024,9 @@
      "",
      {
       "if": "After a side step to his left (a6002)",
+      "at": [
+       "a6002"
+      ],
       "kids": [
        [
         "under 6 m, phase 1",
@@ -1088,6 +1107,9 @@
      "",
      {
       "if": "After a side step to his right (a6003)",
+      "at": [
+       "a6003"
+      ],
       "kids": [
        [
         "under 6 m",
@@ -1132,6 +1154,9 @@
      "",
      {
       "if": "After the gravity shot (a3012)",
+      "at": [
+       "a3012"
+      ],
       "kids": [
        [
         "under 6 m",
@@ -1156,6 +1181,9 @@
      "",
      {
       "if": "After gravity pull and boulders (A13)",
+      "at": [
+       "A13"
+      ],
       "kids": [
        [
         "phase 2, any distance",
@@ -1174,6 +1202,9 @@
      "",
      {
       "if": "After a light blade with the first hand (a3022)",
+      "at": [
+       "a3022"
+      ],
       "kids": [
        [
         "under 8 m",
@@ -1208,6 +1239,9 @@
      "",
      {
       "if": "After a light blade with the second hand (a3023)",
+      "at": [
+       "a3023"
+      ],
       "kids": [
        [
         "under 13 m",
@@ -1265,6 +1299,9 @@
      "",
      {
       "if": "After clones, then him (a3031)",
+      "at": [
+       "a3031"
+      ],
       "kids": [
        [
         "under 8 m",

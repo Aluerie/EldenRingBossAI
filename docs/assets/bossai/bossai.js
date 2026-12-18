@@ -196,7 +196,10 @@
     const extra = (item.only ? `<span class="ba-only" title="Only in this roll if ${esc(item.only)}">${icon("only")}${esc(item.only)}</span>` : "")
       + (item.also ? `<span>${esc(item.also)}</span>` : "");
     const meta = extra ? `<div class="ba-meta">${extra}</div>` : "";
-    return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
+    // Its animations, for its follow-up buttons; none when this answer doesn't switch its follow-up on.
+    const off = /isn.t switched on/.test(item.also || "") ? " data-off" : "";
+    const anims = (String(o.m).match(ANIM_ID) || []).join(" ");
+    return `<div class="${cls}" data-a="${esc(item.a)}" data-m="${anims}"${off}><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
       + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${share(item, total)}${o.cd ? cooldown(o.cd) : ""}${clipButton(data, item.a)}</div>`
       + hitStrips(data, item.a, o.m)
       + `<p class="ba-d">${gameIcons(animIds(data, o.d))}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
@@ -242,7 +245,8 @@
     const uid = () => "ba" + Math.random().toString(36).slice(2, 7) + n++;
     function node(x) {
       const id = uid();
-      if (x.if !== undefined) return {id, html: `<div class="ba-dec" id="${id}">${esc(x.if)}</div>`};
+      const at = x.at ? ` data-at="${esc(x.at.join(" "))}"` : "";
+      if (x.if !== undefined) return {id, html: `<div class="ba-dec" id="${id}"${at}>${esc(x.if)}</div>`};
       if (x.start !== undefined) return {id, html: `<div class="ba-start" id="${id}">${esc(x.start)}</div>`};
       if (x.note !== undefined) return {id, html: `<span class="ba-note" id="${id}">${x.note}</span>`};
       const total = x.pick.reduce((sum, i) => sum + (i.w || 0), 0);
@@ -341,6 +345,42 @@
     if (!target) return;
     offerReturn(chip);
     flash(target);
+  }
+
+  // A card whose move has a follow-up point gets a "↪ follow-ups" button to the check made there: a chart's "at"
+  // names the acts and animations each check follows. With several points (a warp that ends in one of three attacks),
+  // a line of its own names each by its animation. A card whose answer doesn't switch its follow-up on has none.
+  function linkFollowUps(article) {
+    const full = ".bossai:not([data-tldr])";
+    const boss = x => x.closest(".bossai").dataset.boss;
+    const points = {};
+    article.querySelectorAll(`${full} .ba-dec[data-at]`).forEach(dec => {
+      dec.dataset.at.split(" ").forEach(id => { points[`${boss(dec)}:${id}`] = points[`${boss(dec)}:${id}`] || dec; });
+    });
+    article.querySelectorAll(`${full} .ba-card:not([data-off])`).forEach(card => {
+      const found = new Map();
+      [card.dataset.a, ...card.dataset.m.split(" ")].forEach(id => {
+        const dec = points[`${boss(card)}:${id}`];
+        if (dec && !found.has(dec)) found.set(dec, id);
+      });
+      if (!found.size) return;
+      const button = (dec, text) => {
+        const b = document.createElement("button");
+        Object.assign(b, {type: "button", className: "ba-fu", textContent: text, title: `Its follow-ups: ${dec.textContent}`});
+        b._dec = dec;
+        return b;
+      };
+      const row = card.querySelectorAll(":scope > .ba-top")[1];
+      if (found.size === 1) {
+        row.insertBefore(button(found.keys().next().value, "↪ follow-ups"), row.querySelector(".ba-play"));
+        return;
+      }
+      const line = document.createElement("div");
+      line.className = "ba-fus";
+      line.append("↪ follow-ups after ");
+      [...found].forEach(([dec, id], i) => line.append(...(i ? [" · "] : []), button(dec, id)));
+      row.after(line);
+    });
   }
 
   // In the page's own text, a move id (A14, a3012) with a card in a full chart becomes a link to that card: hovering
@@ -494,6 +534,11 @@
         if (aid) aid.classList.toggle("ba-open");
         const link = e.target.closest("a.ba-id");
         if (link && link.hash === location.hash) jumpToHash();  // no hashchange when the hash is already this card's
+        const fu = e.target.closest(".ba-fu");
+        if (fu) {
+          offerReturn(fu);
+          flash(fu._dec);
+        }
         const chipped = e.target.closest(".ba-chip");
         if (chipped) jump(chipped, el.dataset.chart, chipped.dataset.a);
       });
@@ -507,6 +552,7 @@
       draw(el);
     }
     if (document.fonts) document.fonts.ready.then(() => charts.forEach(draw));
+    linkFollowUps(article);
     linkRefs(article);
     jumpToHash();
   }

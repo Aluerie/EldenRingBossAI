@@ -1254,6 +1254,9 @@
      "",
      {
       "if": "After the two swings (a3000)",
+      "at": [
+       "a3000"
+      ],
       "kids": [
        [
         "≤ 5 m, in front (140°)",
@@ -1295,6 +1298,13 @@
      "",
      {
       "if": "After the swing and stomp (a3001), the leaping slam (a3016), the quick strike (a3017), the stomp (a3034), a side leap (a6002)",
+      "at": [
+       "a3001",
+       "a3016",
+       "a3017",
+       "a3034",
+       "a6002"
+      ],
       "kids": [
        [
         "≤ 5 m, in front (140°; 4.5 m after a3001)",
@@ -1318,6 +1328,13 @@
      "",
      {
       "if": "After the swings a3002, a3003, a3020, a3021, the forward leap (a6000)",
+      "at": [
+       "a3002",
+       "a3003",
+       "a3020",
+       "a3021",
+       "a6000"
+      ],
       "kids": [
        [
         "≤ 7.5 m, in front (140°)",
@@ -1388,6 +1405,12 @@
      "",
      {
       "if": "After a3004, a3012, the lunging swing (a3015), the heavy swing (a3031)",
+      "at": [
+       "a3004",
+       "a3012",
+       "a3015",
+       "a3031"
+      ],
       "kids": [
        [
         "≤ 5 m, any side (40%: nothing)",
@@ -1407,6 +1430,9 @@
      "",
      {
       "if": "After the stepping swing (a3005)",
+      "at": [
+       "a3005"
+      ],
       "kids": [
        [
         "≤ 7 m, in front (140°)",
@@ -1425,6 +1451,10 @@
      "",
      {
       "if": "After the quick swing (a3030) or a right leap (a6003)",
+      "at": [
+       "a3030",
+       "a6003"
+      ],
       "kids": [
        [
         "≤ 5 m, in front (140°)",
@@ -1461,6 +1491,11 @@
      "",
      {
       "if": "After the stomp and swing (a3009), the flurry (a3010), the second of the two stepping swings (a3018)",
+      "at": [
+       "a3009",
+       "a3010",
+       "a3018"
+      ],
       "kids": [
        [
         "≤ 5 m, in front (140°)",
@@ -1499,6 +1534,9 @@
      "",
      {
       "if": "After the first of the two stepping swings (a3018)",
+      "at": [
+       "a3018"
+      ],
       "kids": [
        [
         "≤ 5 m, in front (140°) (30%: nothing)",
@@ -1518,6 +1556,10 @@
      "",
      {
       "if": "After a whirlwind (a3011, a3014)",
+      "at": [
+       "a3011",
+       "a3014"
+      ],
       "kids": [
        [
         "under 4 m",
@@ -1558,6 +1600,9 @@
      "",
      {
       "if": "After the great stomp (a3019)",
+      "at": [
+       "a3019"
+      ],
       "kids": [
        [
         "≤ 5 m, in front (140°)",

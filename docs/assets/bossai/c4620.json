@@ -757,6 +757,9 @@
      "",
      {
       "if": "Back after a20016, distance?",
+      "at": [
+       "a20016"
+      ],
       "kids": [
        [
         "under 2 m",
@@ -896,6 +899,9 @@
      "",
      {
       "if": "After two pincer bites (a3000)",
+      "at": [
+       "a3000"
+      ],
       "kids": [
        [
         "within 1.5 m, front (90°)",
@@ -925,6 +931,9 @@
      "",
      {
       "if": "After a pincer bite (a3008)",
+      "at": [
+       "a3008"
+      ],
       "kids": [
        [
         "within 4 m, front (90°)",
@@ -944,6 +953,9 @@
      "",
      {
       "if": "Late in a hand swipe (a3004): you 5–20 m away in front (120°)?",
+      "at": [
+       "a3004"
+      ],
       "kids": [
        [
         "yes",
@@ -962,6 +974,11 @@
      "",
      {
       "if": "After swipes (a3004, a3005, a3009)",
+      "at": [
+       "a3004",
+       "a3005",
+       "a3009"
+      ],
       "kids": [
        [
         "5–20 m, front (120°)",
@@ -991,6 +1008,9 @@
      "",
      {
       "if": "After a swipe (a3014)",
+      "at": [
+       "a3014"
+      ],
       "kids": [
        [
         "under 10 m, front half",
@@ -1020,6 +1040,9 @@
      "",
      {
       "if": "After a tail slam (a3011)",
+      "at": [
+       "a3011"
+      ],
       "kids": [
        [
         "any distance",

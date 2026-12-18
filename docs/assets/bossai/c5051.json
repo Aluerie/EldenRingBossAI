@@ -616,6 +616,9 @@
      "",
      {
       "if": "After the slash (a3000)",
+      "at": [
+       "a3000"
+      ],
       "kids": [
        [
         "under 3.5 m",
@@ -645,6 +648,9 @@
      "",
      {
       "if": "After the late slash (A2)",
+      "at": [
+       "A2"
+      ],
       "kids": [
        [
         "under 5 m",
@@ -694,6 +700,9 @@
      "",
      {
       "if": "After the short slash (a3003)",
+      "at": [
+       "a3003"
+      ],
       "kids": [
        [
         "under 5 m, in front (160°)",
@@ -712,6 +721,9 @@
      "",
      {
       "if": "After two advancing slashes (A3)",
+      "at": [
+       "A3"
+      ],
       "kids": [
        [
         "under 5 m",
@@ -730,6 +742,9 @@
      "",
      {
       "if": "After two quick slashes (a3007)",
+      "at": [
+       "a3007"
+      ],
       "kids": [
        [
         "under 5 m",
@@ -753,6 +768,9 @@
      "",
      {
       "if": "After the flying slash (A16), phase 2",
+      "at": [
+       "A16"
+      ],
       "kids": [
        [
         "under 5 m",
@@ -776,6 +794,9 @@
      "",
      {
       "if": "After the burning slash (A7)",
+      "at": [
+       "A7"
+      ],
       "kids": [
        [
         "any distance",
@@ -796,6 +817,9 @@
      "",
      {
       "if": "After the fiery slash (A17)",
+      "at": [
+       "A17"
+      ],
       "kids": [
        [
         "any distance",
@@ -816,6 +840,9 @@
      "",
      {
       "if": "After the sweeps of fire (a3016), from the end of the first sweep on",
+      "at": [
+       "a3016"
+      ],
       "kids": [
        [
         "under 7 m, phase 1",
@@ -873,6 +900,9 @@
      "",
      {
       "if": "The grab (a3012) missed",
+      "at": [
+       "a3012"
+      ],
       "kids": [
        [
         "under 5 m",

@@ -1880,6 +1880,9 @@
      "",
      {
       "if": "After the swing (A1)",
+      "at": [
+       "A1"
+      ],
       "kids": [
        [
         "first point: on his right, ≤ 5 m",
@@ -1926,6 +1929,9 @@
      "",
      {
       "if": "After the second swing (a3001)",
+      "at": [
+       "a3001"
+      ],
       "kids": [
        [
         "on his right, ≤ 5 m",
@@ -1949,6 +1955,9 @@
      "",
      {
       "if": "After the follow-up swing (a3002)",
+      "at": [
+       "a3002"
+      ],
       "kids": [
        [
         "on his right, ≤ 5 m",
@@ -1984,6 +1993,9 @@
      "",
      {
       "if": "After the quick swing (A2)",
+      "at": [
+       "A2"
+      ],
       "kids": [
        [
         "first point: on his right, ≤ 5 m",
@@ -2030,6 +2042,9 @@
      "",
      {
       "if": "After the heavy slam (A4)",
+      "at": [
+       "A4"
+      ],
       "kids": [
        [
         "on his right, ≤ 5 m",
@@ -2049,6 +2064,10 @@
      "",
      {
       "if": "After the horse strike (A5) or the fireball variant (A22)",
+      "at": [
+       "A5",
+       "A22"
+      ],
       "kids": [
        [
         "in front (120°), ≤ 5 m (40%: nothing)",
@@ -2083,6 +2102,9 @@
      "",
      {
       "if": "After the fireball (A7)",
+      "at": [
+       "A7"
+      ],
       "kids": [
        [
         "in front (120°), ≤ 5 m (40%: nothing)",
@@ -2113,6 +2135,9 @@
      "",
      {
       "if": "After the fireball while backing off (A8)",
+      "at": [
+       "A8"
+      ],
       "kids": [
        [
         "in front (120°), 5–10 m (50%: nothing)",
@@ -2136,6 +2161,9 @@
      "",
      {
       "if": "After the quick slam (A16)",
+      "at": [
+       "A16"
+      ],
       "kids": [
        [
         "on his right, ≤ 5 m (40%: nothing)",
@@ -2159,6 +2187,9 @@
      "",
      {
       "if": "After the slam (A17)",
+      "at": [
+       "A17"
+      ],
       "kids": [
        [
         "first point: on his right, ≤ 5 m",
@@ -2193,6 +2224,9 @@
      "",
      {
       "if": "After the slam (A20)",
+      "at": [
+       "A20"
+      ],
       "kids": [
        [
         "first point, without the lightning: on his right, ≤ 5 m",
@@ -2257,6 +2291,9 @@
      "",
      {
       "if": "After the charging strike (A24)",
+      "at": [
+       "A24"
+      ],
       "kids": [
        [
         "on his right, ≤ 5 m",
@@ -2284,6 +2321,9 @@
      "",
      {
       "if": "After the advancing swing (A25)",
+      "at": [
+       "A25"
+      ],
       "kids": [
        [
         "first point: on his right, ≤ 5 m",
@@ -2330,6 +2370,9 @@
      "",
      {
       "if": "After the lightning slam (A19)",
+      "at": [
+       "A19"
+      ],
       "kids": [
        [
         "≤ 15 m, all around",

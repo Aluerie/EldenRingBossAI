@@ -2207,6 +2207,9 @@
      "",
      {
       "if": "After the slash (a3000), first check",
+      "at": [
+       "a3000"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°)",
@@ -2226,6 +2229,9 @@
      "",
      {
       "if": "After the slash (a3000), second check",
+      "at": [
+       "a3000"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°)",
@@ -2249,6 +2255,9 @@
      "",
      {
       "if": "After the thrust (a3001), first check",
+      "at": [
+       "a3001"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°)",
@@ -2284,6 +2293,9 @@
      "",
      {
       "if": "After the thrust (a3001), second check",
+      "at": [
+       "a3001"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°)",
@@ -2307,6 +2319,9 @@
      "",
      {
       "if": "After the slash (a3002)",
+      "at": [
+       "a3002"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°), HP 80% or more",
@@ -2365,6 +2380,9 @@
      "",
      {
       "if": "After the charging slash (a3003)",
+      "at": [
+       "a3003"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°)",
@@ -2384,6 +2402,9 @@
      "",
      {
       "if": "After the stepping heavy slash (a3004)",
+      "at": [
+       "a3004"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°)",
@@ -2407,6 +2428,9 @@
      "",
      {
       "if": "After the quick slash (a3007)",
+      "at": [
+       "a3007"
+      ],
       "kids": [
        [
         "≤ 7.5 m, on her left (160°)",
@@ -2434,6 +2458,9 @@
      "",
      {
       "if": "After the veering slash (a3008)",
+      "at": [
+       "a3008"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°)",
@@ -2473,6 +2500,9 @@
      "",
      {
       "if": "After the phase change (a3009)",
+      "at": [
+       "a3009"
+      ],
       "kids": [
        [
         "anywhere",
@@ -2492,6 +2522,9 @@
      "",
      {
       "if": "After the thrust (a3015), first check",
+      "at": [
+       "a3015"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°)",
@@ -2515,6 +2548,9 @@
      "",
      {
       "if": "After the thrust (a3015), second check",
+      "at": [
+       "a3015"
+      ],
       "kids": [
        [
         "≤ 5 m, on her right (160°)",
@@ -2534,6 +2570,9 @@
      "",
      {
       "if": "After the quick slash (a3016)",
+      "at": [
+       "a3016"
+      ],
       "kids": [
        [
         "≤ 5 m, in front (160°)",
@@ -2553,6 +2592,9 @@
      "",
      {
       "if": "After the slash to her left (a3019)",
+      "at": [
+       "a3019"
+      ],
       "kids": [
        [
         "≤ 5 m, on her left (160°)",
@@ -2572,6 +2614,9 @@
      "",
      {
       "if": "After the thrust to her left (a3020)",
+      "at": [
+       "a3020"
+      ],
       "kids": [
        [
         "≤ 5 m, on her left (160°)",
@@ -2591,6 +2636,9 @@
      "",
      {
       "if": "After the heavy slash (a3023)",
+      "at": [
+       "a3023"
+      ],
       "kids": [
        [
         "≤ 5 m, on her left (160°)",
@@ -2619,6 +2667,9 @@
      "",
      {
       "if": "After the slash and homing swords (a3006), first check",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "Phase 1, HP 80% or more",
@@ -2790,6 +2841,9 @@
      "",
      {
       "if": "After the slash and homing swords (a3006), second check",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "Phase 1, HP 80% or more",
@@ -2989,6 +3043,9 @@
      "",
      {
       "if": "After the homing swords and slash (a3017): phase 2 only",
+      "at": [
+       "a3017"
+      ],
       "kids": [
        [
         "Phase 2, arrow not ready",
@@ -3103,6 +3160,9 @@
      "",
      {
       "if": "After the homing swords and slash (a3018): phase 2 only",
+      "at": [
+       "a3018"
+      ],
       "kids": [
        [
         "Phase 2, arrow not ready",
@@ -3218,6 +3278,10 @@
      "",
      {
       "if": "After the soul dart (a3024), and in phase 2 the homing swords (a001_3025)",
+      "at": [
+       "a3024",
+       "a3025"
+      ],
       "kids": [
        [
         "HP 80% or more",
@@ -3291,6 +3355,9 @@
      "",
      {
       "if": "After the homing swords (a3025): phase 1 only",
+      "at": [
+       "a3025"
+      ],
       "kids": [
        [
         "HP 80% or more",
@@ -4976,6 +5043,9 @@
      "",
      {
       "if": "After the slash and homing swords (a3006), first check",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "Phase 1",
@@ -5113,6 +5183,9 @@
      "",
      {
       "if": "After the slash and homing swords (a3006), second check",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "Phase 1, HP 80% or more",
@@ -5282,6 +5355,9 @@
      "",
      {
       "if": "After the homing swords and slash (a3017)",
+      "at": [
+       "a3017"
+      ],
       "kids": [
        [
         "Phase 1, HP 80% or more",
@@ -5484,6 +5560,9 @@
      "",
      {
       "if": "After the homing swords and slash (a3018)",
+      "at": [
+       "a3018"
+      ],
       "kids": [
        [
         "Phase 1, HP 80% or more",
@@ -5722,6 +5801,10 @@
      "",
      {
       "if": "After the soul dart (a3024), and in phase 2 the homing swords (a001_3025)",
+      "at": [
+       "a3024",
+       "a3025"
+      ],
       "kids": [
        [
         "HP 80% or more",
@@ -5795,6 +5878,9 @@
      "",
      {
       "if": "After the homing swords (a3025): phase 1 only",
+      "at": [
+       "a3025"
+      ],
       "kids": [
        [
         "HP 80% or more",

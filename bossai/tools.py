@@ -21,6 +21,8 @@ from gamedata.tae import read_tae
 ROOT = Path(__file__).parent.parent
 OUT = Path(__file__).parent / "out"
 CHARTS = ROOT / "docs" / "assets" / "bossai"
+# An animation id in a card's `m`, as bossai.js reads them: a3012, a001_3012.
+ANIM_ID = re.compile(r"\b(a\d{3}_\d{4,5}|a\d{4,5})\b")
 
 
 def ints(values: tuple[str, ...]) -> list[int]:
@@ -163,19 +165,37 @@ def _picked(node: object, found: set[str]) -> set[str]:
     return found
 
 
+def _points(node: object, found: set[str]) -> set[str]:
+    """Every move a chart's follow-up checks follow: the `at` of each check."""
+    if isinstance(node, dict):
+        found.update(node.get("at", []))
+        for v in node.values():
+            _points(v, found)
+    elif isinstance(node, list):
+        for v in node:
+            _points(v, found)
+    return found
+
+
 @main.command()
 @click.argument("chr_", required=False)
 def check(chr_: str | None) -> None:
     """Check a chart's JSON (every chart when CHR_ is left out): cards its charts name that `acts` lacks, and cards
-    in `acts` no chart uses. Both should be empty."""
+    in `acts` no chart uses, and moves a follow-up check's `at` names that are neither a card nor one of a card's
+    animations. All three should be empty."""
     files = [CHARTS / f"{chr_}.json"] if chr_ else sorted(CHARTS.glob("c[0-9][0-9][0-9][0-9].json"))
     bad = False
     for f in files:
         data = json.loads(f.read_text(encoding="utf-8"))
         named = _picked(data["charts"], set())
         missing, unused = sorted(named - set(data["acts"])), sorted(set(data["acts"]) - named)
-        bad |= bool(missing or unused)
-        click.echo(f"{f.stem}: missing {', '.join(missing) or '-'}; unused {', '.join(unused) or '-'}")
+        moves = set(data["acts"]) | {a for act in data["acts"].values() for a in ANIM_ID.findall(act.get("m", ""))}
+        stray = sorted(_points(data["charts"], set()) - moves)
+        bad |= bool(missing or unused or stray)
+        click.echo(
+            f"{f.stem}: missing {', '.join(missing) or '-'}; unused {', '.join(unused) or '-'};"
+            f" stray at {', '.join(stray) or '-'}"
+        )
     if bad:
         sys.exit(1)
 

@@ -1075,6 +1075,10 @@
      "",
      {
       "if": "After a first swing (a3000, a3011)",
+      "at": [
+       "a3000",
+       "a3011"
+      ],
       "kids": [
        [
         "3–10 m, phase 1",
@@ -1150,6 +1154,10 @@
      "",
      {
       "if": "After a second swing (a3001, a20003)",
+      "at": [
+       "a3001",
+       "a20003"
+      ],
       "kids": [
        [
         "3–10 m",
@@ -1190,6 +1198,10 @@
      "",
      {
       "if": "After a slam (a3002, a20004)",
+      "at": [
+       "a3002",
+       "a20004"
+      ],
       "kids": [
        [
         "≤ 7 m",
@@ -1210,6 +1222,9 @@
      "",
      {
       "if": "After the quick swing (a3004)",
+      "at": [
+       "a3004"
+      ],
       "kids": [
        [
         "4–10 m",
@@ -1248,6 +1263,9 @@
      "",
      {
       "if": "After the heavy swing (a3007)",
+      "at": [
+       "a3007"
+      ],
       "kids": [
        [
         "3–10 m",
@@ -1287,6 +1305,12 @@
      "",
      {
       "if": "After a big slam (a3009, a3021, a3029, a3032)",
+      "at": [
+       "a3009",
+       "a3021",
+       "a3029",
+       "a3032"
+      ],
       "kids": [
        [
         "≤ 7 m",
@@ -1310,6 +1334,9 @@
      "",
      {
       "if": "Early in a leaping slam (a3021): you within 8 m?",
+      "at": [
+       "a3021"
+      ],
       "kids": [
        [
         "yes",
@@ -1335,6 +1362,9 @@
      "",
      {
       "if": "After a stomp (a3016)",
+      "at": [
+       "a3016"
+      ],
       "kids": [
        [
         "3–10 m, phase 1",
@@ -1406,6 +1436,9 @@
      "",
      {
       "if": "After a fast strike (a3026)",
+      "at": [
+       "a3026"
+      ],
       "kids": [
        [
         "≤ 5 m",
@@ -1434,6 +1467,9 @@
      "",
      {
       "if": "After a spear throw (a3015)",
+      "at": [
+       "a3015"
+      ],
       "kids": [
        [
         "15 m+",
@@ -1481,6 +1517,9 @@
      "",
      {
       "if": "After the second spear throw (a3035), phase 3",
+      "at": [
+       "a3035"
+      ],
       "kids": [
        [
         "≤ 5 m",
@@ -1514,6 +1553,10 @@
      "",
      {
       "if": "After small spears (a3020, a3024)",
+      "at": [
+       "a3020",
+       "a3024"
+      ],
       "kids": [
        [
         "5 m+",
@@ -1553,6 +1596,9 @@
      "",
      {
       "if": "After more small spears (a3025)",
+      "at": [
+       "a3025"
+      ],
       "kids": [
        [
         "5 m+, phase 1",
@@ -1627,6 +1673,9 @@
      "",
      {
       "if": "After the flying spears (a3027)",
+      "at": [
+       "a3027"
+      ],
       "kids": [
        [
         "3 m+",
@@ -1645,6 +1694,9 @@
      "",
      {
       "if": "After the spear throw to his right (a3030)",
+      "at": [
+       "a3030"
+      ],
       "kids": [
        [
         "3 m+",
@@ -1664,6 +1716,13 @@
      "",
      {
       "if": "After a planted spear (a3022, a3034, a3036, a20005) or the follow-up swing (a3005), phase 3",
+      "at": [
+       "a3022",
+       "a3034",
+       "a3036",
+       "a20005",
+       "a3005"
+      ],
       "kids": [
        [
         "any distance",
@@ -1684,6 +1743,9 @@
      "",
      {
       "if": "After a warp in (a20001)",
+      "at": [
+       "a20001"
+      ],
       "kids": [
        [
         "≤ 5 m",
@@ -1717,6 +1779,9 @@
      "",
      {
       "if": "After a warp away (a20006)",
+      "at": [
+       "a20006"
+      ],
       "kids": [
        [
         "5 m+",
@@ -1761,6 +1826,10 @@
      "",
      {
       "if": "As a grab ends (a3014, a3017)",
+      "at": [
+       "a3014",
+       "a3017"
+      ],
       "kids": [
        [
         "≤ 5 m",
@@ -1828,6 +1897,9 @@
      "",
      {
       "if": "He blocks your attack (only during A31)",
+      "at": [
+       "A31"
+      ],
       "kids": [
        [
         "≤ 8 m",
@@ -1867,6 +1939,9 @@
      "",
      {
       "if": "Your guard breaks during the ground wave slam (a3010), you within 4 m?",
+      "at": [
+       "a3010"
+      ],
       "kids": [
        [
         "yes",

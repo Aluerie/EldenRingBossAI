@@ -748,6 +748,9 @@
      "",
      {
       "if": "After the sword sweep (a3006)",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "≤ 10 m",
@@ -776,6 +779,9 @@
      "",
      {
       "if": "After the light bolt (a3008)",
+      "at": [
+       "a3008"
+      ],
       "kids": [
        [
         "2–15 m",
@@ -800,6 +806,9 @@
      "",
      {
       "if": "After the lunging sweep (a3016)",
+      "at": [
+       "a3016"
+      ],
       "kids": [
        [
         "3–18 m",
@@ -818,6 +827,9 @@
      "",
      {
       "if": "After the lunging slash (a3017)",
+      "at": [
+       "a3017"
+      ],
       "kids": [
        [
         "≤ 18 m",
@@ -836,6 +848,9 @@
      "",
      {
       "if": "After the second lunging slash (a3018)",
+      "at": [
+       "a3018"
+      ],
       "kids": [
        [
         "≤ 11 m",

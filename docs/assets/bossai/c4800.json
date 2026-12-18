@@ -723,6 +723,9 @@
      "",
      {
       "if": "After the quick slash (a3006)",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "≤ 4 m",
@@ -786,6 +789,11 @@
      "",
      {
       "if": "After the stepping, leaping and lunging slashes (a3007, a3008, a3010)",
+      "at": [
+       "a3007",
+       "a3008",
+       "a3010"
+      ],
       "kids": [
        [
         "≤ 4 m",
@@ -853,6 +861,9 @@
      "",
      {
       "if": "During the slash, other side (a3013): its first signal",
+      "at": [
+       "a3013"
+      ],
       "kids": [
        [
         "≤ 4 m",
@@ -905,6 +916,10 @@
      "",
      {
       "if": "After a slash (a3012; a3013's second signal) or the stepping blood pool (a3017)",
+      "at": [
+       "a3012",
+       "a3017"
+      ],
       "kids": [
        [
         "≤ 3 m",
@@ -991,6 +1006,9 @@
      "",
      {
       "if": "During the hand explosion (a3011)",
+      "at": [
+       "a3011"
+      ],
       "kids": [
        [
         "≤ 8 m, phase 1",
@@ -1046,6 +1064,10 @@
      "",
      {
       "if": "After the charges (a3020, a3031)",
+      "at": [
+       "a3020",
+       "a3031"
+      ],
       "kids": [
        [
         "≤ 25 m (30%: nothing)",
@@ -1069,6 +1091,10 @@
      "",
      {
       "if": "After the leaps back (a3022, a3028)",
+      "at": [
+       "a3022",
+       "a3028"
+      ],
       "kids": [
        [
         "≤ 30 m",
@@ -1088,6 +1114,9 @@
      "",
      {
       "if": "After the long rush (a3034)",
+      "at": [
+       "a3034"
+      ],
       "kids": [
        [
         "≤ 5 m",
@@ -1146,6 +1175,9 @@
      "",
      {
       "if": "After the backstep slash (a3026)",
+      "at": [
+       "a3026"
+      ],
       "kids": [
        [
         "5.7–26.7 m",
@@ -1164,6 +1196,9 @@
      "",
      {
       "if": "Partway into the slash and thrust (a3029)",
+      "at": [
+       "a3029"
+      ],
       "kids": [
        [
         "7 m+",

@@ -1219,6 +1219,10 @@
      "",
      {
       "if": "After a slash (a3000) or the slash after a spear (a3016)",
+      "at": [
+       "a3000",
+       "a3016"
+      ],
       "kids": [
        [
         "≤ 7.9 m, front (120°)",
@@ -1257,6 +1261,9 @@
      "",
      {
       "if": "After the second slash (a3001)",
+      "at": [
+       "a3001"
+      ],
       "kids": [
        [
         "≤ 6.9 m, front (120°)",
@@ -1322,6 +1329,10 @@
      "",
      {
       "if": "After the two slashes (a3003) or the follow-up slash (a3011)",
+      "at": [
+       "a3003",
+       "a3011"
+      ],
       "kids": [
        [
         "≤ 7.9 m, front (160°)",
@@ -1360,6 +1371,9 @@
      "",
      {
       "if": "After the heavy slash (a3005)",
+      "at": [
+       "a3005"
+      ],
       "kids": [
        [
         "2.4–8.4 m, front half",
@@ -1425,6 +1439,9 @@
      "",
      {
       "if": "After the quick slash (a3010)",
+      "at": [
+       "a3010"
+      ],
       "kids": [
        [
         "≤ 8.4 m, front half",
@@ -1480,6 +1497,9 @@
      "",
      {
       "if": "After the chasing slash (a3012)",
+      "at": [
+       "a3012"
+      ],
       "kids": [
        [
         "≤ 5.2 m, front half",
@@ -1515,6 +1535,10 @@
      "",
      {
       "if": "After the two-slash finisher (a3013) or A25's heavy slash (a20006): you come within 4.4 m in front (145°)?",
+      "at": [
+       "a3013",
+       "a20006"
+      ],
       "kids": [
        [
         "yes",
@@ -1533,6 +1557,9 @@
      "",
      {
       "if": "After the dash slash (a3028)",
+      "at": [
+       "a3028"
+      ],
       "kids": [
        [
         "≤ 8.9 m, front half",
@@ -1567,6 +1594,9 @@
      "",
      {
       "if": "After the lunging slash (a3033)",
+      "at": [
+       "a3033"
+      ],
       "kids": [
        [
         "≤ 7.9 m, front (140°)",
@@ -1645,6 +1675,10 @@
      "",
      {
       "if": "During the dash (a3018, a3021), you in front (120°)",
+      "at": [
+       "a3018",
+       "a3021"
+      ],
       "kids": [
        [
         "≤ 6.9 m, phase 1",
@@ -1683,6 +1717,10 @@
      "",
      {
       "if": "After a spear thrust (a3015) or flurry (a3029)",
+      "at": [
+       "a3015",
+       "a3029"
+      ],
       "kids": [
        [
         "≤ 8.4 m, front half",
@@ -1726,6 +1764,9 @@
      "",
      {
       "if": "After the turning slash and hammer (a3004)",
+      "at": [
+       "a3004"
+      ],
       "kids": [
        [
         "≤ 8.4 m, front half, first a3004 of this action",
@@ -1780,6 +1821,9 @@
      "",
      {
       "if": "After the holy hammer (a3007): you within 4.9 m in front (200°)?",
+      "at": [
+       "a3007"
+      ],
       "kids": [
        [
         "yes",
@@ -1798,6 +1842,10 @@
      "",
      {
       "if": "After two dagger cuts (a3014) or slashes (a20009)",
+      "at": [
+       "a3014",
+       "a20009"
+      ],
       "kids": [
        [
         "≤ 7.4 m, any side",
@@ -1826,6 +1874,9 @@
      "",
      {
       "if": "After the spear toss (a3006)",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "≤ 7.9 m, right in front (60°)",
@@ -1902,6 +1953,9 @@
      "",
      {
       "if": "After the first dagger throw (a3037): you farther than 4.5 m?",
+      "at": [
+       "a3037"
+      ],
       "kids": [
        [
         "phase 1",
@@ -1928,6 +1982,9 @@
      "",
      {
       "if": "After the dagger throws (a3037)",
+      "at": [
+       "a3037"
+      ],
       "kids": [
        [
         "≤ 5.4 m, front (160°)",
@@ -2013,6 +2070,9 @@
      "",
      {
       "if": "Partway into the bleed blade plunge (a3008), you 5.4–15 m away in front (120°)?",
+      "at": [
+       "a3008"
+      ],
       "kids": [
        [
         "yes",
@@ -2037,6 +2097,9 @@
      "",
      {
       "if": "After the bleed blade plunge (a3008)",
+      "at": [
+       "a3008"
+      ],
       "kids": [
        [
         "you knocked down within 6 m",
@@ -2065,6 +2128,12 @@
      "",
      {
       "if": "After a hammer (a3007, a3019, a3020) or the two bleed swings (a3009): you knocked down within 6 m in front (160°)?",
+      "at": [
+       "a3007",
+       "a3019",
+       "a3020",
+       "a3009"
+      ],
       "kids": [
        [
         "yes",
@@ -2584,6 +2653,9 @@
      "",
      {
       "if": "After the slash (a3000)",
+      "at": [
+       "a002_3000"
+      ],
       "kids": [
        [
         "≤ 4.4 m, front (120°), 59%",
@@ -2623,6 +2695,9 @@
      "",
      {
       "if": "After the second slash (a3001)",
+      "at": [
+       "a002_3001"
+      ],
       "kids": [
        [
         "5.5–10.5 m, front (120°)",
@@ -2687,6 +2762,9 @@
      "",
      {
       "if": "After the dagger slash (a3003)",
+      "at": [
+       "a002_3003"
+      ],
       "kids": [
        [
         "≤ 8 m, front (120°), 59%",
@@ -2726,6 +2804,9 @@
      "",
      {
       "if": "After the slow slash (a3006)",
+      "at": [
+       "a002_3006"
+      ],
       "kids": [
        [
         "≤ 6 m, front (160°)",
@@ -2755,6 +2836,10 @@
      "",
      {
       "if": "After the follow-up slash (a3005) or the stepping slash (a3007)",
+      "at": [
+       "a002_3005",
+       "a002_3007"
+      ],
       "kids": [
        [
         "≤ 3.5 m, front (120°), 64%",
@@ -2794,6 +2879,9 @@
      "",
      {
       "if": "After the quick slash (a3011)",
+      "at": [
+       "a002_3011"
+      ],
       "kids": [
        [
         "≤ 6 m, front (160°)",
@@ -2812,6 +2900,9 @@
      "",
      {
       "if": "After the two dagger slashes (a3014)",
+      "at": [
+       "a002_3014"
+      ],
       "kids": [
        [
         "≤ 5.5 m, front (120°)",
@@ -2876,6 +2967,9 @@
      "",
      {
       "if": "After the dash slash (a3016)",
+      "at": [
+       "a002_3016"
+      ],
       "kids": [
        [
         "≤ 7 m, front (160°)",
@@ -2918,6 +3012,9 @@
      "",
      {
       "if": "While he dashes (a3004)",
+      "at": [
+       "a002_3004"
+      ],
       "kids": [
        [
         "you in front (120°), any distance",
@@ -2936,6 +3033,9 @@
      "",
      {
       "if": "During the delayed slash (a3021)",
+      "at": [
+       "a002_3021"
+      ],
       "kids": [
        [
         "over 5.4 m, front (120°)",
@@ -2965,6 +3065,15 @@
      "",
      {
       "if": "Phase 2, you getting up from a knockdown: after a heavy attack (a3008, a3012, a3015, a3020, a3021, a3022, a3031)",
+      "at": [
+       "a002_3008",
+       "a002_3012",
+       "a002_3015",
+       "a002_3020",
+       "a002_3021",
+       "a002_3022",
+       "a002_3031"
+      ],
       "kids": [
        [
         "≤ 18.9 m, front (160°), 15 s since the last",
@@ -2983,6 +3092,11 @@
      "",
      {
       "if": "After the thrust slam (a3008), the delayed slash (a3021) or the sword thrust (a3033)",
+      "at": [
+       "a002_3008",
+       "a002_3021",
+       "a002_3033"
+      ],
       "kids": [
        [
         "you knocked down, ≤ 6 m, front (160°)",
@@ -3001,6 +3115,10 @@
      "",
      {
       "if": "Then, for about 1.2 s, after the thrust slam (a3008) or the sword thrust (a3033)",
+      "at": [
+       "a002_3008",
+       "a002_3033"
+      ],
       "kids": [
        [
         "≤ 4.9 m, front (145°), you not getting up",
@@ -3030,6 +3148,10 @@
      "",
      {
       "if": "For about 0.8 s after the heavy slashes (a3012, a3015)",
+      "at": [
+       "a002_3012",
+       "a002_3015"
+      ],
       "kids": [
        [
         "≤ 4.7 m, front (110°); or ≤ 3.6 m, front (145°), you not getting up",
@@ -3059,6 +3181,10 @@
      "",
      {
       "if": "After the quick dagger slashes (a3038, a3039)",
+      "at": [
+       "a002_3038",
+       "a002_3039"
+      ],
       "kids": [
        [
         "you knocked down, ≤ 6 m, front (160°)",
@@ -3088,6 +3214,9 @@
      "",
      {
       "if": "After the first dagger throw (a3017)",
+      "at": [
+       "a002_3017"
+      ],
       "kids": [
        [
         "≤ 5.4 m, front (120°)",
@@ -3122,6 +3251,9 @@
      "",
      {
       "if": "After the second dagger throw (a3017)",
+      "at": [
+       "a002_3017"
+      ],
       "kids": [
        [
         "6–11.9 m, front (120°), phase 1",
@@ -3150,6 +3282,9 @@
      "",
      {
       "if": "After the holy hammer (a3010)",
+      "at": [
+       "a002_3010"
+      ],
       "kids": [
        [
         "≤ 6 m, front (140°), no spin in 25 s",
@@ -3236,6 +3371,10 @@
      "",
      {
       "if": "After a golden sword slash (a3030, a3032)",
+      "at": [
+       "a002_3030",
+       "a002_3032"
+      ],
       "kids": [
        [
         "≤ 6 m, front (200°)",

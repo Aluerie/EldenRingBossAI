@@ -550,6 +550,10 @@
      "",
      {
       "if": "After the sliding shots (a3001, a3002)",
+      "at": [
+       "a3001",
+       "a3002"
+      ],
       "kids": [
        [
         "15 m+, in front (90°), a3007 not used in the last 20 s",
@@ -569,6 +573,10 @@
      "",
      {
       "if": "After a3016 (SA20)",
+      "at": [
+       "a3016",
+       "SA20"
+      ],
       "kids": [
        [
         "always",
@@ -588,6 +596,9 @@
      "",
      {
       "if": "Summoning the troll (a3032)",
+      "at": [
+       "a3032"
+      ],
       "kids": [
        [
         "always",

@@ -736,6 +736,10 @@
      "",
      {
       "if": "After a first slash (a3000, a3009)",
+      "at": [
+       "a3000",
+       "a3009"
+      ],
       "kids": [
        [
         "under 2 m, phase 1",
@@ -809,6 +813,10 @@
      "",
      {
       "if": "After the quick slash (a3024) or the delayed slash (a3005)",
+      "at": [
+       "a3024",
+       "a3005"
+      ],
       "kids": [
        [
         "under 2 m, phase 1",
@@ -859,6 +867,9 @@
      "",
      {
       "if": "After the second slash (a3001)",
+      "at": [
+       "a3001"
+      ],
       "kids": [
        [
         "under 2.4 m",
@@ -1038,6 +1049,9 @@
      "",
      {
       "if": "After the turning slash (a3002)",
+      "at": [
+       "a3002"
+      ],
       "kids": [
        [
         "under 2.8 m",
@@ -1079,6 +1093,11 @@
      "",
      {
       "if": "After the third slash (a3003) or four slashes (a3030, a3034)",
+      "at": [
+       "a3003",
+       "a3030",
+       "a3034"
+      ],
       "kids": [
        [
         "under 3.4 m",
@@ -1209,6 +1228,9 @@
      "",
      {
       "if": "After the dashing slash (a3008)",
+      "at": [
+       "a3008"
+      ],
       "kids": [
        [
         "under 2 m",
@@ -1259,6 +1281,9 @@
      "",
      {
       "if": "After a slash with a step back (a3036)",
+      "at": [
+       "a3036"
+      ],
       "kids": [
        [
         "under 2.4 m",
@@ -1418,6 +1443,9 @@
      "",
      {
       "if": "After a circle step and slash, left (a3028)",
+      "at": [
+       "a3028"
+      ],
       "kids": [
        [
         "under 2.4 m",
@@ -1550,6 +1578,9 @@
      "",
      {
       "if": "After a circle step and slash, right (a3029)",
+      "at": [
+       "a3029"
+      ],
       "kids": [
        [
         "under 5.4 m",
@@ -1577,6 +1608,9 @@
      "",
      {
       "if": "After a kick (a3020): you knocked down?",
+      "at": [
+       "a3020"
+      ],
       "kids": [
        [
         "yes, under 2.6 m",
@@ -1683,6 +1717,9 @@
      "",
      {
       "if": "After a grab that misses (a3022), phase 2",
+      "at": [
+       "a3022"
+      ],
       "kids": [
        [
         "under 2.4 m",
@@ -1730,6 +1767,9 @@
      "",
      {
       "if": "During the step in (a6000)",
+      "at": [
+       "a6000"
+      ],
       "kids": [
        [
         "≤ 4.2 m, in front (60°)",
@@ -1783,6 +1823,10 @@
      "",
      {
       "if": "After a side step (a6002, a6003), above 72% HP",
+      "at": [
+       "a6002",
+       "a6003"
+      ],
       "kids": [
        [
         "4.2–7.5 m",
@@ -1889,6 +1933,16 @@
      "",
      {
       "if": "After a3004, a3012, a lunge (a3013, a3014), a3017, a3021, a3032 or a3034",
+      "at": [
+       "a3004",
+       "a3012",
+       "a3013",
+       "a3014",
+       "a3017",
+       "a3021",
+       "a3032",
+       "a3034"
+      ],
       "kids": [
        [
         "≤ 5.4 m, phase 2",
@@ -1909,6 +1963,9 @@
      "",
      {
       "if": "After a lunge (a3014), phase 2, you farther than that",
+      "at": [
+       "a3014"
+      ],
       "kids": [
        [
         "5.6–8.5 m",
@@ -1941,6 +1998,9 @@
      "",
      {
       "if": "Before the hit of a thrust (a3016), phase 2",
+      "at": [
+       "a3016"
+      ],
       "kids": [
        [
         "3.4–8.3 m",
@@ -1961,6 +2021,9 @@
      "",
      {
       "if": "After the dash out of the thrust (a3031)",
+      "at": [
+       "a3031"
+      ],
       "kids": [
        [
         "under 1.8 m",
@@ -1990,6 +2053,9 @@
      "",
      {
       "if": "Between the two flying thrusts (a3017)",
+      "at": [
+       "a3017"
+      ],
       "kids": [
        [
         "5 m+",
@@ -2078,6 +2144,9 @@
      "",
      {
       "if": "You parry her, 1st or 2nd time, or she hops back (a3039)",
+      "at": [
+       "a3039"
+      ],
       "kids": [
        [
         "under 2 m",
@@ -2147,6 +2216,9 @@
      "",
      {
       "if": "After a leap back (a3015)",
+      "at": [
+       "a3015"
+      ],
       "kids": [
        [
         "under 2.4 m",

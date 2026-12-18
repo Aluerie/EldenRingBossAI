@@ -1312,6 +1312,9 @@
      "",
      {
       "if": "After the two thrusts (a3000)",
+      "at": [
+       "a3000"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°) (30%: nothing)",
@@ -1346,6 +1349,9 @@
      "",
      {
       "if": "After the lunging thrust (a3001)",
+      "at": [
+       "a3001"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -1399,6 +1405,9 @@
      "",
      {
       "if": "After the two backstepping thrusts (a3002)",
+      "at": [
+       "a3002"
+      ],
       "kids": [
        [
         "3.5–7 m, in front (120°)",
@@ -1422,6 +1431,9 @@
      "",
      {
       "if": "After the quick thrust (a3003)",
+      "at": [
+       "a3003"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°) (30%: nothing)",
@@ -1456,6 +1468,9 @@
      "",
      {
       "if": "After the stepping thrust (a3004)",
+      "at": [
+       "a3004"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -1549,6 +1564,9 @@
      "",
      {
       "if": "After the two stepping thrusts (a3005)",
+      "at": [
+       "a3005"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -1598,6 +1616,9 @@
      "",
      {
       "if": "After the backhand thrust (a3006)",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -1643,6 +1664,9 @@
      "",
      {
       "if": "After the fire pillars (a3026)",
+      "at": [
+       "a3026"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°)",
@@ -1718,6 +1742,9 @@
      "",
      {
       "if": "After the fire burst (a3029)",
+      "at": [
+       "a3029"
+      ],
       "kids": [
        [
         "≤ 3.5 m, all around",
@@ -1748,6 +1775,9 @@
      "",
      {
       "if": "After the quick thrust (a3033)",
+      "at": [
+       "a3033"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°) (30%: nothing)",
@@ -1790,6 +1820,9 @@
      "",
      {
       "if": "After the stepping thrust (a3034)",
+      "at": [
+       "a3034"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -1888,6 +1921,9 @@
      "",
      {
       "if": "After the two thrusts (a3000)",
+      "at": [
+       "a3000"
+      ],
       "kids": [
        [
         "≤ 4 m, in front (120°), you down (SpEffect 30 on you)",
@@ -1948,6 +1984,9 @@
      "",
      {
       "if": "After the lunging thrust (a3001)",
+      "at": [
+       "a3001"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2009,6 +2048,9 @@
      "",
      {
       "if": "After the two backstepping thrusts (a3002)",
+      "at": [
+       "a3002"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2058,6 +2100,9 @@
      "",
      {
       "if": "After the quick thrust (a3003)",
+      "at": [
+       "a3003"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2111,6 +2156,9 @@
      "",
      {
       "if": "After the stepping thrust (a3004)",
+      "at": [
+       "a3004"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2224,6 +2272,9 @@
      "",
      {
       "if": "After the two stepping thrusts (a3005)",
+      "at": [
+       "a3005"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2281,6 +2332,9 @@
      "",
      {
       "if": "After the backhand thrust (a3006)",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2334,6 +2388,9 @@
      "",
      {
       "if": "After the fire pillars (a3026)",
+      "at": [
+       "a3026"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°)",
@@ -2441,6 +2498,9 @@
      "",
      {
       "if": "After the fire burst (a3029)",
+      "at": [
+       "a3029"
+      ],
       "kids": [
        [
         "≤ 3.5 m, all around",
@@ -2471,6 +2531,9 @@
      "",
      {
       "if": "After the backstep thrust (a3030)",
+      "at": [
+       "a3030"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2558,6 +2621,9 @@
      "",
      {
       "if": "After the quick thrust (a3033)",
+      "at": [
+       "a3033"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2619,6 +2685,9 @@
      "",
      {
       "if": "After the stepping thrust (a3034)",
+      "at": [
+       "a3034"
+      ],
       "kids": [
        [
         "≤ 3.5 m, in front (120°), you down (SpEffect 30 on you)",
@@ -2732,6 +2801,9 @@
      "",
      {
       "if": "After the belly fire (a3028)",
+      "at": [
+       "a3028"
+      ],
       "kids": [
        [
         "≤ 5 m, in front (120°), you down (SpEffect 90 on you)",

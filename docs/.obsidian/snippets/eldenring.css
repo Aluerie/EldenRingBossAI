@@ -766,6 +766,20 @@ a[href*="fandom.com"] {
   border: 1px solid color-mix(in srgb, var(--md-accent-fg-color) 45%, transparent); border-radius: 4px; padding: 0 7px;
 }
 .bossai .ba-play:hover { background: color-mix(in srgb, var(--md-accent-fg-color) 26%, transparent); }
+/* A card's "↪ follow-ups": to the check at its move's follow-up point, in the check's colour. */
+.bossai .ba-fu {
+  margin-left: auto; font: inherit; font-size: 0.6rem; font-weight: 800; cursor: pointer;
+  color: color-mix(in srgb, var(--ba-dec) 65%, var(--md-default-fg-color));
+  background: color-mix(in srgb, var(--ba-dec) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ba-dec) 45%, transparent); border-radius: 4px; padding: 0 7px;
+}
+.bossai .ba-fu:hover { background: color-mix(in srgb, var(--ba-dec) 26%, transparent); }
+.bossai .ba-fu + .ba-play { margin-left: 0; }
+/* Several follow-up points: a line of their own, one button per animation. */
+.bossai .ba-fus { margin-top: 3px; font-size: 0.6rem; font-weight: 700; color: var(--ba-soft); }
+.bossai .ba-fus .ba-fu { margin-left: 0; }
+@keyframes ba-flash-dec { from { background: var(--md-accent-fg-color); } }
+.bossai .ba-dec.ba-flash { animation: ba-flash-dec 1.6s ease-out; }
 .bossai .ba-video { display: block; width: 100%; aspect-ratio: 16 / 9; margin-top: 6px; border-radius: 6px; background: #000; }
 /* A card in a group is narrow, so while its clip is open it takes two columns, where two fit. */
 .bossai .ba-cards { container: ba-cards / inline-size; }

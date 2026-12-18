@@ -896,6 +896,10 @@
      "",
      {
       "if": "After the first slash (a3000) or circling slashes, right (a3020)",
+      "at": [
+       "a3000",
+       "a3020"
+      ],
       "kids": [
        [
         "under 2 m",
@@ -946,6 +950,9 @@
      "",
      {
       "if": "After the second slash (a3001)",
+      "at": [
+       "a3001"
+      ],
       "kids": [
        [
         "under 2 m",
@@ -984,6 +991,9 @@
      "",
      {
       "if": "After the crossing slash (a3002), phase 2",
+      "at": [
+       "a3002"
+      ],
       "kids": [
        [
         "under 4.8 m",
@@ -1004,6 +1014,10 @@
      "",
      {
       "if": "After a3003 or circling slashes, left (a3019)",
+      "at": [
+       "a3003",
+       "a3019"
+      ],
       "kids": [
        [
         "under 3 m",
@@ -1067,6 +1081,9 @@
      "",
      {
       "if": "After the quick slash (a3004)",
+      "at": [
+       "a3004"
+      ],
       "kids": [
        [
         "under 5.2 m",
@@ -1085,6 +1102,9 @@
      "",
      {
       "if": "After the wide slash (a3005)",
+      "at": [
+       "a3005"
+      ],
       "kids": [
        [
         "3.6–5.2 m",
@@ -1117,6 +1137,9 @@
      "",
      {
       "if": "After the opening slash (a3006)",
+      "at": [
+       "a3006"
+      ],
       "kids": [
        [
         "under 2 m, phase 1",
@@ -1205,6 +1228,9 @@
      "",
      {
       "if": "After the heavy slash (a3007)",
+      "at": [
+       "a3007"
+      ],
       "kids": [
        [
         "under 5.2 m",
@@ -1223,6 +1249,9 @@
      "",
      {
       "if": "After the double cut (a3009)",
+      "at": [
+       "a3009"
+      ],
       "kids": [
        [
         "under 2 m",
@@ -1263,6 +1292,9 @@
      "",
      {
       "if": "After both swords (a3011)",
+      "at": [
+       "a3011"
+      ],
       "kids": [
        [
         "under 5.2 m",
@@ -1293,6 +1325,9 @@
      "",
      {
       "if": "After the leaping slash (a3013)",
+      "at": [
+       "a3013"
+      ],
       "kids": [
        [
         "under 5.2 m",
@@ -1311,6 +1346,9 @@
      "",
      {
       "if": "After two fast slashes (a3015)",
+      "at": [
+       "a3015"
+      ],
       "kids": [
        [
         "under 2 m",
@@ -1349,6 +1387,9 @@
      "",
      {
       "if": "After a3016",
+      "at": [
+       "a3016"
+      ],
       "kids": [
        [
         "under 2 m, phase 1",
@@ -1453,6 +1494,9 @@
      "",
      {
       "if": "After the diving slashes (a3018)",
+      "at": [
+       "a3018"
+      ],
       "kids": [
        [
         "under 3 m",
@@ -1488,6 +1532,9 @@
      "",
      {
       "if": "After a slash with a leap back (a3017), any distance",
+      "at": [
+       "a3017"
+      ],
       "kids": [
        [
         "phase 1",
@@ -1546,6 +1593,9 @@
      "",
      {
       "if": "After the enchanted opening (a3025)",
+      "at": [
+       "a3025"
+      ],
       "kids": [
        [
         "under 6.4 m",
@@ -1579,6 +1629,9 @@
      "",
      {
       "if": "After magic missiles (a3031)",
+      "at": [
+       "a3031"
+      ],
       "kids": [
        [
         "7.8–14.8 m",
@@ -1599,6 +1652,9 @@
      "",
      {
       "if": "After magic missiles out of a reaction (a3032)",
+      "at": [
+       "a3032"
+      ],
       "kids": [
        [
         "7.8–14.8 m",
@@ -1619,6 +1675,10 @@
      "",
      {
       "if": "After a side step (a6002, a6003)",
+      "at": [
+       "a6002",
+       "a6003"
+      ],
       "kids": [
        [
         "under 2 m",

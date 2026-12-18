@@ -719,6 +719,9 @@
      "",
      {
       "if": "After two swipes (A1)",
+      "at": [
+       "A1"
+      ],
       "kids": [
        [
         "within 7 m in front (120°), or 4 m elsewhere, no a3001 in the last 30 s",
@@ -777,6 +780,13 @@
      "",
      {
       "if": "After a swipe (A2, A24, a3002, a3032, a3034)",
+      "at": [
+       "A2",
+       "A24",
+       "a3002",
+       "a3032",
+       "a3034"
+      ],
       "kids": [
        [
         "within 5 m, his left half, no a3033 in the last 10 s",
@@ -825,6 +835,10 @@
      "",
      {
       "if": "After the swipe to the right (A16, a3031)",
+      "at": [
+       "A16",
+       "a3031"
+      ],
       "kids": [
        [
         "within 5 m, his left half, no a3033 in the last 10 s",
@@ -853,6 +867,10 @@
      "",
      {
       "if": "After the swipe to the left (A17, a3033)",
+      "at": [
+       "A17",
+       "a3033"
+      ],
       "kids": [
        [
         "within 7 m in front (120°), or 4 m elsewhere, no a3001 in the last 30 s",
@@ -901,6 +919,9 @@
      "",
      {
       "if": "After the bite (A6)",
+      "at": [
+       "A6"
+      ],
       "kids": [
        [
         "within 5 m, his right half, no a3031 in the last 10 s",
@@ -949,6 +970,10 @@
      "",
      {
       "if": "After two bites (A7, a3015), HP below 60%",
+      "at": [
+       "A7",
+       "a3015"
+      ],
       "kids": [
        [
         "within 7 m in front (120°), or 4 m elsewhere, no a3001 in the last 30 s",
@@ -997,6 +1022,10 @@
      "",
      {
       "if": "After the swipe and bolt (A26, a3004), HP below 60%",
+      "at": [
+       "A26",
+       "a3004"
+      ],
       "kids": [
        [
         "within 8 m, in front (120°)",
@@ -1055,6 +1084,9 @@
      "",
      {
       "if": "After the first lightning stake (A11)",
+      "at": [
+       "A11"
+      ],
       "kids": [
        [
         "within 50 m, on his left (120°)",

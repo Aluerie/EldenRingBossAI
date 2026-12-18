@@ -19,7 +19,7 @@ How Elden Ring's bosses pick their moves: scripts that read the game files, and 
 ## 🔧 Checking changes
 
 - `NO_MKDOCS_2_WARNING=1 uv run mkdocs build` must finish without warnings. Broken wikilinks and images are reported as warnings.
-- A changed chart: `uv run python -m bossai.tools check cXXXX` must show `missing -; unused -`, and look at it in a browser, since the build doesn't run `bossai.js`: `uv run --with playwright python -m bossai.tools shots <page-slug> --out <folder>` takes the screenshots.
+- A changed chart: `uv run python -m bossai.tools check cXXXX` must show `missing -; unused -; stray at -`, and look at it in a browser, since the build doesn't run `bossai.js`: `uv run --with playwright python -m bossai.tools shots <page-slug> --out <folder>` takes the screenshots.
 - `uv run ruff check`, `uv run ruff format --check` and `uv run ty check` must pass (`uv sync --all-groups` first). Dependencies live in `pyproject.toml` (`uv add`, groups `website`, `clips` and `dev`), locked in `uv.lock`.
 
 ## 🧠 Boss AI

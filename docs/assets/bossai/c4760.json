@@ -2636,6 +2636,9 @@
      "",
      {
       "if": "After the strike (A2)",
+      "at": [
+       "A2"
+      ],
       "kids": [
        [
         "3–23 m, in front (200°)",
@@ -2655,6 +2658,9 @@
      "",
      {
       "if": "After the two slashes (A3)",
+      "at": [
+       "A3"
+      ],
       "kids": [
        [
         "4–23 m, in front (200°)",
@@ -2674,6 +2680,9 @@
      "",
      {
       "if": "After the leap back (A11)",
+      "at": [
+       "A11"
+      ],
       "kids": [
        [
         "6–30 m, in front (200°)",
@@ -2693,6 +2702,9 @@
      "",
      {
       "if": "After the flare-up (A9)",
+      "at": [
+       "A9"
+      ],
       "kids": [
        [
         "2 m+, in front (240°)",
@@ -2712,6 +2724,9 @@
      "",
      {
       "if": "After the strike (A22)",
+      "at": [
+       "A22"
+      ],
       "kids": [
        [
         "−2–10 m, in front (200°)",
@@ -2731,6 +2746,9 @@
      "",
      {
       "if": "After the heaviest strike (A24)",
+      "at": [
+       "A24"
+      ],
       "kids": [
        [
         "−10–2 m, on his right (120°)",
@@ -2750,6 +2768,9 @@
      "",
      {
       "if": "After the lunge (A33)",
+      "at": [
+       "A33"
+      ],
       "kids": [
        [
         "2–18 m, in front (200°)",
