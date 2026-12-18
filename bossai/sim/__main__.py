@@ -146,5 +146,42 @@ def interrupt(script: str, kinds: str, top: float, step: float, runs: int, **kw)
         report(sim)
 
 
+@main.command()
+@click.argument("script")
+@state
+def marks(script: str, runs: int, **kw) -> None:
+    """Follow-up answers that can pick an attack whose own follow-up is switched off. Plays every opener's
+    sequences at fixed distances, phases and sides, tracking which follow-up signals are switched on. Needs the
+    boss's README.md from python -m bossai."""
+    from bossai.sim.marks import bands, walk
+
+    path = find_script(script)
+    sim, cfg = setup(script, runs, **kw)
+    cfg.pop("hp", None), cfg.pop("ang", None)
+    res = walk(sim, path, path.parent / "README.md", **cfg)
+    click.echo(f"follow-up handlers: {sorted(res['handlers'])}")
+    click.echo(f"tried --me variants: {[list(v) for v in res['variants']]}, HP 100% and 30%, angles 0/90/180/270")
+    seen = res["seen"]
+    flagged = set()
+    for f in sorted(res["local"], key=lambda f: (f.signal, f.anim)):
+        e = seen.get((f.signal, f.anim))
+        flagged.add((f.signal, f.anim))
+        if e is None or (not e.on and not e.off):
+            kind = "never reached from an opener"
+        elif not e.on:
+            kind = "never on"
+        elif not e.off:
+            continue  # an earlier step always switched it on
+        else:
+            kind = f"off {e.off} of {e.on + e.off} times"
+        click.echo(f"after {f.signal}: {f.anim} ({f.mark}) not switched on, {kind}; {bands(f.bands)}")
+    for (sig, anim), e in sorted(seen.items()):
+        if e.off and (sig, anim) not in flagged:
+            click.echo(
+                f"after {sig}: {anim} switched on at the pick but used up earlier, off {e.off} of {e.on + e.off} times"
+            )
+    report(sim)
+
+
 if __name__ == "__main__":
     main()

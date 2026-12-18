@@ -11,7 +11,7 @@ function SetCoolTime(ai, goal, anim, secs, w, soft)
   if p and p < secs then if w > 0 then return soft end end
   return w
 end
-out = {}; weights = {}; vars = {}; obs = {}; verbose = false
+out = {}; weights = {}; vars = {}; obs = {}; dels = {}; verbose = false
 local function add(s) out[#out+1] = s end
 function Common_Battle_Activate(ai, goal, p, acts) weights = {}; for i=1,100 do if p[i] and p[i] ~= 0 then weights[i]=p[i] end end; allacts = acts end
 -- common_func_plan.lua's Approach_Act_Flex, same rolls in the same order: it runs from alwaysRun on, or from runDist on
@@ -82,7 +82,7 @@ function M.SetTimer(_, i, v) if verbose then add("[timer"..i.."="..v.."]") end e
 function M.AddObserveSpecialEffectAttribute(_, t, i) if t == "TARGET_SELF" then obs[i] = true end end
 function M.Replaning() add("REPLAN") end
 M.Replanning = M.Replaning
-function M.DeleteObserveSpecialEffectAttribute(_, t, i) if t == "TARGET_SELF" then obs[i] = nil end end
+function M.DeleteObserveSpecialEffectAttribute(_, t, i) if t == "TARGET_SELF" then obs[i] = nil; dels[i] = true end end
 function M.DeleteObserve() end
 function M.GetMapHitRadius() return cfg.r or 0.4 end
 for _, k in ipairs{"GetExistMeshOnLineDistEx","GetExistMeshOnLineDistSpecifyAngleEx","GetExistMeshOnLineDistSpecifyAngle"} do M[k] = function() return 99 end end
@@ -114,9 +114,9 @@ setmetatable(_G, {__index = function(t, k)
   if string.find(k, "^AI_") or string.find(k, "^TARGET_") or string.find(k, "^INTERUPT_") or string.find(k, "^GOAL_") or string.find(k, "^GUARD_") or string.find(k, "^ROLE_TYPE_") or string.find(k, "^ORDER_TYPE_") or string.find(k, "^AI") then return k end
   undefined[k] = true; return nil end})
 function simrun(what, n, idx)
-  NN = n; local res, errs, ob = {}, {}, {}
+  NN = n; local res, errs, ob, dl = {}, {}, {}, {}
   for k = 0, n - 1 do
-    K, calls, out, vars, obs = k, 0, {}, {}, {}
+    K, calls, out, vars, obs, dels = k, 0, {}, {}, {}, {}
     local g = goals[1]; local ok, e
     if what == "int" then ok, e = pcall(function() return g.Interrupt(g, ai, goal) end)
     elseif what == "act" then ok, e = pcall(function() g.Activate(g, ai, goal); out = {}; local x = allacts[idx]; return x.f(ai, goal, x.t) end)
@@ -124,6 +124,7 @@ function simrun(what, n, idx)
     if not ok then errs[tostring(e)] = (errs[tostring(e)] or 0) + 1; out[#out+1] = "ERROR" end
     local key = #out > 0 and table.concat(out, " > ") or "-"
     res[key] = (res[key] or 0) + 1; ob[key] = ob[key] or {}; for i in pairs(obs) do ob[key][i] = true end
+    dl[key] = dl[key] or {}; for i in pairs(dels) do dl[key][i] = true end
   end
-  return res, errs, ob
+  return res, errs, ob, dl
 end

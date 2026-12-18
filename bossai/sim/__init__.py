@@ -39,6 +39,7 @@ class Sim:
         self.runs = runs
         self.errors: dict[str, int] = {}
         self.observed: dict[str, set[int]] = {}
+        self.deleted: dict[str, set[int]] = {}
 
     def _lua(self, v: Any) -> Any:
         if isinstance(v, (set, tuple, frozenset, list)):
@@ -50,9 +51,10 @@ class Sim:
     def _go(self, what: str, idx: int | None = None, runs: int | None = None, **cfg: Any) -> list[tuple[str, float]]:
         self.g.cfg = self.lua.table_from({k: self._lua(v) for k, v in cfg.items()})
         n = runs or self.runs
-        res, errs, obs = self.g.simrun(what, n, idx)
+        res, errs, obs, dels = self.g.simrun(what, n, idx)
         self.errors = dict(errs)
         self.observed = {k: set(v) for k, v in obs.items()}
+        self.deleted = {k: set(v) for k, v in dels.items()}
         return sorted(((k, 100 * v / n) for k, v in res.items()), key=lambda x: (-round(x[1]), x[0]))
 
     def interrupt(self, **cfg: Any) -> list[tuple[str, float]]:

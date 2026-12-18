@@ -88,6 +88,7 @@ Before publishing a chart, `uv run python -m bossai.tools check cXXXX` lists the
    - `signal cXXXX 20010600`: what `Interrupt` does with that follow-up signal, by distance band.
    - `act cXXXX 3,8 --d 5`: what each act queues, and the signals it switches on.
    - `interrupt cXXXX Shoot`: the reactions to other interrupts, by distance band.
+   - `marks cXXXX`: the follow-up answers that pick an attack whose own follow-up signal isn't switched on. It plays every opener's sequences and says whether an earlier step switched it on never or only sometimes: those picks get a `†` note on the chart (see How to Read). It needs the boss's `README.md`, and takes the same `--me`, `--hp` options as `weights`.
    - Script errors (a variable that is never set) show up as `ERROR` with their message. `weights` also lists undefined globals.
 3. Look things up with `uv run python -m bossai.tools`:
    - `boss <part of a name>`: the model (`cXXXX`) and NpcParam rows of a boss, from health bar and Smithbox names. Rows of 9 digits are human-shaped NPCs on `c0000`, which run the shared `029999_battle.lua`.
