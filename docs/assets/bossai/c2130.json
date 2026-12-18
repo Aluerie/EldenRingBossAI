@@ -1064,7 +1064,7 @@
                {
                 "a": "A43",
                 "w": 10,
-                "also": "100 with the tempo counter above 4"
+                "also": "weight 100 with the tempo counter above 4"
                }
               ]
              }
@@ -1108,7 +1108,7 @@
                {
                 "a": "A43",
                 "w": 15,
-                "also": "100 with the tempo counter above 4"
+                "also": "weight 100 with the tempo counter above 4"
                }
               ]
              }

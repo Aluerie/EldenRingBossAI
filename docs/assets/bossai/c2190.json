@@ -467,7 +467,7 @@
          {
           "a": "A3",
           "w": 40,
-          "also": "30 in phase 3"
+          "also": "21% in phase 3"
          },
          {
           "a": "A1",
@@ -481,7 +481,7 @@
          {
           "a": "A2",
           "w": 20,
-          "also": "10 in phase 3"
+          "also": "7% in phase 3"
          },
          {
           "a": "A24",
@@ -491,7 +491,7 @@
          {
           "a": "A34",
           "w": 10,
-          "also": "30 in phase 3"
+          "also": "21% in phase 3"
          }
         ]
        }
