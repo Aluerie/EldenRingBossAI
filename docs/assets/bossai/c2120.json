@@ -1894,6 +1894,10 @@
      "",
      {
       "if": "After a side step, at 72% HP or less, a3038 not used yet this fight",
+      "at": [
+       "a6002",
+       "a6003"
+      ],
       "kids": [
        [
         "4.2–7.5 m",

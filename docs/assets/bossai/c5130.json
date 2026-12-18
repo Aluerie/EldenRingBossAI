@@ -1400,6 +1400,12 @@
      "",
      {
       "if": "The second half of a pair",
+      "at": [
+       "a3001",
+       "a3008",
+       "A6",
+       "a3014"
+      ],
       "kids": [
        [
         "a3001 with a3023, under 10 m",

@@ -991,6 +991,10 @@
      "",
      {
       "if": "The second half of a pair",
+      "at": [
+       "a3002",
+       "a3005"
+      ],
       "kids": [
        [
         "a3002 with a3003, under 6 m",
@@ -1271,6 +1275,10 @@
      "",
      {
       "if": "The second half of a pair, under 10 m",
+      "at": [
+       "a3016",
+       "a3000"
+      ],
       "kids": [
        [
         "a3016 in phase 2",

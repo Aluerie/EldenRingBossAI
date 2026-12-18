@@ -754,6 +754,9 @@
      "",
      {
       "if": "While he circles you",
+      "at": [
+       "A23"
+      ],
       "kids": [
        [
         "within 5 m",

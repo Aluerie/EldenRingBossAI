@@ -774,6 +774,10 @@
      "",
      {
       "if": "First attack",
+      "at": [
+       "A30",
+       "A31"
+      ],
       "kids": [
        [
         "any distance",

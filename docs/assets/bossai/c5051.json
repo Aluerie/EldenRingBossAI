@@ -882,6 +882,9 @@
      "",
      {
       "if": "The second half of a pair",
+      "at": [
+       "a3017"
+      ],
       "kids": [
        [
         "a3017 in phase 2, under 10 m",
