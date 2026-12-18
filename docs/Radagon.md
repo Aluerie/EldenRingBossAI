@@ -77,7 +77,7 @@ Each attack has a point in its animation where the script checks how far away yo
 
 <div class="bossai" data-boss="c2190" data-chart="hammer"></div>
 
-**Set-up follow-ups.** † marks an attack whose follow-up this answer doesn't set up ([[How to Read#🔗 Actions and follow-ups|how that works]]). His follow-up points are used up once they fire.
+**Set-up follow-ups.** His follow-up points are used up once they fire ([[How to Read#🔗 Actions and follow-ups|how set-up follow-ups work]]).
 
 - Every act that opens with an attack sets up that attack's point, except the leaping slam (A14).
 - The points of the warps, the grabs, the planted spears, the early slam and the guard break are set up with every new pick, so the first of each in a sequence always goes on.
@@ -87,15 +87,13 @@ This is why the leaping slam goes on into a3010 after a spear throw, but ends th
 
 ## ✨ Spears, warps and grabs
 
-The same checks for the rest of his attacks. † as in [[#🔨 Hammer follow-ups|the hammer follow-ups]].
+The same checks for the rest of his attacks.
 
 <div class="bossai" data-boss="c2190" data-chart="holy"></div>
 
 ## ⚡ Reactions
 
 <div class="bossai" data-boss="c2190" data-chart="react"></div>
-
-† as in [[#🔨 Hammer follow-ups|the hammer follow-ups]].
 
 - **When you parry him.** Your first two parries of his attacks only stagger him, and he answers them with a grab or a planted spear 81% of the time. The third opens him to a riposte. He has no parry of his own.
 - **Guard.** He guards only while he walks up to you after a projectile (A31). That guard is the parry-like swing that breaks your spells and arrows; it blocks 90% of the damage. A hit on it triggers the follow-up above.

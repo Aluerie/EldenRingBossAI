@@ -87,15 +87,13 @@ The same checks for his side steps, gravity and light.
 
 <div class="bossai" data-boss="c5220" data-chart="other"></div>
 
-† marks an attack whose follow-up this answer doesn't set up ([[How to Read#🔗 Actions and follow-ups|how that works]]).
-
 The flying combo, the meteor, the light explosion, the light rush (A12), the long dive (A10) and the lift and slam (A7) have no follow-up. He always goes back to picking a new action after them.
 
 ## ⚡ Reactions
 
 <div class="bossai" data-boss="c5220" data-chart="react"></div>
 
-- **When you parry him.** Your first two parries stagger him, and 1.3 s later he answers from the chart above. The third opens him to a riposte. † as in [[#🎯 Follow-ups of everything else|the follow-ups above]].
+- **When you parry him.** Your first two parries stagger him, and 1.3 s later he answers from the chart above. The third opens him to a riposte.
 - **Projectiles.** This check never looks at what he is doing. It can cut into an attack of his own.
 
 ## 🚪 Map events: outside the AI script

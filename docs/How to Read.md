@@ -21,10 +21,10 @@ The page's charts, packed small. Each move is a chip with its id (`A14`) and its
 
 Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how an attack sequence starts. Then, at set points in his animations, the script checks where you are and may cut straight into another attack: those are the **follow-ups**. The answers of a follow-up check are tried top to bottom too, and the first that fits wins. When none does, the animation plays out and he picks a new action.
 
-**Set-up follow-ups.** For most bosses a follow-up point works only if an earlier step of the same sequence set it up, and many use it up once it fires. The act that opens with an attack sets up that attack's point, and a follow-up answer usually sets up the points of the attacks it picks. Where it doesn't, the card says so, marked †:
+**Set-up follow-ups.** For most bosses a follow-up point works only if an earlier step of the same sequence set it up, and many use it up once it fires. The act that opens with an attack sets up that attack's point, and a follow-up answer usually sets up the points of the attacks it picks. Where it doesn't, the card says so under its text:
 
-- "no follow-up here": nothing earlier can have set it up either, so after this answer the attack plays out and he picks a new action.
-- "follows up only if set up earlier": it goes on only if an earlier step of the sequence set up its point and that point hasn't fired since. Otherwise the attack plays out.
+- A broken link, "no follow-up here": nothing earlier can have set it up either, so after this answer the attack plays out and he picks a new action.
+- A link, "follows up only if set up earlier": it goes on only if an earlier step of the sequence set up its point and that point hasn't fired since. Otherwise the attack plays out.
 
 **An example**, from [[Radagon#🔨 Hammer follow-ups|Radagon's charts]], in phase 1 with you within 3 m the whole time:
 
@@ -32,7 +32,7 @@ Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how 
 2. There, 70% of the time a slam with no follow-up of its own (a3008) ends the sequence; 30% of the time come small spears (a3024), and this answer sets up their point.
 3. After the spears: a leaping grab (a3014) or a fast strike (a3026), 50% each. This answer sets up the fast strike's point; the grab's has been set up since he picked A3, as after every pick.
 4. Say the grab. As it ends, 40% of the time comes a stomp (a3016), set up by this answer.
-5. After the stomp: a holy slam (a3009) or the fast strike, 50% each. The fast strike's card is marked † here, but step 3 set up its point and it hasn't fired, so it goes on: a second swing (a3001) or the grab.
+5. After the stomp: a holy slam (a3009) or the fast strike, 50% each. The fast strike's card says "follows up only if set up earlier" here. Step 3 set up its point and it hasn't fired since, so it goes on: a second swing (a3001) or the grab.
 6. That grab ends the sequence: its point already fired in step 4.
 
 Had he picked the fast strike in step 3, its point would have fired there, and the fast strike of step 5 would end the sequence.

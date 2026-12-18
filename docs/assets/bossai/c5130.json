@@ -1344,7 +1344,7 @@
          "pick": [
           {
            "a": "a3023",
-           "also": "follows up only if set up earlier†"
+           "also": "follows up only if set up earlier"
           }
          ]
         }
@@ -1355,7 +1355,7 @@
          "pick": [
           {
            "a": "a3024",
-           "also": "follows up only if set up earlier†"
+           "also": "follows up only if set up earlier"
           }
          ]
         }
@@ -1377,7 +1377,7 @@
          "pick": [
           {
            "a": "a3023",
-           "also": "no follow-up here†"
+           "also": "no follow-up here"
           }
          ]
         }
@@ -1388,7 +1388,7 @@
          "pick": [
           {
            "a": "a3024",
-           "also": "no follow-up here†"
+           "also": "no follow-up here"
           }
          ]
         }
@@ -1455,7 +1455,7 @@
          "pick": [
           {
            "a": "a20036",
-           "also": "no follow-up here†"
+           "also": "no follow-up here"
           }
          ]
         }
@@ -1466,7 +1466,7 @@
          "pick": [
           {
            "a": "a20037",
-           "also": "no follow-up here†"
+           "also": "no follow-up here"
           }
          ]
         }
@@ -1613,7 +1613,7 @@
           {
            "a": "a3011",
            "p": 40,
-           "also": "no follow-up here†"
+           "also": "no follow-up here"
           },
           {
            "a": "a3013",

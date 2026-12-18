@@ -31,7 +31,20 @@
     n: ["can't be blocked", "M1 4.27 2.28 3 20.5 21.22l-1.27 1.28L17 20.25c-1.43 1.32-3.13 2.29-5 2.75-5.16-1.26-9-6.45-9-12V6.27zM12 1l9 4v6c0 2.28-.65 4.5-1.77 6.41L5.65 3.82z"],
     g: ["grab", "M13 24c-3.26 0-6.19-2-7.4-5l-3.03-7.63a1 1 0 0 1 1.24-1.32l.79.26c.56.19 1.02.61 1.24 1.16L7.25 15H8V3.25a1.25 1.25 0 0 1 2.5 0V12h1V1.25a1.25 1.25 0 0 1 2.5 0V12h1V2.75a1.25 1.25 0 0 1 2.5 0V12h1V5.75a1.25 1.25 0 0 1 2.5 0V16c0 4.42-3.58 8-8 8"],
     only: ["only if", "M15 19.88c.04.3-.06.62-.29.83a.996.996 0 0 1-1.41 0L9.29 16.7a.99.99 0 0 1-.29-.83v-5.12L4.21 4.62a1 1 0 0 1 .17-1.4c.19-.14.4-.22.62-.22h14c.22 0 .43.08.62.22a1 1 0 0 1 .17 1.4L15 10.75zM7.04 5 11 10.06v5.52l2 2v-7.53L16.96 5z"],
+    fu: ["follows up only if set up earlier", "M10.59 13.41c.41.39.41 1.03 0 1.42-.39.39-1.03.39-1.42 0a5.003 5.003 0 0 1 0-7.07l3.54-3.54a5.003 5.003 0 0 1 7.07 0 5.003 5.003 0 0 1 0 7.07l-1.49 1.49c.01-.82-.12-1.64-.4-2.42l.47-.48a2.98 2.98 0 0 0 0-4.24 2.98 2.98 0 0 0-4.24 0l-3.53 3.53a2.98 2.98 0 0 0 0 4.24m2.82-4.24c.39-.39 1.03-.39 1.42 0a5.003 5.003 0 0 1 0 7.07l-3.54 3.54a5.003 5.003 0 0 1-7.07 0 5.003 5.003 0 0 1 0-7.07l1.49-1.49c-.01.82.12 1.64.4 2.43l-.47.47a2.98 2.98 0 0 0 0 4.24 2.98 2.98 0 0 0 4.24 0l3.53-3.53a2.98 2.98 0 0 0 0-4.24.973.973 0 0 1 0-1.42"],
+    nofu: ["no follow-up here", "M2 5.27 3.28 4 20 20.72 18.73 22l-4.83-4.83-2.61 2.61a5.003 5.003 0 0 1-7.07 0 5.003 5.003 0 0 1 0-7.07l1.49-1.49c-.01.82.12 1.64.4 2.43l-.47.47a2.98 2.98 0 0 0 0 4.24 2.98 2.98 0 0 0 4.24 0l2.62-2.6-1.62-1.61c-.01.24-.11.49-.29.68-.39.39-1.03.39-1.42 0A4.97 4.97 0 0 1 7.72 11zm10.71-1.05a5.003 5.003 0 0 1 7.07 0 5.003 5.003 0 0 1 0 7.07l-1.49 1.49c.01-.82-.12-1.64-.4-2.42l.47-.48a2.98 2.98 0 0 0 0-4.24 2.98 2.98 0 0 0-4.24 0l-3.33 3.33-1.41-1.42zm.7 4.95c.39-.39 1.03-.39 1.42 0a5 5 0 0 1 1.23 5.06l-1.78-1.77c-.05-.68-.34-1.35-.87-1.87a.973.973 0 0 1 0-1.42"],
     b: ["projectile or explosion", "m22 2-2 5-.97-.97L8 17.06V19l-3 3-1-2-2-1 3-3h1.94L17.97 4.97 17 4z"],
+  };
+  // A card's note that this answer doesn't set up the attack's own follow-up (How to Read, "Set-up follow-ups"):
+  // "no follow-up here" when nothing earlier can have either, "follows up only if set up earlier" when something may.
+  const FOLLOW = /no follow-up|only if set up earlier/;
+  const FOLLOW_TITLE = {
+    nofu: "This answer doesn't set up its follow-up, and no earlier step can have: the attack plays out",
+    fu: "This answer doesn't set up its follow-up: it goes on only if an earlier step of the sequence did, and it hasn't fired since",
+  };
+  const followNote = p => {
+    const k = /no follow-up/.test(p) ? "nofu" : "fu";
+    return `<span class="ba-only" title="${FOLLOW_TITLE[k]}">${icon(k)}${esc(p)}</span>`;
   };
   const icon = c => `<svg class="ba-ic ba-ic-${c}" viewBox="0 0 24 24"><path d="${ICON[c][1]}"/></svg>`;
   // A14, a3012, a001_3012; a boss whose later phases run another script numbers those SA1, a partner fighting
@@ -193,8 +206,11 @@
     const cls = ["ba-card", t.includes("grab") ? "ba-grab" : "", o.mv ? "ba-mv" : ""].join(" ");
     const id = /^[SBL]?A\d/.test(item.a) ? `<a class="ba-id" href="#${esc(item.a)}" title="Link to this card">${esc(item.a)}</a>` : "";
     // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
+    const notes = (item.also || "").split("; ").filter(Boolean);
+    const also = notes.filter(p => !FOLLOW.test(p)).join("; ");
+    const follow = notes.filter(p => FOLLOW.test(p));
     const extra = (item.only ? `<span class="ba-only" title="Only in this roll if ${esc(item.only)}">${icon("only")}${esc(item.only)}</span>` : "")
-      + (item.also ? `<span>${esc(item.also)}</span>` : "");
+      + (also ? `<span>${esc(also)}</span>` : "") + follow.map(followNote).join("");
     const meta = extra ? `<div class="ba-meta">${extra}</div>` : "";
     // Its animations, for its follow-up buttons; none when this answer leaves it with no follow-up.
     const off = /no follow-up/.test(item.also || "") ? " data-off" : "";
