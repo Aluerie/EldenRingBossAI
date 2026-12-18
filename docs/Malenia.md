@@ -95,6 +95,8 @@ The same checks for her other moves.
 
 <div class="bossai" data-boss="c2120" data-chart="other"></div>
 
+† marks an attack this answer doesn't switch on ([[How to Read#🔗 Actions and follow-ups|how that works]]).
+
 \** **After a missed grab at low HP**, 4.8–12.8 m away in phase 2: at 72% HP or less the flurry (a3038) takes over 97% of the roll if it wasn't used yet, and at 64% and 42% the clones and Scarlet Aeonia join it the same way.
 
 The flurry, the long leap (a3006), the clones, Scarlet Aeonia and the delayed four-slash dash (a3033) have no follow-up at all. She always goes back to picking a new action after them.

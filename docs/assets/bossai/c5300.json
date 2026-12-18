@@ -15,30 +15,30 @@
    "n": "First slash",
    "m": "a3000 → follow-up",
    "cd": "8 s, hard",
-   "d": "Comes to 3.5 m. A slash, harder in phase 2."
+   "d": "Comes to 3.5 m, for at most 3 s. A slash, harder in phase 2."
   },
   "A2": {
    "n": "Opening slash",
    "m": "a3006 → follow-up",
    "cd": "12 s, hard",
-   "d": "Comes to 4.6 m. A slash, harder in phase 2."
+   "d": "Comes to 4.6 m, for at most 3 s. A slash, harder in phase 2."
   },
   "A3": {
    "n": "Double cut",
    "m": "a3009 → follow-up",
    "cd": "10 s, hard",
-   "d": "Comes to 4 m. Two cuts, harder in phase 2, where fire bursts where it lands."
+   "d": "Comes to 4 m, for at most 3 s. Two cuts, harder in phase 2, where fire bursts where it lands."
   },
   "A4": {
    "n": "Both swords",
    "m": "a3011 → follow-up",
    "cd": "12 s, hard, counted from an A5",
-   "d": "Comes to 5 m. A heavy blow of both swords, much harder in phase 2, where fire bursts where it lands."
+   "d": "Comes to 5 m, for at most 3 s. A heavy blow of both swords, much harder in phase 2, where fire bursts where it lands."
   },
   "A5": {
    "n": "Leaping slash",
    "m": "a3013 → follow-up",
-   "d": "Comes to 12.4 m, then leaps 13 m. Both swords hit at once, harder in phase 2."
+   "d": "Comes to 12.4 m, for at most 3 s, then leaps 13 m. Both swords hit at once, harder in phase 2."
   },
   "A6": {
    "n": "Spinning dash",

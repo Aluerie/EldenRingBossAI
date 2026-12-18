@@ -56,13 +56,13 @@
    "n": "Two strikes to his left",
    "m": "a3007",
    "cd": "10 s",
-   "d": "Runs to 14 m, for at most 4 s. Two quick hits to his left."
+   "d": "Runs to 14 m, for at most 2 s. Two quick hits to his left."
   },
   "A9": {
    "n": "Two strikes to his right",
    "m": "a3009",
    "cd": "10 s",
-   "d": "Runs to 14 m, for at most 4 s. Two quick hits to his right."
+   "d": "Runs to 14 m, for at most 2 s. Two quick hits to his right."
   },
   "A10": {
    "n": "Fiery slam",

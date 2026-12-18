@@ -15,37 +15,37 @@
    "n": "Slash",
    "m": "a3000 → follow-up",
    "cd": "20 s",
-   "d": "Walks to 6 m. A slash. Opens the sword combo."
+   "d": "Walks to 6 m, for at most 2 s. A slash. Opens the sword combo."
   },
   "A2": {
    "n": "Quick slash",
    "m": "a3010 → follow-up",
    "cd": "20 s",
-   "d": "Walks to 7 m. A quick slash."
+   "d": "Walks to 7 m, for at most 2 s. A quick slash."
   },
   "A3": {
    "n": "Spear thrust",
    "m": "a3015 → follow-up",
    "cd": "10 s",
-   "d": "Walks to 9 m. A thrust of a holy spear."
+   "d": "Walks to 9 m, for at most 2 s. A thrust of a holy spear."
   },
   "A4": {
    "n": "Turning slash → hammer",
    "m": "a3004 → follow-up",
    "cd": "hard 20 s; hard 10 s after a3004 as a follow-up",
-   "d": "Walks to 7.5 m. A light slash, then the holy hammer. In phase 2 it leaves a puddle of holy light that bursts."
+   "d": "Walks to 7.5 m, for at most 2 s. A light slash, then the holy hammer. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "A5": {
    "n": "Slash and leap back",
    "m": "a3039",
    "cd": "30 s",
-   "d": "Walks to 5 m. A slash as he jumps away. Adds 3 to his tempo counter."
+   "d": "Walks to 5 m, for at most 2 s. A slash as he jumps away. Adds 3 to his tempo counter."
   },
   "A6": {
    "n": "Two dagger cuts",
    "m": "a3014 → follow-up",
    "cd": "20 s",
-   "d": "Walks to 4 m. Two cuts of holy daggers."
+   "d": "Walks to 4 m, for at most 2 s. Two cuts of holy daggers."
   },
   "A8": {
    "n": "Tail swipe",
@@ -57,13 +57,13 @@
    "n": "Dash → slash and hammer",
    "m": "a3018 → a3021 ↻ → a3019 / a3020",
    "cd": "hard 50 s",
-   "d": "Walks to 16 m, then dashes for as long as you are in front of him and farther than 6.9 m, and strikes."
+   "d": "Walks to 16 m, for at most 2 s, then dashes for as long as you are in front of him and farther than 6.9 m, and strikes."
   },
   "A13": {
    "n": "Two dagger throws",
    "m": "a3037 → follow-up",
    "cd": "10 s",
-   "d": "Daggers that split in flight."
+   "d": "Walks to 30 m first, for at most 2 s. Daggers that split in flight."
   },
   "A14": {
    "n": "Bleed blade plunge",
@@ -72,7 +72,7 @@
    "t": [
     "p2"
    ],
-   "d": "Runs to 12 m; a plunge of his blood sword (70 bleed), then a fire blast. In phase 2 it leaves a puddle of holy light that bursts."
+   "d": "Runs to 12 m, for at most 10 s; a plunge of his blood sword (70 bleed), then a fire blast. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "A15": {
    "n": "Rain of spears",
@@ -87,7 +87,7 @@
    "n": "Spear toss",
    "m": "a3006 → follow-up",
    "cd": "10 s",
-   "d": "A thrown spear. In phase 2 the spot it hits bursts."
+   "d": "Walks to 20 m first, for at most 2 s. A thrown spear. In phase 2 the spot it hits bursts."
   },
   "A19": {
    "n": "Ten-hit flurry",
@@ -96,13 +96,13 @@
    "t": [
     "low"
    ],
-   "d": "Daggers, sword and hammer; the last hammer is the heaviest and sends out a shockwave. In phase 2 it leaves a puddle of holy light that bursts."
+   "d": "Walks to 7 m first, for at most 2 s. Daggers, sword and hammer; the last hammer is the heaviest and sends out a shockwave. In phase 2 it leaves a puddle of holy light that bursts."
   },
   "A20": {
    "n": "Dash slash",
    "m": "a3028 → follow-up",
    "cd": "20 s",
-   "d": "Covers ground from up to 14 m into a slash."
+   "d": "Walks to 14 m first, for at most 2 s. Covers ground from up to 14 m into a slash."
   },
   "A21": {
    "n": "Spear flurry",
@@ -111,13 +111,13 @@
    "t": [
     "hp"
    ],
-   "d": "Four quick stabs, then a big thrust with a slash."
+   "d": "Walks to 20 m first, for at most 2 s. Four quick stabs, then a big thrust with a slash."
   },
   "A23": {
    "n": "Lunging slash",
    "m": "a3033 → follow-up",
    "cd": "20 s; hard 12 s after a3033 in the combo",
-   "d": "Dashes twice, then a slash."
+   "d": "Walks to 6.5 m first, for at most 2 s. Dashes twice, then a slash."
   },
   "A24": {
    "n": "Blood grab",
@@ -127,7 +127,7 @@
     "p2",
     "grab"
    ],
-   "d": "Walks to 13 m and reaches out. The throw deals heavy damage and 70 bleed."
+   "d": "Walks to 13 m, for at most 2 s and reaches out. The throw deals heavy damage and 70 bleed."
   },
   "A25": {
    "n": "Step away → dagger → heavy slash",
@@ -334,25 +334,25 @@
    "n": "Slash",
    "m": "a002_3000 → follow-up",
    "cd": "30 s",
-   "d": "Walks to 5.6 m. A slash."
+   "d": "Walks to 5.6 m, for at most 2 s. A slash."
   },
   "SA2": {
    "n": "Slow slash",
    "m": "a002_3006 → follow-up",
    "cd": "30 s",
-   "d": "Walks to 6.3 m. A slow slash."
+   "d": "Walks to 6.3 m, for at most 2 s. A slow slash."
   },
   "SA3": {
    "n": "Quick slash",
    "m": "a002_3011 → follow-up",
    "cd": "30 s",
-   "d": "Walks to 5.2 m. A quick slash, stepping 2 m forward."
+   "d": "Walks to 5.2 m, for at most 2 s. A quick slash, stepping 2 m forward."
   },
   "SA4": {
    "n": "Two dagger slashes",
    "m": "a002_3014 → follow-up",
    "cd": "30 s",
-   "d": "Walks to 4.2 m. Two slashes of a holy dagger, each with a second, wider hitbox."
+   "d": "Walks to 4.2 m, for at most 2 s. Two slashes of a holy dagger, each with a second, wider hitbox."
   },
   "SA5": {
    "n": "Slash and leap back",
@@ -364,7 +364,7 @@
    "n": "Leaping thrust slam",
    "m": "a002_3029",
    "cd": "30 s",
-   "d": "Runs to 10 m, then leaps 8 m at you. Phase 1 only, and only farther than 7.3 m."
+   "d": "Runs to 10 m, for at most 10 s, then leaps 8 m at you. Phase 1 only, and only farther than 7.3 m."
   },
   "SA8": {
    "n": "Tail swipe",
@@ -385,7 +385,7 @@
    "n": "Delayed slash → long lunge",
    "m": "a002_3021 → follow-up",
    "cd": "hard 40 s",
-   "d": "Runs to 12 m. A slow, heavy slash; partway in, with you farther than 5.4 m in front of him, he lunges instead (a3022): two slashes covering 21 m."
+   "d": "Runs to 12 m, for at most 10 s. A slow, heavy slash; partway in, with you farther than 5.4 m in front of him, he lunges instead (a3022): two slashes covering 21 m."
   },
   "SA13": {
    "n": "Holy hammer",
@@ -403,7 +403,7 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to 4 m. A slash of the golden sword, with a second, wider hitbox."
+   "d": "Walks to 4 m, for at most 2 s. A slash of the golden sword, with a second, wider hitbox."
   },
   "SA15": {
    "n": "Sword slash",
@@ -412,13 +412,13 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to 6 m. A thrusting slash of the golden sword."
+   "d": "Walks to 6 m, for at most 2 s. A thrusting slash of the golden sword."
   },
   "SA20": {
    "n": "Two dagger throws",
    "m": "a002_3017 → follow-up",
    "cd": "hard 15 s",
-   "d": "Two holy daggers. Only farther than 7.5 m, and never his first action. Also on cooldown after the throws of a follow-up."
+   "d": "Walks to 30 m first, for at most 2 s. Two holy daggers. Only farther than 7.5 m, and never his first action. Also on cooldown after the throws of a follow-up."
   },
   "SA21": {
    "n": "Phase change",

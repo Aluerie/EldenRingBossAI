@@ -12,13 +12,13 @@
    "n": "Two pincer bites",
    "m": "a3000 → follow-up",
    "cd": "hard 5–15 s",
-   "d": "Walks to 2.5 m. Two pincer bites."
+   "d": "Comes to 2.5 m, for at most 1.5 s. Two pincer bites."
   },
   "A2": {
    "n": "Hand slam",
    "m": "a3001",
    "cd": "hard 15–25 s",
-   "d": "Walks to 2.5 m. A hand slam, half of it magic, then three pulses of gravity (magic)."
+   "d": "Comes to 2.5 m, for at most 1.5 s. A hand slam, half of it magic, then three pulses of gravity (magic)."
   },
   "A3": {
    "n": "Hand slam, other hand",
@@ -30,7 +30,7 @@
    "n": "Two-hand slam",
    "m": "a3024",
    "cd": "hard 20–30 s",
-   "d": "Walks to 6 m. A slam of both hands, half of it magic, then four pulses of gravity (magic)."
+   "d": "Comes to 6 m, for at most 1.5 s. A slam of both hands, half of it magic, then four pulses of gravity (magic)."
   },
   "A5": {
    "n": "Hand swipe → follow-up",
@@ -73,18 +73,18 @@
    "n": "Far swipe",
    "m": "a3026",
    "cd": "hard 15–20 s",
-   "d": "Walks to 30 m. A swipe, half of it magic, that leaves stars that burst (magic)."
+   "d": "Comes to 30 m, for at most 1.5 s. A swipe, half of it magic, that leaves stars that burst (magic)."
   },
   "A15": {
    "n": "Pincer bite",
    "m": "a3008 → follow-up",
-   "d": "Walks to 8 m. A pincer bite."
+   "d": "Comes to 8 m, for at most 1.5 s. A pincer bite."
   },
   "A20": {
    "n": "Three stinger stabs",
    "m": "a3010",
    "cd": "hard 15–25 s",
-   "d": "Walks to 10 m. Three stinger stabs."
+   "d": "Comes to 10 m, for at most 5 s. Three stinger stabs."
   },
   "A21": {
    "n": "Tail slam",
@@ -98,7 +98,7 @@
    "t": [
     "grab"
    ],
-   "d": "Walks to 2.5 m. A hit as he catches you, then a heavy squeeze in his pincers. 30% of the time it is queued twice; the second one only comes if you are within 3.5 m."
+   "d": "Comes to 2.5 m, for at most 5 s. A hit as he catches you, then a heavy squeeze in his pincers. 30% of the time it is queued twice; the second one only comes if you are within 3.5 m."
   },
   "A24": {
    "n": "Gravity grab",

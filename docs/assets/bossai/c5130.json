@@ -226,7 +226,7 @@
     "p2",
     "low"
    ],
-   "d": "Walks to 10 m. The same as A33."
+   "d": "Runs to 10 m, for at most 3 s. The same as A33."
   },
   "A40": {
    "n": "Turn around",
@@ -1330,7 +1330,8 @@
         {
          "pick": [
           {
-           "a": "a3023"
+           "a": "a3023",
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1340,7 +1341,8 @@
         {
          "pick": [
           {
-           "a": "a3024"
+           "a": "a3024",
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1358,7 +1360,8 @@
         {
          "pick": [
           {
-           "a": "a3023"
+           "a": "a3023",
+           "also": "its follow-up isn’t switched on here†"
           }
          ]
         }
@@ -1368,7 +1371,8 @@
         {
          "pick": [
           {
-           "a": "a3024"
+           "a": "a3024",
+           "also": "its follow-up isn’t switched on here†"
           }
          ]
         }
@@ -1424,7 +1428,8 @@
         {
          "pick": [
           {
-           "a": "a20036"
+           "a": "a20036",
+           "also": "its follow-up isn’t switched on here†"
           }
          ]
         }
@@ -1434,7 +1439,8 @@
         {
          "pick": [
           {
-           "a": "a20037"
+           "a": "a20037",
+           "also": "its follow-up isn’t switched on here†"
           }
          ]
         }
@@ -1565,7 +1571,8 @@
          "pick": [
           {
            "a": "a3011",
-           "p": 40
+           "p": 40,
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3013",

@@ -11,42 +11,42 @@
   "A1": {
    "n": "Slash",
    "m": "a3000 → follow-up",
-   "d": "Comes to 4.5 m. A slash."
+   "d": "Comes to 4.5 m, for at most 3 s. A slash."
   },
   "A2": {
    "n": "Quick slash",
    "m": "a3024 → follow-up",
-   "d": "Comes to 3 m. A quick slash."
+   "d": "Comes to 3 m, for at most 3 s. A quick slash."
   },
   "A3": {
    "n": "Heavy double slash",
    "m": "a3011 → a3012",
    "cd": "12 s, hard",
-   "d": "Comes to 3 m. She waits a long moment, then two heavy slashes. The second comes if you are within 24 m. Heals her 3.2% per hit."
+   "d": "Comes to 3 m, for at most 3 s. She waits a long moment, then two heavy slashes. The second comes if you are within 24 m. Heals her 3.2% per hit."
   },
   "A4": {
    "n": "Dashing slash",
    "m": "a3008 → follow-up",
    "cd": "8 s, hard",
-   "d": "Goes to 7 m, then dashes 12 m into a slash."
+   "d": "Goes to 7 m, for at most 3 s, then dashes 12 m into a slash."
   },
   "A7": {
    "n": "Circle step, left",
    "m": "a3025 → a3028",
    "cd": "6 s, hard",
-   "d": "Comes to 3 m, then steps 7 m around you to her left, and slashes if you are within 6.3 m."
+   "d": "Comes to 3 m, for at most 3 s, then steps 7 m around you to her left, and slashes if you are within 6.3 m."
   },
   "A8": {
    "n": "Circle step, right",
    "m": "a3026 → a3029",
    "cd": "6 s, hard",
-   "d": "Comes to 3 m, then steps 9 m around you to her right, and slashes if you are within 6.3 m."
+   "d": "Comes to 3 m, for at most 3 s, then steps 9 m around you to her right, and slashes if you are within 6.3 m."
   },
   "A9": {
    "n": "Four-slash dash",
    "m": "a3030",
    "cd": "6 s, hard",
-   "d": "Comes to 5.3 m, then four slashes over 13 m."
+   "d": "Comes to 5.3 m, for at most 3 s, then four slashes over 13 m."
   },
   "A10": {
    "n": "Thrust",
@@ -55,7 +55,7 @@
    "t": [
     "p2"
    ],
-   "d": "Runs to 2.4 m. A thrust. In phase 2 rot butterflies burst with it. 49% of the time she breaks off before the hit and dashes in with a3031 instead, if you are 3.4–8.3 m away."
+   "d": "Runs to 2.4 m, for at most 3 s. A thrust. In phase 2 rot butterflies burst with it. 49% of the time she breaks off before the hit and dashes in with a3031 instead, if you are 3.4–8.3 m away."
   },
   "A11": {
    "n": "Broken-off thrust",
@@ -64,7 +64,7 @@
    "t": [
     "p2"
    ],
-   "d": "Comes to 5 m. Starts the thrust, but always cuts it short before it hits and dashes 7 m into a slash."
+   "d": "Comes to 5 m, for at most 3 s. Starts the thrust, but always cuts it short before it hits and dashes 7 m into a slash."
   },
   "A12": {
    "n": "Flying thrusts",
@@ -73,7 +73,7 @@
    "t": [
     "p2"
    ],
-   "d": "Runs to 18.5 m. A leap of 16 m, then a thrust. 5 m or farther after the first hit, the thrust becomes a 16 m dash."
+   "d": "Runs to 18.5 m, for at most 3 s. A leap of 16 m, then a thrust. 5 m or farther after the first hit, the thrust becomes a 16 m dash."
   },
   "A13": {
    "n": "Clones",
@@ -82,7 +82,7 @@
    "t": [
     "p2"
    ],
-   "d": "Four clones attack one after another, each a leap and a thrust, then she charges herself. The big hits heal her 10.6% each."
+   "d": "Runs to 18.5 m first, for at most 3 s. Four clones attack one after another, each a leap and a thrust, then she charges herself. The big hits heal her 10.6% each."
   },
   "A14": {
    "n": "Scarlet Aeonia",
@@ -100,7 +100,7 @@
    "t": [
     "grab"
    ],
-   "d": "Comes to 3 m, then lunges 9 m. If it catches you, a long grab that gives her 10.6% of her HP back."
+   "d": "Comes to 3 m, for at most 3 s, then lunges 9 m. If it catches you, a long grab that gives her 10.6% of her HP back."
   },
   "A16": {
    "n": "Flurry of slashes",
@@ -109,7 +109,7 @@
    "t": [
     "hp"
    ],
-   "d": "Comes to 9.6 m. She hangs in the air for 2 s, then four rushes over about 50 m: ten slashes, most with a second hit in a wider area."
+   "d": "Comes to 9.6 m, for at most 3 s. She hangs in the air for 2 s, then four rushes over about 50 m: ten slashes, most with a second hit in a wider area."
   },
   "A22": {
    "n": "Strafe",
@@ -1977,7 +1977,8 @@
         {
          "pick": [
           {
-           "a": "a3034"
+           "a": "a3034",
+           "also": "the follow-up after its four slashes isn’t switched on here†"
           }
          ]
         }

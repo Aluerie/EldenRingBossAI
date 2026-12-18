@@ -16,13 +16,13 @@
    "n": "Burst of light",
    "m": "a3000",
    "cd": "7 s, hard",
-   "d": "Swims to 13 m first. A burst of holy light, 4 m wide."
+   "d": "Swims to 13 m first, for at most 3 s. A burst of holy light, 4 m wide."
   },
   "SA3": {
    "n": "Sword sweep",
    "m": "a3006 → follow-up",
    "cd": "7 s, hard",
-   "d": "Swims to 10 m first, fast. A sweep of the sword that carries him about 20 m."
+   "d": "Swims to 10 m first, for at most 3 s, fast. A sweep of the sword that carries him about 20 m."
   },
   "SA4": {
    "n": "Light bolt",
@@ -34,13 +34,13 @@
    "n": "Sword strike",
    "m": "a3010",
    "cd": "10 s, hard",
-   "d": "Swims to 20 m first, fast. One sword strike."
+   "d": "Swims to 20 m first, for at most 3 s, fast. One sword strike."
   },
   "SA6": {
    "n": "Sword dance",
    "m": "a3011",
    "cd": "30 s, hard",
-   "d": "Swims to 20 m first, fast. Six swings over 30 m, the last the heaviest, then a slam of light."
+   "d": "Swims to 20 m first, for at most 3 s, fast. Six swings over 30 m, the last the heaviest, then a slam of light."
   },
   "SA7": {
    "n": "Wave swipe",

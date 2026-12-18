@@ -12,31 +12,31 @@
    "n": "Hammer swing",
    "m": "a3000 → follow-up",
    "cd": "10 s",
-   "d": "Walks to 4.5 m. A hammer swing. Opens the hammer combo."
+   "d": "Walks to 4.5 m, for at most 3 s. A hammer swing. Opens the hammer combo."
   },
   "A2": {
    "n": "Quick swing",
    "m": "a3004 → follow-up",
    "cd": "10 s",
-   "d": "Walks to about 2 m. A quick swing."
+   "d": "Walks to about 2 m, for at most 3 s. A quick swing."
   },
   "A3": {
    "n": "Heavy swing",
    "m": "a3007 → follow-up",
    "cd": "10 s",
-   "d": "Walks to about 4.5 m. A heavy swing."
+   "d": "Walks to about 4.5 m, for at most 3 s. A heavy swing."
   },
   "A4": {
    "n": "Holy slam",
    "m": "a3009 → follow-up",
    "cd": "10 s",
-   "d": "Walks to about 5 m. A slam, half of it holy, and a shockwave of light."
+   "d": "Walks to about 5 m, for at most 3 s. A slam, half of it holy, and a shockwave of light."
   },
   "A5": {
    "n": "Far swing",
    "m": "a3011 → follow-up",
    "cd": "10 s",
-   "d": "Walks to 7.5 m. A swing, then the follow-ups of A1."
+   "d": "Walks to 7.5 m, for at most 3 s. A swing, then the follow-ups of A1."
   },
   "A8": {
    "n": "Leaping grab",
@@ -45,7 +45,7 @@
    "t": [
     "grab"
    ],
-   "d": "Walks to 5 m. A burst of light in his hand, then the throw if it catches you. 40% of the time a stomp (a3016) follows if you are within 5 m."
+   "d": "Walks to 5 m, for at most 3 s. A burst of light in his hand, then the throw if it catches you. 40% of the time a stomp (a3016) follows if you are within 5 m."
   },
   "A9": {
    "n": "Spear throw",
@@ -81,7 +81,7 @@
    "n": "Planted spear",
    "m": "a3022",
    "cd": "10 s",
-   "d": "Walks to 2 m. A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
+   "d": "Walks to 2 m, for at most 3 s. A spear of light driven into the ground (holy), a burst, and the spot bursts again a moment later, weaker."
   },
   "A16": {
    "n": "Three shatters",
@@ -93,7 +93,7 @@
    "n": "Fast strike",
    "m": "a3026 → follow-up",
    "cd": "10 s",
-   "d": "Walks to 5 m. A fast strike."
+   "d": "Walks to 5 m, for at most 3 s. A fast strike."
   },
   "A18": {
    "n": "Small spears",
@@ -112,7 +112,7 @@
   },
   "A20": {
    "n": "Ground of light, right",
-   "m": "a3028 → follow-up",
+   "m": "a3028",
    "cd": "20 s",
    "t": [
     "p2"
@@ -1158,12 +1158,12 @@
           {
            "a": "a3002",
            "p": 70,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up works only if switched on earlier†"
           },
           {
            "a": "a3026",
            "p": 30,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1247,7 +1247,7 @@
     [
      "",
      {
-      "if": "After the heavy swing (a3007) or the ground of light, right (a3028)",
+      "if": "After the heavy swing (a3007)",
       "kids": [
        [
         "3–10 m",
@@ -1256,7 +1256,7 @@
           {
            "a": "a3021",
            "p": 60,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3024",
@@ -1316,7 +1316,8 @@
         {
          "pick": [
           {
-           "a": "a3032"
+           "a": "a3032",
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1341,7 +1342,7 @@
          "pick": [
           {
            "a": "a3021",
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1353,7 +1354,7 @@
           {
            "a": "a3021",
            "p": 74,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up works only if switched on earlier†"
           },
           {
            "a": "a20001",
@@ -1373,7 +1374,7 @@
           {
            "a": "a3026",
            "p": 50,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1389,7 +1390,7 @@
           {
            "a": "a3026",
            "p": 34,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up works only if switched on earlier†"
           },
           {
            "a": "a20001",
@@ -1521,7 +1522,7 @@
           {
            "a": "a3015",
            "p": 60,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3025",
@@ -1559,7 +1560,7 @@
          "pick": [
           {
            "a": "a3021",
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1575,7 +1576,7 @@
           {
            "a": "a3021",
            "p": 20,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up works only if switched on earlier†"
           },
           {
            "a": "a3018",
@@ -1584,22 +1585,21 @@
           {
            "a": "a3027",
            "p": 10,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3028",
-           "p": 10,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "p": 10
           },
           {
            "a": "a3029",
            "p": 10,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3030",
            "p": 10,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           }
          ]
         }
@@ -1615,7 +1615,7 @@
           {
            "a": "a3026",
            "p": 50,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           }
          ]
         }
@@ -1652,7 +1652,7 @@
          "pick": [
           {
            "a": "a3021",
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           }
          ]
         }
@@ -1725,12 +1725,12 @@
           {
            "a": "a3015",
            "p": 40,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3021",
            "p": 40,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3025",
@@ -1851,7 +1851,7 @@
           {
            "a": "a3015",
            "p": 60,
-           "also": "ends there, unless its follow-up was switched on earlier†"
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3025",

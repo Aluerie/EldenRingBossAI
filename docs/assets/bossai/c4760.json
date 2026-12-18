@@ -106,7 +106,7 @@
    "n": "Sideways sweep",
    "m": "a3016",
    "cd": "30 s",
-   "d": "Walks to 10 m, for at most 2 s; runs from 60 m. Moves 37 m sideways with one hit. A signal (5032) at its end cuts it short."
+   "d": "Walks to 10 m, for at most 2 s; runs from 60 m, for at most 4 s. Moves 37 m sideways with one hit. A signal (5032) at its end cuts it short."
   },
   "A16": {
    "n": "Sideways roll",
@@ -254,7 +254,7 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to 8.5 m, for at most 1 s; runs from 58.5 m. A strike."
+   "d": "Walks to 8.5 m, for at most 1 s; runs from 58.5 m, for at most 2 s. A strike."
   },
   "A32": {
    "n": "Close strike",
@@ -263,7 +263,7 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to 4.5 m, for at most 1 s; runs from 54.5 m. A strike."
+   "d": "Walks to 4.5 m, for at most 1 s; runs from 54.5 m, for at most 2 s. A strike."
   },
   "A33": {
    "n": "Lunge and follow-up",

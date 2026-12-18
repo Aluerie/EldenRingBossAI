@@ -21,6 +21,24 @@ The page's charts, packed small. Each move is a chip with its id (`A14`) and its
 
 Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how an attack sequence starts. Then, at set points in his animations, the script checks where you are and may cut straight into another attack: those are the **follow-ups**. The answers of a follow-up check are tried top to bottom too, and the first that fits wins. When none does, the animation plays out and he picks a new action.
 
+**Switched-on follow-ups.** For most bosses a follow-up point only works if a step of the same sequence switched it on, and many switch it off again once it fires. The act that opens with an attack switches on that attack's point, and a follow-up answer usually switches on the points of the attacks it picks. Where it doesn't, the card says so, marked †:
+
+- "its follow-up isn't switched on here": no earlier step can have switched it on either, so that follow-up never comes after this answer.
+- "its follow-up works only if switched on earlier": it comes only if an earlier step of the sequence switched the point on and it hasn't fired since.
+
+**An example**, from [[Radagon#🔨 Hammer follow-ups|Radagon's charts]], in phase 1 with you within 3 m the whole time:
+
+1. He picks the heavy swing (A3), which switches on its point.
+2. There, 70% of the time a slam with no follow-up of its own (a3008) ends the sequence; 30% of the time come small spears (a3024), and this answer switches on their point.
+3. After the spears: a leaping grab (a3014) or a fast strike (a3026), 50% each. This answer switches on the fast strike's point; the grab's has been on since he picked A3, as after every pick.
+4. Say the grab. As it ends, 40% of the time comes a stomp (a3016), switched on by this answer.
+5. After the stomp: a holy slam (a3009) or the fast strike, 50% each. The fast strike's card is marked † here, but step 3 switched its point on and it hasn't fired, so it goes on: a second swing (a3001) or the grab.
+6. That grab ends the sequence: its point already fired in step 4.
+
+Had he picked the fast strike in step 3, its point would have fired there, and the fast strike of step 5 would end the sequence.
+
+**Walks.** "Walks to 4.5 m, for at most 3 s" on a card: before the attack, he walks (or runs) towards you until you are that close, or until the time is up.
+
 **Distances** are measured between the edges of your collision circle and the boss's, as the script does it, not between your centres. For most bosses that hardly matters; for a huge one it adds metres, and a distance below 0 means you are under him.
 
 **Angles** are the full width of a cone: "in front (120°)" means up to 60° to either side of where he faces, and "front half" is 180°.

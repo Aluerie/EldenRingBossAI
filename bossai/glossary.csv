@@ -72,7 +72,7 @@ speffect:219000_battle:18550,follow-up point of a3000 and a3011
 speffect:219000_battle:18551,follow-up point of a3001 and a20003
 speffect:219000_battle:18552,follow-up point of a3002 and a20004
 speffect:219000_battle:18553,follow-up point of a3004
-speffect:219000_battle:18554,follow-up point of a3007 and a3028
+speffect:219000_battle:18554,follow-up point of a3007 (A20 switches it on too, but a3028 never sends it)
 speffect:219000_battle:18555,"follow-up point of a3009, a3021, a3029 and a3032"
 speffect:219000_battle:18556,follow-up point of the spear throw a3015
 speffect:219000_battle:18557,"a3010's hit: if it breaks your guard, a3022 follows"

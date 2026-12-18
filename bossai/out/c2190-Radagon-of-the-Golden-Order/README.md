@@ -14,6 +14,8 @@
 
 ### 🐛 Quirks
 
+- A20 switches on 18554, the heavy swing's follow-up point, but its a3028 sends no follow-up signal: the ground of light to his right has no follow-up, the one to his left (a3029, 18555) does.
+- A leaping slam that turns early (a3032) sends 18555, but the early-slam branch doesn't switch it on: it goes on only after a step that did, such as a spear throw.
 - A18 plays a3020, but its cooldown watches a3024, which only the follow-ups play. So the small spears can be picked twice in a row.
 - A19–A22 check your side only after they are picked. On the wrong side the act queues nothing.
 - A14 and A13 don't switch on 18555, so the leaping slam has no follow-up as an opener, but has one after a spear throw.
@@ -99,7 +101,7 @@ Plays animation group `a000_`.
 | 18551 | a3001 @0.80, a20003 @0.80 | has L1152 | follow-up point of a3001 and a20003 |
 | 18552 | a3002 @1.63, a20004 @1.63 | has L1191 | follow-up point of a3002 and a20004 |
 | 18553 | a3004 @1.17 | has L1213 | follow-up point of a3004 |
-| 18554 | a3007 @1.43 | has L1251 | follow-up point of a3007 and a3028 |
+| 18554 | a3007 @1.43 | has L1251 | follow-up point of a3007 (A20 switches it on too, but a3028 never sends it) |
 | 18555 | a3009 @2.57, a3021 @2.03, a3029 @3.77, a3032 @0.77 | has L1291 | follow-up point of a3009, a3021, a3029 and a3032 |
 | 18556 | a3015 @1.83 | has L1314 | follow-up point of the spear throw a3015 |
 | 18557 | a3010 @1.07 | has L1072 | a3010's hit: if it breaks your guard, a3022 follows |
@@ -130,7 +132,7 @@ Plays animation group `a000_`.
 | 18551 | him |  | follow-up point of a3001 and a20003 | has Interrupt L1152 |
 | 18552 | him |  | follow-up point of a3002 and a20004 | has Interrupt L1191 |
 | 18553 | him |  | follow-up point of a3004 | has Interrupt L1213 |
-| 18554 | him |  | follow-up point of a3007 and a3028 | has Interrupt L1251 |
+| 18554 | him |  | follow-up point of a3007 (A20 switches it on too, but a3028 never sends it) | has Interrupt L1251 |
 | 18555 | him |  | follow-up point of a3009, a3021, a3029 and a3032 | has Interrupt L1291 |
 | 18556 | him |  | follow-up point of the spear throw a3015 | has Interrupt L1314 |
 | 18557 | him |  | a3010's hit: if it breaks your guard, a3022 follows | has Interrupt L1072 |

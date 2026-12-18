@@ -731,7 +731,8 @@
           {
            "a": "a3011",
            "w": 50,
-           "only": "30 s since the last one"
+           "only": "30 s since the last one",
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3024",
@@ -793,7 +794,8 @@
           {
            "a": "a3011",
            "w": 150,
-           "only": "30 s since the last one"
+           "only": "30 s since the last one",
+           "also": "its follow-up works only if switched on earlier†"
           },
           {
            "a": "a3026",
@@ -859,7 +861,8 @@
           {
            "a": "a3011",
            "w": 50,
-           "only": "30 s since the last one"
+           "only": "30 s since the last one",
+           "also": "its follow-up works only if switched on earlier†"
           },
           {
            "a": "a3024",
@@ -1093,7 +1096,7 @@
           {
            "a": "a3011",
            "p": 50,
-           "also": "if 30 s since the last one; otherwise a3024"
+           "also": "if 30 s since the last one; otherwise a3024; its follow-up works only if switched on earlier†"
           },
           {
            "a": "a3024",

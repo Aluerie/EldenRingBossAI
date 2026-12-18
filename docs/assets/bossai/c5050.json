@@ -10,19 +10,19 @@
    "n": "First swing",
    "m": "a3000 → follow-up",
    "cd": "8 s",
-   "d": "Runs to 2.7 m. A swing."
+   "d": "Runs to 2.7 m, for at most 3 s. A swing."
   },
   "SA2": {
    "n": "Two swings",
    "m": "a3002 → follow-up",
    "cd": "8 s",
-   "d": "Runs to 2.5 m. Two heavy swings."
+   "d": "Runs to 2.5 m, for at most 3 s. Two heavy swings."
   },
   "SA3": {
    "n": "Three swings",
    "m": "a3004 → follow-up",
    "cd": "8 s",
-   "d": "Runs to 5 m. Three swings."
+   "d": "Runs to 5 m, for at most 3 s. Three swings."
   },
   "SA4": {
    "n": "Swing around",
@@ -34,7 +34,7 @@
    "n": "Scream",
    "m": "a3008",
    "cd": "15 s",
-   "d": "Runs to 5 m. A burst of magic around him for 1.5 s. Builds up 40 madness."
+   "d": "Runs to 5 m, for at most 3 s. A burst of magic around him for 1.5 s. Builds up 40 madness."
   },
   "SA6": {
    "n": "Grab",
@@ -43,7 +43,7 @@
    "t": [
     "grab"
    ],
-   "d": "Runs to 5 m and lunges. A light hit and, if it catches you, two heavy hits. Builds up 70 madness."
+   "d": "Runs to 5 m, for at most 3 s and lunges. A light hit and, if it catches you, two heavy hits. Builds up 70 madness."
   },
   "SA7": {
    "n": "Shove",
@@ -57,7 +57,7 @@
    "t": [
     "grab"
    ],
-   "d": "Runs to 7 m and lunges. A light hit and, if it catches you, two heavy hits. Builds up 70 madness."
+   "d": "Runs to 7 m, for at most 3 s and lunges. A light hit and, if it catches you, two heavy hits. Builds up 70 madness."
   },
   "SA43": {
    "n": "Turn around",

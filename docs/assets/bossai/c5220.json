@@ -13,43 +13,43 @@
    "n": "Opening cuts",
    "m": "a3000 → a3001 / a3003",
    "cd": "12 s",
-   "d": "Comes to 4 m. A cut, then within 6 m the second cut (a3001, 60%) or the double cut (a3003, 40%). In phase 2 pillars of holy light follow the blade."
+   "d": "From 15 m away, runs to 4 m first, for at most 3 s; closer, his walk has a time limit of 0 s. A cut, then within 6 m the second cut (a3001, 60%) or the double cut (a3003, 40%). In phase 2 pillars of holy light follow the blade."
   },
   "A2": {
    "n": "Leaping cut",
    "m": "a3004 → follow-up",
    "cd": "12 s",
-   "d": "Comes to 4.5 m. A leaping cut. In phase 2 a burst of holy light follows."
+   "d": "Comes to 4.5 m, for at most 3 s. A leaping cut. In phase 2 a burst of holy light follows."
   },
   "A3": {
    "n": "Two wide cuts",
    "m": "a3007 → a3008",
    "cd": "8 s",
-   "d": "Comes to 5 m. Two wide cuts. In phase 2 pillars of holy light follow the blade."
+   "d": "Comes to 5 m, for at most 3 s. Two wide cuts. In phase 2 pillars of holy light follow the blade."
   },
   "A4": {
    "n": "Ground slam",
    "m": "a3009 → a3004 → a3005 → a3006",
    "cd": "15 s",
-   "d": "Comes to 5 m. The slam only hits with its shockwave, harder in phase 2."
+   "d": "Comes to 5 m, for at most 3 s. The slam only hits with its shockwave, harder in phase 2."
   },
   "A5": {
    "n": "Charging strikes",
    "m": "a3010 → a3011",
    "cd": "15 s",
-   "d": "Comes to 20 m, then covers 20 m. Two heavy strikes and a shockwave. In phase 2 a burst of holy light follows."
+   "d": "Comes to 20 m, for at most 3 s, then covers 20 m. Two heavy strikes and a shockwave. In phase 2 a burst of holy light follows."
   },
   "A6": {
    "n": "Gravity shot",
    "m": "a3012 → follow-up",
    "cd": "15 s",
-   "d": "Comes to 30 m. One big magic projectile and five small ones."
+   "d": "No walk: its time limit is 0 s. One big magic projectile and five small ones."
   },
   "A7": {
    "n": "Lift and slam",
    "m": "a3013",
    "cd": "20 s",
-   "d": "Comes to 3 m. A lift, then a second later two heavy hits at almost the same moment. In phase 2 a burst of holy light follows."
+   "d": "No walk: its time limit is 0 s. A lift, then a second later two heavy hits at almost the same moment. In phase 2 a burst of holy light follows."
   },
   "A8": {
    "n": "Two heavy cuts",
@@ -1019,7 +1019,8 @@
           },
           {
            "a": "a3009",
-           "p": 40
+           "p": 40,
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1049,7 +1050,8 @@
           },
           {
            "a": "a3009",
-           "p": 40
+           "p": 40,
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1270,7 +1272,8 @@
          "pick": [
           {
            "a": "a3019",
-           "p": 60
+           "p": 60,
+           "also": "its follow-up isn’t switched on here†"
           },
           {
            "a": "a3005",
@@ -1304,7 +1307,8 @@
           },
           {
            "a": "a3009",
-           "p": 40
+           "p": 40,
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1315,7 +1319,8 @@
          "pick": [
           {
            "a": "a3009",
-           "p": 40
+           "p": 40,
+           "also": "its follow-up works only if switched on earlier†"
           },
           {
            "a": "a3000",

@@ -15,31 +15,31 @@
    "n": "Leaping slash",
    "m": "a3000 → follow-up",
    "cd": "15 s; 5 s after a3005",
-   "d": "Runs to 24 m first. A leap of about 20 m onto both swords."
+   "d": "Runs to 24 m first, for at most 3 s. A leap of about 20 m onto both swords."
   },
   "A2": {
    "n": "Lunging slash",
    "m": "a3001 / a3003 → follow-up",
    "cd": "10 s",
-   "d": "Runs to 9 m first. A lunge of 10 m with the sword on your side (a3001 when you are to his right)."
+   "d": "Runs to 9 m first, for at most 3 s. A lunge of 10 m with the sword on your side (a3001 when you are to his right)."
   },
   "A3": {
    "n": "Two-sword slash",
    "m": "a3005 → follow-up",
    "cd": "15 s; 5 s after a3000",
-   "d": "Runs to 12 m first. A slash of both swords."
+   "d": "Runs to 12 m first, for at most 3 s. A slash of both swords."
   },
   "A4": {
    "n": "Stepping slash",
    "m": "a3008 / a3010 → follow-up",
    "cd": "10 s",
-   "d": "Runs to 8 m first. A step and a slash on your side."
+   "d": "Runs to 8 m first, for at most 3 s. A step and a slash on your side."
   },
   "A5": {
    "n": "Dashing slash",
    "m": "a3014 / a3015 → follow-up",
    "cd": "10 s",
-   "d": "Runs to 10 m first. A dash of nearly 40 m with the sword on your side."
+   "d": "Runs to 10 m first, for at most 3 s. A dash of nearly 40 m with the sword on your side."
   },
   "A6": {
    "n": "Two-sword slam",
@@ -80,7 +80,7 @@
    "n": "Sword dance",
    "m": "a3030",
    "cd": "25 s; 10 s after a20015",
-   "d": "Runs to 27 m first. Seven slashes over 33 m. From phase 2 the last two are half magic and heavier, with a lightning shockwave."
+   "d": "Runs to 27 m first, for at most 3 s. Seven slashes over 33 m. From phase 2 the last two are half magic and heavier, with a lightning shockwave."
   },
   "A12": {
    "n": "Gathering meteors",
@@ -123,13 +123,13 @@
    "t": [
     "p3"
    ],
-   "d": "Runs to 12 m first. Twelve light passes of both swords, then a heavy last blow. Only while no meteors are gathered."
+   "d": "Runs to 12 m first, for at most 3 s. Twelve light passes of both swords, then a heavy last blow. Only while no meteors are gathered."
   },
   "A17": {
    "n": "Six slashes",
    "m": "a20015",
    "cd": "25 s; 10 s after a3030",
-   "d": "Runs to 12 m first. Seven hits over about 40 m."
+   "d": "Runs to 12 m first, for at most 3 s. Seven hits over about 40 m."
   },
   "A20": {
    "n": "Scattershot",
@@ -1243,7 +1243,8 @@
           },
           {
            "a": "a3011",
-           "p": 30
+           "p": 30,
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1266,7 +1267,8 @@
           },
           {
            "a": "a3010",
-           "p": 30
+           "p": 30,
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1352,7 +1354,7 @@
           {
            "a": "a3003",
            "p": 80,
-           "also": "20%: nothing"
+           "also": "20%: nothing; its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1402,7 +1404,7 @@
           {
            "a": "a20011",
            "p": 40,
-           "also": "60%: nothing"
+           "also": "60%: nothing; its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1421,7 +1423,8 @@
          "pick": [
           {
            "a": "a3018",
-           "p": 40
+           "p": 40,
+           "also": "its follow-up works only if switched on earlier†"
           },
           {
            "a": "a3004",
@@ -1429,7 +1432,8 @@
           },
           {
            "a": "a3010",
-           "p": 30
+           "p": 30,
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1448,7 +1452,8 @@
           },
           {
            "a": "a3010",
-           "p": 30
+           "p": 30,
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }
@@ -1612,7 +1617,8 @@
         {
          "pick": [
           {
-           "a": "a3023"
+           "a": "a3023",
+           "also": "its follow-up works only if switched on earlier†"
           }
          ]
         }

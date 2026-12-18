@@ -14,25 +14,25 @@
    "n": "Slash",
    "m": "a3000 → follow-up",
    "cd": "8 s",
-   "d": "Walks to 5.5 m. A slash."
+   "d": "Walks to 5.5 m, for at most 2 s. A slash."
   },
   "A2": {
    "n": "Late slash",
    "m": "a3002 → follow-up",
    "cd": "8 s",
-   "d": "Walks to 5.6 m. He holds the blade back for a late, heavy slash."
+   "d": "Walks to 5.6 m, for at most 2 s. He holds the blade back for a late, heavy slash."
   },
   "A3": {
    "n": "Two advancing slashes",
    "m": "a3005 → a3006",
    "cd": "8 s",
-   "d": "Walks to 7.6 m, then covers 12 m with two slashes, the second heavier."
+   "d": "Walks to 7.6 m, for at most 2 s, then covers 12 m with two slashes, the second heavier."
   },
   "A4": {
    "n": "Two quick slashes",
    "m": "a3007 → follow-up",
    "cd": "8 s",
-   "d": "Walks to 4.7 m. Two quick slashes."
+   "d": "Walks to 4.7 m, for at most 2 s. Two quick slashes."
   },
   "A6": {
    "n": "Fire dance",
@@ -51,7 +51,7 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to 8.5 m. A heavy slash, and a wave of fire along the ground."
+   "d": "Walks to 8.5 m, for at most 2 s. A heavy slash, and a wave of fire along the ground."
   },
   "A8": {
    "n": "Grab",
@@ -61,7 +61,7 @@
     "p2",
     "grab"
    ],
-   "d": "Walks to 8 m, then lunges 15 m. A hit and, if it catches you, a heavy throw."
+   "d": "Walks to 8 m, for at most 2 s, then lunges 15 m. A hit and, if it catches you, a heavy throw."
   },
   "A9": {
    "n": "Burst of fire",
@@ -106,7 +106,7 @@
    "n": "Short slash",
    "m": "a3003 → a3004",
    "cd": "15 s",
-   "d": "Walks to 8 m. A short slash. The burst of light (a3004) follows 60% of the time, if you are within 5 m and in front of him."
+   "d": "Walks to 8 m, for at most 2 s. A short slash. The burst of light (a3004) follows 60% of the time, if you are within 5 m and in front of him."
   },
   "A16": {
    "n": "Flying slash",

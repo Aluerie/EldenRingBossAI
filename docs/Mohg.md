@@ -99,6 +99,8 @@ Each attack has a point in its animation where the script checks where you are a
 
 <div class="bossai" data-boss="c4800" data-chart="follow"></div>
 
+† marks an attack this answer doesn't switch on ([[How to Read#🔗 Actions and follow-ups|how that works]]).
+
 "Nothing" means the check found no answer: the animation plays out and he picks a new action.
 
 ## ⚡ Phase 2 follow-ups
@@ -106,6 +108,8 @@ Each attack has a point in its animation where the script checks where you are a
 The checks after the attacks only phase 2 uses. The backstep slash (a3026) and the slash and thrust (a3029) can also come in the first phase or from the Omen, but their checks answer only in phase 2 (a3026), or are never reached before it (a3029).
 
 <div class="bossai" data-boss="c4800" data-chart="follow2"></div>
+
+† as in [[#🔗 Spear follow-ups|the spear follow-ups]].
 
 **Moves he never uses.** No roll picks the script's acts for a3000 and a3021, nor its separate acts for a3014 and a3015 (those two still come as follow-ups). It also has a reaction to SpEffect 10620 (the leap back or the charging thrust) that only a3036 sends, an animation nothing plays. a3005, a3032 and a3035 to a3039 aren't played either.
 

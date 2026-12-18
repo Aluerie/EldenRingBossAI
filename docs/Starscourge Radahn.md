@@ -81,7 +81,7 @@ At a set point in each of these attacks, the script checks where you are and may
 
 <div class="bossai" data-boss="c4730" data-chart="follow"></div>
 
-A follow-up only counts if the act that started the sequence asked for it. The two slashes in place (A7), the sword dance (A11), the six slashes (A17), the slam with orbs picked on its own (A9) and the whirling charge (A16) don't, so nothing follows them.
+A follow-up only counts if the act that started the sequence asked for it. The two slashes in place (A7), the sword dance (A11), the six slashes (A17), the slam with orbs picked on its own (A9) and the whirling charge (A16) don't, so nothing follows them. † marks an attack that the answer itself doesn't switch on: its follow-up works only if an earlier step of the sequence did ([[How to Read#🔗 Actions and follow-ups|how that works]]).
 
 ## 🌀 Gravity follow-ups
 
