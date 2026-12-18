@@ -384,7 +384,7 @@
           {
            "a": "a3008",
            "p": 60,
-           "only": "no a3019 in the last 20 s"
+           "only": "no sword combo (a3019) in the last 20 s"
           }
          ]
         }
@@ -396,8 +396,8 @@
           {
            "a": "a3019",
            "p": 100,
-           "only": "no a3019 in the last 20 s",
-           "also": "otherwise a3003 (A11) within 5 m, if it wasn't used in the last 20 s"
+           "only": "no sword combo (a3019) in the last 20 s",
+           "also": "otherwise the two sword slashes (a3003, A11) within 5 m, if they weren't used in the last 20 s"
           }
          ]
         }
@@ -621,7 +621,7 @@
     [
      "",
      {
-      "if": "After the lunge (a3005) or a3023, where the sword combo stops",
+      "if": "After the lunge (a3005) or the sword combo's third part (a3023), where the combo stops",
       "at": [
        "a3005",
        "a3023"
@@ -634,13 +634,13 @@
           {
            "a": "a3019",
            "p": 60,
-           "only": "no a3019 in the last 15 s"
+           "only": "no sword combo (a3019) in the last 15 s"
           },
           {
            "a": "A11",
            "p": 40,
-           "only": "no a3003 in the last 20 s",
-           "also": "if neither is ready: a3001 (A2) in front, or the side leap"
+           "only": "no two sword slashes (a3003) in the last 20 s",
+           "also": "if neither is ready: the heavy strike (a3001, A2) in front, or the side leap"
           }
          ]
         }
@@ -686,7 +686,7 @@
           {
            "a": "A10",
            "p": 100,
-           "only": "no a3019 in the last 10 s",
+           "only": "no sword combo (a3019) in the last 10 s",
            "also": "otherwise within 5 m: A1 (70%) or A2, if not used in the last 15 s"
           }
          ]
@@ -789,17 +789,17 @@
           {
            "a": "A13",
            "p": 5,
-           "only": "no a3021 in the last 15 s"
+           "only": "no heavy sword slash (a3021) in the last 15 s"
           },
           {
            "a": "A11",
            "p": 5,
-           "only": "in front (60°); no a3003 in the last 15 s"
+           "only": "in front (60°); no two sword slashes (a3003) in the last 15 s"
           },
           {
            "a": "a3008",
            "p": 5,
-           "only": "ahead to his left; no a3008 in the last 15 s"
+           "only": "ahead to his left; no slash and dash (a3008) in the last 15 s"
           }
          ]
         }
@@ -811,7 +811,7 @@
           {
            "a": "A5",
            "p": 50,
-           "only": "no a3007 in the last 15 s; otherwise the leap forward"
+           "only": "no turning sword slash (a3007) in the last 15 s; otherwise the leap forward"
           },
           {
            "a": "A27",

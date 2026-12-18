@@ -904,7 +904,7 @@
           {
            "a": "a3020",
            "p": 60,
-           "also": "if 30 s since the last one; otherwise a3014 or a3001, 30% each"
+           "also": "if 30 s since the last one; otherwise a blood launch (a3014) or a blood bullet (a3001), 30% each"
           }
          ]
         }
@@ -1125,7 +1125,7 @@
           {
            "a": "a3011",
            "p": 50,
-           "also": "if 30 s since the last one; otherwise a3024; follows up only if set up earlier"
+           "also": "if 30 s since the last one; otherwise two thrusts (a3024); follows up only if set up earlier"
           },
           {
            "a": "a3024",

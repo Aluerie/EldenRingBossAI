@@ -756,7 +756,7 @@
     [
      "",
      {
-      "if": "Back after a20016, distance?",
+      "if": "Back far away (a20016), distance?",
       "at": [
        "a20016"
       ],

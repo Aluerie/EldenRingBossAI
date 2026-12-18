@@ -1432,7 +1432,7 @@
         }
        ],
        [
-        "≤ 4.5 m, after a3007 (20%: nothing)",
+        "≤ 4.5 m, after the lunging blow a3007 (20%: nothing)",
         {
          "pick": [
           {
@@ -1451,7 +1451,7 @@
         }
        ],
        [
-        "≤ 4.5 m, after a3011",
+        "≤ 4.5 m, after the lunging blow a3011",
         {
          "pick": [
           {
@@ -2099,7 +2099,7 @@
         }
        ],
        [
-        "≤ 4.5 m, after a3036 (70%: nothing)",
+        "≤ 4.5 m, after the blow with a burst a3036 (70%: nothing)",
         {
          "pick": [
           {
@@ -2537,7 +2537,7 @@
     [
      "",
      {
-      "if": "After a3035, second check",
+      "if": "After the burst, then blow (a3035), second check",
       "at": [
        "a3035"
       ],

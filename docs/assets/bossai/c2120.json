@@ -55,7 +55,7 @@
    "t": [
     "p2"
    ],
-   "d": "Runs to 2.4 m, for at most 3 s. A thrust. In phase 2 rot butterflies burst with it. 49% of the time she breaks off before the hit and dashes in with a3031 instead, if you are 3.4–8.3 m away."
+   "d": "Runs to 2.4 m, for at most 3 s. A thrust. In phase 2 rot butterflies burst with it. 49% of the time she breaks off before the hit and dashes in instead (a3031), if you are 3.4–8.3 m away."
   },
   "A11": {
    "n": "Broken-off thrust",
@@ -147,7 +147,7 @@
   "a3005": {
    "n": "Delayed slash",
    "m": "a3005 → follow-up",
-   "d": "Like a3001, but a full second later."
+   "d": "Like the second slash (a3001), but a full second later."
   },
   "a3006": {
    "n": "Long leap",
@@ -269,7 +269,7 @@
   "a3033": {
    "n": "Delayed four-slash dash",
    "m": "a3033",
-   "d": "Three slashes like a3030, then a late, heavier fourth."
+   "d": "Three slashes like the four-slash dash (a3030), then a late, heavier fourth."
   },
   "a3034": {
    "n": "Four slashes",
@@ -375,7 +375,7 @@
          {
           "a": "A22",
           "w": 40,
-          "also": "×2 for 20 s after an a3027"
+          "also": "×2 for 20 s after a slash and leap back (a3027)"
          },
          {
           "a": "A4",
@@ -403,7 +403,7 @@
          {
           "a": "A22",
           "w": 50,
-          "also": "×2 for 20 s after an a3027"
+          "also": "×2 for 20 s after a slash and leap back (a3027)"
          },
          {
           "a": "A4",
@@ -458,7 +458,7 @@
          {
           "a": "A22",
           "w": 20,
-          "also": "×2 for 20 s after an a3027"
+          "also": "×2 for 20 s after a slash and leap back (a3027)"
          },
          {
           "a": "A16",
@@ -672,7 +672,7 @@
          {
           "a": "A22",
           "w": 10,
-          "also": "×2 for 20 s after an a3027"
+          "also": "×2 for 20 s after a slash and leap back (a3027)"
          },
          {
           "a": "A14",
@@ -1893,7 +1893,7 @@
     [
      "",
      {
-      "if": "After a side step, at 72% HP or less, a3038 not used yet this fight",
+      "if": "After a side step, at 72% HP or less, the flurry of slashes (a3038) not used yet this fight",
       "at": [
        "a6002",
        "a6003"
@@ -1921,7 +1921,7 @@
           {
            "a": "a3038",
            "p": 80,
-           "also": "up to 93%; shared half and half with a3019 at 42% or less, if that wasn't used either"
+           "also": "up to 93%; shared half and half with Scarlet Aeonia (a3019) at 42% or less, if that wasn't used either"
           },
           {
            "a": "a6000",
@@ -1936,7 +1936,7 @@
     [
      "",
      {
-      "if": "After a3004, a3012, a lunge (a3013, a3014), a3017, a3021, a3032 or a3034",
+      "if": "After the slash and thrust (a3004), the second heavy slash (a3012), a lunge (a3013, a3014), the flying thrusts (a3017), the kick (a3021), the dashing thrust (a3032) or the four slashes (a3034)",
       "at": [
        "a3004",
        "a3012",
@@ -2074,7 +2074,7 @@
        [
         "under 5 m",
         {
-         "note": "The second thrust of a3017 comes instead"
+         "note": "The second thrust of the flying thrusts (a3017) comes instead"
         }
        ]
       ]

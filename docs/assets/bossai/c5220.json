@@ -88,7 +88,7 @@
    "n": "Gravity pull and boulders",
    "m": "a3017 → a3028",
    "cd": "50 s, hard",
-   "d": "A stab, a blast around him, and a few seconds later eight heavy boulders. In phase 2 a3028 always follows."
+   "d": "A stab, a blast around him, and a few seconds later eight heavy boulders. In phase 2 clones and an earthquake (a3028) always follow."
   },
   "A14": {
    "n": "Light explosion",
@@ -273,7 +273,7 @@
   "a3016": {
    "n": "Gravity stab",
    "m": "a3016",
-   "d": "A very heavy stab, a quarter of it magic, then three magic bursts from the ground. In phase 2 a3030 follows if you are within 10 m."
+   "d": "A very heavy stab, a quarter of it magic, then three magic bursts from the ground. In phase 2 clones and a gravity stab (a3030) follow if you are within 10 m."
   },
   "a3019": {
    "n": "Two crossing cuts",
@@ -364,7 +364,7 @@
      ]
     },
     {
-     "if": "Phase 2, HP 25% or less, a3021 not used in the last 150 s?",
+     "if": "Phase 2, HP 25% or less, no meteor (a3021) in the last 150 s?",
      "kids": [
       [
        "yes",
@@ -426,7 +426,7 @@
      ]
     },
     {
-     "if": "Phase 2, you 4.5 m or farther, a3026 not used in the last 70 s?",
+     "if": "Phase 2, you 4.5 m or farther, no light explosion (a3026) in the last 70 s?",
      "kids": [
       [
        "yes",
@@ -956,7 +956,7 @@
          "pick": [
           {
            "a": "a3004",
-           "also": "then a3005 and a3006 too, while you stay within 10 m"
+           "also": "then the two heavy cuts (a3005) and the slam and earthquake (a3006) too, while you stay within 10 m"
           }
          ]
         }
@@ -997,7 +997,7 @@
       ],
       "kids": [
        [
-        "a3002 with a3003, under 6 m",
+        "the four-hit spin (a3002) with the double cut (a3003), under 6 m",
         {
          "pick": [
           {
@@ -1007,7 +1007,7 @@
         }
        ],
        [
-        "a3005 with a3006, under 10 m",
+        "the two heavy cuts (a3005) with the slam and earthquake (a3006), under 10 m",
         {
          "pick": [
           {
@@ -1169,7 +1169,7 @@
           {
            "a": "a3016",
            "p": 80,
-           "also": "then a3030 in phase 2, within 10 m"
+           "also": "then clones and a gravity stab (a3030) in phase 2, within 10 m"
           },
           {
            "a": "a3013",
@@ -1258,12 +1258,12 @@
           {
            "a": "a3004",
            "p": 15,
-           "also": "then a3019"
+           "also": "then two crossing cuts (a3019)"
           },
           {
            "a": "a3007",
            "p": 15,
-           "also": "then a3008"
+           "also": "then the crossing slam (a3008)"
           }
          ]
         }
@@ -1281,7 +1281,7 @@
       ],
       "kids": [
        [
-        "a3016 in phase 2",
+        "the gravity stab (a3016) in phase 2",
         {
          "pick": [
           {
@@ -1291,7 +1291,7 @@
         }
        ],
        [
-        "a3000 after a side step",
+        "the opening cut (a3000) after a side step",
         {
          "pick": [
           {
@@ -1359,7 +1359,7 @@
         }
        ],
        [
-        "a20000, phase 2",
+        "the first-parry stagger (a20000), phase 2",
         {
          "pick": [
           {
@@ -1395,7 +1395,7 @@
         }
        ],
        [
-        "a20001, phase 2",
+        "the second stagger (a20001), phase 2",
         {
          "pick": [
           {

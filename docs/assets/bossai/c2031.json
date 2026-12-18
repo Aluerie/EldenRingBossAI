@@ -556,7 +556,7 @@
       ],
       "kids": [
        [
-        "15 m+, in front (90°), a3007 not used in the last 20 s",
+        "15 m+, in front (90°), no charged volley (a3007) in the last 20 s",
         {
          "pick": [
           {
@@ -572,7 +572,7 @@
     [
      "",
      {
-      "if": "After a3016 (SA20)",
+      "if": "After the teleport (a3016, SA20)",
       "at": [
        "a3016",
        "SA20"

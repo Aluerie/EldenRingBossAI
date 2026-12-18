@@ -255,7 +255,7 @@
    "start": "Midra, Lord of Frenzied Flame, picks a new action",
    "ladder": [
     {
-     "if": "HP 70% or less, a3020 not used in the last 110 s?",
+     "if": "HP 70% or less, no frenzied explosion (a3020) in the last 110 s?",
      "kids": [
       [
        "yes",
@@ -636,7 +636,7 @@
          "pick": [
           {
            "a": "a3008",
-           "also": "then a3003 and a3004 too, while you stay within 10 m"
+           "also": "then the short slash (a3003) and the burst of light (a3004) too, while you stay within 10 m"
           }
          ]
         }
@@ -662,7 +662,8 @@
           },
           {
            "a": "a3014",
-           "p": 30
+           "p": 30,
+           "also": "follows up only if set up earlier"
           }
          ]
         }
@@ -678,7 +679,7 @@
           {
            "a": "a3014",
            "p": 40,
-           "also": "then a3006, within 7 m"
+           "also": "then the lunging slash (a3006), within 7 m"
           }
          ]
         }
@@ -828,7 +829,7 @@
           {
            "a": "a3024",
            "p": 71,
-           "also": "otherwise he picks a new action"
+           "also": "otherwise he picks a new action; no follow-up here"
           }
          ]
         }
@@ -887,11 +888,12 @@
       ],
       "kids": [
        [
-        "a3017 in phase 2, under 10 m",
+        "the slash out of the fire (a3017) in phase 2, under 10 m",
         {
          "pick": [
           {
-           "a": "a3002"
+           "a": "a3002",
+           "also": "no follow-up here"
           }
          ]
         }
@@ -936,12 +938,13 @@
          "pick": [
           {
            "a": "a3014",
-           "p": 40
+           "p": 40,
+           "also": "follows up only if set up earlier"
           },
           {
            "a": "a3003",
            "p": 30,
-           "also": "then a3004, as usual"
+           "also": "then the burst of light (a3004), as usual"
           },
           {
            "a": "a3012",
@@ -988,7 +991,7 @@
          "pick": [
           {
            "a": "a3014",
-           "also": "then a3006, within 7 m"
+           "also": "then the lunging slash (a3006), within 7 m"
           }
          ]
         }

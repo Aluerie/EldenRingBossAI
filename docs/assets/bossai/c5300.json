@@ -370,7 +370,7 @@
    "start": "She picks a new action",
    "ladder": [
     {
-     "if": "Phase 2, HP below 24%, a3036 not used yet, you 2.6 m or farther?",
+     "if": "Phase 2, HP below 24%, twin moons (a3036) not used yet, you 2.6 m or farther?",
      "kids": [
       [
        "yes",
@@ -386,7 +386,7 @@
      ]
     },
     {
-     "if": "HP below 72%, a3030 not used yet, you 2.6–20 m away?",
+     "if": "HP below 72%, the two great magic swings (a3030) not used yet, you 2.6–20 m away?",
      "kids": [
       [
        "yes",
@@ -418,7 +418,7 @@
      ]
     },
     {
-     "if": "Phase 2, a3025 not used yet, you closer than 20 m?",
+     "if": "Phase 2, the enchanted opening (a3025) not used yet, you closer than 20 m?",
      "kids": [
       [
        "yes",
@@ -1013,7 +1013,7 @@
     [
      "",
      {
-      "if": "After a3003 or circling slashes, left (a3019)",
+      "if": "After a slash (a3003) or circling slashes, left (a3019)",
       "at": [
        "a3003",
        "a3019"
@@ -1027,7 +1027,7 @@
            "a": "a3017",
            "p": 75,
            "only": "18 s since the last one",
-           "also": "69% after a3019 in phase 2"
+           "also": "69% after the circling slashes (a3019) in phase 2"
           },
           {
            "a": "a3004",
@@ -1036,7 +1036,7 @@
           {
            "a": "a3022",
            "p": 8,
-           "only": "after a3019 in phase 2"
+           "only": "after the circling slashes (a3019) in phase 2"
           }
          ]
         }
@@ -1048,24 +1048,24 @@
           {
            "a": "a3004",
            "p": 75,
-           "also": "50% after a3019 in phase 2"
+           "also": "50% after the circling slashes (a3019) in phase 2"
           },
           {
            "a": "a3017",
            "p": 25,
            "only": "18 s since the last one",
-           "also": "17% after a3019 in phase 2"
+           "also": "17% after the circling slashes (a3019) in phase 2"
           },
           {
            "a": "a3022",
            "p": 33,
-           "only": "after a3019 in phase 2"
+           "only": "after the circling slashes (a3019) in phase 2"
           }
          ]
         }
        ],
        [
-        "5.2–9.6 m, after a3019 in phase 2",
+        "5.2–9.6 m, after the circling slashes (a3019) in phase 2",
         {
          "pick": [
           {
@@ -1388,7 +1388,7 @@
     [
      "",
      {
-      "if": "After a3016",
+      "if": "After the slash, wait, slash (a3016)",
       "at": [
        "a3016"
       ],
@@ -1934,7 +1934,7 @@
           {
            "a": "a3036",
            "p": 11,
-           "only": "a3036 used before, not in the last 47 s"
+           "only": "twin moons (a3036) used before, not in the last 47 s"
           }
          ]
         }
@@ -2061,7 +2061,7 @@
           {
            "a": "a3036",
            "p": 11,
-           "only": "a3036 used before, not in the last 47 s"
+           "only": "twin moons (a3036) used before, not in the last 47 s"
           }
          ]
         }

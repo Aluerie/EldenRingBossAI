@@ -261,7 +261,7 @@
   "a3001": {
    "n": "Two burning thrusts",
    "m": "a3001 → a3023",
-   "d": "Two burning thrusts. Within 10 m a3023 follows."
+   "d": "Two burning thrusts. Within 10 m the burning lunge (a3023) follows."
   },
   "a3002": {
    "n": "Lunging strike",
@@ -312,7 +312,7 @@
    "t": [
     "p2"
    ],
-   "d": "Dashes 13 m into a strike, then a3004 within 10 m."
+   "d": "Dashes 13 m into a strike, then the fan of fire and strike (a3004) within 10 m."
   },
   "a3015": {
    "n": "Side step and strike",
@@ -1316,7 +1316,7 @@
           {
            "a": "a3015",
            "p": 60,
-           "also": "a3024 instead within 10 s of A6"
+           "also": "the quick burning strike (a3024) instead within 10 s of A6"
           },
           {
            "a": "a20040",
@@ -1408,7 +1408,7 @@
       ],
       "kids": [
        [
-        "a3001 with a3023, under 10 m",
+        "two burning thrusts (a3001) with the burning lunge (a3023), under 10 m",
         {
          "pick": [
           {
@@ -1418,7 +1418,7 @@
         }
        ],
        [
-        "a3008 with a3007, under 10 m",
+        "two burning strikes (a3008 with a3007), under 10 m",
         {
          "pick": [
           {
@@ -1428,7 +1428,7 @@
         }
        ],
        [
-        "A6 or a dash strike with a3004, under 10 m",
+        "A6 or a dash strike with the fan of fire (a3004), under 10 m",
         {
          "pick": [
           {
@@ -1443,7 +1443,7 @@
     [
      "",
      {
-      "if": "After a3023 or a3024 out of a fan of fire, phase 2",
+      "if": "After the burning lunge (a3023) or the quick burning strike (a3024) out of a fan of fire, phase 2",
       "at": [
        "a3023",
        "a3024"
@@ -1505,7 +1505,7 @@
           {
            "a": "a3008",
            "p": 60,
-           "also": "then a3007, within 10 m"
+           "also": "then a burning strike (a3007), within 10 m"
           },
           {
            "a": "a20043",
@@ -1551,7 +1551,7 @@
     [
      "",
      {
-      "if": "After a burning charge (a3011), a3019 or a20043",
+      "if": "After a burning charge (a3011), a burning strike backing off (a3019) or two burning thrusts (a20043)",
       "at": [
        "a3011",
        "a3019",

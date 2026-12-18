@@ -1120,7 +1120,7 @@
     [
      "",
      {
-      "if": "During a3004 and a3013, in phase 2",
+      "if": "During the dragon arm blow (a3004) and the fire breath (a3013), in phase 2",
       "at": [
        "a3004",
        "a3013"
@@ -1217,27 +1217,27 @@
           {
            "a": "A10",
            "p": 50,
-           "only": "within 30 m; no a3029 in the last 15 s"
+           "only": "within 30 m; no whirlwind (a3029) in the last 15 s"
           },
           {
            "a": "A18",
            "p": 15,
-           "only": "within 27.8 m; no a3017 in the last 15 s"
+           "only": "within 27.8 m; no fire breath (a3017) in the last 15 s"
           },
           {
            "a": "A20",
            "p": 10,
-           "only": "within 15.8 m; no a3015 in the last 15 s"
+           "only": "within 15.8 m; no sweeping breath (a3015) in the last 15 s"
           },
           {
            "a": "A17",
            "p": 10,
-           "only": "within 19.3 m; no a3039 in the last 15 s"
+           "only": "within 19.3 m; no flame strikes (a3039) in the last 15 s"
           },
           {
            "a": "A5",
            "p": 5,
-           "only": "within 12 m; no a3009 in the last 10 s"
+           "only": "within 12 m; no leaping slam (a3009) in the last 10 s"
           },
           {
            "a": "A25",
