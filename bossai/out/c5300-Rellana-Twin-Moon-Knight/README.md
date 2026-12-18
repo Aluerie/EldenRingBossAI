@@ -16,7 +16,9 @@
 
 - A10 has no weight at 11–20 m in phase 1, so she can't start phase 2 from there.
 - A4 plays a3011, but waits for 20012213, the mark of a3013 (A5). A5 itself has no cooldown.
-- A9's and A25's marks (20012221, 20012235) last for one frame, so they have no cooldown either.
+- A9's and A25's marks (20012221, 20012235) last for one frame, so they have no cooldown either. So does a3022's (20012222), which three follow-ups check.
+- The follow-up roll counts a3012's weight twice (L1849), so after a3011 she always plays a3012 within 5.2 m, though the weights leave room for nothing and a3034.
+- After a side step, a3021 at 7.4–12 m needs phase 2, but she side steps with a6002 and a6003 (the only moves that send 20012139) in phase 1 only.
 - The blade hits of a3026 need phase 1 (20012000), but she only uses it in phase 2. Only its magic waves can hit.
 - A6 switches on Malenia's 18114 and A33 her 18145. The script started as a copy of hers.
 - A22 queues a3018 with a distance (`successDist`) it never sets, where A21 leaves that to the follow-up point.
@@ -130,7 +132,7 @@ Plays animation group `a000_`.
 | 20012206 | a3006 @0.00 | has L310 | 12 s after a3006 |
 | 20012209 | a3009 @0.00 | has L313 | 10 s after a3009 |
 | 20012213 | a3013 @0.00 | has L316 | 12 s after a3013 |
-| 20012217 | a3017 @0.00 | has L1433, has L1655 |  |
+| 20012217 | a3017 @0.00 | has L1433, has L1655 | 18 s after a3017 |
 | 20012219 | a3019 @0.00 | has L319 | 15 s after a3019 |
 | 20012220 | a3020 @0.00 | has L325 | 15 s after a3020 |
 | 20012221 | a3021 @0.00 | has L331 |  |
@@ -209,7 +211,7 @@ Plays animation group `a000_`.
 | 20012206 | him |  | 12 s after a3006 | has Activate L310 |
 | 20012209 | him |  | 10 s after a3009 | has Activate L313 |
 | 20012213 | him |  | 12 s after a3013 | has Activate L316 |
-| 20012217 | him |  |  | has Interrupt L1433, has Interrupt L1655 |
+| 20012217 | him |  | 18 s after a3017 | has Interrupt L1433, has Interrupt L1655 |
 | 20012219 | him |  | 15 s after a3019 | has Activate L319 |
 | 20012220 | him |  | 15 s after a3020 | has Activate L325 |
 | 20012221 | him |  |  | has Activate L331 |

@@ -1026,6 +1026,7 @@
           {
            "a": "a3017",
            "p": 75,
+           "only": "18 s since the last one",
            "also": "69% after a3019 in phase 2"
           },
           {
@@ -1052,6 +1053,7 @@
           {
            "a": "a3017",
            "p": 25,
+           "only": "18 s since the last one",
            "also": "17% after a3019 in phase 2"
           },
           {
