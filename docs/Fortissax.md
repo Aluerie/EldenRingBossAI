@@ -41,7 +41,7 @@ On a first playthrough (NG), from the game's params, with the area's multipliers
 | Poise | 140, and he takes only 20% of the poise damage (SpEffect 14857) |
 | Damage multiplier | ×2.67 |
 | Parries before a riposte | None: no animation of his has a parry window |
-| Takes less damage from | Standard, slash, strike (−35%), pierce (−10%), magic, fire (−40%), lightning, holy (−80%) |
+| Takes less damage from | Lightning and holy (−80%)<br>Magic and fire (−40%)<br>Standard, slash and strike (−35%)<br>Pierce (−10%) |
 | Resistance to poison, scarlet rot, blood loss, frostbite | 252 |
 | Immune to | Sleep, madness, death blight |
 

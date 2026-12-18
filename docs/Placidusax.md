@@ -41,7 +41,7 @@ On a first playthrough (NG), from the game's params, with the area's multipliers
 | Poise | 160 |
 | Damage multiplier | ×3.75 |
 | Parries before a riposte | None: no animation of his has a parry window |
-| Takes less damage from | Standard, slash, strike (−35%), pierce (−10%), magic, fire, lightning, holy (−40%) |
+| Takes less damage from | Magic, fire, lightning and holy (−40%)<br>Standard, slash and strike (−35%)<br>Pierce (−10%) |
 | Resistance to poison, scarlet rot, blood loss, frostbite | 542 |
 | Immune to | Sleep, madness, death blight |
 

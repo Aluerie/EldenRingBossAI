@@ -25,7 +25,7 @@
   // The first word of a cell keeps its capital, inside its icon span.
   const capital = html => html.replace(/^((?:<[^>]+>)*)(.)/, (_, tags, c) => tags + c.toUpperCase());
 
-  // Damage types grouped by the share they take: "Holy (−40%), magic and lightning (−20%), physical (−10%)".
+  // Damage types grouped by the share they take, a line for each share: "Holy (−40%)<br>Magic and lightning (−20%)".
   // The four physical types together are "physical".
   function cutText(cuts, keep) {
     const by = {};
@@ -36,7 +36,7 @@
         : types.map(t => damage(t, lower(t)));
       return +x === 1 ? and(names) : `${and(names)} (${pct(+x)})`;
     });
-    return parts.length ? capital(parts.join(", ")) : "";
+    return parts.map(capital).join("<br>");
   }
 
   function immuneText(immune) {
