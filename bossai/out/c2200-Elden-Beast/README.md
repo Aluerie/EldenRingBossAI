@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | Elden Beast (m19_00) | 19000800 | 22000078 | `220000` | group `a000_` |
 
-The website charts it on the Radagon page, with its cards prefixed S.
+The website charts it on its own page, Elden Beast.
 
 - **Stages** are SpEffects 18601–18605, one category, each replacing the one before. It starts with 18601, which makes A34 (a3013) its only first action. Each change comes from a bullet that only fires in the stage before (by stateInfo 412–415): a3013's j600 gives 18602, the ring of light a3035 (A32) 18603, Elden Stars a3032 (A22) 18604, the three rings a3036 (A33) 18605.
 - **HP checks.** `Activate` gives A32 a weight of 100 (next to A11, A12, A14 at 10) at 80% HP in 18602, A22 at 50% in 18603, A33 at 30% in 18604. They come before the side check.

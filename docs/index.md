@@ -32,7 +32,8 @@ How Elden Ring's bosses pick their moves, read from the game's own files: their 
 - Beast Clergyman/Maliketh, the Black Blade
 - Sir Gideon Ofnir, the All-Knowing
 - [[Godfrey|🦁 Godfrey, First Elden Lord/Hoarah Loux, Warrior]]
-- [[Radagon|🔨 Radagon of the Golden Order/Elden Beast]]
+- [[Radagon|🔨 Radagon of the Golden Order]]
+- [[Elden Beast|🌟 Elden Beast]]
 - Commander Niall
 - [[Mohg|🩸 Mohg, Lord of Blood]]
 - [[Loretta|🐎 Loretta, Knight of the Haligtree]]

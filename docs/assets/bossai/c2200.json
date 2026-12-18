@@ -2,8 +2,7 @@
  "boss": "Elden Beast",
  "chr": "c2200",
  "scripts": {
-  "": "c2200/220000",
-  "S": "c2200/220000"
+  "": "c2200/220000"
  },
  "tags": {
   "p2": "After the first ring",
@@ -12,49 +11,49 @@
   "hp30": "HP ≤ 30%"
  },
  "acts": {
-  "SA1": {
+  "A1": {
    "n": "Burst of light",
    "m": "a3000",
    "cd": "7 s, hard",
    "d": "Swims to 13 m first, for at most 3 s. A burst of holy light, 4 m wide."
   },
-  "SA3": {
+  "A3": {
    "n": "Sword sweep",
    "m": "a3006 → follow-up",
    "cd": "7 s, hard",
    "d": "Swims to 10 m first, for at most 3 s, fast. A sweep of the sword that carries him about 20 m."
   },
-  "SA4": {
+  "A4": {
    "n": "Light bolt",
    "m": "a3008 → follow-up",
    "cd": "10 s",
    "d": "A bolt of holy light that bursts 5 m wide."
   },
-  "SA5": {
+  "A5": {
    "n": "Sword strike",
    "m": "a3010",
    "cd": "10 s, hard",
    "d": "Swims to 20 m first, for at most 3 s, fast. One sword strike."
   },
-  "SA6": {
+  "A6": {
    "n": "Sword dance",
    "m": "a3011",
    "cd": "30 s, hard",
    "d": "Swims to 20 m first, for at most 3 s, fast. Six swings over 30 m, the last the heaviest, then a slam of light."
   },
-  "SA7": {
+  "A7": {
    "n": "Wave swipe",
    "m": "a3012",
    "cd": "30 s, hard",
    "d": "A heavy swing that throws two pairs of waves, the second pair stronger."
   },
-  "SA8": {
+  "A8": {
    "n": "Light from above",
    "m": "a3013",
    "cd": "40 s, hard",
    "d": "Two streams of light fall for 2 s."
   },
-  "SA10": {
+  "A10": {
    "n": "Grab",
    "m": "a3015",
    "cd": "30 s, hard",
@@ -63,44 +62,44 @@
    ],
    "d": "A grab; if it catches you, he holds you (a4100). Only when you are under him."
   },
-  "SA11": {
+  "A11": {
    "n": "Lunging sweep",
    "m": "a3016 → follow-up",
    "cd": "10 s, hard",
    "d": "A sweep that carries him nearly 40 m."
   },
-  "SA12": {
+  "A12": {
    "n": "Lunging slash",
    "m": "a3017 → follow-up",
    "cd": "10 s, hard",
    "d": "A slash that carries him about 25 m."
   },
-  "SA13": {
+  "A13": {
    "n": "Four sword beams",
    "m": "a3019",
    "cd": "25 s, hard",
    "d": "Four swings in place, each throwing a beam, the last the strongest."
   },
-  "SA14": {
+  "A14": {
    "n": "Rain of light",
    "m": "a3020",
-   "cd": "30 s, hard; and 25 s after any of SA14, SA30, SA31",
+   "cd": "30 s, hard; and 25 s after any of A14, A30, A31",
    "d": "32 bolts of light come down around him, each a light hit."
   },
-  "SA15": {
+  "A15": {
    "n": "Sword stabs",
    "m": "a3021",
    "cd": "10 s, hard",
    "d": "Eight stabs of light, then a burst 8–10 m wide."
   },
-  "SA18": {
+  "A18": {
    "n": "Swim away",
    "m": "a6001 / a6002 / a6003",
    "cd": "20 s",
    "mv": 1,
    "d": "Moves to a new spot. From 25 m away only a6002 or a6003."
   },
-  "SA19": {
+  "A19": {
    "n": "Charge",
    "m": "a3033",
    "cd": "30 s, hard",
@@ -109,19 +108,19 @@
    ],
    "d": "A charge of nearly 70 m: the sword, a burst 15 m wide and his body."
   },
-  "SA20": {
+  "A20": {
    "n": "Three light bolts",
    "m": "a3025",
    "cd": "20 s, hard",
    "d": "Three bolts that burst 5 m wide."
   },
-  "SA21": {
+  "A21": {
    "n": "Pillar of light",
    "m": "a3026",
    "cd": "30 s, hard",
    "d": "A pillar of light that bursts 10–14 m wide."
   },
-  "SA22": {
+  "A22": {
    "n": "Elden Stars",
    "m": "a3032",
    "t": [
@@ -129,31 +128,31 @@
    ],
    "d": "Stars that chase you for about 20 s, with light hits and a heavier burst at their end. The first one starts the stage after Elden Stars; again only 200 s later."
   },
-  "SA24": {
+  "A24": {
    "n": "Turn around",
    "m": "turn",
    "mv": 1,
    "d": "Turns to face you, for up to 2 s."
   },
-  "SA30": {
+  "A30": {
    "n": "Flying rain of light",
    "m": "a3027",
-   "cd": "20 s, hard; and 25 s after any of SA14, SA30, SA31",
+   "cd": "20 s, hard; and 25 s after any of A14, A30, A31",
    "t": [
     "p2"
    ],
    "d": "Flies over you, dropping 32 bolts of light."
   },
-  "SA31": {
+  "A31": {
    "n": "Flying rain of light, second pass",
    "m": "a3028",
-   "cd": "20 s, hard; and 25 s after any of SA14, SA30, SA31",
+   "cd": "20 s, hard; and 25 s after any of A14, A30, A31",
    "t": [
     "p2"
    ],
    "d": "The same with another flight path, and a light blow at the end."
   },
-  "SA32": {
+  "A32": {
    "n": "Ring of light",
    "m": "a3035",
    "t": [
@@ -161,7 +160,7 @@
    ],
    "d": "Within 10 m he steps away first. Pulls in everything within 8 m with a light hit, then a heavy ring of light with a push of 75. The first one starts the stage after the ring; again only 340 s later."
   },
-  "SA33": {
+  "A33": {
    "n": "Three rings",
    "m": "a3036",
    "t": [
@@ -169,12 +168,12 @@
    ],
    "d": "Within 10 m he steps away first. The pull, then three rings: the first two only push (75), the third is a heavy hit. The first one starts the last stage; again only 240 s later."
   },
-  "SA34": {
+  "A34": {
    "n": "Light from above, opening",
    "m": "a3013",
-   "d": "The same as SA8: two streams of light. His first action, which starts stage 2."
+   "d": "The same as A8: two streams of light. His first action, which starts stage 2."
   },
-  "SA35": {
+  "A35": {
    "n": "Swim closer",
    "m": "walk",
    "mv": 1,
@@ -218,7 +217,7 @@
        {
         "pick": [
          {
-          "a": "SA34",
+          "a": "A34",
           "also": "starts stage 2"
          }
         ]
@@ -234,20 +233,20 @@
        {
         "pick": [
          {
-          "a": "SA32",
+          "a": "A32",
           "w": 100,
           "also": "starts the stage after the ring"
          },
          {
-          "a": "SA11",
+          "a": "A11",
           "w": 10
          },
          {
-          "a": "SA12",
+          "a": "A12",
           "w": 10
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 10
          }
         ]
@@ -263,20 +262,20 @@
        {
         "pick": [
          {
-          "a": "SA22",
+          "a": "A22",
           "w": 100,
           "also": "starts the stage after Elden Stars"
          },
          {
-          "a": "SA11",
+          "a": "A11",
           "w": 10
          },
          {
-          "a": "SA12",
+          "a": "A12",
           "w": 10
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 10
          }
         ]
@@ -292,20 +291,20 @@
        {
         "pick": [
          {
-          "a": "SA33",
+          "a": "A33",
           "w": 100,
           "also": "starts the last stage"
          },
          {
-          "a": "SA11",
+          "a": "A11",
           "w": 10
          },
          {
-          "a": "SA12",
+          "a": "A12",
           "w": 10
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 10
          }
         ]
@@ -321,7 +320,7 @@
        {
         "pick": [
          {
-          "a": "SA32",
+          "a": "A32",
           "also": "until Elden Stars; nearly always*"
          }
         ]
@@ -332,7 +331,7 @@
        {
         "pick": [
          {
-          "a": "SA22",
+          "a": "A22",
           "also": "nearly always*"
          }
         ]
@@ -343,8 +342,8 @@
        {
         "pick": [
          {
-          "a": "SA33",
-          "also": "nearly always*; half and half with SA22 when both are due"
+          "a": "A33",
+          "also": "nearly always*; half and half with A22 when both are due"
          }
         ]
        }
@@ -359,7 +358,7 @@
        {
         "pick": [
          {
-          "a": "SA24"
+          "a": "A24"
          }
         ]
        }
@@ -369,28 +368,28 @@
        {
         "pick": [
          {
-          "a": "SA11",
+          "a": "A11",
           "w": 20
          },
          {
-          "a": "SA12",
+          "a": "A12",
           "w": 20
          },
          {
-          "a": "SA18",
+          "a": "A18",
           "w": 20
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 10
          },
          {
-          "a": "SA30",
+          "a": "A30",
           "w": 5,
           "only": "after the ring"
          },
          {
-          "a": "SA31",
+          "a": "A31",
           "w": 5,
           "only": "after the ring"
          }
@@ -407,19 +406,19 @@
        {
         "pick": [
          {
-          "a": "SA35",
+          "a": "A35",
           "w": 70
          },
          {
-          "a": "SA5",
+          "a": "A5",
           "w": 10
          },
          {
-          "a": "SA13",
+          "a": "A13",
           "w": 10
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 10
          }
         ]
@@ -430,36 +429,36 @@
        {
         "pick": [
          {
-          "a": "SA4",
+          "a": "A4",
           "w": 20
          },
          {
-          "a": "SA13",
+          "a": "A13",
           "w": 20
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 20
          },
          {
-          "a": "SA1",
+          "a": "A1",
           "w": 10
          },
          {
-          "a": "SA5",
+          "a": "A5",
           "w": 10
          },
          {
-          "a": "SA8",
+          "a": "A8",
           "w": 10
          },
          {
-          "a": "SA30",
+          "a": "A30",
           "w": 10,
           "only": "after the ring"
          },
          {
-          "a": "SA31",
+          "a": "A31",
           "w": 10,
           "only": "after the ring"
          }
@@ -471,36 +470,36 @@
        {
         "pick": [
          {
-          "a": "SA4",
+          "a": "A4",
           "w": 30
          },
          {
-          "a": "SA7",
+          "a": "A7",
           "w": 20
          },
          {
-          "a": "SA13",
+          "a": "A13",
           "w": 20
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 20
          },
          {
-          "a": "SA8",
+          "a": "A8",
           "w": 10
          },
          {
-          "a": "SA20",
+          "a": "A20",
           "w": 10
          },
          {
-          "a": "SA30",
+          "a": "A30",
           "w": 10,
           "only": "after the ring"
          },
          {
-          "a": "SA31",
+          "a": "A31",
           "w": 10,
           "only": "after the ring"
          }
@@ -512,49 +511,49 @@
        {
         "pick": [
          {
-          "a": "SA4",
+          "a": "A4",
           "w": 20
          },
          {
-          "a": "SA7",
+          "a": "A7",
           "w": 20
          },
          {
-          "a": "SA20",
+          "a": "A20",
           "w": 20
          },
          {
-          "a": "SA19",
+          "a": "A19",
           "w": 20,
           "only": "after the ring"
          },
          {
-          "a": "SA5",
+          "a": "A5",
           "w": 10
          },
          {
-          "a": "SA8",
+          "a": "A8",
           "w": 10
          },
          {
-          "a": "SA11",
+          "a": "A11",
           "w": 10
          },
          {
-          "a": "SA13",
+          "a": "A13",
           "w": 10
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 10
          },
          {
-          "a": "SA30",
+          "a": "A30",
           "w": 10,
           "only": "after the ring"
          },
          {
-          "a": "SA31",
+          "a": "A31",
           "w": 10,
           "only": "after the ring"
          }
@@ -566,53 +565,53 @@
        {
         "pick": [
          {
-          "a": "SA21",
+          "a": "A21",
           "w": 20
          },
          {
-          "a": "SA19",
+          "a": "A19",
           "w": 20,
           "only": "after the ring"
          },
          {
-          "a": "SA5",
+          "a": "A5",
           "w": 10
          },
          {
-          "a": "SA6",
+          "a": "A6",
           "w": 10
          },
          {
-          "a": "SA8",
+          "a": "A8",
           "w": 10
          },
          {
-          "a": "SA11",
+          "a": "A11",
           "w": 10
          },
          {
-          "a": "SA12",
+          "a": "A12",
           "w": 10
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 10
          },
          {
-          "a": "SA18",
+          "a": "A18",
           "w": 10
          },
          {
-          "a": "SA20",
+          "a": "A20",
           "w": 10
          },
          {
-          "a": "SA30",
+          "a": "A30",
           "w": 5,
           "only": "after the ring"
          },
          {
-          "a": "SA31",
+          "a": "A31",
           "w": 5,
           "only": "after the ring"
          }
@@ -624,57 +623,57 @@
        {
         "pick": [
          {
-          "a": "SA1",
+          "a": "A1",
           "w": 20
          },
          {
-          "a": "SA3",
+          "a": "A3",
           "w": 20
          },
          {
-          "a": "SA11",
+          "a": "A11",
           "w": 20
          },
          {
-          "a": "SA12",
+          "a": "A12",
           "w": 20
          },
          {
-          "a": "SA15",
+          "a": "A15",
           "w": 20
          },
          {
-          "a": "SA21",
+          "a": "A21",
           "w": 20
          },
          {
-          "a": "SA6",
+          "a": "A6",
           "w": 10
          },
          {
-          "a": "SA8",
+          "a": "A8",
           "w": 10
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 10
          },
          {
-          "a": "SA18",
+          "a": "A18",
           "w": 10
          },
          {
-          "a": "SA19",
+          "a": "A19",
           "w": 10,
           "only": "after the ring"
          },
          {
-          "a": "SA30",
+          "a": "A30",
           "w": 5,
           "only": "after the ring"
          },
          {
-          "a": "SA31",
+          "a": "A31",
           "w": 5,
           "only": "after the ring"
          }
@@ -686,52 +685,52 @@
        {
         "pick": [
          {
-          "a": "SA1",
+          "a": "A1",
           "w": 20
          },
          {
-          "a": "SA3",
+          "a": "A3",
           "w": 20
          },
          {
-          "a": "SA10",
+          "a": "A10",
           "w": 20
          },
          {
-          "a": "SA15",
+          "a": "A15",
           "w": 20
          },
          {
-          "a": "SA6",
+          "a": "A6",
           "w": 10
          },
          {
-          "a": "SA11",
+          "a": "A11",
           "w": 10
          },
          {
-          "a": "SA12",
+          "a": "A12",
           "w": 10
          },
          {
-          "a": "SA14",
+          "a": "A14",
           "w": 10
          },
          {
-          "a": "SA18",
+          "a": "A18",
           "w": 10
          },
          {
-          "a": "SA21",
+          "a": "A21",
           "w": 10
          },
          {
-          "a": "SA30",
+          "a": "A30",
           "w": 5,
           "only": "after the ring"
          },
          {
-          "a": "SA31",
+          "a": "A31",
           "w": 5,
           "only": "after the ring"
          }
@@ -783,11 +782,11 @@
         {
          "pick": [
           {
-           "a": "SA11",
+           "a": "A11",
            "p": 50
           },
           {
-           "a": "SA12",
+           "a": "A12",
            "p": 30,
            "also": "20%: neither, he picks a new action"
           }
