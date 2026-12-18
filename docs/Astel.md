@@ -47,7 +47,7 @@ From the game's params; [[Scaling]] explains how they grow on NG+ and with summo
 
 **In phase 2:**
 
-- The first time he comes back far away, he always follows with the **meteors** (a3013). From then on he uses them after most long-range teleports.
+- The first time he finishes coming back far away (a20016), he always follows with the **meteors** (a3013). If a20016 is cut off before its end, this moves to the next one. From then on, at the end of a20016, the meteors come every time you are 30 m or more away, 69% of the time at 10–30 m if he last cast them 30 s ago or more, and never under 10 m.
 - Farther than 40 m from you, the meteors (A11) have a weight of 999: they always come, unless they are on cooldown.
 - Stars of Darkness calls his **copies** whenever the script decides to come back with a grab.
 
@@ -71,7 +71,9 @@ He vanishes with an explosion around him, and the script decides where he comes 
 
 - **The grab counter.** A counter (number slot 10) decides between the grab and the long range. The first teleport at 85% HP or less always ends in the grab and sets it to 1. After that the grab comes 60% of the time, and each teleport without it adds 1. At 4 the counter starts over, so the grab is guaranteed again.
 - **After the grab** (a3017), hit or miss, he teleports once more, to about 55 m, and opens from there.
-- **A free spot.** He looks for open ground in several directions around you, mostly in front of you. If there is none, he uses a fixed point of the arena.
+- **Where he comes back.** The far warp puts him 55 m from you: in front, front-left or front-right (10/41 each), to your left (6/41) or to your right (5/41), never behind you. The grab comes back 13 m away, only in front or to the front sides. The script was written to check for open ground in each direction first and to fall back on a fixed point of the arena, but it overwrites the results of those checks, so it never avoids a direction with no ground.
+- **The second chance never runs.** A second signal (SpEffect 5036) comes 0.1 s after the first one to warp him to that fixed point if the first warp failed. In a3003 and after the grab, the first signal is still on when it comes, so the script runs the first warp again instead (and rolls a new direction). Only the teleport into phase 2 (a20015) can reach the fallback.
+- **Staying in place.** Sometimes he comes back where he was, and number slot 13 (1 once the warp has worked) stays at 0. The likely cause is a direction with no ground: the warp fails, and the second chance that should catch it never runs. Whether he then skips a20016 and its opener has to be checked in the game.
 
 **The copies of Stars of Darkness.** Eight copies wait at set spots. While he is gone (a20006, 9.9 s long) he sends out a sound that wakes them. Each then grabs for you once with the same hand grab (a3017), and a map event puts it back in its place 5.5 s later. At the end of a20006 he comes back with a grab of his own. They disappear for good when he dies.
 

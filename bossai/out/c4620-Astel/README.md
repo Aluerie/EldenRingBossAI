@@ -16,7 +16,10 @@
 ### 🐛 Quirks
 
 - How a20005 leads to a20006 was not found in `c9997.hks` or the AI script. a20006 sends both the copies' sound and 5035, so the rest of the teleport depends on it.
-- When no spot around the player is free, the fallback picks one of four directions with `random == 0` in all three checks. Back and left can never come up: it is the front 25% of the time, the right 75%.
+- **The checks for open ground are dead.** The warp interrupt zeroes each direction's weight when `GetExistMeshOnLineDistEx` finds no ground, then overwrites all the weights with constants (L972–984, L1062–1074). The roll `GetRandam_Int(0, 40)` never exceeds their sum of 40, so the far warp always lands at 55 m from the player: ToF, ToFL, ToFR 10/41 each, ToL 6/41, ToR 5/41, never behind. The grab warp (13 m) only has ToF, ToFL and ToFR. The "Failed" branches can't run, and neither can their fallback, which picks one of four directions with `random == 0` in all three checks (front 25%, right 75%).
+- **The second-chance warp is shadowed.** 5036 (L1123) is an `elseif` after `if 5035 or 16713`, and in a3003 5035 (3.10–3.43 s) is still on when 5036 starts (3.20 s); in a3017 16713 (5.60–5.80 s) overlaps 5036 (5.67 s). So 5036 runs the first branch again: it sets slot 13 back to 0 and rolls the warp a second time, and the `TARGET_EVENT` fallback never runs. Only a20015 (5035 3.10–3.17 s, 5036 3.20 s) can reach it.
+- **The warp "in place"** that players see, with slot 13 at 0, is probably a failed `ToTargetWarp`: no ground at the spot rolled. If the engine then drops the rest of the queue, slot 13 is never set to 1 and a20016 doesn't play, so 5027 and its opener (the meteors) don't come either. The engine's warp code isn't in the scripts, so this is not checked yet.
+- **The guaranteed meteor** belongs to the first 5027 in phase 2 (`Warp_HU`, L1147), not to the phase-change teleport: if a20016 is cut off before 4.63 s, it moves to the next a20016 he finishes. After that, 5027 picks a3013 always at 30 m or more, 69% at 10–30 m if the last one was 30 s ago or more, never under 10 m.
 - A23 queues the pincer grab twice 30% of the time, the second one only if the player is within 3.5 m.
 - Acts 39, 40 and 42–46 are never weighted, and 7 and 48 aren't in the act table.
 
