@@ -93,7 +93,7 @@ Each attack has a point in its animation where the script checks where you are a
 
 <div class="bossai" data-boss="c5130" data-chart="strike"></div>
 
-† marks an attack this answer doesn't switch on ([[How to Read#🔗 Actions and follow-ups|how that works]]).
+† marks an attack whose follow-up this answer doesn't set up ([[How to Read#🔗 Actions and follow-ups|how that works]]).
 
 The long burning combo (A11), the leap and fire blast (A12), the meteor (A14) and the two lunges (A17) have no follow-up. He always goes back to picking a new action after them.
 

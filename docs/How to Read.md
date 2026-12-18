@@ -21,18 +21,18 @@ The page's charts, packed small. Each move is a chip with its id (`A14`) and its
 
 Elden Ring bosses rarely run fixed combos. **Picking a new action** chooses how an attack sequence starts. Then, at set points in his animations, the script checks where you are and may cut straight into another attack: those are the **follow-ups**. The answers of a follow-up check are tried top to bottom too, and the first that fits wins. When none does, the animation plays out and he picks a new action.
 
-**Switched-on follow-ups.** For most bosses a follow-up point only works if a step of the same sequence switched it on, and many switch it off again once it fires. The act that opens with an attack switches on that attack's point, and a follow-up answer usually switches on the points of the attacks it picks. Where it doesn't, the card says so, marked †:
+**Set-up follow-ups.** For most bosses a follow-up point works only if an earlier step of the same sequence set it up, and many use it up once it fires. The act that opens with an attack sets up that attack's point, and a follow-up answer usually sets up the points of the attacks it picks. Where it doesn't, the card says so, marked †:
 
-- "its follow-up isn't switched on here": no earlier step can have switched it on either, so that follow-up never comes after this answer.
-- "its follow-up works only if switched on earlier": it comes only if an earlier step of the sequence switched the point on and it hasn't fired since.
+- "no follow-up here": nothing earlier can have set it up either, so after this answer the attack plays out and he picks a new action.
+- "follows up only if set up earlier": it goes on only if an earlier step of the sequence set up its point and that point hasn't fired since. Otherwise the attack plays out.
 
 **An example**, from [[Radagon#🔨 Hammer follow-ups|Radagon's charts]], in phase 1 with you within 3 m the whole time:
 
-1. He picks the heavy swing (A3), which switches on its point.
-2. There, 70% of the time a slam with no follow-up of its own (a3008) ends the sequence; 30% of the time come small spears (a3024), and this answer switches on their point.
-3. After the spears: a leaping grab (a3014) or a fast strike (a3026), 50% each. This answer switches on the fast strike's point; the grab's has been on since he picked A3, as after every pick.
-4. Say the grab. As it ends, 40% of the time comes a stomp (a3016), switched on by this answer.
-5. After the stomp: a holy slam (a3009) or the fast strike, 50% each. The fast strike's card is marked † here, but step 3 switched its point on and it hasn't fired, so it goes on: a second swing (a3001) or the grab.
+1. He picks the heavy swing (A3), which sets up its point.
+2. There, 70% of the time a slam with no follow-up of its own (a3008) ends the sequence; 30% of the time come small spears (a3024), and this answer sets up their point.
+3. After the spears: a leaping grab (a3014) or a fast strike (a3026), 50% each. This answer sets up the fast strike's point; the grab's has been set up since he picked A3, as after every pick.
+4. Say the grab. As it ends, 40% of the time comes a stomp (a3016), set up by this answer.
+5. After the stomp: a holy slam (a3009) or the fast strike, 50% each. The fast strike's card is marked † here, but step 3 set up its point and it hasn't fired, so it goes on: a second swing (a3001) or the grab.
 6. That grab ends the sequence: its point already fired in step 4.
 
 Had he picked the fast strike in step 3, its point would have fired there, and the fast strike of step 5 would end the sequence.
@@ -61,7 +61,7 @@ Had he picked the fast strike in step 3, its point would have fired there, and t
 - **Marks:** a red border and <span class="c-red">Grab</span> for a grab; <span class="c-blue">Phase 2</span> for moves only in that phase; a gold mark for moves that need his HP below a threshold; a teal card for movement with no attack.
 - **A funnel icon** at the bottom of a card comes before a condition for the card to be in that roll at all, like "phase 2".
 - **Hit strips** under the animations, one line per animation that hits, with a tick every second: each bar is a hitbox while it is out, with the time it comes out under it. A <span class="c-gold">gold</span> bar with a **P** above it can be parried, a <span class="c-red">red</span> bar is a grab or can't be blocked, and a white bar can be blocked but not parried. Icons above a bar: a <span class="c-red">crossed-out shield</span> when it can't be blocked, a hand for a grab, an arrow for a projectile or an explosion. A projectile's bar is the moment it is fired, not when it lands. Hover a mark for the details.
-- **↪ follow-ups** jumps to the check at the move's follow-up point, the hexagon that picks what may come next; a "Back to the chart" button then takes you back. A move with several points, like a warp that ends in one of three attacks, gets a line with one button per animation. A card whose answer doesn't switch its follow-up on has none.
+- **↪ follow-ups** jumps to the check at the move's follow-up point, the hexagon that picks what may come next; a "Back to the chart" button then takes you back. A move with several points, like a warp that ends in one of three attacks, gets a line with one button per animation. A card marked "no follow-up here" has none.
 - **Move ids in the text**, like (a3024), link to their card: hover one for the move's name.
 - **▶ clip** plays a short recording of the move, where one has been cut.
 - **Links:** click a card's id to link to that card; the page then opens scrolled to it.

@@ -1344,7 +1344,7 @@
          "pick": [
           {
            "a": "a3023",
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1355,7 +1355,7 @@
          "pick": [
           {
            "a": "a3024",
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1377,7 +1377,7 @@
          "pick": [
           {
            "a": "a3023",
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           }
          ]
         }
@@ -1388,7 +1388,7 @@
          "pick": [
           {
            "a": "a3024",
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           }
          ]
         }
@@ -1449,7 +1449,7 @@
          "pick": [
           {
            "a": "a20036",
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           }
          ]
         }
@@ -1460,7 +1460,7 @@
          "pick": [
           {
            "a": "a20037",
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           }
          ]
         }
@@ -1607,7 +1607,7 @@
           {
            "a": "a3011",
            "p": 40,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           },
           {
            "a": "a3013",

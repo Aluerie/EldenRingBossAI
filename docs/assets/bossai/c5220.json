@@ -1039,7 +1039,7 @@
           {
            "a": "a3009",
            "p": 40,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1070,7 +1070,7 @@
           {
            "a": "a3009",
            "p": 40,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1310,7 +1310,7 @@
           {
            "a": "a3019",
            "p": 60,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           },
           {
            "a": "a3005",
@@ -1345,7 +1345,7 @@
           {
            "a": "a3009",
            "p": 40,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1357,7 +1357,7 @@
           {
            "a": "a3009",
            "p": 40,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           },
           {
            "a": "a3000",

@@ -77,11 +77,11 @@ Each attack has a point in its animation where the script checks how far away yo
 
 <div class="bossai" data-boss="c2190" data-chart="hammer"></div>
 
-**Switched-on follow-ups.** † marks an attack this answer doesn't switch on ([[How to Read#🔗 Actions and follow-ups|how that works]]). His follow-up points are used up once they fire.
+**Set-up follow-ups.** † marks an attack whose follow-up this answer doesn't set up ([[How to Read#🔗 Actions and follow-ups|how that works]]). His follow-up points are used up once they fire.
 
-- Every act that opens with an attack switches on that attack's point, except the leaping slam (A14).
-- The points of the warps, the grabs, the planted spears, the early slam and the guard break are switched on with every new pick, so the first of each in a sequence always goes on.
-- The ground of light to his right (A20) has no follow-up: its act switches on the heavy swing's point, which a3028 never sends.
+- Every act that opens with an attack sets up that attack's point, except the leaping slam (A14).
+- The points of the warps, the grabs, the planted spears, the early slam and the guard break are set up with every new pick, so the first of each in a sequence always goes on.
+- The ground of light to his right (A20) has no follow-up: its act sets up the heavy swing's point, which a3028 never sends.
 
 This is why the leaping slam goes on into a3010 after a spear throw, but ends there when it is picked as A14 or after a heavy swing.
 

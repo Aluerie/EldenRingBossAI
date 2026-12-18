@@ -1166,12 +1166,12 @@
           {
            "a": "a3002",
            "p": 70,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           },
           {
            "a": "a3026",
            "p": 30,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1274,7 +1274,7 @@
           {
            "a": "a3021",
            "p": 60,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           },
           {
            "a": "a3024",
@@ -1344,7 +1344,7 @@
          "pick": [
           {
            "a": "a3032",
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1372,7 +1372,7 @@
          "pick": [
           {
            "a": "a3021",
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1384,7 +1384,7 @@
           {
            "a": "a3021",
            "p": 74,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           },
           {
            "a": "a20001",
@@ -1404,7 +1404,7 @@
           {
            "a": "a3026",
            "p": 50,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1420,7 +1420,7 @@
           {
            "a": "a3026",
            "p": 34,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           },
           {
            "a": "a20001",
@@ -1565,7 +1565,7 @@
           {
            "a": "a3015",
            "p": 60,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           },
           {
            "a": "a3025",
@@ -1606,7 +1606,7 @@
          "pick": [
           {
            "a": "a3021",
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           }
          ]
         }
@@ -1622,7 +1622,7 @@
           {
            "a": "a3021",
            "p": 20,
-           "also": "its follow-up works only if switched on earlier†"
+           "also": "follows up only if set up earlier†"
           },
           {
            "a": "a3018",
@@ -1631,7 +1631,7 @@
           {
            "a": "a3027",
            "p": 10,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           },
           {
            "a": "a3028",
@@ -1640,12 +1640,12 @@
           {
            "a": "a3029",
            "p": 10,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           },
           {
            "a": "a3030",
            "p": 10,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           }
          ]
         }
@@ -1661,7 +1661,7 @@
           {
            "a": "a3026",
            "p": 50,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           }
          ]
         }
@@ -1704,7 +1704,7 @@
          "pick": [
           {
            "a": "a3021",
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           }
          ]
         }
@@ -1790,12 +1790,12 @@
           {
            "a": "a3015",
            "p": 40,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           },
           {
            "a": "a3021",
            "p": 40,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           },
           {
            "a": "a3025",
@@ -1923,7 +1923,7 @@
           {
            "a": "a3015",
            "p": 60,
-           "also": "its follow-up isn’t switched on here†"
+           "also": "no follow-up here†"
           },
           {
            "a": "a3025",

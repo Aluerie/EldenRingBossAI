@@ -99,7 +99,7 @@ Each attack has a point in its animation where the script checks where you are a
 
 <div class="bossai" data-boss="c4800" data-chart="follow"></div>
 
-† marks an attack this answer doesn't switch on ([[How to Read#🔗 Actions and follow-ups|how that works]]).
+† marks an attack whose follow-up this answer doesn't set up ([[How to Read#🔗 Actions and follow-ups|how that works]]).
 
 "Nothing" means the check found no answer: the animation plays out and he picks a new action.
 

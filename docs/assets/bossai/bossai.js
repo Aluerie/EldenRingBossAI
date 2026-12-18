@@ -196,8 +196,8 @@
     const extra = (item.only ? `<span class="ba-only" title="Only in this roll if ${esc(item.only)}">${icon("only")}${esc(item.only)}</span>` : "")
       + (item.also ? `<span>${esc(item.also)}</span>` : "");
     const meta = extra ? `<div class="ba-meta">${extra}</div>` : "";
-    // Its animations, for its follow-up buttons; none when this answer doesn't switch its follow-up on.
-    const off = /isn.t switched on/.test(item.also || "") ? " data-off" : "";
+    // Its animations, for its follow-up buttons; none when this answer leaves it with no follow-up.
+    const off = /no follow-up/.test(item.also || "") ? " data-off" : "";
     const anims = (String(o.m).match(ANIM_ID) || []).join(" ");
     return `<div class="${cls}" data-a="${esc(item.a)}" data-m="${anims}"${off}><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
       + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${share(item, total)}${o.cd ? cooldown(o.cd) : ""}${clipButton(data, item.a)}</div>`

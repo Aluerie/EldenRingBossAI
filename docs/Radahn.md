@@ -87,7 +87,7 @@ The same checks for his side steps, gravity and light.
 
 <div class="bossai" data-boss="c5220" data-chart="other"></div>
 
-† marks an attack this answer doesn't switch on ([[How to Read#🔗 Actions and follow-ups|how that works]]).
+† marks an attack whose follow-up this answer doesn't set up ([[How to Read#🔗 Actions and follow-ups|how that works]]).
 
 The flying combo, the meteor, the light explosion, the light rush (A12), the long dive (A10) and the lift and slam (A7) have no follow-up. He always goes back to picking a new action after them.
 
