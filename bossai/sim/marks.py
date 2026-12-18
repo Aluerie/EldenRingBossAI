@@ -18,8 +18,14 @@ ACTIVATE_SPEFFECT = "INTERUPT_ActivateSpecialEffect"
 ANGLES = (0.0, 90.0, 180.0, 270.0)
 
 
-def senders(readme: Path, script: str) -> dict[int, set[str]]:
-    """Signal -> the animations that send it ("a3000"), from the script's "Signals from animations" table."""
+def _anim(group: str) -> str:
+    """The pattern of one animation of `group` ("" for the script's own), its id captured."""
+    return rf"\ba{group}_(\d+)" if group else r"\ba(\d+)"
+
+
+def senders(readme: Path, script: str, group: str = "") -> dict[int, set[str]]:
+    """Signal -> the animations that send it ("a3000"), from the script's "Signals from animations" table. `group`
+    ("001") reads another animation group's entries (a001_3002) instead, for a body that plays that group."""
     text = readme.read_text(encoding="utf-8")
     part = text.split(f"### 📜 `{script}`", 1)
     if len(part) < 2:
@@ -33,10 +39,9 @@ def senders(readme: Path, script: str) -> dict[int, set[str]]:
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if len(cells) < 2 or not cells[0].isdigit():
             continue
-        # "a3000 @1.07, a3011 @1.30" or "a000_3003 @0.5"; bold or † marks don't matter here.
-        # "a3000 @1.07, a3011 @1.30": the script's own group. Another group's ("a001_3002 @2.50", swapped in by a
-        # phase) shares the script's animation ids, so it is left out rather than taken for the same animation.
-        out[int(cells[0])] = set(re.findall(r"\ba(\d+)(?:†)? @", cells[1]))
+        # "a3000 @1.07, a3011 @1.30": the script's own group. Another group's ("a001_3002 @2.50") shares the
+        # script's animation ids, so only the group asked for is read, rather than taking both for one animation.
+        out[int(cells[0])] = set(re.findall(_anim(group) + r"(?:†)? @", cells[1]))
     return {s: {f"a{a}" for a in anims} for s, anims in out.items()}
 
 
@@ -45,8 +50,24 @@ def self_checks(path: Path) -> set[int]:
     text = path.read_text(encoding="utf-8", errors="replace")
     start = text.find("Interrupt = function")
     return (
-        {int(x) for x in re.findall(r"HasSpecialEffectId\(TARGET_SELF, (\d+)\)", text[start:])} if start >= 0 else set()
+        {
+            int(x)
+            for x in re.findall(
+                r"(?:HasSpecialEffectId\(TARGET_SELF, |GetSpecialEffectActivateInterruptId\()(\d+)\)", text[start:]
+            )
+        }
+        if start >= 0
+        else set()
     )
+
+
+def observed(path: Path) -> tuple[set[int], set[int]]:
+    """SpEffects the script switches on, and those it only switches off: follow-up signals, never state like a phase
+    flag. One it only switches off is a dead signal (nothing turns it on), so it is neither a handler nor state."""
+    text = path.read_text(encoding="utf-8", errors="replace")
+    on = {int(x) for x in re.findall(r"AddObserveSpecialEffectAttribute\(TARGET_SELF, (\d+)\)", text)}
+    off = {int(x) for x in re.findall(r"DeleteObserveSpecialEffectAttribute\(TARGET_SELF, (\d+)\)", text)}
+    return on, off - on
 
 
 @dataclass
@@ -73,16 +94,19 @@ def check(sim: Sim, path: Path, sends: dict[int, set[str]], top: float = 40.0, s
     always = always or set()
     dists = [round(k * step + step / 2, 3) for k in range(int(top / step))]
 
-    handlers: set[int] = set(sends)
+    # Follow-up signals: switched on by the script, checked by Interrupt, sent by an animation. The other SpEffects
+    # Interrupt checks are state (phase flags, timers): each is tried on him in turn.
+    checks, (signals, dead) = self_checks(path), observed(path)
+    handlers: set[int] = {s for s, anims in sends.items() if anims} & checks & signals
+    variants = [base] + [(*base, x) for x in sorted(checks - signals - dead - set(base))]
 
     def run(sig: int, me: tuple[int, ...], hp: float, ang: float, d: float) -> list[tuple[str, int]]:
-        """The (animation, signal) pairs this answer picks without switching on; "-" alone if it does something."""
+        """The (animation, signal) pairs this answer picks without switching on."""
         res = sim.interrupt(d=d, hp=hp, ang=ang, me=(sig, *me), sig=(sig,), int=(ACTIVATE_SPEFFECT,), **cfg)
         out: list[tuple[str, int]] = []
         for key, _ in res:
             if key in ("-", "ERROR") or key.startswith("REPLAN"):
                 continue
-            out.append(("-", 0))
             last = key.split(" > ")[-1]
             on = sim.observed.get(key, set()) | always
             if sig not in sim.deleted.get(key, set()):
@@ -90,11 +114,6 @@ def check(sim: Sim, path: Path, sends: dict[int, set[str]], top: float = 40.0, s
             out += [(last, s) for s in sorted((sent_by.get(last, set()) & handlers) - on)]
         return out
 
-    # The signals Interrupt answers at all, then the SpEffects it checks besides them: the phase flags.
-    handlers = {
-        s for s in sends if any(run(s, base, hp, ang, d) for hp in (1.0, 0.3) for ang in ANGLES for d in dists[::2])
-    }
-    variants = [base] + [(*base, x) for x in sorted(self_checks(path) - handlers - set(base))]
     found: dict[tuple, Flag] = {}
     for sig in sorted(handlers):
         for me in variants:
@@ -102,8 +121,6 @@ def check(sim: Sim, path: Path, sends: dict[int, set[str]], top: float = 40.0, s
                 for ang in ANGLES:
                     for d in dists:
                         for last, s in run(sig, me, hp, ang, d):
-                            if last == "-":
-                                continue
                             f = found.setdefault((sig, last, s), Flag(sig, last, s))
                             f.bands.add(f"{d - step / 2:g}")
                             f.angles.add(ang)
@@ -123,7 +140,7 @@ def bands(points: set[str], step: float = 0.5) -> str:
     return ", ".join(f"{a:g}-{b + step:g} m" for a, b in out)
 
 
-def times(readme: Path, script: str) -> dict[str, list[tuple[float, int]]]:
+def times(readme: Path, script: str, group: str = "") -> dict[str, list[tuple[float, int]]]:
     """Animation -> the signals it sends, in time order, from the same table as `senders`."""
     text = readme.read_text(encoding="utf-8")
     section = text.split(f"### 📜 `{script}`", 1)[1].split("### 📜 ", 1)[0]
@@ -133,7 +150,7 @@ def times(readme: Path, script: str) -> dict[str, list[tuple[float, int]]]:
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if len(cells) < 2 or not cells[0].isdigit():
             continue
-        for a, t in re.findall(r"\ba(\d+)(?:†)? @([\d.]+)", cells[1]):
+        for a, t in re.findall(_anim(group) + r"(?:†)? @([\d.]+)", cells[1]):
             out.setdefault(f"a{a}", []).append((float(t), int(cells[0])))
     return {a: sorted(v) for a, v in out.items()}
 
@@ -150,15 +167,17 @@ class Seen:
     openers: set[str] = field(default_factory=set)
 
 
-def walk(sim: Sim, path: Path, readme: Path, dists=(1, 2, 3, 4, 5, 6, 8, 10, 13, 16, 20, 25, 30, 40), **cfg) -> dict:
-    """Play every opener's sequences, tracking which follow-up signals are switched on. Your distance may change
-    between any two steps, so every answer a sequence can reach is reached.
+def walk(
+    sim: Sim, path: Path, readme: Path, group: str = "", dists=(1, 2, 3, 4, 5, 6, 8, 10, 13, 16, 20, 25, 30, 40), **cfg
+) -> dict:
+    """Play every opener's sequences, tracking which follow-up signals are switched on. Your distance and side may
+    change between any two steps, so every answer a sequence can reach is reached.
 
     Returns the local flags of `check` (answers that pick an attack without switching its follow-up on), each with how
     often the walk reached it with that follow-up on and off, and the walk's other offs (an always-on signal that an
     earlier step of the sequence used up)."""
-    sends = senders(readme, path.name)
-    sent = times(readme, path.name)
+    sends = senders(readme, path.name, group)
+    sent = times(readme, path.name, group)
     local = check(sim, path, sends, top=40.0, step=0.5, **cfg)
     handlers, variants = local["handlers"], local["variants"]
     cfg.pop("me", None)
@@ -173,12 +192,12 @@ def walk(sim: Sim, path: Path, readme: Path, dists=(1, 2, 3, 4, 5, 6, 8, 10, 13,
 
     seen: dict[tuple[int, str], Seen] = {}
 
-    def play(queue, obs, me, hp, ang, opener, depth, visited):
+    def play(queue, obs, me, hp, opener, depth, visited):
         """`queue`: the animations still to play; their signals fire in order, each one he observes asks Interrupt."""
         events = [(a, s) for a in queue for _, s in sent.get(a, []) if s in handlers]
-        step(events, set(obs), me, hp, ang, opener, depth, visited)
+        step(events, set(obs), me, hp, opener, depth, visited)
 
-    def step(events, obs, me, hp, ang, opener, depth, visited):
+    def step(events, obs, me, hp, opener, depth, visited):
         state = (tuple(events), frozenset(obs))
         if depth > 30 or state in visited:
             return
@@ -187,7 +206,7 @@ def walk(sim: Sim, path: Path, readme: Path, dists=(1, 2, 3, 4, 5, 6, 8, 10, 13,
             if s not in obs:
                 continue
             rests = set()
-            for d in dists:
+            for ang, d in ((a, d) for a in ANGLES for d in dists):
                 for k, add, dele in answer(s, me, hp, ang, d):
                     new = (obs - dele) | add
                     if k == "-":
@@ -208,21 +227,21 @@ def walk(sim: Sim, path: Path, readme: Path, dists=(1, 2, 3, 4, 5, 6, 8, 10, 13,
                         else:
                             e.off += 1
                             e.off_dists.add(d)
-                    play(anims, new, me, hp, ang, opener, depth + 1, visited)
+                    play(anims, new, me, hp, opener, depth + 1, visited)
             # Nothing picked: the animation plays on to its next signal, with what the check switched on and off.
             for rest in rests:
-                step(events[n + 1 :], set(rest), me, hp, ang, opener, depth + 1, visited)
+                step(events[n + 1 :], set(rest), me, hp, opener, depth + 1, visited)
             return
 
     for me in variants:
         for hp in (1.0, 0.3):
             acts = sorted(sim.registered(d=5.0, me=me, hp=hp, **cfg))
+            visited: set = set()
             for ang in ANGLES:
-                visited: set = set()
                 for d in dists:
                     for i in acts:
                         sim.act(i, d=d, me=me, hp=hp, ang=ang, **cfg)
                         outs = {k: set(v) for k, v in sim.observed.items()}
                         for k, obs in outs.items():
-                            play(re.findall(r"a\d+", k), obs, me, hp, ang, f"A{i}", 0, visited)
+                            play(re.findall(r"a\d+", k), obs, me, hp, f"A{i}", 0, visited)
     return {"handlers": handlers, "variants": variants, "seen": seen, "local": local["flags"]}

@@ -148,8 +148,9 @@ def interrupt(script: str, kinds: str, top: float, step: float, runs: int, **kw)
 
 @main.command()
 @click.argument("script")
+@click.option("--group", default="", help="Another animation group this body plays, e.g. 001 for a001_.")
 @state
-def marks(script: str, runs: int, **kw) -> None:
+def marks(script: str, group: str, runs: int, **kw) -> None:
     """Follow-up answers that can pick an attack whose own follow-up is switched off. Plays every opener's
     sequences at fixed distances, phases and sides, tracking which follow-up signals are switched on. Needs the
     boss's README.md from python -m bossai."""
@@ -158,7 +159,7 @@ def marks(script: str, runs: int, **kw) -> None:
     path = find_script(script)
     sim, cfg = setup(script, runs, **kw)
     cfg.pop("hp", None), cfg.pop("ang", None)
-    res = walk(sim, path, path.parent / "README.md", **cfg)
+    res = walk(sim, path, path.parent / "README.md", group, **cfg)
     click.echo(f"follow-up handlers: {sorted(res['handlers'])}")
     click.echo(f"tried --me variants: {[list(v) for v in res['variants']]}, HP 100% and 30%, angles 0/90/180/270")
     seen = res["seen"]
