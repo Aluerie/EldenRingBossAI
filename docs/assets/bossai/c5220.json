@@ -1146,7 +1146,8 @@
         {
          "pick": [
           {
-           "a": "a3031"
+           "a": "a3031",
+           "also": "follows up only if set up earlier"
           }
          ]
         }
@@ -1231,7 +1232,8 @@
           },
           {
            "a": "a3031",
-           "p": 30
+           "p": 30,
+           "also": "no follow-up here"
           }
          ]
         }
@@ -1258,7 +1260,7 @@
           {
            "a": "a3004",
            "p": 15,
-           "also": "then two crossing cuts (a3019)"
+           "also": "then two crossing cuts (a3019), with no follow-up"
           },
           {
            "a": "a3007",

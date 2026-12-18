@@ -1315,7 +1315,7 @@
           {
            "a": "a3034",
            "p": 75,
-           "also": "otherwise she picks a new action"
+           "also": "otherwise she picks a new action; no follow-up here"
           }
          ]
         }
@@ -1760,7 +1760,8 @@
           },
           {
            "a": "a3035",
-           "p": 22
+           "p": 22,
+           "also": "follows up only if set up earlier"
           },
           {
            "a": "a3033",

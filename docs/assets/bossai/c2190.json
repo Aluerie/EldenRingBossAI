@@ -1476,7 +1476,8 @@
         {
          "pick": [
           {
-           "a": "a3035"
+           "a": "a3035",
+           "also": "follows up only if set up earlier"
           }
          ]
         }
@@ -1497,7 +1498,8 @@
          "pick": [
           {
            "a": "a3035",
-           "p": 40
+           "p": 40,
+           "also": "follows up only if set up earlier"
           },
           {
            "a": "a20001",

@@ -1728,7 +1728,7 @@
           {
            "a": "a3016",
            "p": 50,
-           "also": "otherwise she picks a new action"
+           "also": "otherwise she picks a new action; no follow-up here"
           }
          ]
         }
@@ -1739,7 +1739,8 @@
          "pick": [
           {
            "a": "a3016",
-           "p": 25
+           "p": 25,
+           "also": "no follow-up here"
           },
           {
            "a": "a3017",
@@ -1955,7 +1956,8 @@
           {
            "a": "a3016",
            "p": 44,
-           "only": "12 s since the last one"
+           "only": "12 s since the last one",
+           "also": "no follow-up here"
           }
          ]
         }
@@ -2045,7 +2047,7 @@
          "pick": [
           {
            "a": "a3034",
-           "also": "no follow-up after its four slashes here"
+           "also": "follows up only if set up earlier"
           }
          ]
         }
@@ -2096,7 +2098,8 @@
          "pick": [
           {
            "a": "a3039",
-           "p": 80
+           "p": 80,
+           "also": "follows up only if set up earlier"
           },
           {
            "a": "a3015",
@@ -2177,7 +2180,8 @@
          "pick": [
           {
            "a": "a3014",
-           "p": 40
+           "p": 40,
+           "also": "no follow-up here"
           },
           {
            "a": "a3030",
@@ -2200,7 +2204,8 @@
          "pick": [
           {
            "a": "a3014",
-           "p": 40
+           "p": 40,
+           "also": "no follow-up here"
           },
           {
            "a": "a3030",

@@ -1262,8 +1262,7 @@
           },
           {
            "a": "a3011",
-           "p": 30,
-           "also": "follows up only if set up earlier"
+           "p": 30
           }
          ]
         }
@@ -1289,8 +1288,7 @@
           },
           {
            "a": "a3010",
-           "p": 30,
-           "also": "follows up only if set up earlier"
+           "p": 30
           }
          ]
         }
@@ -1388,7 +1386,7 @@
           {
            "a": "a3003",
            "p": 80,
-           "also": "20%: nothing; follows up only if set up earlier"
+           "also": "20%: nothing"
           }
          ]
         }
@@ -1444,7 +1442,7 @@
           {
            "a": "a20011",
            "p": 40,
-           "also": "60%: nothing; follows up only if set up earlier"
+           "also": "60%: nothing"
           }
          ]
         }
@@ -1466,8 +1464,7 @@
          "pick": [
           {
            "a": "a3018",
-           "p": 40,
-           "also": "follows up only if set up earlier"
+           "p": 40
           },
           {
            "a": "a3004",
@@ -1475,8 +1472,7 @@
           },
           {
            "a": "a3010",
-           "p": 30,
-           "also": "follows up only if set up earlier"
+           "p": 30
           }
          ]
         }
@@ -1495,8 +1491,7 @@
           },
           {
            "a": "a3010",
-           "p": 30,
-           "also": "follows up only if set up earlier"
+           "p": 30
           }
          ]
         }
@@ -1681,8 +1676,7 @@
         {
          "pick": [
           {
-           "a": "a3023",
-           "also": "follows up only if set up earlier"
+           "a": "a3023"
           }
          ]
         }
