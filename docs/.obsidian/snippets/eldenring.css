@@ -388,35 +388,37 @@ a[href*="fandom.com"] {
   --link-brand: #fa005a;
 }
 
-/* ==================  Status and damage type icons  ===================
+/* ========================  Game icons  ===============================
    On the website, website/hooks/icons.py (pages) and bossai.js (cards)
-   wrap the words, <span class="er-status er-blood-loss">, and the icon
-   goes in front. Obsidian shows the plain words.
-   Status icons: the game's own, cut by `python -m gamedata.icons`.
-   Damage type icons: game-icons.net (CC BY 3.0), credited in
-   mkdocs.yml. The paths are relative to assets/eldenring.css.          */
+   wrap statuses, damage types and some items in the text,
+   <span class="er-status er-blood-loss">, and the icon goes in front.
+   The hook also puts a Great Rune after a boss's title (frontmatter
+   great_rune) and a line of icons under it (.er-glance). Obsidian shows
+   the plain words. The icons come from the game's menus, made by
+   `python -m gamedata.icons`; the paths are relative to the published
+   assets/eldenring.css.                                                 */
 
 .er-status,
-.er-damage {
+.er-damage,
+.er-item {
   white-space: nowrap;
 }
 .er-status::before,
-.er-damage::before {
+.er-damage::before,
+.er-item::before {
   content: "";
   display: inline-block;
   width: 1.2em;
   height: 1.2em;
   margin-right: 0.25em;
   vertical-align: -0.25em;
-}
-.er-status::before {
   background: var(--er-icon) center / contain no-repeat;
   border-radius: 3px;
 }
-.er-damage::before {
-  background-color: var(--er-tint);
-  -webkit-mask: var(--er-icon) center / contain no-repeat;
-  mask: var(--er-icon) center / contain no-repeat;
+.er-item::before {
+  width: 1.6em;
+  height: 1.6em;
+  vertical-align: -0.45em;
 }
 
 .er-blood-loss { --er-icon: url("icons/blood-loss.png"); }
@@ -427,14 +429,46 @@ a[href*="fandom.com"] {
 .er-madness { --er-icon: url("icons/madness.png"); }
 .er-death-blight { --er-icon: url("icons/death-blight.png"); }
 
-.er-physical { --er-icon: url("icons/physical.svg"); --er-tint: #9c968c; }
-.er-strike { --er-icon: url("icons/strike.svg"); --er-tint: #9c968c; }
-.er-slash { --er-icon: url("icons/slash.svg"); --er-tint: #9c968c; }
-.er-pierce { --er-icon: url("icons/pierce.svg"); --er-tint: #9c968c; }
-.er-magic { --er-icon: url("icons/magic.svg"); --er-tint: #4f8fe8; }
-.er-fire { --er-icon: url("icons/fire.svg"); --er-tint: #e0692a; }
-.er-lightning { --er-icon: url("icons/lightning.svg"); --er-tint: #d9a91c; }
-.er-holy { --er-icon: url("icons/holy.svg"); --er-tint: #c9a44c; }
+.er-physical { --er-icon: url("icons/physical.png"); }
+.er-strike { --er-icon: url("icons/strike.png"); }
+.er-slash { --er-icon: url("icons/slash.png"); }
+.er-pierce { --er-icon: url("icons/pierce.png"); }
+.er-magic { --er-icon: url("icons/magic.png"); }
+.er-fire { --er-icon: url("icons/fire.png"); }
+.er-lightning { --er-icon: url("icons/lightning.png"); }
+.er-holy { --er-icon: url("icons/holy.png"); }
+
+.er-margits-shackle { --er-icon: url("icons/margits-shackle.png"); }
+
+/* The Great Rune after the title */
+.er-rune {
+  height: 1.15em;
+  margin-left: 0.3em;
+  vertical-align: middle;
+}
+
+/* Under the title: "More damage from", "Less damage from", "Immune to" */
+.md-typeset .er-glance {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2em;
+  margin-top: -0.6em;
+  font-size: 0.85em;
+}
+.er-glance .er-status::before,
+.er-glance .er-damage::before {
+  width: 1.6em;
+  height: 1.6em;
+  margin-right: 0;
+}
+.er-glance-k {
+  color: var(--md-default-fg-color--light);
+  margin-right: 0.15em;
+}
+.er-glance-k:not(:first-child) {
+  margin-left: 1em;
+}
 
 /* ===================================================================
    Boss AI flowcharts: drawn by assets/bossai/bossai.js on the website.

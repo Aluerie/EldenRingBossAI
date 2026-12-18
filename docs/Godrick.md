@@ -1,4 +1,5 @@
 ---
+great_rune: godrick
 hide:
   - navigation
   - toc

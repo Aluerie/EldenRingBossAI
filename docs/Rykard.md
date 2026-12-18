@@ -1,4 +1,5 @@
 ---
+great_rune: rykard
 hide:
   - navigation
   - toc

@@ -1,4 +1,5 @@
 ---
+great_rune: radahn
 hide:
   - navigation
   - toc

@@ -1,4 +1,5 @@
 ---
+great_rune: morgott
 hide:
   - navigation
   - toc

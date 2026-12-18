@@ -1,4 +1,5 @@
 ---
+great_rune: malenia
 hide:
   - navigation
   - toc

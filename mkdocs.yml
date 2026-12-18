@@ -2,8 +2,8 @@ site_name: Elden Ring Boss AI
 site_description: How Elden Ring's bosses pick their moves, read from the game's AI scripts and animations.
 site_url: https://aluerie.github.io/EldenRingBossAI/
 copyright: >-
-  Status icons from Elden Ring, © FromSoftware and Bandai Namco.
-  Damage type icons by Lorc and Carl Olsen,
+  Icons from Elden Ring, © FromSoftware and Bandai Namco.
+  The glyphs on the strike, slash and pierce icons by Lorc,
   <a href="https://game-icons.net">game-icons.net</a>,
   <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
 
