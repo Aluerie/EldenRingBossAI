@@ -51,7 +51,7 @@ Had he picked the fast strike in step 3, its point would have fired there, and t
 - **Defence** is the same for every damage type: each boss has 100 in the files, times the multipliers. On top of it, a boss takes more or less damage from some types: the rows below it.
 - **Parries before a riposte** counts your parries: the last one opens the boss, the ones before only stagger.
 - **Resistances** are how much has to build up for the first proc.
-- **Icons.** On the website, statuses carry the game's own icons, and damage types its affinity icons (Standard for physical, Sacred for holy) where the text is about damage, here and on the cards. Strike, slash and pierce have no affinity: theirs are made in the same style. Under the page title, the same icons sum up the table's "Takes more damage from", "Takes less damage from" and "Immune to" rows; a boss that drops a Great Rune shows it after his name.
+- **Icons.** On the website, statuses carry the game's own icons, and damage types its affinity icons (Standard for physical, Sacred for holy) where the text is about damage, here and on the cards. Strike, slash and pierce have no affinity: theirs are made in the same style. Under the page title, the same icons sum up the table's "Takes more damage from" row; a boss that drops a Great Rune shows it after his name.
 
 ## 🃏 The cards
 

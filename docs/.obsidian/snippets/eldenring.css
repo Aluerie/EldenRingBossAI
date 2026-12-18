@@ -447,7 +447,7 @@ a[href*="fandom.com"] {
   vertical-align: middle;
 }
 
-/* Under the title: "More damage from", "Less damage from", "Immune to" */
+/* Under the title: "More damage from" */
 .md-typeset .er-glance {
   display: flex;
   flex-wrap: wrap;

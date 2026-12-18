@@ -6,8 +6,8 @@
   ITEMS get theirs too. The words are wrapped in ``<span class="er-status er-blood-loss">``; eldenring.css draws the
   icons. Headings, links and code are left alone.
 - A page with ``great_rune: morgott`` in its frontmatter shows that Great Rune after its title.
-- Under the title, the damage types the boss takes more and less damage from and the statuses he is immune to, as
-  icons, from the first fight of the page's stats box (``cXXXX.stats.json``).
+- Under the title, the damage types the boss takes more damage from, as icons, from the first fight of the page's
+  stats box (``cXXXX.stats.json``).
 
 ``assets/bossai/bossai.js`` does the same for the cards' text, with the same status and damage patterns: change both
 together. ``stats.js`` puts the icons in the stats boxes itself. The icons are made by ``python -m gamedata.icons``.
@@ -122,8 +122,6 @@ def glance(html: str, config) -> str:
         cuts = {"Physical": cuts[PHYSICAL[0]]} | {t: x for t, x in cuts.items() if t not in PHYSICAL}
     groups = {
         "More damage from": [("damage", t) for t, x in cuts.items() if x > 1 + 1e-6],
-        "Less damage from": [("damage", t) for t, x in cuts.items() if x < 1 - 1e-6],
-        "Immune to": [("status", s) for s in fight["immune"]],
     }
     parts = [
         f'<span class="er-glance-k">{label}</span>'
