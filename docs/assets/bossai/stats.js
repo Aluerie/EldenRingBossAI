@@ -122,9 +122,13 @@
       const given = el.dataset.labels ? el.dataset.labels.split("|") : [];
       const labels = fights.map((f, i) => given[i] || f.name || f.rowName);
       const most = Math.max(...fights.map(f => Object.keys(f.summons).length - 1));
-      const buttons = (k, names) => `<div class="bs-steps" role="group" data-k="${k}">${names.map((n, i) => `<button type="button" data-v="${i}">${n}</button>`).join("")}</div>`;
+      const buttons = (k, names, tips = []) => `<div class="bs-steps" role="group" data-k="${k}">${names.map((n, i) => `<button type="button" data-v="${i}"${tips[i] ? ` title="${esc(tips[i])}"` : ""}>${n}</button>`).join("")}</div>`;
+      // Hover a summon button for who it can be: "Melina or Dung Eater" for one, "Melina and Dung Eater" for both.
+      const npcs = [...new Set(fights.flatMap(f => f.summonSigns))];
+      const join = (xs, word) => xs.length > 1 ? `${xs.slice(0, -1).join(", ")} ${word} ${xs[xs.length - 1]}` : xs.join("");
+      const tips = ["", npcs.length === 1 ? npcs[0] : join(npcs, "or"), join(npcs, "and"), join(npcs, "and")];
       el.innerHTML = `<div class="bs-ctl">${buttons("cycle", CYCLES)}`
-        + (most > 0 ? buttons("summons", SUMMONS.slice(0, most + 1)) : "")
+        + (most > 0 ? buttons("summons", SUMMONS.slice(0, most + 1), tips) : "")
         + (fights.some(f => f.afterDlc) ? `<label class="bs-charm"><input type="checkbox"> DLC beaten</label>` : "")
         + `</div><div class="bs-tw"></div>`;
       const state = {cycle: 0, summons: 0, dlc: false};
