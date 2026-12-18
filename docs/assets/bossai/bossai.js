@@ -4,7 +4,8 @@
    one ### heading per move whose text contains the move id (A14, a3012), are moved into the
    matching cards. Add data-tldr for the chart at a glance: each roll as a row of chips with its share of the roll,
    which jump to the full card when clicked (a "Back to the chart" button then returns), and hovering a chip lights up
-   every chip of the same move. A card's id links to it: page/#A14 scrolls to that card and flashes it. */
+   every chip of the same move. A card's id links to it: page/#A14 scrolls to that card and flashes it, and so does
+   a move id in the page's own text. */
 (() => {
   const BASE = new URL(".", document.currentScript.src).href;
   const cache = {};
@@ -342,6 +343,52 @@
     flash(target);
   }
 
+  // In the page's own text, a move id (A14, a3012) with a card in a full chart becomes a link to that card: hovering
+  // it shows the move's name, and clicking it jumps there like a chip, the next card down the page first.
+  const REF_ID = new RegExp(NOTE_ID.source, "g");
+  const SKIP = ".bossai, a, code, pre, h1, h2, h3, h4, h5, h6";
+  function linkRefs(article) {
+    const names = {};
+    article.querySelectorAll(".bossai:not([data-tldr]) .ba-card[data-a]").forEach(c => {
+      if (!(c.dataset.a in names)) names[c.dataset.a] = c.querySelector(".ba-nm").textContent;
+    });
+    const walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
+    const texts = [];
+    while (walker.nextNode()) {
+      const t = walker.currentNode;
+      if (REF_ID.test(t.nodeValue) && !t.parentElement.closest(SKIP)) texts.push(t);
+      REF_ID.lastIndex = 0;
+    }
+    for (const t of texts) {
+      const s = t.nodeValue, frag = document.createDocumentFragment();
+      let last = 0;
+      for (const m of s.matchAll(REF_ID)) {
+        if (!(m[1] in names)) continue;
+        frag.append(s.slice(last, m.index));
+        const a = document.createElement("a");
+        a.className = "ba-ref";
+        a.href = "#" + encodeURIComponent(m[1]);
+        a.dataset.a = m[1];
+        a.title = names[m[1]];
+        a.textContent = m[1];
+        a.addEventListener("click", e => {
+          if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;  // a new tab: the hash link does it
+          e.preventDefault();
+          e.stopPropagation();
+          const cards = [...document.querySelectorAll(`.bossai:not([data-tldr]) .ba-card[data-a="${CSS.escape(m[1])}"]`)];
+          const next = cards.find(c => a.compareDocumentPosition(c) & Node.DOCUMENT_POSITION_FOLLOWING) || cards[0];
+          offerReturn(a);
+          flash(next);
+        });
+        frag.append(a);
+        last = m.index + m[0].length;
+      }
+      if (!last) continue;
+      frag.append(s.slice(last));
+      t.replaceWith(frag);
+    }
+  }
+
   // After a chip's jump, a button brings you back to where you were in the chart, and flashes the chip. It goes away
   // once used, or once you scroll back there yourself.
   let back = null;
@@ -460,6 +507,7 @@
       draw(el);
     }
     if (document.fonts) document.fonts.ready.then(() => charts.forEach(draw));
+    linkRefs(article);
     jumpToHash();
   }
 

@@ -646,6 +646,10 @@ a[href*="fandom.com"] {
 .bossai.ba-lit .ba-chip { transition: opacity 0.12s; }
 .bossai.ba-lit .ba-chip:not(.ba-same) { opacity: 0.3; }
 .bossai.ba-lit .ba-chip.ba-same { outline: 2px solid var(--md-accent-fg-color); outline-offset: 1px; }
+/* A move id in the page's text links to its card; its name on hover. */
+.md-typeset a.ba-ref { color: inherit; text-decoration: underline dotted; text-underline-offset: 2px; }
+.md-typeset a.ba-ref:hover { color: var(--md-accent-fg-color); }
+.md-typeset a.ba-ref.ba-flash { border-radius: 3px; animation: ba-flash 1.6s ease-out; }
 /* After a chip's jump: back to where you were in the chart. */
 .ba-back {
   position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 4;
